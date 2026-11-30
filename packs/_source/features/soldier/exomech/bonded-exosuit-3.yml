@@ -86,7 +86,10 @@ system:
         spent: 0
         recovery: []
         max: ''
-      flags: {}
+      flags:
+        neon-odyssey:
+          autoSelf: true
+          toggle: true
       visibility:
         level:
           min: null
@@ -178,6 +181,78 @@ system:
             mode: ''
             number: null
             formula: ''
+    svmLDUWr37CPsi37:
+      type: enchant
+      name: Create Exosuit
+      _id: svmLDUWr37CPsi37
+      sort: 100000
+      activation:
+        condition: Finish a Long Rest with Mechanic's Tools and a suit of Heavy Armor
+        override: false
+        type: special
+        value: null
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        expiry: null
+      effects:
+      - _id: MQ1TnzhQkAwBeNq3
+        level:
+          min: null
+          max: null
+        riders:
+          activity: []
+          effect: []
+          item: []
+        uuid: null
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+          stationary: false
+        affects:
+          choice: false
+          count: ''
+          type: object
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      enchant:
+        self: false
+      restrictions:
+        allowMagical: true
+        categories:
+        - heavy
+        properties: []
+        type: equipment
+      img: ''
+      behaviors: []
+      flags:
+        neon-odyssey:
+          exosuit: true
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
   enchant: {}
   identifier: bonded-exosuit
   advancement: {}
@@ -233,6 +308,59 @@ effects:
     exportSource: null
     compendiumSource: null
   _key: '!items.effects!GUjh57r6YH7c1wOr.fAzKJha9e9VNWfKj'
+- type: enchantment
+  name: Exosuit
+  img: icons/svg/upgrade.svg
+  disabled: true
+  _id: MQ1TnzhQkAwBeNq3
+  system:
+    changes:
+    - key: name
+      value: '{} (Exosuit)'
+      priority: null
+      type: override
+      phase: initial
+      _id: 53igwOZbmSmCz29y
+    - key: system.armor.value
+      value: '2'
+      priority: null
+      type: add
+      phase: initial
+      _id: JSdfDtqxat4Yalgw
+    - key: system.strength
+      value: '0'
+      priority: null
+      type: override
+      phase: initial
+      _id: 11x5ybASs7G0clJV
+    magical: false
+    origin:
+      actor: null
+      behavior: null
+      effect: null
+      item: null
+      message: null
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: <p><strong>Exosuit (Steel Skin).</strong> Built-in Environment Seals and Dynasteel Plating modules (+2 AC; can't be removed), two additional open mod slots, and no Strength requirement for
+    you. Entering the exosuit dons it; exiting takes it off.</p>
+  origin: null
+  tint: '#ffffff'
+  transfer: true
+  statuses: []
+  sort: 0
+  flags:
+    dnd5e:
+      riders: {}
+    neon-odyssey:
+      exosuit: true
+  start: null
+  showIcon: 1
+  folder: null
+  _key: '!items.effects!GUjh57r6YH7c1wOr.MQ1TnzhQkAwBeNq3'
 folder: X91gcBRCD5t5HCHj
 sort: 0
 _stats:

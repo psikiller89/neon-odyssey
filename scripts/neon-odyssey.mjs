@@ -778,6 +778,28 @@ Hooks.on("dnd5e.postUseActivity", async activity => {
     return Object.assign(o, { transfer: false, disabled: false, origin: activity.item.uuid });
   });
   const old = actor.effects.filter(e => (e.origin === activity.item.uuid) && data.some(d => d.name === e.name)).map(e => e.id);
-  if ( old.length ) await actor.deleteEmbeddedDocuments("ActiveEffect", old);
+  if ( old.length ) {
+    await actor.deleteEmbeddedDocuments("ActiveEffect", old);
+    if ( activity.flags[MODULE_ID].toggle ) return;
+  }
   if ( data.length ) await actor.createEmbeddedDocuments("ActiveEffect", data);
 });
+
+/* Exomech: entering the exosuit dons the armor built into it, exiting takes it off. */
+const neonIsExosuit = item => item.effects.some(e => e.getFlag(MODULE_ID, "exosuit") && !e.disabled);
+async function neonExosuitDon(effect, piloting) {
+  const actor = effect.parent;
+  if ( !(actor instanceof Actor) || (effect.name !== "Piloting Exosuit") ) return;
+  const suits = actor.items.filter(neonIsExosuit);
+  if ( !suits.length ) return;
+  const updates = suits.map(i => ({ _id: i.id, "system.equipped": piloting }));
+  const worn = actor.items.filter(i => (i.type === "equipment") && ["light", "medium", "heavy"].includes(i.system.type?.value)
+    && i.system.equipped && !suits.includes(i)).map(i => i.id);
+  const restore = piloting ? [] : (actor.getFlag(MODULE_ID, "exosuitWorn") ?? []).filter(id => actor.items.has(id));
+  for ( const id of piloting ? worn : restore ) updates.push({ _id: id, "system.equipped": !piloting });
+  await actor.updateEmbeddedDocuments("Item", updates);
+  if ( piloting ) await actor.setFlag(MODULE_ID, "exosuitWorn", worn);
+  else await actor.unsetFlag(MODULE_ID, "exosuitWorn");
+}
+Hooks.on("createActiveEffect", (effect, options, userId) => { if ( userId === game.user.id ) neonExosuitDon(effect, true); });
+Hooks.on("deleteActiveEffect", (effect, options, userId) => { if ( userId === game.user.id ) neonExosuitDon(effect, false); });
