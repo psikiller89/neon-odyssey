@@ -87,6 +87,20 @@ Hooks.once("init", () => {
   };
 });
 
+/* Disciple weapons: the Combat Tradition die attack deals the weapon's own damage type. */
+Hooks.on("dnd5e.preRollDamageV2", config => {
+  const activity = config.subject;
+  if ( !activity?.flags?.[MODULE_ID]?.discipleDie ) return;
+  const types = Array.from(activity.item?.system.damage?.base?.types ?? []);
+  if ( !types.length ) return;
+  for ( const roll of config.rolls ?? [] ) {
+    roll.options ??= {};
+    if ( roll.options.types?.length || roll.options.type ) continue;
+    roll.options.types = types;
+    roll.options.type = types[0];
+  }
+});
+
 /* Primeval Cryptist: Archaic Element lets spell and weapon damage switch to a mastered type and ignore Resistance to it. */
 function archaicElements(actor) {
   return (actor?.items ?? [])

@@ -175,6 +175,71 @@ system:
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+    w1iULzeSjTNs16nf:
+      _id: w1iULzeSjTNs16nf
+      type: attack
+      name: Attack (Combat Tradition Die)
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        override: false
+        prompt: true
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 100000
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ''
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+        - bonus: ''
+          custom:
+            enabled: true
+            formula: '@scale.disciple.die + @mod'
+          denomination: null
+          number: null
+          scaling:
+            formula: ''
+            mode: ''
+            number: null
+          types: []
+      flags:
+        neon-odyssey:
+          discipleDie: true
   enchant: {}
   identifier: combat-tradition
   advancement: {}
@@ -193,22 +258,6 @@ effects:
       type: add
       phase: initial
       _id: JJvFvRl931ylZWTJ
-      conditions: '{}'
-      replacement: ''
-    - key: system.damage.base.custom.enabled
-      value: true
-      priority: null
-      type: override
-      phase: initial
-      _id: V51RLnzEALerJ3nZ
-      conditions: '{}'
-      replacement: ''
-    - key: system.damage.base.custom.formula
-      value: '@scale.disciple.die + @mod'
-      priority: null
-      type: override
-      phase: initial
-      _id: Gu0DLTIftVSXTX2L
       conditions: '{}'
       replacement: ''
     - key: name
