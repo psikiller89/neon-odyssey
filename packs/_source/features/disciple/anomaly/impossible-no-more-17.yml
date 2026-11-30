@@ -79,16 +79,18 @@ system:
           count: ''
           stationary: false
         affects:
-          choice: true
+          choice: false
           count: ''
-          type: creature
+          type: self
         override: false
         prompt: true
       uses:
         spent: 0
         recovery: []
         max: ''
-      flags: {}
+      flags:
+        neon-odyssey:
+          autoSelf: true
       visibility:
         level:
           min: null

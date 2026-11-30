@@ -753,3 +753,17 @@ Hooks.on("createActiveEffect", (effect, options, userId) => {
 Hooks.on("createItem", (item, options, userId) => {
   if ( (userId === game.user.id) && (item.type === "spell") && item.actor?.getFlag(MODULE_ID, "arbiterAspect") && item.getFlag("dnd5e", "advancementOrigin") ) neonArbiterSync(item.actor);
 });
+
+/* Activities flagged autoSelf apply their effects to the user's own actor when used. */
+Hooks.on("dnd5e.postUseActivity", async activity => {
+  const actor = activity?.actor;
+  if ( !activity?.flags?.[MODULE_ID]?.autoSelf || !actor?.isOwner ) return;
+  const ids = new Set(activity.effects.map(e => e._id));
+  const data = activity.item.effects.filter(e => ids.has(e.id)).map(e => {
+    const o = e.toObject(); delete o._id;
+    return Object.assign(o, { transfer: false, disabled: false, origin: activity.item.uuid });
+  });
+  const old = actor.effects.filter(e => (e.origin === activity.item.uuid) && data.some(d => d.name === e.name)).map(e => e.id);
+  if ( old.length ) await actor.deleteEmbeddedDocuments("ActiveEffect", old);
+  if ( data.length ) await actor.createEmbeddedDocuments("ActiveEffect", data);
+});

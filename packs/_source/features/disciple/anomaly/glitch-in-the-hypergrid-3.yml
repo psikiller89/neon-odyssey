@@ -85,10 +85,294 @@ system:
         requireIdentification: false
         requireMagic: false
       behaviors: []
+    FwtwB10xqnMZF5qD:
+      type: enchant
+      name: 'Hyper Arsenal: Simple Ranged Weapon'
+      _id: FwtwB10xqnMZF5qD
+      sort: 100000
+      activation:
+        type: ''
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        expiry: null
+      effects:
+      - _id: m3dpUxIKe1IIAg9c
+        level:
+          min: null
+          max: null
+        riders:
+          activity: []
+          effect: []
+          item: []
+        uuid: null
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+          stationary: false
+        affects:
+          choice: false
+          count: ''
+          type: object
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      enchant:
+        self: false
+      restrictions:
+        allowMagical: true
+        categories:
+        - simpleR
+        properties: []
+        type: weapon
+      img: ''
+      behaviors: []
+      flags:
+        neon-odyssey:
+          r19: true
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    VBDykC6hcyhjfudu:
+      type: enchant
+      name: 'Hyper Arsenal: Submachine Gun (Light)'
+      _id: VBDykC6hcyhjfudu
+      sort: 100000
+      activation:
+        type: ''
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        expiry: null
+      effects:
+      - _id: c0lmCx1nYTGoXnRT
+        level:
+          min: null
+          max: null
+        riders:
+          activity: []
+          effect: []
+          item: []
+        uuid: null
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+          stationary: false
+        affects:
+          choice: false
+          count: ''
+          type: object
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      enchant:
+        self: false
+      restrictions:
+        allowMagical: true
+        categories:
+        - simpleR
+        properties: []
+        type: weapon
+      img: ''
+      behaviors: []
+      flags:
+        neon-odyssey:
+          r19: true
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
   enchant: {}
   identifier: glitch-in-the-hypergrid
   advancement: {}
-effects: []
+effects:
+- type: enchantment
+  name: 'Hyper Arsenal: Simple Ranged Weapon'
+  img: icons/skills/melee/maneuver-sword-katana-yellow.webp
+  disabled: true
+  _id: m3dpUxIKe1IIAg9c
+  system:
+    changes:
+    - key: system.properties
+      value: fin
+      priority: null
+      type: add
+      phase: initial
+      _id: iQgPqSDFDd3LpeVC
+      conditions: '{}'
+      replacement: ''
+    - key: system.damage.base.custom.enabled
+      value: true
+      priority: null
+      type: override
+      phase: initial
+      _id: c7omy9FeZRHpTP8j
+      conditions: '{}'
+      replacement: ''
+    - key: system.damage.base.custom.formula
+      value: '@scale.disciple.die + @mod'
+      priority: null
+      type: override
+      phase: initial
+      _id: ORsdIlNsCC30h7l3
+      conditions: '{}'
+      replacement: ''
+    - key: name
+      value: '{} (Combat Tradition)'
+      priority: null
+      type: override
+      phase: initial
+      _id: s92ZbZbtR6eFziuJ
+      conditions: '{}'
+      replacement: ''
+    magical: false
+    origin:
+      actor: null
+      behavior: null
+      effect: null
+      item: null
+      message: null
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: '<p>Hyper Arsenal: this Simple Ranged weapon is a Disciple weapon for you (Submachine Guns also gain the Light property).</p><p><em><strong>Combat Tradition Die.</strong></em> You can roll
+    [[lookup @scale.disciple.die]] in place of the normal damage of your Unarmed Strike or Disciple weapons. This die changes as you gain Disciple levels, as shown in the Combat Tradition column of the
+    Disciple Features table.</p><p><em><strong>Dexterous Attacks.</strong></em> You can use your Dexterity modifier instead of your Strength modifier for the attack and damage rolls of your Unarmed Strikes
+    and Disciple weapons. In addition, when you use the Grapple or Shove option of your Unarmed Strike, you can use your Dexterity modifier instead of your Strength modifier to determine the save DC.</p><p></p>'
+  origin: null
+  tint: '#ffffff'
+  transfer: true
+  statuses: []
+  sort: 0
+  flags:
+    neon-odyssey:
+      r19: true
+  start: null
+  showIcon: 1
+  folder: null
+  _key: '!items.effects!ERIsX3Epkq36VEgh.m3dpUxIKe1IIAg9c'
+- type: enchantment
+  name: 'Hyper Arsenal: Submachine Gun (Light)'
+  img: icons/skills/melee/maneuver-sword-katana-yellow.webp
+  disabled: true
+  _id: c0lmCx1nYTGoXnRT
+  system:
+    changes:
+    - key: system.properties
+      value: fin
+      priority: null
+      type: add
+      phase: initial
+      _id: AxIavtY5O3Ap3sNx
+      conditions: '{}'
+      replacement: ''
+    - key: system.damage.base.custom.enabled
+      value: true
+      priority: null
+      type: override
+      phase: initial
+      _id: LC7Vfaw8A94jsS5A
+      conditions: '{}'
+      replacement: ''
+    - key: system.damage.base.custom.formula
+      value: '@scale.disciple.die + @mod'
+      priority: null
+      type: override
+      phase: initial
+      _id: KoOhSwVmHxcUKHrh
+      conditions: '{}'
+      replacement: ''
+    - key: name
+      value: '{} (Combat Tradition)'
+      priority: null
+      type: override
+      phase: initial
+      _id: Ogldmp4MIPTdQkw8
+      conditions: '{}'
+      replacement: ''
+    - key: system.properties
+      value: lgt
+      priority: null
+      type: add
+      phase: initial
+      _id: KeSgoXJ4Zag37xUh
+    magical: false
+    origin:
+      actor: null
+      behavior: null
+      effect: null
+      item: null
+      message: null
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: '<p>Hyper Arsenal: this Simple Ranged weapon is a Disciple weapon for you (Submachine Guns also gain the Light property).</p><p><em><strong>Combat Tradition Die.</strong></em> You can roll
+    [[lookup @scale.disciple.die]] in place of the normal damage of your Unarmed Strike or Disciple weapons. This die changes as you gain Disciple levels, as shown in the Combat Tradition column of the
+    Disciple Features table.</p><p><em><strong>Dexterous Attacks.</strong></em> You can use your Dexterity modifier instead of your Strength modifier for the attack and damage rolls of your Unarmed Strikes
+    and Disciple weapons. In addition, when you use the Grapple or Shove option of your Unarmed Strike, you can use your Dexterity modifier instead of your Strength modifier to determine the save DC.</p><p></p>'
+  origin: null
+  tint: '#ffffff'
+  transfer: true
+  statuses: []
+  sort: 0
+  flags:
+    neon-odyssey:
+      r19: true
+  start: null
+  showIcon: 1
+  folder: null
+  _key: '!items.effects!ERIsX3Epkq36VEgh.c0lmCx1nYTGoXnRT'
 folder: R1sTyl01UoM2xoW9
 sort: 0
 _stats:
