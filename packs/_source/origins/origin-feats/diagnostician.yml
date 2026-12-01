@@ -1,0 +1,105 @@
+_id: hfo3RXnHm2xEqMvk
+name: Diagnostician
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+folder: zwHjzj1gRncwSsrp
+sort: 0
+effects: []
+system:
+  description:
+    value: <p><em>Origin Feat</em></p><p>You gain the following benefits.</p><p><strong>Diagnosis.</strong> As a Bonus Action, you can take the Search action to assess the state of health of a creature
+      within 5 feet of you. When you do, make a DC 10 Wisdom (Medicine) check. On a success, you learn the nature of a poison or magical contagion afflicting the creature, and the creature has Advantage
+      on the next Constitution saving throw it makes within 1 hour. You also learn the effects of the affliction and any special methods required to cure it. At the GM’s discretion, some sufficiently rare
+      afflictions might require more study to understand.</p><p><strong>Treat the Symptoms.</strong> If you have a Med Pack, you can expend one use of it and treat a creature within 5 feet of yourself as
+      a Utilize action. The creature regains a number of Hit Points equal to 1d6 plus your Proficiency Bonus. A creature can’t benefit from this treatment again until it finishes a Short or Long Rest.</p><p>When
+      you use this benefit, you can also treat the symptoms of poison or magical contagion afflicting the creature. Make a DC 15 Wisdom (Medicine) check. On a success, you suppress the effects of one poison
+      or magical contagion affecting the target for 1 hour. The target ignores all effects of the suppressed affliction, but time spent suppressed doesn’t count against its duration.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: feat
+    subtype: origin
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: ''
+  activities:
+    gPYsGmjRQt0MyeGQ:
+      _id: gPYsGmjRQt0MyeGQ
+      type: save
+      name: ''
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      save:
+        ability:
+        - con
+        dc:
+          calculation: con
+          formula: ''
+      damage:
+        onSave: none
+        parts: []
+  enchant: {}
+  identifier: diagnostician
+  advancement: {}
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!hfo3RXnHm2xEqMvk'

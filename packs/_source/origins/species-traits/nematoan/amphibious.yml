@@ -4,10 +4,49 @@ type: feat
 img: modules/neon-odyssey/icons/species/nematoan.webp
 folder: LbjiilnYXxRioyYF
 sort: 0
-effects: []
+effects:
+- _id: YBNTV0NwRiXyUv4l
+  name: Amphibious
+  img: modules/neon-odyssey/icons/species/nematoan.webp
+  type: base
+  system:
+    changes:
+    - key: system.attributes.movement.swim
+      value: '@attributes.movement.walk'
+      priority: null
+      type: upgrade
+      phase: initial
+      _id: HfCEIh541We90UGP
+  disabled: false
+  transfer: true
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!2C8yNrMwjCu7XYGw.YBNTV0NwRiXyUv4l'
 system:
   description:
-    value: <p>You can breathe air and water.</p>
+    value: <p>You can breathe air and water, and you have a Swim Speed equal to your Speed.</p>
     chat: ''
   source:
     custom: ''

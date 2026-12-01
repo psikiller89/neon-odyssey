@@ -1,0 +1,230 @@
+_id: 31SBiR3bAB6xAJLg
+name: Greaser
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You are a steady hand with a wrench, and permanently stained by some oil, gunk, or engine residue. You learned the ins and outs of machines through stubborn trial and error and understand
+      them by sound, vibration, heat, and every other quirk that arises through the complexity of machinery. Whether you worked in a garage, served on a ship crew, maintained industrial equipment, or built
+      custom projects from whatever parts you could scrounge, you have learned to rely on machines to stand between you and disaster.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another,
+      or +1 to three</p></li><li><p><strong>Feat:</strong> Hardened Mechanic</p></li><li><p><strong>Skill Proficiencies:</strong> Athletics and Technology</p></li><li><p><strong>Tool Proficiency:</strong>
+      Choose one kind of Crafter’s Tools (see the Equipment section)</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Power Cell, Crafter’s Tools (same as above), Belt Pack, Datapad (design
+      schematics), Flashlight, Holoprojector, Repair Parts (standard), Trekking Clothes, $370; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common
+      and 2 other languages</p></li></ul><p>The Mechanical Focus table offers some example areas of your mechanical expertise.</p><ul><li><p><strong>Mechanical Focus</strong></p></li><li><p><strong>Focus</strong></p></li><li><p><strong>1</strong>
+      Cars, trucks, and other land vehicles</p></li><li><p><strong>2</strong> Starship engines, hulls, and systems</p></li><li><p><strong>3</strong> Weapon mounts and turrets</p></li><li><p><strong>4</strong>
+      Industrial equipment and factory machinery</p></li><li><p><strong>5</strong> Mechs, walkers, and exosuits</p></li><li><p><strong>6</strong> Robot frames and constructed bodies</p></li><li><p><strong>Building
+      a Greaser</strong> Greasers trust what they can see, hear, feel, and patch up with their own hands. Characters who take the Greaser background might be perfectionists or the ultimate improvisers,
+      but they know that every machine has its own personality and act accordingly. Consider what kinds of machines you know best, who taught you to fix them, and what beloved project you’re always working
+      toward.</p></li></ul><p><strong>Suggested Story Threads.</strong> The Greaser Story Threads table suggests events and people who can be the start of story threads for your character that weave through
+      the campaign.</p><ul><li><p><strong>Greaser Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong> You own a vintage vehicle that requires outdated fuel or
+      parts, and you are hunting for a reliable supply.</p></li><li><p><strong>2</strong> You’ve always wanted to work on a particularly rare or complex starship, and a once-in-a-lifetime opportunity has
+      finally appeared.</p></li><li><p><strong>3</strong> After years on a mining rig, factory line, or repair crew, you’ve learned everything you can and are ready for something bigger.</p></li><li><p><strong>4</strong>
+      A prized machine you built was stolen, sold, or scrapped, and you intend to get it back.</p></li><li><p><strong>5</strong> You’ve heard rumors of a planet made entirely of machines, and you must know
+      how it works.</p></li><li><p><strong>6</strong> You found a wrecked machine in a scrapyard that shouldn’t exist, and you are determined to rebuild it.</p></li></ul><p><strong>Greaser Trinkets.</strong>
+      When you make your character, you can roll once on the Greaser Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Greaser Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong>
+      A greasy, oil-stained cloth embroidered with an old garage logo</p></li><li><p><strong>2</strong> A faded poster that used to hang in the shop you once worked at</p></li><li><p><strong>3</strong>
+      A pair of cracked goggles that belonged to your mentor or mechanic hero</p></li><li><p><strong>4</strong> A bolt from the first machine you ever repaired</p></li><li><p><strong>5</strong> A lucky
+      dashboard ornament from your favorite vehicle of your past</p></li><li><p><strong>6</strong> A broken ignition key to a machine you still dream of rebuilding</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: f69zMSQurZeeyKT8
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: JJBSxT4wJUflOQRw
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.GoMlQcqqRfMU9TNN
+    count: null
+    group: f69zMSQurZeeyKT8
+    sort: 101000
+    requiresProficiency: false
+  - _id: PFIjoakVn8o0Ugno
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.f36spwI7Ihzq8wRk
+    count: null
+    group: f69zMSQurZeeyKT8
+    sort: 103000
+    requiresProficiency: false
+  - _id: WEVskNeM7kFqb3Sd
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZZr8UOXjGVMpzeW1
+    count: null
+    group: f69zMSQurZeeyKT8
+    sort: 104000
+    requiresProficiency: false
+  - _id: jS0kzukFU8MZTBX4
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.tFronoj2uzOQJnjY
+    count: null
+    group: f69zMSQurZeeyKT8
+    sort: 105000
+    requiresProficiency: false
+  - _id: OjEBPd5NJRpn17Sm
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.qiVKjWJun0JZKRt1
+    count: null
+    group: f69zMSQurZeeyKT8
+    sort: 106000
+    requiresProficiency: false
+  - _id: QbL9YZbQZIaUIXXG
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ATDRTumilgWefqmp
+    count: null
+    group: f69zMSQurZeeyKT8
+    sort: 107000
+    requiresProficiency: false
+  - _id: k0C50YoA4sxmYSQj
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ixYJXqpjc1pULxGP
+    count: null
+    group: f69zMSQurZeeyKT8
+    sort: 108000
+    requiresProficiency: false
+  - _id: 2ityc02P0eSN8Ycb
+    type: currency
+    key: gn
+    count: 370
+    group: f69zMSQurZeeyKT8
+    sort: 109000
+    requiresProficiency: false
+  identifier: greaser
+  advancement:
+    enMAWHviq4FqCbm5:
+      _id: enMAWHviq4FqCbm5
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    2UpKuGwxjgNWwcPd:
+      _id: 2UpKuGwxjgNWwcPd
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:ath
+        - skills:tec
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    AsFXPQ2ITLrdvPeP:
+      _id: AsFXPQ2ITLrdvPeP
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    pCknK6yAO1nTSbt4:
+      _id: pCknK6yAO1nTSbt4
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:art:*
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    QQH7DTbcskwre1Y1:
+      _id: QQH7DTbcskwre1Y1
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    RTNJg1VZLcJLmM1b:
+      _id: RTNJg1VZLcJLmM1b
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    c7rtFyTLBm9k9b6F:
+      _id: c7rtFyTLBm9k9b6F
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.G1odcn28hMNbIOyr
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Hardened Mechanic
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!31SBiR3bAB6xAJLg'

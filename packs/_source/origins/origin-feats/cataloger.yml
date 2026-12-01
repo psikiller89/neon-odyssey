@@ -1,0 +1,128 @@
+_id: J3q4vXnOJuypggmO
+name: Cataloger
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+folder: zwHjzj1gRncwSsrp
+sort: 0
+effects: []
+system:
+  description:
+    value: '<p><em>Origin Feat</em></p><p>You gain the following benefits.</p><p><strong>Basic Catalog Training.</strong> You gain proficiency in one of the following skills: Arcana, Computers, History,
+      Investigation, Medicine, Nature, Religion, or Technology.</p><p><strong>Inventory Scan.</strong> When you focus on learning the properties and uses of a magic item during a Short Rest, you can instead
+      focus on a number of items up to your Proficiency Bonus. At the end of the rest, you can choose to attune to one of the items that you focused on and that requires Attunement.</p><p><strong>Research
+      Aptitude.</strong> When you fail an Intelligence check using one of your skill proficiencies, you can add 1d4 to the roll, potentially turning it into a success. You can use this benefit a number
+      of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: '@prof'
+    spent: 0
+    recovery:
+    - period: lr
+      type: recoverAll
+  type:
+    value: feat
+    subtype: origin
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: ''
+  activities:
+    T6aZrcUi7yLsvbHS:
+      _id: T6aZrcUi7yLsvbHS
+      type: utility
+      name: ''
+      activation:
+        type: ''
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  enchant: {}
+  identifier: cataloger
+  advancement:
+    M0MhE94woG8weyum:
+      _id: M0MhE94woG8weyum
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:arc
+          - skills:cmp
+          - skills:his
+          - skills:inv
+          - skills:med
+          - skills:nat
+          - skills:rel
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Basic Catalog Training
+      hint: ''
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!J3q4vXnOJuypggmO'

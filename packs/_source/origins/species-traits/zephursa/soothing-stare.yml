@@ -7,7 +7,7 @@ sort: 0
 effects: []
 system:
   description:
-    value: '<p>As a Magic action, you target a creature you can see within 30 feet of you and end one of the following conditions affecting it: Charmed, Frightened, or Stunned.</p><p>You can use this trait
+    value: '<p>As a Bonus Action, you target a creature you can see within 30 feet of you and end one of the following conditions affecting it: Charmed, Frightened, or Stunned.</p><p>You can use this trait
       a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>'
     chat: ''
   source:
@@ -37,7 +37,7 @@ system:
       type: utility
       name: ''
       activation:
-        type: action
+        type: bonus
         value: null
         condition: ''
         override: false

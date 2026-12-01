@@ -1,0 +1,119 @@
+_id: jMxwwZOgU4Hf2r8a
+name: Compelling Artist
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+folder: zwHjzj1gRncwSsrp
+sort: 0
+effects: []
+system:
+  description:
+    value: <p><em>Origin Feat</em></p><p>You gain the following benefits.</p><p><strong>Tool Proficiency.</strong> You gain proficiency with one type of Artist’s Supplies of your choice.</p><p><strong>Imbue
+      Emotion.</strong> You know how to craft artistic work that conveys complex meanings and emotions. When you complete a work of art, make a DC 15 ability check using Artist’s Supplies. On a success,
+      you can layer the following effect into the work. <strong>Hidden Meaning.</strong> You hide a meaning or a message up to 10 words long within the work. A creature that studies the work and succeeds
+      on a DC 15 Intelligence (Investigation) check understands the hidden meaning or message. The message can be as specific or generic as you’d like; for example, the viewer could discover the message
+      “we ride at dawn,” or the image may imply they should trust no one. The creature understands the general meaning of the message, not specific words. <strong>Influence Attitude.</strong> When a creature
+      with an Intelligence score higher than 4 and that understands at least one language observes the artwork for at least 1 minute, it must make a Wisdom saving throw (DC equals the result of the check
+      made to complete the work). On a failed save, the creature’s attitude toward the subject of the artwork shifts one degree closer to Friendly or Hostile for 1 hour (your choice of which shift).</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: feat
+    subtype: origin
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: ''
+  activities:
+    ta65FhikcIvFwBpm:
+      _id: ta65FhikcIvFwBpm
+      type: save
+      name: ''
+      activation:
+        type: ''
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      save:
+        ability:
+        - wis
+        dc:
+          calculation: con
+          formula: ''
+      damage:
+        onSave: none
+        parts: []
+  enchant: {}
+  identifier: compelling-artist
+  advancement:
+    crOO8CfJFrTZhGjw:
+      _id: crOO8CfJFrTZhGjw
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - tool:art:painter
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!jMxwwZOgU4Hf2r8a'

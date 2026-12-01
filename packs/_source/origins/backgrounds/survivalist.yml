@@ -1,0 +1,249 @@
+_id: CW8dPCsh6WKV3Gb1
+name: Survivalist
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You learned to survive in the remote places of the galaxy, far from the comforts of civilization. You might have endured scorching deserts, treacherous jungles, frozen wastelands, or other
+      alien landscapes that don’t care if you live or die. Whether your skills and preparedness come from training, tradition, or necessity, you have become an expert in finding or building shelter, making
+      the most of the supplies at your disposal, reading the warning signs in the flora, fauna, and weather around you, and overcoming the elements no matter how harsh.</p><ul><li><p><strong>Ability Scores:</strong>
+      +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong> Rugged</p></li><li><p><strong>Skill Proficiencies:</strong> Choose two from Animal Handling, Nature, or Survival</p></li><li><p><strong>Tool
+      Proficiency:</strong> Choose Navigation Tools or Pharma Kit</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Hatchet, Power Cell, One tool (same as above), Breath Mask, Gas Canister,
+      Med Pack, 5 Ration Pouches, Shelter Tent, Sleeping Bag, Trekking Clothes, $540; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other
+      languages</p></li></ul><p>The Survivalist Wilds table offers some example environments that taught you how to survive.</p><ul><li><p><strong>Survivalist Wilds</strong></p></li><li><p><strong>Wilds</strong></p></li><li><p><strong>1</strong>
+      Blazing deserts, salt flats, or badlands</p></li><li><p><strong>2</strong> Frigid tundras, glaciers, or polar wastes</p></li><li><p><strong>3</strong> Dense jungles, forests, or flora overgrowths</p></li><li><p><strong>4</strong>
+      Jagged mountains, canyons, or cliffs</p></li><li><p><strong>5</strong> Toxic swamps, acidic marshes, or fungal bogs</p></li><li><p><strong>6</strong> Storming coasts, oceans, or risen reefs</p></li><li><p><strong>Building
+      a Survivalist</strong> Survivalists know that staying alive is often less about bravery or toughness than patience, preparation, and knowing when to turn back. Characters who take the Survivalist
+      background might be wilderness guides, remote settlers, planetary scouts, or people who became stranded after one mistake. Some trust the wilds more than civilization, and some continuously test themselves
+      because they believe that disaster is still around the corner. Consider what environment taught you to survive, what you faced that put you in the greatest danger, and what part of you still belongs
+      out beyond the edge of civilization.</p></li></ul><p><strong>Suggested Story Threads.</strong> The Survivalist Story Threads table suggests events and people who can be the start of story threads
+      for your character that weave through the campaign.</p><ul><li><p><strong>Survivalist Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong> A transport crashed
+      in the same deadly region where you once survived, and you are the only person familiar enough to lead a rescue.</p></li><li><p><strong>2</strong> Your mentor disappeared one day, leaving a note that
+      when you were ready, you would find them in the wilds for the final stage of training.</p></li><li><p><strong>3</strong> Something you ate, drank, touched, or encountered in the wilds is changing
+      you slowly.</p></li><li><p><strong>4</strong> As a child, your family moved off-grid, and you just discovered what they were running from.</p></li><li><p><strong>5</strong> A loved one who ventured
+      into the wilds to find you is lost, and you’re their only hope of survival.</p></li><li><p><strong>6</strong> A rare natural disaster or primordial event has revealed a valley, ruin, cave, or somewhere
+      else nearly impossible to reach.</p></li></ul><p><strong>Survivalist Trinkets.</strong> When you make your character, you can roll once on the Survivalist Trinkets table instead of on the normal starting
+      Trinkets table.</p><ul><li><p><strong>Survivalist Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong> A strange bone from an unknown creature carved with intricate
+      markings</p></li><li><p><strong>2</strong> A broken knife gifted to you by a mentor or loved one</p></li><li><p><strong>3</strong> A predator tooth, claw, or spine wrapped in cord from a creature
+      you barely escaped</p></li><li><p><strong>4</strong> A knot of rope or cable from a climb or crossing that should have killed you</p></li><li><p><strong>5</strong> A small vial of sand, ash, snowmelt,
+      swamp water, or soil from the place you learned to survive</p></li><li><p><strong>6</strong> A broken buckle or clasp from your first set of survival gear</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: b4JVhoopVh7iTu1b
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: YrreDMPqyOqqBZQu
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.65mMydlIMkT5AeZr
+    count: null
+    group: b4JVhoopVh7iTu1b
+    sort: 101000
+    requiresProficiency: false
+  - _id: MXYX4rhzzsmxcrQ0
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.GoMlQcqqRfMU9TNN
+    count: null
+    group: b4JVhoopVh7iTu1b
+    sort: 102000
+    requiresProficiency: false
+  - _id: C8S0bTeNDeBpfIQX
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.kKzIYUqwX925CWZt
+    count: null
+    group: b4JVhoopVh7iTu1b
+    sort: 104000
+    requiresProficiency: false
+  - _id: CCmM9z0fTJefTnAS
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.OLLAsmzhJ1p8EHQV
+    count: null
+    group: b4JVhoopVh7iTu1b
+    sort: 105000
+    requiresProficiency: false
+  - _id: x9qWX8vPQj9kU6Sv
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.TD2QUoexYggnacpp
+    count: null
+    group: b4JVhoopVh7iTu1b
+    sort: 106000
+    requiresProficiency: false
+  - _id: blavYB60XR1gjmZ9
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.gd885zRP0q6XFFd8
+    count: 5
+    group: b4JVhoopVh7iTu1b
+    sort: 107000
+    requiresProficiency: false
+  - _id: mkgpqYlXGYap6DSy
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.1GcNRk9nwe21eAQ9
+    count: null
+    group: b4JVhoopVh7iTu1b
+    sort: 108000
+    requiresProficiency: false
+  - _id: Xzh4LUNCZPbgBgUK
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.FoufupuQWXgB8GHp
+    count: null
+    group: b4JVhoopVh7iTu1b
+    sort: 109000
+    requiresProficiency: false
+  - _id: RJfNUCWwddaY6xn1
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ixYJXqpjc1pULxGP
+    count: null
+    group: b4JVhoopVh7iTu1b
+    sort: 110000
+    requiresProficiency: false
+  - _id: aV34vLO8eHuoVccw
+    type: currency
+    key: gn
+    count: 540
+    group: b4JVhoopVh7iTu1b
+    sort: 111000
+    requiresProficiency: false
+  identifier: survivalist
+  advancement:
+    ZGP9NvHihHU7sygC:
+      _id: ZGP9NvHihHU7sygC
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    Ch8qyYt1qEk0O2Hg:
+      _id: Ch8qyYt1qEk0O2Hg
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - skills:ani
+          - skills:nat
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    95vAy1MD40X1F2Wy:
+      _id: 95vAy1MD40X1F2Wy
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    8qR8XWLJTF1SSSIg:
+      _id: 8qR8XWLJTF1SSSIg
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:herb
+          - tool:navg
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    9hh8zWNCLT2BCTmp:
+      _id: 9hh8zWNCLT2BCTmp
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    WRdk70IdsJ6NkR54:
+      _id: WRdk70IdsJ6NkR54
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    ORdnk6amR7GShuBy:
+      _id: ORdnk6amR7GShuBy
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.jKMfNwPApv02AWuV
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Rugged
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!CW8dPCsh6WKV3Gb1'

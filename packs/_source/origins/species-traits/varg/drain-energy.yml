@@ -7,8 +7,9 @@ sort: 0
 effects: []
 system:
   description:
-    value: <p>You know the <em>Chill Touch</em> cantrip, and Constitution is your spellcasting ability for it.</p><p>You can cast the spell as a Bonus Action a number of times equal to your Proficiency
-      Bonus, and you regain all expended uses when you finish a Long Rest.</p>
+    value: <p>As a Bonus Action, you can drain vital energy from a creature you can see within 60 feet. The target must make a Constitution saving throw (DC 8 plus your Constitution modifier an Proficiency
+      Bonus). The target takes 1d8 Necrotic damage on a failed save, or half as much damage on a successful one. This damage increases by 1d8 when you reach character levels 5 (2d8), 11 (3d8), and 17 (4d8).</p><p>You
+      can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -32,10 +33,10 @@ system:
   properties: []
   requirements: Varg
   activities:
-    N4khhOMhlTAF8pT3:
-      _id: N4khhOMhlTAF8pT3
-      type: utility
-      name: ''
+    D6CooK9dspM6w472:
+      _id: D6CooK9dspM6w472
+      type: save
+      name: Drain Energy
       activation:
         type: bonus
         value: null
@@ -46,11 +47,13 @@ system:
         - type: itemUses
           value: '1'
           target: ''
-          scaling: {}
+          scaling:
+            mode: ''
+            formula: ''
         scaling:
           allowed: false
           max: ''
-        spellSlot: true
+        spellSlot: false
       description:
         chatFlavor: ''
       duration:
@@ -60,7 +63,8 @@ system:
       effects: []
       range:
         override: false
-        units: self
+        units: ft
+        value: '60'
         special: ''
       target:
         template:
@@ -78,11 +82,30 @@ system:
         recovery: []
         max: ''
       sort: 0
-      roll:
-        formula: ''
-        name: ''
-        prompt: false
-        visible: false
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: null
+          denomination: null
+          bonus: ''
+          types:
+          - necrotic
+          custom:
+            enabled: true
+            formula: (1 + min(1, floor(@details.level / 5)) + min(1, floor(@details.level / 11)) + min(1, floor(@details.level / 17)))d8
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        onSave: half
+      save:
+        ability:
+        - con
+        dc:
+          calculation: con
+          formula: ''
   enchant: {}
   identifier: drain-energy
   advancement: {}

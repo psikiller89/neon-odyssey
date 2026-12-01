@@ -1,0 +1,205 @@
+_id: Zj00Ts0a4Z2nxrgg
+name: Corpo
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You learned the commercial ways of the galaxy through corporate life. Whether you were bottom-rung, middle management, or on the executive track, you learned to be opportunistic, ruthless,
+      efficient, and profit-driven. You might still have corporate backing, have left to start an independent venture, or be looking for the next opportunity to turn in your favor. Whatever your title,
+      you know that money moves people, and people move everything else.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong>
+      Shrewd Communicator</p></li><li><p><strong>Skill Proficiencies:</strong> Choose two from Deception, Intimidation, or Persuasion</p></li><li><p><strong>Tool Proficiency:</strong> Choose Forger''s Kit
+      or one kind of Game Set (see the Equipment section)</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) One tool (same as above), Camera, Data Chip, Datapad (reports), Designer Clothes,</p></li><li><p><strong>Also:</strong>
+      Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Previous Experience table offers some former work experience you might have. $125; or (B) $2,500</p><ul><li><p><strong>Previous
+      Experience</strong></p></li><li><p><strong>Company</strong></p></li><li><p><strong>1</strong> A corporation of the Nexus Consortium</p></li><li><p><strong>2</strong> A cut-throat financial institution
+      where every promotion requires backstabbing</p></li><li><p><strong>3</strong> A defense contractor that sells weapons of war and “peacekeeping technologies”</p></li><li><p><strong>4</strong> A bioengineering
+      company with a history of containment incidents</p></li><li><p><strong>5</strong> A toy, food, or beverage brand with aggressive mascot marketing</p></li><li><p><strong>6</strong> Your own failed
+      start-up</p></li><li><p><strong>Building a Corpo</strong> Corpos typically treat most scenarios like a negotiation or business opportunity, even after they leave the office behind. Characters who
+      take the Corpo background are often skilled communicators and dealmakers, ready to leverage any advantage they have for personal gain. Time spent in the galactic rat race makes corpos shrewd and ambitious
+      whether they still embrace the lifestyle or have left it behind. Consider how business taught you to think, what you gained from it, and what it cost you.</p></li></ul><p><strong>Suggested Story Threads.</strong>
+      The Corpo Story Threads table suggests events and people who can be the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Corpo Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong>
+      You learned an insider secret and went independent to take advantage of it first.</p></li><li><p><strong>2</strong> You need to recover the funds you hid after secretly embezzling from a company for
+      years.</p></li><li><p><strong>3</strong> You grew tired of corporate politics and decided to retire early, but now you’re bored.</p></li><li><p><strong>4</strong> You went bankrupt after a bad deal
+      and need to raise capital badly.</p></li><li><p><strong>5</strong> You were fired for gross incompetence, but it was a frame job by your biggest rival.</p></li><li><p><strong>6</strong> Your severance
+      package included a keycard, a false identity, and one instruction: run.</p></li></ul><p><strong>Corpo Trinkets.</strong> When you make your character, you can roll once on the Corpo Trinkets table
+      instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Corpo Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong> A framed contract, the first
+      you ever signed</p></li><li><p><strong>2</strong> A business card from a favorite position, agonizingly designed to impress</p></li><li><p><strong>3</strong> The first luxury item you purchased after
+      making the big leagues</p></li><li><p><strong>4</strong> A branded bottle of focus and energy supplements long past its expiration date</p></li><li><p><strong>5</strong> An encrypted Data Chip stolen
+      from a high-ranking rival that you haven’t been able to break into</p></li><li><p><strong>6</strong> A stress ball printed with your old company’s motto</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: DFeUqOyn4T3WM39C
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: fbGbzTVwQNIFT5TI
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.CgF72ur9XV8Oa8K3
+    count: null
+    group: DFeUqOyn4T3WM39C
+    sort: 102000
+    requiresProficiency: false
+  - _id: 8GEXoUFPKboJQsrg
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.m9NLyMQVFDq6G2ZS
+    count: null
+    group: DFeUqOyn4T3WM39C
+    sort: 103000
+    requiresProficiency: false
+  - _id: VOlIESW2JNxJTB2g
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZZr8UOXjGVMpzeW1
+    count: null
+    group: DFeUqOyn4T3WM39C
+    sort: 104000
+    requiresProficiency: false
+  - _id: 8mX88cu4BSwIZAUW
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.RZQ60DBvIQ6qyHuD
+    count: null
+    group: DFeUqOyn4T3WM39C
+    sort: 105000
+    requiresProficiency: false
+  identifier: corpo
+  advancement:
+    1dmo94u1xXjbDsZT:
+      _id: 1dmo94u1xXjbDsZT
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    5HiHfH928FMT0I7m:
+      _id: 5HiHfH928FMT0I7m
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - skills:dec
+          - skills:itm
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    X3cfgHgX3HPsqPI0:
+      _id: X3cfgHgX3HPsqPI0
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    ou0TPX9TfNk32jn6:
+      _id: ou0TPX9TfNk32jn6
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:forg
+          - tool:game:*
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    5z3SbJj8vi5kLK1I:
+      _id: 5z3SbJj8vi5kLK1I
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    hIfwCoayxBjPSW7u:
+      _id: hIfwCoayxBjPSW7u
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    wteWwEJrE5oAHkK7:
+      _id: wteWwEJrE5oAHkK7
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.16fAXevM8HxuaLcB
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Shrewd Communicator
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!Zj00Ts0a4Z2nxrgg'

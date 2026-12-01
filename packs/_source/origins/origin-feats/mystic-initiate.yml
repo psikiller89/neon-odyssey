@@ -1,0 +1,117 @@
+_id: wJAuMEAq2QbJDD9Y
+name: Mystic Initiate
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+folder: zwHjzj1gRncwSsrp
+sort: 0
+effects: []
+system:
+  description:
+    value: <p><em>Origin Feat</em></p><p>You gain the following benefits.</p><p><strong>Two Cantrips.</strong> You learn two cantrips of your choice from the Cryptist, Oracle, or Primalist spell list. Intelligence,
+      Wisdom, or Charisma is your spellcasting ability for this feat’s spells (choose when you select this feat).</p><p><strong>Level 1 Spell.</strong> Choose a level 1 spell from the same list you selected
+      for this feat’s cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also
+      cast the spell using any spell slots you have.</p><p><strong>Spell Change.</strong> Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell
+      of the same level from the chosen spell list.</p><p><strong>Repeatable.</strong> You can take this feat more than once, but you must choose a different spell list each time.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: feat
+    subtype: origin
+  prerequisites:
+    level: null
+    repeatable: true
+  properties: []
+  requirements: ''
+  activities: {}
+  enchant: {}
+  identifier: mystic-initiate
+  advancement:
+    uEW2vS1PwhEZ2qFe:
+      _id: uEW2vS1PwhEZ2qFe
+      type: ItemChoice
+      level: 0
+      title: Two Cantrips
+      hint: ''
+      value:
+        added: {}
+        replaced: {}
+      configuration:
+        allowDrops: true
+        choices:
+          '0':
+            count: 2
+            replacement: false
+        pool: []
+        restriction:
+          list: &id001
+          - class:cryptist
+          - class:oracle
+          - class:primalist
+          level: '0'
+        type: spell
+        spell:
+          ability:
+          - int
+          - wis
+          - cha
+          method: ''
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+    KyBKof1t8U9iscto:
+      _id: KyBKof1t8U9iscto
+      type: ItemChoice
+      level: 0
+      title: Level 1 Spell
+      hint: ''
+      value:
+        added: {}
+        replaced: {}
+      configuration:
+        allowDrops: true
+        choices:
+          '0':
+            count: 1
+            replacement: false
+        pool: []
+        restriction:
+          list: *id001
+          level: '1'
+        type: spell
+        spell:
+          ability:
+          - int
+          - wis
+          - cha
+          method: spell
+          uses:
+            max: '1'
+            per: lr
+            requireSlot: false
+          prepared: 2
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!wJAuMEAq2QbJDD9Y'

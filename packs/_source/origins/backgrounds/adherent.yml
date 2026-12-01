@@ -1,0 +1,210 @@
+_id: sBAntcU3uQJk82In
+name: Adherent
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You grew up in or have strong ties to a religious, spiritual, or philosophical community. This group may have been a temple fellowship, a pilgrimage caravan, or an order dedicated to a great,
+      idealistic thinker. You might have served as a teacher, organizer, follower, or even a leader. Through your community’s discipline and traditions, minor mystical gifts have awakened that allow you
+      to carry those shared values wherever the galaxy takes you.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong> Choose
+      Mystic Initiate (Oracle) or Solidarity</p></li><li><p><strong>Skill Proficiencies:</strong> Choose two from Arcana, Insight, or Religion</p></li><li><p><strong>Tool Proficiency:</strong> Choose one
+      kind of Crafter’s Tools (see the Equipment section)</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Crafter’s Tools (same as above), Cosmic Symbol, Data Chip, Datapad (philosophy or
+      prayers), $975; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Adherent Community table offers
+      some example communities you could have belonged to.</p><ul><li><p><strong>Adherent Community</strong></p></li><li><p><strong>Community</strong></p></li><li><p><strong>1</strong> Pilgrims of the Solar
+      Way</p></li><li><p><strong>2</strong> Ministry of the Harmonic Presence</p></li><li><p><strong>3</strong> Gathering of the Prime Movers</p></li><li><p><strong>4</strong> Kinship of the Twelve</p></li><li><p><strong>5</strong>
+      Sanctuary of the City’s Heart</p></li><li><p><strong>6</strong> Red Star Fellowship</p></li><li><p><strong>Building an Adherent</strong> Adherents are often followed by the ideals they once dedicated
+      their lives to, intentional or otherwise. Characters who take the Adherent background might still hold those beliefs, question parts of them, or have rejected them entirely after leaving the community.
+      Consider what your community taught you, what role you played, and what relationship you still have with its members.</p></li></ul><p><strong>Suggested Story Threads.</strong> The Adherent Story Threads
+      table suggests events and people who can be the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Adherent Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong>
+      You found yourself in a desperate situation and became an adherent to find a new life path.</p></li><li><p><strong>2</strong> You were raised entirely within the community’s traditions and are still
+      learning the wider galaxy.</p></li><li><p><strong>3</strong> A trusted leader left with your community’s funds, relics, or revered texts, and you must find them.</p></li><li><p><strong>4</strong>
+      You left your community behind to seek a deeper truth than the one you were taught.</p></li><li><p><strong>5</strong> You were cast out of your community for questioning its doctrine, customs, or
+      prophecy.</p></li><li><p><strong>6</strong> A government is suppressing your community, and you have a chance to help them resist.</p></li></ul><p><strong>Adherent Trinkets.</strong> When you make
+      your character, you can roll once on the Adherent Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Adherent Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong>
+      Fragments of a shattered sacred relic kept in a protective case</p></li><li><p><strong>2</strong> A ceremonial cup used in communal meals, rites, or celebrations</p></li><li><p><strong>3</strong>
+      A damaged Data Chip containing part of a lost philosophical or religious tract</p></li><li><p><strong>4</strong> A visible tattoo, brand, or mark that declares your faith or philosophy</p></li><li><p><strong>5</strong>
+      A metallic symbol of your community traditionally pinned to clothing</p></li><li><p><strong>6</strong> A digital or physical tablet inscribed with a star map to a land of reverence</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: TH3rkL9dRZffNGIF
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: DgGfgbyU84JABFNy
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.W6LiL6PRkq1TzchD
+    count: null
+    group: TH3rkL9dRZffNGIF
+    sort: 102000
+    requiresProficiency: false
+  - _id: 6xOowFhAIJp61hZr
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.m9NLyMQVFDq6G2ZS
+    count: null
+    group: TH3rkL9dRZffNGIF
+    sort: 103000
+    requiresProficiency: false
+  - _id: dSreN893v9lapSny
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZZr8UOXjGVMpzeW1
+    count: null
+    group: TH3rkL9dRZffNGIF
+    sort: 104000
+    requiresProficiency: false
+  - _id: nJZnj6jKdjEkS4ij
+    type: currency
+    key: gn
+    count: 975
+    group: TH3rkL9dRZffNGIF
+    sort: 105000
+    requiresProficiency: false
+  identifier: adherent
+  advancement:
+    nZnGOhHIXRrFqO1G:
+      _id: nZnGOhHIXRrFqO1G
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    LLbrhTWGMludMqBD:
+      _id: LLbrhTWGMludMqBD
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - skills:arc
+          - skills:ins
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    GS7IrZEld7HbXhFb:
+      _id: GS7IrZEld7HbXhFb
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    aRSCp9dCcjq1Vxfb:
+      _id: aRSCp9dCcjq1Vxfb
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:art:*
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    8nSbetCLQ5RzYePr:
+      _id: 8nSbetCLQ5RzYePr
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    S0GWJtIZ97vmrSV7:
+      _id: S0GWJtIZ97vmrSV7
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    eLtiQbSSlQnKVXSk:
+      _id: eLtiQbSSlQnKVXSk
+      type: ItemChoice
+      configuration:
+        choices:
+          '0':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: feat
+        pool:
+        - uuid: Compendium.neon-odyssey.origins.Item.wJAuMEAq2QbJDD9Y
+        - uuid: Compendium.neon-odyssey.origins.Item.1TJ7xNXvfQWh55g6
+        restriction:
+          type: feat
+          subtype: origin
+          list: []
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Choose Mystic Initiate (Oracle) or Solidarity
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!sBAntcU3uQJk82In'

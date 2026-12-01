@@ -1,0 +1,236 @@
+_id: EWfYPf1SmQeUu0O4
+name: Detective
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You have worked as an investigator in one capacity or another. You might have worn a badge, taken private clients, reported on dangerous scoops, or followed trails of evidence for a law firm,
+      government office, news outlet, or your own practice. Your work demanded long nights, unwavering patience, and an inquisitive mind. Whatever kinds of cases you worked, you learned that every scene
+      tells a story, every witness wants something, and every secret can be traced.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong>
+      Sleuth</p></li><li><p><strong>Skill Proficiencies:</strong> Choose two from Insight, Investigation, or Perception</p></li><li><p><strong>Tool Proficiency:</strong> Bypass Tools</p></li><li><p><strong>Equipment:</strong>
+      Choose A or B: (A) Power Cell, Bypass Tools, Camera, Data Chip, Flashlight, Magnifying Lens, Tracker, Trench Coat, $65; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology,
+      2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Fields of Detective Work table offers some example applications of your talents, amateur or professional.</p><ul><li><p><strong>Fields
+      of Detective Work</strong></p></li><li><p><strong>Field of Work</strong></p></li><li><p><strong>1</strong> Amateur sleuth</p></li><li><p><strong>2</strong> Investigative journalist</p></li><li><p><strong>3</strong>
+      Licensed private investigator</p></li><li><p><strong>4</strong> Inspector for a police department, law firm, or government office</p></li><li><p><strong>5</strong> Paranormal, occult, or fringe-case
+      detective</p></li><li><p><strong>6</strong> Cybercrime examiner</p></li><li><p><strong>Building a Detective</strong> While some detectives work only for pay, many refuse to leave questions unanswered.
+      Characters who take the Detective background might be principled investigators, cynical professionals, conspiracy nuts, or journalists asking the hard questions. Consider what kind of cases you cracked,
+      how your instincts saved the job or even your life, and which trails went cold.</p></li></ul><p><strong>Suggested Story Threads.</strong> The Detective Story Threads table suggests events and people
+      who can be the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Detective Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong>
+      A missing person cold case suddenly has new evidence, and only you can solve it.</p></li><li><p><strong>2</strong> You exposed a powerful criminal, official, or executive, and their allies want revenge.</p></li><li><p><strong>3</strong>
+      You found proof that someone innocent was condemned, and time is running out.</p></li><li><p><strong>4</strong> You were the only person who believed a terrified informant, and they have turned up
+      dead.</p></li><li><p><strong>5</strong> Detective work runs in your family, but the case that ruined your family’s name remains unsolved.</p></li><li><p><strong>6</strong> You once falsified evidence
+      to close a case, and now the truth has returned to threaten you.</p></li></ul><p><strong>Detective Trinkets.</strong> When you make your character, you can roll once on the Detective Trinkets table
+      instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Detective Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong> A physical clue connected
+      to a haunting cold case</p></li><li><p><strong>2</strong> A file of photographs that a criminal sent you as a taunt</p></li><li><p><strong>3</strong> The badge that you never quite gave back</p></li><li><p><strong>4</strong>
+      A small travel notebook or Datapad of thoughts, leads, and contacts from over your career</p></li><li><p><strong>5</strong> A small bag of illegal narcotics recovered from a crime scene</p></li><li><p><strong>6</strong>
+      A lucky cigarette or cigar from an old flame that you have chosen never to smoke</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: UtxcD06SrUduI1cM
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: IuPSCdTg1hhe7TTV
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.GoMlQcqqRfMU9TNN
+    count: null
+    group: UtxcD06SrUduI1cM
+    sort: 101000
+    requiresProficiency: false
+  - _id: QrbADfwq2IcWwsAO
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.7uvYP4Hpk5NqzkQB
+    count: null
+    group: UtxcD06SrUduI1cM
+    sort: 102000
+    requiresProficiency: false
+  - _id: S0Q1lsOczha8UwKj
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.CgF72ur9XV8Oa8K3
+    count: null
+    group: UtxcD06SrUduI1cM
+    sort: 103000
+    requiresProficiency: false
+  - _id: FxJL7ayjRI4b4JlZ
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.m9NLyMQVFDq6G2ZS
+    count: null
+    group: UtxcD06SrUduI1cM
+    sort: 104000
+    requiresProficiency: false
+  - _id: M8iPoWSiju0SyRiw
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.tFronoj2uzOQJnjY
+    count: null
+    group: UtxcD06SrUduI1cM
+    sort: 105000
+    requiresProficiency: false
+  - _id: WcsypF3ELLBlCDWF
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.AnxVA0sOdSwM7Qi2
+    count: null
+    group: UtxcD06SrUduI1cM
+    sort: 106000
+    requiresProficiency: false
+  - _id: ZbUpsYd1mQB4gKWp
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.nVCiEwG3XT4TnURw
+    count: null
+    group: UtxcD06SrUduI1cM
+    sort: 107000
+    requiresProficiency: false
+  - _id: eHLZR815HuiTuzBZ
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.UYJycdDN7uZbGwCG
+    count: null
+    group: UtxcD06SrUduI1cM
+    sort: 108000
+    requiresProficiency: false
+  - _id: SUjppZdXbmosFgof
+    type: currency
+    key: gn
+    count: 65
+    group: UtxcD06SrUduI1cM
+    sort: 109000
+    requiresProficiency: false
+  identifier: detective
+  advancement:
+    OpFVRXgBkkM4y1IU:
+      _id: OpFVRXgBkkM4y1IU
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    hHf5zNxLcYffYgy7:
+      _id: hHf5zNxLcYffYgy7
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - skills:ins
+          - skills:inv
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    EmZ0TcIDApTWaqWD:
+      _id: EmZ0TcIDApTWaqWD
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    Zx0jeED6qDLdRsbH:
+      _id: Zx0jeED6qDLdRsbH
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - tool:bypass
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    Y3tpf2ZPnqpnPEBU:
+      _id: Y3tpf2ZPnqpnPEBU
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    eblpnOXjUaARgA0J:
+      _id: eblpnOXjUaARgA0J
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    CkXkwWFf1WTLsW1L:
+      _id: CkXkwWFf1WTLsW1L
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.GzFWRVpbTCXwbN0q
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Sleuth
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!EWfYPf1SmQeUu0O4'

@@ -1,0 +1,214 @@
+_id: l2eFcIckrVCUQfmZ
+name: Archivist
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You spent your formative years sorting, verifying, and filing records at a data archive, library, museum, or relic vault in exchange for access to their terminals. Long nights of copying
+      files, checking logs, and restoring corrupted data taught you the importance of preservation and the danger of missing records. You might have been a cataloger, acquisitions clerk, exhibit assistant,
+      public researcher, or keeper of restricted files. Whatever your station, you learned that the right record in the right hands can change the galaxy, and your mind still craves more.</p><ul><li><p><strong>Ability
+      Scores:</strong> +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong> Cataloger</p></li><li><p><strong>Skill Proficiencies:</strong> Choose two from Arcana, Computers,
+      or History</p></li><li><p><strong>Tool Proficiency:</strong> Forger’s Kit</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Forger’s Kit, Camera, Data Chip, Datapad (history), Trench Coat,
+      $825; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Archivist Specialty table offers some example
+      areas of expertise you might have developed.</p><ul><li><p><strong>Archivist Specialty</strong></p></li><li><p><strong>Area of Expertise</strong></p></li><li><p><strong>1</strong> Acquisitions and
+      appraisal</p></li><li><p><strong>2</strong> Cataloging and organization</p></li><li><p><strong>3</strong> Preservation and restoration</p></li><li><p><strong>4</strong> Public access and research</p></li><li><p><strong>5</strong>
+      Digital records and encryption</p></li><li><p><strong>6</strong> Exhibits and outreach</p></li><li><p><strong>Building an Archivist</strong> Archivists preserve what might otherwise be lost, forgotten,
+      or erased. Their work might involve public records, restricted files, museum collections, corporate logs, or fragments of recovered history. Characters who take the Archivist background might believe
+      knowledge should be shared, guarded, sold, or kept from those who would misuse it. Consider what records you handled, who trusted you with them, and what you took with you in your Outrunner travels.</p></li></ul><p><strong>Suggested
+      Story Threads.</strong> The Archivist Story Threads table suggests events and people who can be the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Archivist
+      Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong> A corporation hired you to catalog its data, then refused to pay once the work was complete.</p></li><li><p><strong>2</strong>
+      You organized a landmark exhibit, and the centerpiece vanished on opening night.</p></li><li><p><strong>3</strong> The secrets hidden in an encrypted Datapad you unlocked are desired by an individual
+      who recently contacted you.</p></li><li><p><strong>4</strong> You opened a time capsule that revealed coordinates to a forgotten location in the galaxy.</p></li><li><p><strong>5</strong> A lost archive
+      transmitted one final index before going dark, and only you know how to read it.</p></li><li><p><strong>6</strong> A stranger claims you authenticated a relic you have never seen.</p></li></ul><p><strong>Archivist
+      Trinkets.</strong> When you make your character, you can roll once on the Archivist Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Archivist Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong>
+      A pair of archival gloves stained with iridescent ink</p></li><li><p><strong>2</strong> A keycard to a storage vault that no longer exists</p></li><li><p><strong>3</strong> A broken language analyzer</p></li><li><p><strong>4</strong>
+      An expired clearance wristband</p></li><li><p><strong>5</strong> A small restoration brush kept in a metal case</p></li><li><p><strong>6</strong> A fragment of a relic stolen from a museum</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: LHd1IeWC04rJRNfl
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: tkcHylhqDrjPpZ6v
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.8yxOAgALwDE6AMmB
+    count: null
+    group: LHd1IeWC04rJRNfl
+    sort: 101000
+    requiresProficiency: false
+  - _id: vfV6sDrBSAGt3xnc
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.CgF72ur9XV8Oa8K3
+    count: null
+    group: LHd1IeWC04rJRNfl
+    sort: 102000
+    requiresProficiency: false
+  - _id: xXQuCqyIxCjQ0Yo3
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.m9NLyMQVFDq6G2ZS
+    count: null
+    group: LHd1IeWC04rJRNfl
+    sort: 103000
+    requiresProficiency: false
+  - _id: B41SBMYDmz0PlWgA
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZZr8UOXjGVMpzeW1
+    count: null
+    group: LHd1IeWC04rJRNfl
+    sort: 104000
+    requiresProficiency: false
+  - _id: K6LZdKeF5XHDGn9o
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.UYJycdDN7uZbGwCG
+    count: null
+    group: LHd1IeWC04rJRNfl
+    sort: 105000
+    requiresProficiency: false
+  - _id: VLbyWqHS5XobzjSM
+    type: currency
+    key: gn
+    count: 825
+    group: LHd1IeWC04rJRNfl
+    sort: 106000
+    requiresProficiency: false
+  identifier: archivist
+  advancement:
+    brJiFD8p8JzsG1Ve:
+      _id: brJiFD8p8JzsG1Ve
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    hRrWZ5OWWLHYNjh4:
+      _id: hRrWZ5OWWLHYNjh4
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - skills:arc
+          - skills:cmp
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    VZlviKSGphUmG9RM:
+      _id: VZlviKSGphUmG9RM
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    fEf3FWIRdVC8K9LU:
+      _id: fEf3FWIRdVC8K9LU
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - tool:forg
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    RR3moEwbNXnP1iIW:
+      _id: RR3moEwbNXnP1iIW
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    dgR8NphIzeHeU4tn:
+      _id: dgR8NphIzeHeU4tn
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    lNKPpy1kZJOtAD4p:
+      _id: lNKPpy1kZJOtAD4p
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.J3q4vXnOJuypggmO
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Cataloger
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!l2eFcIckrVCUQfmZ'

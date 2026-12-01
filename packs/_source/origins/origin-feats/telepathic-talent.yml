@@ -1,0 +1,69 @@
+_id: lBpxHC2ysJrwEGdA
+name: Telepathic Talent
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+folder: zwHjzj1gRncwSsrp
+sort: 0
+effects: []
+system:
+  description:
+    value: '<p><em>Origin Feat</em></p><p>You gain the following benefits.</p><p><strong>Telepathic Intuition.</strong> You gain proficiency in one of the following skills: Deception, Insight, Intimidation,
+      or Persuasion. When you make an ability check using that proficiency, you can use Intelligence, Wisdom, or Charisma (choose the ability when you select this feat) instead of the normal ability score.</p><p><strong>Minor
+      Telepathy.</strong> You gain telepathy with a range of 5 feet times your character level. If you gain telepathy from any other source, the range increases to 15 feet times your character level.</p>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: feat
+    subtype: origin
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: ''
+  activities: {}
+  enchant: {}
+  identifier: telepathic-talent
+  advancement:
+    ytJEAUJtwvG6RC4P:
+      _id: ytJEAUJtwvG6RC4P
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:dec
+          - skills:ins
+          - skills:itm
+          - skills:per
+      value:
+        chosen: []
+      level: 0
+      title: Telepathic Intuition
+      hint: ''
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!lBpxHC2ysJrwEGdA'

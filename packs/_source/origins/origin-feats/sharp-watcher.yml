@@ -1,0 +1,79 @@
+_id: BWSEo6S110iJZcCp
+name: Sharp Watcher
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+folder: zwHjzj1gRncwSsrp
+sort: 0
+effects:
+- _id: DGgFUxPH2vCkjBjZ
+  name: Sharp Watcher
+  img: icons/magic/symbols/star-yellow.webp
+  type: base
+  transfer: true
+  disabled: false
+  statuses: []
+  description: ''
+  tint: '#ffffff'
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  system:
+    changes:
+    - key: system.attributes.init.bonus
+      type: add
+      value: '@prof'
+      priority: null
+      phase: initial
+      _id: 3l5hLVxvfpQ7neYe
+  _key: '!items.effects!BWSEo6S110iJZcCp.DGgFUxPH2vCkjBjZ'
+system:
+  description:
+    value: <p><em>Origin Feat</em></p><p>You gain the following benefits.</p><p><strong>Sharp Vigil.</strong> You add your Proficiency Bonus to Initiative rolls.</p><p><strong>Snap Strike.</strong> While
+      you are holding a Simple or Martial weapon, when a creature within the weapon’s reach or normal range moves from a space with Three-Quarters or Total Cover to a space with less Cover than it had,
+      you can make a special Opportunity Attack with it against that creature, provided you can see it as it emerges. You can use a Ranged weapon to make a ranged Opportunity Attack for this benefit.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: feat
+    subtype: origin
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: ''
+  activities: {}
+  enchant: {}
+  identifier: sharp-watcher
+  advancement: {}
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!BWSEo6S110iJZcCp'

@@ -1,0 +1,215 @@
+_id: mY4C2E463pn6Rc75
+name: Veteran
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You served in an armed force and survived the violence of a galaxy at war. No matter your rank, specialty, or branch of service, you learned discipline, teamwork, and how to push forward
+      against fear, fog of war, and overwhelming odds. You might have fought in open war, guarded a remote outpost, served aboard a military vessel, protected civilians, or carried out missions that were
+      wiped from record. Now that you’ve left military life behind, you sometimes cling to the order and uniformity that you’re used to.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to
+      another, or +1 to three</p></li><li><p><strong>Feat:</strong> Disciplined</p></li><li><p><strong>Skill Proficiencies:</strong> Athletics and Survival</p></li><li><p><strong>Tool Proficiency:</strong>
+      Choose one kind of Game Set (see the Equipment section)</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Power Cudgel, Laser Carbine, 2 Power Cells, 2 Belt Packs, Game Set (same as above),
+      Med Pack, Trekking Clothes; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Veteran Service table
+      offers some options for where or with whom you served.</p><ul><li><p><strong>Veteran Service</strong></p></li><li><p><strong>Service Record</strong></p></li><li><p><strong>1</strong> Frontline soldier
+      in a planetary war</p></li><li><p><strong>2</strong> Security officer aboard a military vessel</p></li><li><p><strong>3</strong> Guard of a remote outpost</p></li><li><p><strong>4</strong> Engineer
+      of war machines</p></li><li><p><strong>5</strong> Combat medic or evacuation specialist</p></li><li><p><strong>6</strong> Battlefield strategist or tactician</p></li><li><p><strong>Building a Veteran</strong>
+      Veterans have been shaped by armed conflict, and those habits and loyalties are difficult to shake. Characters who take the Veteran background may have been former soldiers, scouts, pilots, officers,
+      or any other critical role in war. Consider where you served, your proudest or most regretful moment in war, and what routines you still follow.</p></li></ul><p><strong>Suggested Story Threads.</strong>
+      The Veteran Story Threads table suggests events and people who can be the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Veteran Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong>
+      You were dishonorably discharged, fairly or not, and now you seek to clear your name.</p></li><li><p><strong>2</strong> Your old unit was wiped out in an ambush, and you have sworn to return a memento
+      of each fallen comrade to their loved ones.</p></li><li><p><strong>3</strong> You deserted after discovering the corruption of your commanding officer, who has since risen to immense power.</p></li><li><p><strong>4</strong>
+      The group of civilians who saved you after separating from your squad are threatened by pirates or encroaching alien creatures.</p></li><li><p><strong>5</strong> Your old squad, famous for their war
+      heroics, is threatened by someone insistent on exposing what really happened.</p></li><li><p><strong>6</strong> An advanced weapon that you or your military utilized has reappeared in enemy hands.</p></li></ul><p><strong>Veteran
+      Trinkets.</strong> When you make your character, you can roll once on the Veteran Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Veteran Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong>
+      A medal for bravery in combat.</p></li><li><p><strong>2</strong> A now-outdated tactical map of the last combat zone you were in</p></li><li><p><strong>3</strong> A folded list or file of soldiers
+      you once served with and the nicknames you used to call them</p></li><li><p><strong>4</strong> A spent bullet casing or power cell marked with your old call sign</p></li><li><p><strong>5</strong>
+      A personal trinket of the first person you killed in war</p></li><li><p><strong>6</strong> An old field ration of your favorite flavor</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: R5wZbtOrmC0bcAY8
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: OtU2Lt783tlEqIIP
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.jsLZp10jQQjByPEZ
+    count: null
+    group: R5wZbtOrmC0bcAY8
+    sort: 101000
+    requiresProficiency: false
+  - _id: wEI1uArDN4FQQor1
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.HdR5RWBYJDdhcF5Z
+    count: null
+    group: R5wZbtOrmC0bcAY8
+    sort: 102000
+    requiresProficiency: false
+  - _id: MgCiO7ed8kx1xyuJ
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.GoMlQcqqRfMU9TNN
+    count: 2
+    group: R5wZbtOrmC0bcAY8
+    sort: 103000
+    requiresProficiency: false
+  - _id: rhz21zO7tE0n1i0y
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.f36spwI7Ihzq8wRk
+    count: 2
+    group: R5wZbtOrmC0bcAY8
+    sort: 104000
+    requiresProficiency: false
+  - _id: jroeoFtdXPZmr2YO
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.TD2QUoexYggnacpp
+    count: null
+    group: R5wZbtOrmC0bcAY8
+    sort: 106000
+    requiresProficiency: false
+  - _id: b6Mfb24FsCaritKy
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ixYJXqpjc1pULxGP
+    count: null
+    group: R5wZbtOrmC0bcAY8
+    sort: 107000
+    requiresProficiency: false
+  identifier: veteran
+  advancement:
+    B3OX1ukIaDJRvt98:
+      _id: B3OX1ukIaDJRvt98
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    xaJBu8ccbf1cbbY9:
+      _id: xaJBu8ccbf1cbbY9
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:ath
+        - skills:sur
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    G10ozfXsccGYbIsx:
+      _id: G10ozfXsccGYbIsx
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    fkrUXPOauTrDXPOM:
+      _id: fkrUXPOauTrDXPOM
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:game:*
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    wDe0Tdd02ee1X8j4:
+      _id: wDe0Tdd02ee1X8j4
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    aRYap7SS4BV0HzZr:
+      _id: aRYap7SS4BV0HzZr
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    uUru1vorCStrAeDJ:
+      _id: uUru1vorCStrAeDJ
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.LeyeyNortypxZ0Y2
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Disciplined
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!mY4C2E463pn6Rc75'

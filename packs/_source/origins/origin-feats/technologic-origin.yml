@@ -46,8 +46,7 @@ effects:
   _key: '!items.effects!kcUA0eSDKjAVmodm.TDZ52crdrY0rkiyV'
 system:
   description:
-    value: '<p><em>Origin Feat (Prerequisite: Technological or Urbanized Homeworld)</em></p><p>You have absorbed the essence of your home’s technological nature or world soul, gaining the following benefits.</p><p><strong>Lightning
-      Resistance.</strong> You have Resistance to Lightning damage.</p><p><strong>Techgnostic.</strong> You gain proficiency in the Computers or Technology skill, and you speak SIGNAL.</p>'
+    value: '<p><em>Origin Feat (Prerequisite: Progress or Technological Homeworld)</em></p><p>You have absorbed the essence of your home’s technological nature or world soul, gaining the following benefits.</p><p><strong>Damage Resistance.</strong> You have Resistance to Lightning damage or Poison damage (your choice).</p><p><strong>Techgnostic.</strong> You gain proficiency in the Arcana, Computers, or Technology skill, and you know SIGNAL.</p>'
     chat: ''
   source:
     custom: ''
@@ -67,7 +66,7 @@ system:
     level: null
     repeatable: false
   properties: []
-  requirements: Technological or Urbanized Homeworld
+  requirements: Progress or Technological Homeworld
   activities: {}
   enchant: {}
   identifier: technologic-origin

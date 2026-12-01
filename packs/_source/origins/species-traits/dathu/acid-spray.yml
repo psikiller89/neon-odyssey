@@ -7,9 +7,9 @@ sort: 0
 effects: []
 system:
   description:
-    value: <p>You know the <em>Acid Splash</em> cantrip. Constitution is your spellcasting ability for it.</p><p>You can modify the spell to cast it as a Bonus Action. When you cast the spell in this way,
-      you can change the area to a 30-foot Line that is 5 feet wide that sprays from you. You can modify this spell a number of times equal to your Proficiency Bonus, and you regain all expended uses when
-      you finish a Long Rest.</p>
+    value: <p>As a Bonus Action, you can spit a spray of acid in a 30-foot-long, 5-foot-wide Line. Each creature in the Line makes a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency
+      Bonus). The target takes 1d8 Acid damage on failed save, or half as much damage on a successful one. The damage increases by 1d8 when you reach character levels 5 (2d8), 11 (3d8), and 17 (4d8).</p><p>You
+      can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -33,10 +33,10 @@ system:
   properties: []
   requirements: Dathu
   activities:
-    FUsQr4svnQ1yfDGY:
-      _id: FUsQr4svnQ1yfDGY
-      type: utility
-      name: ''
+    X9t8RF3Vbgx5IK09:
+      _id: X9t8RF3Vbgx5IK09
+      type: save
+      name: Acid Spray
       activation:
         type: bonus
         value: null
@@ -47,11 +47,13 @@ system:
         - type: itemUses
           value: '1'
           target: ''
-          scaling: {}
+          scaling:
+            mode: ''
+            formula: ''
         scaling:
           allowed: false
           max: ''
-        spellSlot: true
+        spellSlot: false
       description:
         chatFlavor: ''
       duration:
@@ -67,7 +69,9 @@ system:
         template:
           contiguous: false
           units: ft
-          type: ''
+          type: line
+          size: '30'
+          width: '5'
         affects:
           choice: false
           count: ''
@@ -79,11 +83,30 @@ system:
         recovery: []
         max: ''
       sort: 0
-      roll:
-        formula: ''
-        name: ''
-        prompt: false
-        visible: false
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: null
+          denomination: null
+          bonus: ''
+          types:
+          - acid
+          custom:
+            enabled: true
+            formula: (1 + min(1, floor(@details.level / 5)) + min(1, floor(@details.level / 11)) + min(1, floor(@details.level / 17)))d8
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        onSave: half
+      save:
+        ability:
+        - dex
+        dc:
+          calculation: con
+          formula: ''
   enchant: {}
   identifier: acid-spray
   advancement: {}

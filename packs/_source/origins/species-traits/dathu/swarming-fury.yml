@@ -1,0 +1,48 @@
+_id: Hjb08dvBlnSgZB9F
+name: Swarming Fury
+type: feat
+img: modules/neon-odyssey/icons/species/dathu.webp
+folder: 7RWYuqWW1IoNtfWy
+sort: 0
+effects: []
+system:
+  description:
+    value: <p>When you finish a Long Rest, you can choose a number of creatures you can see equal to your Proficiency Bonus and form a telepathic hive mind with them that lasts until you next finish a Long Rest. You and the chosen creatures can communicate telepathically with each other out to the range of your Hive Mind. When you regain Hit Points from your Wrathful Devour trait, for 1 minute when you or a bonded creature hits with an attack roll once during its turn, it can deal an extra 1d6 Acid damage.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: Dathu
+  activities: {}
+  enchant: {}
+  identifier: swarming-fury
+  advancement: {}
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!Hjb08dvBlnSgZB9F'

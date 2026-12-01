@@ -1,0 +1,209 @@
+_id: W84mUEHZG9PiiUgs
+name: Techie
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You learned the inner workings of electronics, gadgets, and digital systems. As a hobbyist or professional, you spent years taking apart circuits, robots, computers, and broken devices to
+      see what made them work or how to make them function better. You might have run a repair shop, learned how to crack different programming languages, focused on maximizing your gaming performance,
+      or invented new modifications for whatever contraption was in your hands at the moment. Whether you worked for profit, curiosity, or the simple thrill of solving a problem, you experimented until
+      you knew how to make technology work for you.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong> Tech Savvy</p></li><li><p><strong>Skill
+      Proficiencies:</strong> Choose two from Computers, Investigation, or Technology</p></li><li><p><strong>Tool Proficiency:</strong> Choose one from Bypass Tools, Electronics Tools, Engineer’s Tools,
+      or Spiking Deck</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) 2 Power Cells, One tool (same as above), Camera, Datapad (diagnostics), Trench Coat,</p></li><li><p><strong>Also:</strong>
+      Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Tech Focus table offers some example areas of special interest. $200; or (B) $2,500</p><ul><li><p><strong>Tech
+      Focus</strong></p></li><li><p><strong>Focus</strong></p></li><li><p><strong>1</strong> Circuit boards, power cells, and electronics</p></li><li><p><strong>2</strong> Hypergrid networks, coding, and
+      computer software</p></li><li><p><strong>3</strong> Robotics and cybernetics</p></li><li><p><strong>4</strong> Gaming consoles, toys, and entertainment consoles</p></li><li><p><strong>5</strong> Communications
+      devices and signal systems</p></li><li><p><strong>6</strong> Cameras, holograms, audio recording, and speakers</p></li><li><p><strong>Building a Techie</strong> Techies see every gadget or program
+      as something that can be fixed, improved, or repurposed. Characters who take the Techie background might be careful troubleshooters, reckless modders, elite gamers, prototype inventors, or selftaught
+      experts who learned by ruining a lot of cheap devices. Some have a vast collection of gadgets they regularly tinker with, while others are hyper fixated on a single piece of gear. Consider what first
+      taught you to understand hardware or software, what project you never quite finished, and what device, program, or invention is your magnum opus.</p></li></ul><p><strong>Suggested Story Threads.</strong>
+      The Techie Story Threads table suggests events and people who can be the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Techie Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong>
+      You have the schematics for a powerful new device, but the parts you need are rare, illegal, expensive, or installed in something dangerous.</p></li><li><p><strong>2</strong> You were caught hacking
+      into a secure network, and the system, company, or agency you breached is still hunting you.</p></li><li><p><strong>3</strong> An old device, game, or console you tinkered with developed a mind of
+      its own and became malevolent.</p></li><li><p><strong>4</strong> A rival techie has challenged you to break into an infamous device or system that has killed those who tried before.</p></li><li><p><strong>5</strong>
+      A corporation suddenly claimed they own your old patent you thought was useless.</p></li><li><p><strong>6</strong> You’ve learned that someone you’ve only interacted with online and with whom you
+      are in a bitter dispute might be closer than you thought.</p></li></ul><p><strong>Techie Trinkets.</strong> When you make your character, you can roll once on the Techie Trinkets table instead of
+      on the normal starting Trinkets table.</p><ul><li><p><strong>Techie Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong> A notepad with all of your old passwords
+      that have some sentimental value</p></li><li><p><strong>2</strong> An old digital watch that can’t seem to keep the correct time</p></li><li><p><strong>3</strong> A small box of mismatched screws
+      and other obsolete parts, none of which you were willing to throw away</p></li><li><p><strong>4</strong> A broken camera with photos you’re unable to access</p></li><li><p><strong>5</strong> A cracked
+      chip or frayed wire from the first gadget you worked on</p></li><li><p><strong>6</strong> A small, simple game device containing a glitched digital pet</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: 0QCeljjqRhcbszLg
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: 1iHRikr4EpAQDdWf
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.GoMlQcqqRfMU9TNN
+    count: 2
+    group: 0QCeljjqRhcbszLg
+    sort: 101000
+    requiresProficiency: false
+  - _id: 2vcpmFzf4MjNMm3K
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.CgF72ur9XV8Oa8K3
+    count: null
+    group: 0QCeljjqRhcbszLg
+    sort: 103000
+    requiresProficiency: false
+  - _id: A1iD127JDH5iwhZr
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZZr8UOXjGVMpzeW1
+    count: null
+    group: 0QCeljjqRhcbszLg
+    sort: 104000
+    requiresProficiency: false
+  - _id: rggL0nNT6mKMeVAF
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.UYJycdDN7uZbGwCG
+    count: null
+    group: 0QCeljjqRhcbszLg
+    sort: 105000
+    requiresProficiency: false
+  identifier: techie
+  advancement:
+    kgdZDpqXvFpgTJWQ:
+      _id: kgdZDpqXvFpgTJWQ
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    tCTR7E7DBMNnEz9t:
+      _id: tCTR7E7DBMNnEz9t
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - skills:cmp
+          - skills:inv
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    AUASjynoKpSfIRg3:
+      _id: AUASjynoKpSfIRg3
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    tIcM8TNm32XI0O3L:
+      _id: tIcM8TNm32XI0O3L
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:art:electronics
+          - tool:art:engineer
+          - tool:bypass
+          - tool:spiking
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    AwYgncfK9q44HGip:
+      _id: AwYgncfK9q44HGip
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    mKBwKqDneT4OCJtt:
+      _id: mKBwKqDneT4OCJtt
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    69AMrUtDxWKHZt1U:
+      _id: 69AMrUtDxWKHZt1U
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.wm1CrPJkujXK3wAW
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Tech Savvy
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!W84mUEHZG9PiiUgs'

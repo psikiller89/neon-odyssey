@@ -7,9 +7,8 @@ sort: 0
 effects: []
 system:
   description:
-    value: <p>You have 4 Luck Dice which are d6s, and you regain 1d4 expended Luck Dice when you finish a Long Rest. When you or a creature you can see within 10 feet of you makes a D20 Test, you can take
-      a Reaction to expend and roll 1 Luck Die and apply it as a bonus or penalty (your choice) to the total.</p><p>The maximum number of Luck Dice you have increases at levels 5 (6 dice), 11 (8 dice),
-      and 17 (10 dice). Additionally, the number of expended Luck Dice you regain increases when you reach levels 5 (1d6), 11 (1d8), and 17 (1d10).</p>
+    value: <p>You have an number of Luck Dice, which are d6s, equal to your Proficiency Bonus. When you or a creature you can see within 10 feet of you makes a D20 Test, you can take a Reaction to expend
+      and roll 1 Luck Die after the roll and apply it as a bonus or penalty (your choice) to the total, possibly changing the result.</p><p>You regain all expended Luck Dice when you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -19,9 +18,11 @@ system:
     rules: '2024'
     revision: 1
   uses:
-    max: ''
+    max: '@prof'
     spent: 0
-    recovery: []
+    recovery:
+    - period: lr
+      type: recoverAll
   type:
     value: race
     subtype: ''
@@ -31,21 +32,27 @@ system:
   properties: []
   requirements: Poggle
   activities:
-    TSEg6s708ywZkAPi:
-      _id: TSEg6s708ywZkAPi
+    zsJ8LuGDATIZF4NN:
+      _id: zsJ8LuGDATIZF4NN
       type: utility
-      name: ''
+      name: Luck Die
       activation:
         type: reaction
         value: null
         condition: ''
         override: false
       consumption:
-        targets: []
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
         scaling:
           allowed: false
           max: ''
-        spellSlot: true
+        spellSlot: false
       description:
         chatFlavor: ''
       duration:
@@ -55,7 +62,8 @@ system:
       effects: []
       range:
         override: false
-        units: self
+        units: ft
+        value: '10'
         special: ''
       target:
         template:
@@ -74,10 +82,10 @@ system:
         max: ''
       sort: 0
       roll:
-        formula: ''
-        name: ''
+        formula: 1d6
+        name: Luck Die
         prompt: false
-        visible: false
+        visible: true
   enchant: {}
   identifier: dealers-favor
   advancement: {}

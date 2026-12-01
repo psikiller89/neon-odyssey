@@ -1,0 +1,196 @@
+_id: XT1ny64LCKm2IXrk
+name: Laborer
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You have spent years doing the hard, repetitive, and necessary work that keeps the galaxy running. You might have labored in mining colonies, factory lines, station docks, planetary farms,
+      and crowded office buildings, always keeping overlooked yet critical systems from falling apart. The work rarely paid what the effort was worth, and it left its mark on your body, your patience, and
+      your understanding of how societies treat the workers they depend on. Life as an Outrunner may be dangerous, but at least now your labor is your own.</p><ul><li><p><strong>Ability Scores:</strong>
+      +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong> Diligent</p></li><li><p><strong>Skill Proficiencies:</strong> Athletics and Persuasion</p></li><li><p><strong>Tool
+      Proficiency:</strong> Choose one kind of Crafter’s Tools (see the Equipment section)</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Crafter’s Tools (same as above), Climbing Gear, Datapad
+      (task list), Trekking Clothes; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Laborer Careers
+      table offers some example jobs from your previous work.</p><ul><li><p><strong>Laborer Careers</strong></p></li><li><p><strong>Career</strong></p></li><li><p><strong>1</strong> Farmer on a remote world
+      of the Cavalon Empire</p></li><li><p><strong>2</strong> Space station janitorial staff</p></li><li><p><strong>3</strong> Production-line worker in a factory making weapons, vehicles, or appliances</p></li><li><p><strong>4</strong>
+      Low-level power plant technician</p></li><li><p><strong>5</strong> Miner of harmonyte gemstones, aether crystals, or brinzium ore</p></li><li><p><strong>6</strong> Call center operator in a megacity
+      office</p></li><li><p><strong>Building a Laborer</strong> Societies can’t function without laborers, though most societies aren’t in the habit of admitting it. Characters who take the Laborer background
+      carry the physical and emotional marks of hard work, low pay, and oftentimes dangerous conditions or management that treated them as replaceable. Some are proud of the work they did, some are angry
+      about what it cost them, and some are still learning who they are without the job defining every hour of their lives. Consider what kind of work shaped you, what finally made you quit, and if you
+      feel responsible for anyone from your old life.</p></li></ul><p><strong>Suggested Story Threads.</strong> The Laborer Story Threads table suggests events and people who can be the start of story threads
+      for your character that weave through the campaign.</p><ul><li><p><strong>Laborer Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong> Your old crew is still
+      trapped in a contract you escaped, and you plan to help them.</p></li><li><p><strong>2</strong> Your family worked the same job for many generations, and leaving that life has been a serious culture
+      shock.</p></li><li><p><strong>3</strong> You know where management hid evidence of a fatal coverup, and various agents seek to silence you.</p></li><li><p><strong>4</strong> Your former coworkers
+      are at risk because your warnings of a fatal flaw in workplace conditions have gone unanswered.</p></li><li><p><strong>5</strong> Your advocacy for workers’ rights has started a movement that has
+      grown beyond your dreams.</p></li><li><p><strong>6</strong> A supervisor who made your life miserable now needs your help to survive, and you must decide what they deserve.</p></li></ul><p><strong>Laborer
+      Trinkets.</strong> When you make your character, you can roll once on the Laborer Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Laborer Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong>
+      A mug or thermos marking a work anniversary or achievement</p></li><li><p><strong>2</strong> A crew badge or worksite patch from your old job</p></li><li><p><strong>3</strong> A lunch box decorated
+      with stickers commemorating people you worked with</p></li><li><p><strong>4</strong> A Data Chip, tape, or CD with a music playlist assembled by your old crew</p></li><li><p><strong>5</strong> A bootlace,
+      tool tag, or locker key from a coworker who lost their life on the job</p></li><li><p><strong>6</strong> A small good luck charm your coworkers gave you on your last day</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: 2ELbIkoub5kIrg8A
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: nfSqNYGsjkERC9l1
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.MVCU9EXvMwl0EID6
+    count: null
+    group: 2ELbIkoub5kIrg8A
+    sort: 102000
+    requiresProficiency: false
+  - _id: PBYDrUEjUqGMewLg
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZZr8UOXjGVMpzeW1
+    count: null
+    group: 2ELbIkoub5kIrg8A
+    sort: 103000
+    requiresProficiency: false
+  - _id: olVBga89802C8Ypq
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ixYJXqpjc1pULxGP
+    count: null
+    group: 2ELbIkoub5kIrg8A
+    sort: 104000
+    requiresProficiency: false
+  identifier: laborer
+  advancement:
+    8w45HX4K57xD1fjk:
+      _id: 8w45HX4K57xD1fjk
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    t2QfWNuEfSwuvtL2:
+      _id: t2QfWNuEfSwuvtL2
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:ath
+        - skills:per
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    UlmevaZuvdCyDdHo:
+      _id: UlmevaZuvdCyDdHo
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    Ubi3AivZ7nSFmeHc:
+      _id: Ubi3AivZ7nSFmeHc
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:art:*
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    c5ekYCjoxjoRtoRs:
+      _id: c5ekYCjoxjoRtoRs
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    J3hAhOXax563jULG:
+      _id: J3hAhOXax563jULG
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    fT9cwYS1WVe32bLK:
+      _id: fT9cwYS1WVe32bLK
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.Rut1Yn44AXywbKc5
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Diligent
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!XT1ny64LCKm2IXrk'

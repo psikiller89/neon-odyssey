@@ -5,8 +5,8 @@ img: modules/neon-odyssey/icons/species/varg.webp
 folder: lWV6CwSgdkzyK5b1
 sort: 0
 effects:
-- _id: 9hYDKV1B7a99RHBs
-  name: Hollow Flesh
+- _id: wRnandC3Yj7OullA
+  name: Hollow Flesh (Cold)
   img: modules/neon-odyssey/icons/species/varg.webp
   type: base
   system:
@@ -16,13 +16,7 @@ effects:
       priority: null
       type: add
       phase: initial
-      _id: vmbRvVjIpxztFDlP
-    - key: system.traits.dr.value
-      value: necrotic
-      priority: null
-      type: add
-      phase: initial
-      _id: QMalFZSx9zd5FSLX
+      _id: ScupU8YuEfXr3llj
   disabled: false
   transfer: true
   duration:
@@ -49,10 +43,49 @@ effects:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-  _key: '!items.effects!ulKXlQ5QXN9X8wlB.9hYDKV1B7a99RHBs'
+  _key: '!items.effects!ulKXlQ5QXN9X8wlB.wRnandC3Yj7OullA'
+- _id: 1biDGcx3FoipusBq
+  name: Hollow Flesh (Necrotic)
+  img: modules/neon-odyssey/icons/species/varg.webp
+  type: base
+  system:
+    changes:
+    - key: system.traits.dr.value
+      value: necrotic
+      priority: null
+      type: add
+      phase: initial
+      _id: 9m0xrMgJnGZp4BJh
+  disabled: true
+  transfer: true
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!ulKXlQ5QXN9X8wlB.1biDGcx3FoipusBq'
 system:
   description:
-    value: <p>You have Resistance to Cold damage and Necrotic damage.</p>
+    value: <p>You have Resistance to Cold damage or Necrotic damage (chosen when you select this species).</p>
     chat: ''
   source:
     custom: ''

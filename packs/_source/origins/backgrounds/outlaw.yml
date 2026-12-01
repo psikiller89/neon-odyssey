@@ -1,0 +1,234 @@
+_id: x6YzhhYiNKVDQoTY
+name: Outlaw
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You are wanted. Somewhere in the galaxy, a warrant or bounty bears your name, your face, or an alias that used to be yours. Maybe you robbed the vault, pulled the trigger, cheated the wrong
+      person, fled a debt, or happened to be in the wrong place at the wrong time. Guilty or not, you know that nowhere is completely safe anymore, so you learned to live on the fringes of society, sleep
+      lightly, and hide your trail.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong> Quick Wits</p></li><li><p><strong>Skill
+      Proficiencies:</strong> Deception and Stealth</p></li><li><p><strong>Tool Proficiency:</strong> Bypass Tools</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Bypass Tools, False ID (standard),
+      Grapnel, Motion Sensor, Pry Bar, Smoke Grenade, Synth Line, Trekking Clothes, $125; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common and
+      2 other languages</p></li></ul><p>The Alleged Crimes table offers some options for the crimes of which you are accused.</p><ul><li><p><strong>Alleged Crimes</strong></p></li><li><p><strong>Crime</strong></p></li><li><p><strong>1</strong>
+      Bank heist</p></li><li><p><strong>2</strong> Murder</p></li><li><p><strong>3</strong> Space piracy</p></li><li><p><strong>4</strong> Grand theft starship</p></li><li><p><strong>5</strong> Cheating
+      in a casino</p></li><li><p><strong>6</strong> Smuggling contraband</p></li><li><p><strong>Building an Outlaw</strong> Outlaws live with the understanding that the wrong move can bring them face to
+      face with the authorities seeking to bring them in. Characters who take the Outlaw background might be guilty fugitives, framed innocents, unlucky debtors, or political scapegoats. Some are desperate
+      to clear their names, while others only want to stay one step ahead of whoever is hunting them. Consider what put you on the wrong side of the law, who wants you captured, and the ramifications if
+      you’re caught.</p></li></ul><p><strong>Suggested Story Threads.</strong> The Outlaw Story Threads table suggests events and people who can be the start of story threads for your character that weave
+      through the campaign.</p><ul><li><p><strong>Outlaw Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong> Your initiation into the “family business” went wrong,
+      and now you have the authorities and your family after you.</p></li><li><p><strong>2</strong> A bounty hunter who knows you intimately has accepted the contract to bring you in.</p></li><li><p><strong>3</strong>
+      Somebody sold you out during your last job, and you’ve finally found a lead on where they are.</p></li><li><p><strong>4</strong> You quit your life of crime long ago, but one relentless law officer
+      is still on your trail.</p></li><li><p><strong>5</strong> You know where the loot from your last job is hidden, but so does someone you betrayed.</p></li><li><p><strong>6</strong> You’ve been framed
+      for a crime you didn’t commit, and new evidence has surfaced that could clear your name.</p></li></ul><p><strong>Outlaw Trinkets.</strong> When you make your character, you can roll once on the Outlaw
+      Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Outlaw Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong> A cracked
+      music box or synth player that only plays one sad tune</p></li><li><p><strong>2</strong> A half-burned love letter or photograph from an old flame you can never return to</p></li><li><p><strong>3</strong>
+      A wanted poster with your face on it</p></li><li><p><strong>4</strong> A pair of gilded or fuzzy dice that used to hang in the dash of your getaway vehicle</p></li><li><p><strong>5</strong> A casino
+      chip from the night everything went wrong</p></li><li><p><strong>6</strong> A set of cuffs or other restraints you escaped from and kept as a trophy</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: 7nPOOLe4OahP9qUB
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: SNvGpEOVjcIaRaf1
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.7uvYP4Hpk5NqzkQB
+    count: null
+    group: 7nPOOLe4OahP9qUB
+    sort: 101000
+    requiresProficiency: false
+  - _id: EVkOUiYvk49MOkVS
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.mCKfsRLHa6at6uBG
+    count: null
+    group: 7nPOOLe4OahP9qUB
+    sort: 102000
+    requiresProficiency: false
+  - _id: UMnUGRoPEQSTixrd
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.uDFzaC8cT8K4YRZs
+    count: null
+    group: 7nPOOLe4OahP9qUB
+    sort: 103000
+    requiresProficiency: false
+  - _id: 3BPIszffIpdtB1Xv
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.SLVGpZt8q9sRVnz2
+    count: null
+    group: 7nPOOLe4OahP9qUB
+    sort: 104000
+    requiresProficiency: false
+  - _id: SymMGfLfALDT9VVY
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.d59Ro3Lzaz0Ubihr
+    count: null
+    group: 7nPOOLe4OahP9qUB
+    sort: 105000
+    requiresProficiency: false
+  - _id: lr1c0BAvsQC3bsUr
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.tAWtwBoeJmfVqC5w
+    count: null
+    group: 7nPOOLe4OahP9qUB
+    sort: 106000
+    requiresProficiency: false
+  - _id: i5mulKvBVwcRHEDI
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.jVVn6QFYPuyp70ma
+    count: null
+    group: 7nPOOLe4OahP9qUB
+    sort: 107000
+    requiresProficiency: false
+  - _id: HDCROIN6EVQ0OQ5Y
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ixYJXqpjc1pULxGP
+    count: null
+    group: 7nPOOLe4OahP9qUB
+    sort: 108000
+    requiresProficiency: false
+  - _id: y5n682xmb06ZbOpi
+    type: currency
+    key: gn
+    count: 125
+    group: 7nPOOLe4OahP9qUB
+    sort: 109000
+    requiresProficiency: false
+  identifier: outlaw
+  advancement:
+    8hcWBA3OOGK7stVs:
+      _id: 8hcWBA3OOGK7stVs
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    790zpeibHb4P8qPC:
+      _id: 790zpeibHb4P8qPC
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:dec
+        - skills:ste
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    WX1mEp7WhKjC7l8H:
+      _id: WX1mEp7WhKjC7l8H
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    ZDLmoPirSAiuVxjD:
+      _id: ZDLmoPirSAiuVxjD
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - tool:bypass
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    EUVOb7xD0R4RbNva:
+      _id: EUVOb7xD0R4RbNva
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    ugJA1izxXHwsoBmy:
+      _id: ugJA1izxXHwsoBmy
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    oPMb2fhtmTuK45kO:
+      _id: oPMb2fhtmTuK45kO
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.Af1Js2MzOgJAlaKm
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Quick Wits
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!x6YzhhYiNKVDQoTY'

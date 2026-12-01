@@ -4,11 +4,7 @@ type: race
 img: modules/neon-odyssey/icons/species/poggle.webp
 system:
   description:
-    value: <p><img src="modules/neon-odyssey/icons/species/poggle-art.webp" style="max-height:420px;float:right;margin-left:8px"></p><p>Poggles <em>(PAW-gull)</em> are born lucky. Said to be the creation
-      of the luck goddess Tykris the Dealer, the favor of fortune touches everything they do. While they use this blessing to seek prosperous and happy lives, they also can share their innate luck with
-      others.</p><p>Drawn to games of chance, they can be found at gambling tables across the galaxy. Some use their death-defying fortune to take extremely dangerous jobs where a little luck is required
-      for survival. Others find themselves in the world of finance, amassing their wealth through risky investments.</p><p>Poggles are a diminutive species covered in fur that is typically white, brown,
-      gray, or pink, though it can grow in other hues. They have long, sometimes-floppy ears, small, bat-like wings on their back, and a wire-like tail that ends in a colorful puff ball.</p>
+    value: <p><img src="modules/neon-odyssey/icons/species/poggle-art.webp" style="max-height:420px;float:right;margin-left:8px"></p><p>Poggles <em>(PAW-gull)</em> are born lucky. Said to be the creation of the luck goddess Tykris the Dealer, the favor of fortune touches everything they do. While they use this blessing to seek prosperous and happy lives, they also can share their innate luck with others.</p><p>Drawn to games of chance, they can be found at gambling tables across the galaxy. Some use their death-defying fortune to take extremely dangerous jobs where a little luck is required for survival. Others find themselves in the world of finance, amassing their wealth through risky investments.</p><p>Poggles are a diminutive species covered in fur that is typically white, brown, gray, or pink, though it can grow in other hues. They have long, sometimes-floppy ears, small, bat-like wings on their back, and a wire-like tail that ends in a colorful puff ball.</p>
     chat: ''
   source:
     custom: ''
@@ -43,6 +39,9 @@ system:
           optional: false
           sort: 0
         - uuid: Compendium.neon-odyssey.origins.Item.7vXpTM5GUHrSVfTj
+          optional: false
+          sort: 0
+        - uuid: Compendium.neon-odyssey.origins.Item.e3wslJ9XwxjKpJro
           optional: false
           sort: 0
         optional: false

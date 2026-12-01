@@ -1,0 +1,225 @@
+_id: LvxOKlS54xECVnXw
+name: Mercenary
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You spent your formative years as part of a mercenary company, selling your skill in combat to anyone who could meet the price. You might have served as a frontline fighter, private marine,
+      security specialist, or support worker keeping the company alive between contracts. Whatever role you played in it, you learned battlefield tactics, contract terms, and the calculation of risk and
+      reward. The lesson from your past is clear: if you’re good at something, you never offer that service for free.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another, or +1 to
+      three</p></li><li><p><strong>Feat:</strong> Sharp Watcher</p></li><li><p><strong>Skill Proficiencies:</strong> Choose two from Athletics, Intimidation, or Persuasion</p></li><li><p><strong>Tool Proficiency:</strong>
+      Choose one kind of Game Set (see the Equipment section)</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Laser Carbine, 2 Power Cells, Game Set (same as above), Breath Mask, Flashlight,
+      Med Pack, Trekking Clothes, $435; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Mercenary Companies
+      table offers some example groups you could have served with.</p><ul><li><p><strong>Mercenary Companies</strong></p></li><li><p><strong>Company</strong></p></li><li><p><strong>1</strong> Grimnir Company
+      (GrimCo)</p></li><li><p><strong>2</strong> Argonauts</p></li><li><p><strong>3</strong> Bug Hunt Brigade</p></li><li><p><strong>4</strong> Miners’ Union Security Force</p></li><li><p><strong>5</strong>
+      Second-Choice Contracting</p></li><li><p><strong>6</strong> Freedom Divers</p></li><li><p><strong>Building a Mercenary</strong> Mercenaries learn that getting paid does not always make the job worth
+      taking. Characters who take the Mercenary background might be loyal company soldiers, professional bodyguards, or fighters trying to pay off an immense debt. Some see mercenary service as honest work,
+      while others struggle with what they’ve done for payment. Consider what company trained you, what kinds of contracts you accepted, what role you played in the company, and which job taught you where
+      your limits are.</p></li></ul><p><strong>Suggested Story Threads.</strong> The Mercenary Story Threads table suggests events and people who can be the start of story threads for your character that
+      weave through the campaign.</p><ul><li><p><strong>Mercenary Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong> The debt you joined a mercenary company
+      to repay has changed hands, and the new holder wants payment in the form of a dangerous job.</p></li><li><p><strong>2</strong> The mercenary band that raised you has gone missing after taking a job,
+      and you’re the only one who knows their old rally points.</p></li><li><p><strong>3</strong> A rogue mercenary who once harmed you has resurfaced under the protection of a powerful client.</p></li><li><p><strong>4</strong>
+      Your last employer refused to pay after the job was done, and you intend to collect.</p></li><li><p><strong>5</strong> You broke contract to save civilians or prevent atrocities, and your old company
+      seeks to make you answer for it.</p></li><li><p><strong>6</strong> A famous mercenary captain wants to recruit you, punish you, or both.</p></li></ul><p><strong>Mercenary Trinkets.</strong> When you
+      make your character, you can roll once on the Mercenary Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Mercenary Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong>
+      A spent flare casing from an extraction that arrived too late</p></li><li><p><strong>2</strong> A broken blade, inoperable magazine, or spent power cell from your first mission</p></li><li><p><strong>3</strong>
+      A pocket-sized field manual that stopped a shot that would have killed you</p></li><li><p><strong>4</strong> A playing card or game piece signed by your old company</p></li><li><p><strong>5</strong>
+      A ring or pendant from a fallen comrade, given to them by a loved one</p></li><li><p><strong>6</strong> A dog tag, ID card, or service chip from a fellow mercenary who saved your life</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: jUQxU9EEllgA2GFt
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: q9G97jKvT78PYfHl
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.HdR5RWBYJDdhcF5Z
+    count: null
+    group: jUQxU9EEllgA2GFt
+    sort: 101000
+    requiresProficiency: false
+  - _id: 5S8hevbd7c4JazUF
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.GoMlQcqqRfMU9TNN
+    count: 2
+    group: jUQxU9EEllgA2GFt
+    sort: 102000
+    requiresProficiency: false
+  - _id: DAjzMkMiGxwj9TIt
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.kKzIYUqwX925CWZt
+    count: null
+    group: jUQxU9EEllgA2GFt
+    sort: 104000
+    requiresProficiency: false
+  - _id: 5dcTzb8XwFCT3S2q
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.tFronoj2uzOQJnjY
+    count: null
+    group: jUQxU9EEllgA2GFt
+    sort: 105000
+    requiresProficiency: false
+  - _id: HJivcybQBHHgOu3f
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.TD2QUoexYggnacpp
+    count: null
+    group: jUQxU9EEllgA2GFt
+    sort: 106000
+    requiresProficiency: false
+  - _id: 50hT1HjL0RADjZPK
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ixYJXqpjc1pULxGP
+    count: null
+    group: jUQxU9EEllgA2GFt
+    sort: 107000
+    requiresProficiency: false
+  - _id: LaA6efS79gcTpYY0
+    type: currency
+    key: gn
+    count: 435
+    group: jUQxU9EEllgA2GFt
+    sort: 108000
+    requiresProficiency: false
+  identifier: mercenary
+  advancement:
+    5S0aEAMbDDiq0Ck2:
+      _id: 5S0aEAMbDDiq0Ck2
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    vn5AOrkxII5QiMoq:
+      _id: vn5AOrkxII5QiMoq
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - skills:ath
+          - skills:itm
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    7LpN1MpUR8FXvksn:
+      _id: 7LpN1MpUR8FXvksn
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    JUqbnj4wfM52sxQS:
+      _id: JUqbnj4wfM52sxQS
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:game:*
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    TyHVvkIwTi3QRNwB:
+      _id: TyHVvkIwTi3QRNwB
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    76TmlGoI86aiHyrV:
+      _id: 76TmlGoI86aiHyrV
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    hr1YrZ7CiYVvaheI:
+      _id: hr1YrZ7CiYVvaheI
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.BWSEo6S110iJZcCp
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Sharp Watcher
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!LvxOKlS54xECVnXw'

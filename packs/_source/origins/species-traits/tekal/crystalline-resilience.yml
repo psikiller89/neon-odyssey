@@ -5,24 +5,18 @@ img: modules/neon-odyssey/icons/species/tekal.webp
 folder: l0JLecTkokebn849
 sort: 0
 effects:
-- _id: j1vwIbwLSxn4R848
+- _id: b7So2mZBtY29MK24
   name: Crystalline Resilience
   img: modules/neon-odyssey/icons/species/tekal.webp
   type: base
   system:
     changes:
     - key: system.traits.dr.value
-      value: poison
-      priority: null
-      type: add
-      phase: initial
-      _id: bYoAilPm9GQ3UpDq
-    - key: system.traits.dr.value
       value: radiant
       priority: null
       type: add
       phase: initial
-      _id: eBPbFqldUNi87Foo
+      _id: vA47OUT4f6LMGJG9
   disabled: false
   transfer: true
   duration:
@@ -49,10 +43,10 @@ effects:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-  _key: '!items.effects!hYaIk5KST4Gjo1Pz.j1vwIbwLSxn4R848'
+  _key: '!items.effects!hYaIk5KST4Gjo1Pz.b7So2mZBtY29MK24'
 system:
   description:
-    value: <p>You have Resistance to Poison damage and Radiant damage. You also have Advantage on saving throws you make to avoid or end the Petrified condition or the Poisoned condition.</p>
+    value: <p>You have Resistance to Radiant damage. You also have Advantage on saving throws you make to avoid or end the Petrified condition or the Poisoned condition.</p>
     chat: ''
   source:
     custom: ''

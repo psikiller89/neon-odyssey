@@ -1,0 +1,121 @@
+_id: GzFWRVpbTCXwbN0q
+name: Sleuth
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+folder: zwHjzj1gRncwSsrp
+sort: 0
+effects: []
+system:
+  description:
+    value: <p><em>Origin Feat</em></p><p>You gain the following benefits.</p><p><strong>Close Read.</strong> You gain proficiency in the Insight skill.</p><p><strong>Low Lingo.</strong> You know Smuggler’s
+      Slang.</p><p><strong>On the Case.</strong> When you fail an Intelligence saving throw, or an ability check made for the Search or Study action, you can reroll the d20 and use the higher roll. Once
+      you use this benefit, you can’t use it again until you finish a Short or Long Rest.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+    - period: sr
+      type: recoverAll
+  type:
+    value: feat
+    subtype: origin
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: ''
+  activities:
+    iQXiILT4SeZ1w1k4:
+      _id: iQXiILT4SeZ1w1k4
+      type: save
+      name: ''
+      activation:
+        type: ''
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      save:
+        ability:
+        - int
+        dc:
+          calculation: con
+          formula: ''
+      damage:
+        onSave: none
+        parts: []
+  enchant: {}
+  identifier: sleuth
+  advancement:
+    lDH50Y2Dm4iPeAjR:
+      _id: lDH50Y2Dm4iPeAjR
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:ins
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Close Read
+      hint: ''
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!GzFWRVpbTCXwbN0q'

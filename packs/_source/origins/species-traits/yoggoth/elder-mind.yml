@@ -1,0 +1,87 @@
+_id: fyjBewMoT8OLBO65
+name: Elder Mind
+type: feat
+img: modules/neon-odyssey/icons/species/yoggoth.webp
+folder: twO1NZU4ZM1qVRaZ
+sort: 0
+effects:
+- _id: TSYMwv1YDjJPABX3
+  name: Elder Mind
+  img: modules/neon-odyssey/icons/species/yoggoth.webp
+  type: base
+  system:
+    changes:
+    - key: system.traits.dr.value
+      value: psychic
+      priority: null
+      type: add
+      phase: initial
+      _id: JsvwIwzzxvUvyDuj
+  disabled: false
+  transfer: true
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!fyjBewMoT8OLBO65.TSYMwv1YDjJPABX3'
+system:
+  description:
+    value: <p>You have Resistance to Psychic damage.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: Yoggoth
+  activities: {}
+  enchant: {}
+  identifier: elder-mind
+  advancement: {}
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!fyjBewMoT8OLBO65'

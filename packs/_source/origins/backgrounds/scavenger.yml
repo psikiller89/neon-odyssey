@@ -1,0 +1,254 @@
+_id: tauUG80bVY3STUET
+name: Scavenger
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You learned to survive by finding value in what others abandoned. Working alone or with a scavenger crew, you picked through ruins, wreckage, junkyards, abandoned battlefields, and forgotten
+      places in search of anything worth saving. Much of that work was dangerous, dirty, and dubiously legal, but it taught you how to spot useful parts, avoid unstable structures, and make something of
+      what others had written off as worthless. Living on the fringes also taught you not to give up so easily on places, people, and things everyone else considered lost.</p><ul><li><p><strong>Ability
+      Scores:</strong> +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong> Scrounger</p></li><li><p><strong>Skill Proficiencies:</strong> Perception and Survival</p></li><li><p><strong>Tool
+      Proficiency:</strong> Choose one of Bypass Tools, Engineer’s Tools, or Mechanic’s Tools</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Hatchet, 2 Power Cells, One tool (same as above),
+      Breath Mask, Camo Netting, Flashlight, Lighter, Pry Bar, Sleeping Bag, Thermal Blanket, Trekking Clothes, $65; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle
+      Proficiencies, Common and 2 other languages</p></li></ul><p>The Scavenger Sites table offers some example places you might have harvested for scrap or valuables.</p><ul><li><p><strong>Scavenger Sites</strong></p></li><li><p><strong>Site</strong></p></li><li><p><strong>1</strong>
+      Bombed-out city</p></li><li><p><strong>2</strong> Starship wreckage</p></li><li><p><strong>3</strong> Abandoned space station</p></li><li><p><strong>4</strong> Ancient battlefield</p></li><li><p><strong>5</strong>
+      Junkyard of obsolete vehicles</p></li><li><p><strong>6</strong> Ruined temple complex</p></li><li><p><strong>Building a Scavenger</strong> Scavengers make their lives in places most people avoid and
+      often find their own treasure among the trash. Characters who take the Scavenger background might be cautious survivors, reckless treasure hunters, or members of whole communities that have turned
+      scavenging into a way of life. Some work only for profit, but others can’t resist trying to save anything that might still be partly functional. Consider what kinds of places you scavenged, who taught
+      you what was worth keeping, and which discovery changed your life.</p></li></ul><p><strong>Suggested Story Threads.</strong> The Scavenger Story Threads table suggests events and people who can be
+      the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Scavenger Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong>
+      You were the sole survivor of a shipwreck, and a signal from the wreck has suddenly started broadcasting again.</p></li><li><p><strong>2</strong> Your people have scavenged the same ruins for generations,
+      but outsiders have arrived to claim the territory by force.</p></li><li><p><strong>3</strong> Your old crew split up after finding something valuable, and one by one they have started disappearing.</p></li><li><p><strong>4</strong>
+      You finally found the tool, code, or device needed to open a sealed door, vault, or locker you found long ago.</p></li><li><p><strong>5</strong> A part you sold years ago has been traced to a crime
+      scene, and now powerful people think you know more than you do.</p></li><li><p><strong>6</strong> A migration of dangerous creatures threatens the site you’ve been scavenging, and something valuable
+      is still inside.</p></li></ul><p><strong>Scavenger Trinkets.</strong> When you make your character, you can roll once on the Scavenger Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Scavenger
+      Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong> A sealed container pulled from a wrecked terminal and labeled “DO NOT OPEN”</p></li><li><p><strong>2</strong>
+      A fragmented piece of ancient weaponry found in a forgotten ruin</p></li><li><p><strong>3</strong> A license plate from a centuries-old vehicle</p></li><li><p><strong>4</strong> A cracked helmet visor
+      from a space suit you found empty</p></li><li><p><strong>5</strong> A scrap of hull plating painted with half a ship’s name</p></li><li><p><strong>6</strong> A small robot hand that still twitches
+      when near a power source</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: te02n1MV3H116pbL
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: 2y5NvG8n4lDfGbK4
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.65mMydlIMkT5AeZr
+    count: null
+    group: te02n1MV3H116pbL
+    sort: 101000
+    requiresProficiency: false
+  - _id: OuvdXtCcX248egSL
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.GoMlQcqqRfMU9TNN
+    count: 2
+    group: te02n1MV3H116pbL
+    sort: 102000
+    requiresProficiency: false
+  - _id: wv5fg2to14LLufjN
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.kKzIYUqwX925CWZt
+    count: null
+    group: te02n1MV3H116pbL
+    sort: 104000
+    requiresProficiency: false
+  - _id: NXfGw0SQtbY1dP00
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZanM57fcI5iSZpTn
+    count: null
+    group: te02n1MV3H116pbL
+    sort: 105000
+    requiresProficiency: false
+  - _id: RGnjRCGsBZsohYqZ
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.tFronoj2uzOQJnjY
+    count: null
+    group: te02n1MV3H116pbL
+    sort: 106000
+    requiresProficiency: false
+  - _id: vI5YVpyQMqEWTRnV
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.Sinb3fWWhI3beQ9f
+    count: null
+    group: te02n1MV3H116pbL
+    sort: 107000
+    requiresProficiency: false
+  - _id: oBi3PVVwc15gES1I
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.d59Ro3Lzaz0Ubihr
+    count: null
+    group: te02n1MV3H116pbL
+    sort: 108000
+    requiresProficiency: false
+  - _id: nlSZUWTEJpeWknFg
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.FoufupuQWXgB8GHp
+    count: null
+    group: te02n1MV3H116pbL
+    sort: 109000
+    requiresProficiency: false
+  - _id: 8UAvTpTnl6RPzpaz
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.qka3SogpbE3LSVpm
+    count: null
+    group: te02n1MV3H116pbL
+    sort: 110000
+    requiresProficiency: false
+  - _id: CIDJRHCSpP7f9ZPk
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ixYJXqpjc1pULxGP
+    count: null
+    group: te02n1MV3H116pbL
+    sort: 111000
+    requiresProficiency: false
+  - _id: RVSFsmduLFTYRzP8
+    type: currency
+    key: gn
+    count: 65
+    group: te02n1MV3H116pbL
+    sort: 112000
+    requiresProficiency: false
+  identifier: scavenger
+  advancement:
+    EuF3bc1gjFzFekJx:
+      _id: EuF3bc1gjFzFekJx
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    qGx3bf5C9oqsyZpL:
+      _id: qGx3bf5C9oqsyZpL
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:prc
+        - skills:sur
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    Io0FkZ29Us2TBEhY:
+      _id: Io0FkZ29Us2TBEhY
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    vliRIIlUjyRyhUsg:
+      _id: vliRIIlUjyRyhUsg
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:art:engineer
+          - tool:art:mechanic
+          - tool:bypass
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    m8MgyUvK5E1CKvIi:
+      _id: m8MgyUvK5E1CKvIi
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    ieNPJkTd0eLZ952R:
+      _id: ieNPJkTd0eLZ952R
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    o2cpvW4Kr9bKoTPE:
+      _id: o2cpvW4Kr9bKoTPE
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.gexj8ZG5urm0SWoR
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Scrounger
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!tauUG80bVY3STUET'

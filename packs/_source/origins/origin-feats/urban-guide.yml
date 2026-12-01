@@ -1,0 +1,51 @@
+_id: VRQs75KRv2ATt6JK
+name: Urban Guide
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+folder: zwHjzj1gRncwSsrp
+sort: 0
+effects: []
+system:
+  description:
+    value: <p><em>Origin Feat</em></p><p>You gain the following benefits.</p><p><strong>Street Instinct.</strong> When you roll Initiative, you can add a bonus to the roll equal to your Wisdom or Charisma
+      modifier (chosen when you select this feat).</p><p><strong>Friends Everywhere.</strong> When you have been in a settlement for at least 24 hours, you can spend 10 minutes in that settlement to find
+      a secure location for up to 8 creatures to take a Long Rest.</p><p><strong>Go to Ground.</strong> When you make a Dexterity (Stealth) check in an urban environment, you can add a bonus equal to your
+      Wisdom or Charisma modifier (choose the ability when you select this feat, minimum of +1) to the total.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: feat
+    subtype: origin
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: ''
+  activities: {}
+  enchant: {}
+  identifier: urban-guide
+  advancement: {}
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!VRQs75KRv2ATt6JK'

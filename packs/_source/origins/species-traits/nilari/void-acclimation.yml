@@ -5,8 +5,8 @@ img: modules/neon-odyssey/icons/species/nilari.webp
 folder: ISAyCGPeuUb5dYNH
 sort: 0
 effects:
-- _id: M6ttqEJCqmyWxtOl
-  name: Void Acclimation
+- _id: c84fspUzZMvPPaoa
+  name: Void Acclimation (Necrotic)
   img: modules/neon-odyssey/icons/species/nilari.webp
   type: base
   system:
@@ -16,13 +16,7 @@ effects:
       priority: null
       type: add
       phase: initial
-      _id: QMalFZSx9zd5FSLX
-    - key: system.traits.dr.value
-      value: psychic
-      priority: null
-      type: add
-      phase: initial
-      _id: YTUfvDJxZ54hKS5n
+      _id: ZSfjvXisEYbmmlYf
   disabled: false
   transfer: true
   duration:
@@ -49,10 +43,49 @@ effects:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-  _key: '!items.effects!177baluo8QqgTVVb.M6ttqEJCqmyWxtOl'
+  _key: '!items.effects!177baluo8QqgTVVb.c84fspUzZMvPPaoa'
+- _id: EuDdyDYTcQOq59B3
+  name: Void Acclimation (Psychic)
+  img: modules/neon-odyssey/icons/species/nilari.webp
+  type: base
+  system:
+    changes:
+    - key: system.traits.dr.value
+      value: psychic
+      priority: null
+      type: add
+      phase: initial
+      _id: DFzeXumTM4kXQm5m
+  disabled: true
+  transfer: true
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!177baluo8QqgTVVb.EuDdyDYTcQOq59B3'
 system:
   description:
-    value: <p>You have Resistance to Necrotic damage and Psychic damage.</p>
+    value: <p>You have Resistance to Necrotic damage or Psychic damage (chosen when you select this species).</p>
     chat: ''
   source:
     custom: ''

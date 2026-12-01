@@ -1,0 +1,210 @@
+_id: HTI16n4UJCN2ND7m
+name: Trader
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You made your living buying, selling, and haggling over goods. Maybe you worked a stall in a crowded market, carried supplies between settlements, brokered interplanetary arbitrage from a
+      spaceport office, or built a steady business around one reliable line of trade. Whether you dealt in tools, food, machine parts, luxury goods, raw materials, or whatever people were desperate to buy,
+      you learned what sells, how to move it quickly, and when to move on to the next customer base.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong>
+      Market Sense</p></li><li><p><strong>Skill Proficiencies:</strong> Insight and Persuasion</p></li><li><p><strong>Tool Proficiency:</strong> The tool related to your Favored Wares (or choose your own)</p></li><li><p><strong>Equipment:</strong>
+      Choose A or B: (A) One tool related to your Favored Wares (same as above), 2 Belt Packs, Camera, Datapad (trade ledger), Trekking Clothes, $740; or (B) $2,500</p></li><li><p><strong>Also:</strong>
+      Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Favored Wares table shows products you commonly procured, bartered with, and are most knowledgeable
+      about.</p><ul><li><p><strong>Favored Wares</strong></p></li><li><p><strong>Wares</strong></p></li><li><p><strong>Tool</strong></p></li><li><p><strong>1</strong> Clothing, bags, and wearable goods
+      Textile Tools</p></li><li><p><strong>2</strong> Tools, machine parts, and vehicle components Mechanic’s Tools or Engineer’s Tools</p></li><li><p><strong>3</strong> Jewelry, precious stones, and luxury
+      goods Jewelry Tools</p></li><li><p><strong>4</strong> Electronics, power cells, and media devices Electronics Tools</p></li><li><p><strong>5</strong> Food, drink, and provisions Chef’s Utensils or
+      Brewing Supplies</p></li><li><p><strong>6</strong> Building supplies, hardware, and storage goods Construction Tools</p></li><li><p><strong>Building a Trader</strong> Traders learn that value is not
+      fixed, and those who can follow the rise and fall of prices will reap the benefits. Characters who take the Trader background might be honest merchants, traveling peddlers, or supply opportunists
+      who know how to turn scarcity into profit. Consider what kind of trade taught you the business, where you sold your goods, and what sort of reputation follows you from market to market.</p></li></ul><p><strong>Suggested
+      Story Threads.</strong> The Trader Story Threads table suggests events and people who can be the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Trader
+      Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong> Your favored wares were just made illegal in your best market, and a corrupt official is making sure
+      you take the blame.</p></li><li><p><strong>2</strong> You missed several payments on a stall, vehicle, or shipment, and the lienholder has hired someone to repossess it.</p></li><li><p><strong>3</strong>
+      You learned the location where the pirates, bandits, or thieves who stole your most valuable shipment plan to sell it.</p></li><li><p><strong>4</strong> You sold something ordinary that later turned
+      out to be rare, dangerous, sacred, stolen, or alive.</p></li><li><p><strong>5</strong> Your best route, stall, or customer network has been taken over by someone who knows exactly how you do business.</p></li><li><p><strong>6</strong>
+      You picked up the trail of a former business partner who liquidated your business and made off with the money.</p></li></ul><p><strong>Trader Trinkets.</strong> When you make your character, you can
+      roll once on the Trader Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Trader Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong>
+      An old port, market, or warehouse badge from your first serious job</p></li><li><p><strong>2</strong> A scaled model of a cargo ship, delivery truck, or market stall</p></li><li><p><strong>3</strong>
+      The first coin, note, or trade token you ever earned on a sale</p></li><li><p><strong>4</strong> A customer’s thank-you note folded around an unpaid invoice</p></li><li><p><strong>5</strong> A broken
+      scale that used to always come out slightly in your favor</p></li><li><p><strong>6</strong> A small token, toy, or colorful object used in an old advertisement promotion</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: K2FChBjxYahBGuWF
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: nFVk7ErjA6Fe6w25
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.f36spwI7Ihzq8wRk
+    count: 2
+    group: K2FChBjxYahBGuWF
+    sort: 102000
+    requiresProficiency: false
+  - _id: qsngbBJfvxtuVfka
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.CgF72ur9XV8Oa8K3
+    count: null
+    group: K2FChBjxYahBGuWF
+    sort: 103000
+    requiresProficiency: false
+  - _id: wDuMwc4TLX5nDMG5
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZZr8UOXjGVMpzeW1
+    count: null
+    group: K2FChBjxYahBGuWF
+    sort: 104000
+    requiresProficiency: false
+  - _id: YIEpfXGQcaspyods
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ixYJXqpjc1pULxGP
+    count: null
+    group: K2FChBjxYahBGuWF
+    sort: 105000
+    requiresProficiency: false
+  - _id: lE9NeDoNyfupVgGQ
+    type: currency
+    key: gn
+    count: 740
+    group: K2FChBjxYahBGuWF
+    sort: 106000
+    requiresProficiency: false
+  identifier: trader
+  advancement:
+    PxecOhQ3SDO7oHaS:
+      _id: PxecOhQ3SDO7oHaS
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    vSrFxt8LM31e5BYq:
+      _id: vSrFxt8LM31e5BYq
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:ins
+        - skills:per
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    3ghJZSDeJPHFpIhu:
+      _id: 3ghJZSDeJPHFpIhu
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    DHVo775TpIFZVizz:
+      _id: DHVo775TpIFZVizz
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:*
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    Ce9u7uqjuklsrpVD:
+      _id: Ce9u7uqjuklsrpVD
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    4qqIzUH9i6Ge0zOk:
+      _id: 4qqIzUH9i6Ge0zOk
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    HTu1Ktjxvv6gggf1:
+      _id: HTu1Ktjxvv6gggf1
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.DyjmCdAcy5IbvCJ1
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Market Sense
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!HTI16n4UJCN2ND7m'

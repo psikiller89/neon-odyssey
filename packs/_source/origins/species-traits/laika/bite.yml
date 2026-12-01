@@ -7,8 +7,8 @@ sort: 0
 effects: []
 system:
   description:
-    value: <p>You have sharp teeth you can use to make Unarmed Strikes with the Finesse property. When you deal damage with your bite, you can deal 1d8 Piercing damage plus your Strength modifier, instead
-      of the normal damage of an Unarmed Strike. You can grapple with your bite.</p>
+    value: <p>You have sharp teeth you can use to make Unarmed Strikes with the Finesse property. When you hit with your bite and deal damage, you can deal 1d6 Piercing damage plus your ability modifier.
+      You can grapple with your bite.</p>
     chat: ''
   source:
     custom: ''
@@ -78,7 +78,7 @@ system:
           bonus: ''
         parts:
         - number: 1
-          denomination: 8
+          denomination: 6
           bonus: ''
           types:
           - piercing

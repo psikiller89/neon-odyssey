@@ -1,0 +1,222 @@
+_id: dHckLB75FahAuKPS
+name: Caretaker
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You have always felt called to care for others. That calling might have led you to work as a physician, counselor, creature handler, charity worker, or even a mechanic who fixes robots or
+      cybernetic augmentations. Whatever form your work took, your first concern was the health, safety, and comfort of those placed in your care. Life as an Outrunner may not require those skills every
+      day, but when someone needs help, you’re prepared to answer the call and keep them healthy and happy.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong>
+      Diagnostician</p></li><li><p><strong>Skill Proficiencies:</strong> Choose two from Animal Handling, Insight, or Medicine</p></li><li><p><strong>Tool Proficiency:</strong> Pharma Kit</p></li><li><p><strong>Equipment:</strong>
+      Choose A or B: (A) Pharma Kit, Datapad (anatomy, psychology, or robotics), Med Pack, Scanner, Thermal Blanket, Trench Coat (lab coat), $195; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers
+      or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Caretaker Positions table offers some options for how you channeled your caring nature.</p><ul><li><p><strong>Caretaker
+      Positions</strong></p></li><li><p><strong>Position</strong></p></li><li><p><strong>1</strong> Medical Doctor</p></li><li><p><strong>2</strong> Crisis Counselor</p></li><li><p><strong>3</strong> Childcare
+      Professional</p></li><li><p><strong>4</strong> Cybernetic Augment Mechanic</p></li><li><p><strong>5</strong> Combat Medic</p></li><li><p><strong>6</strong> Creature Physician</p></li><li><p><strong>Building
+      a Caretaker</strong> Caretakers often find themselves in the position of choosing between their own comfort and the needs of those in their care. Characters who take the Caretaker background might
+      be gentle, stern, exhausted, or endlessly patient despite the frustrations of the job. Consider who or what depended on you, what kind of care you were trained to provide, and whether anyone from
+      your old life still needs your help.</p></li></ul><p><strong>Suggested Story Threads.</strong> The Caretaker Story Threads table suggests events and people who can be the start of story threads for
+      your character that weave through the campaign.</p><ul><li><p><strong>Caretaker Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong> You were unable to save
+      someone in your care, and now their family wants answers.</p></li><li><p><strong>2</strong> You took out a loan to care for a charge and are trying to pay it back.</p></li><li><p><strong>3</strong>
+      Someone you saved believes they owe you their life and follows you at a distance.</p></li><li><p><strong>4</strong> Your home fell victim to a strange disease, and the only cure requires a rare component
+      off-world.</p></li><li><p><strong>5</strong> You’ve dreamed of someone who needed your care for years and recently learned where they are.</p></li><li><p><strong>6</strong> Your charge disappeared
+      one night, and you have reason to believe they are in danger.</p></li></ul><p><strong>Caretaker Trinkets.</strong> When you make your character, you can roll once on the Caretaker Trinkets table instead
+      of on the normal starting Trinkets table.</p><ul><li><p><strong>Caretaker Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong> A journal of all your charges
+      and their programs of care</p></li><li><p><strong>2</strong> A certificate of licensure in your area of caretaking</p></li><li><p><strong>3</strong> A personal item that belonged to the first person
+      or creature you could not save</p></li><li><p><strong>4</strong> A nearly “obsolete” diagnostic scanner that you swear works better than any modern tech</p></li><li><p><strong>5</strong> A child’s
+      drawing, plush toy, or blanket given to you in thanks</p></li><li><p><strong>6</strong> An award for exemplary service in caretaking in a conflict zone</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: E2EhTHKPNOUgcImX
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: IVFSgUWniPscZ5g1
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.3L3ZSmaDIPpkc9HJ
+    count: null
+    group: E2EhTHKPNOUgcImX
+    sort: 101000
+    requiresProficiency: false
+  - _id: vkeCqVzp71GHJpiW
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZZr8UOXjGVMpzeW1
+    count: null
+    group: E2EhTHKPNOUgcImX
+    sort: 102000
+    requiresProficiency: false
+  - _id: q1GUX4OMajiBucgD
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.TD2QUoexYggnacpp
+    count: null
+    group: E2EhTHKPNOUgcImX
+    sort: 103000
+    requiresProficiency: false
+  - _id: szrLtRlOfkdj9fHM
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.SjZMjGV04XgtmcSm
+    count: null
+    group: E2EhTHKPNOUgcImX
+    sort: 104000
+    requiresProficiency: false
+  - _id: toYlO9PCMiYn4jvJ
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.qka3SogpbE3LSVpm
+    count: null
+    group: E2EhTHKPNOUgcImX
+    sort: 105000
+    requiresProficiency: false
+  - _id: sf3aAB5gOijxiza5
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.UYJycdDN7uZbGwCG
+    count: null
+    group: E2EhTHKPNOUgcImX
+    sort: 106000
+    requiresProficiency: false
+  - _id: Lql3z9ijHO4gQA9y
+    type: currency
+    key: gn
+    count: 195
+    group: E2EhTHKPNOUgcImX
+    sort: 107000
+    requiresProficiency: false
+  identifier: caretaker
+  advancement:
+    WJntDYQ1gYyf3E0X:
+      _id: WJntDYQ1gYyf3E0X
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    zaCCnHo3YuhXauGd:
+      _id: zaCCnHo3YuhXauGd
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - skills:ani
+          - skills:ins
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    ym0VSFNqdZchUubB:
+      _id: ym0VSFNqdZchUubB
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    FXnqcxRAEEruHZ7T:
+      _id: FXnqcxRAEEruHZ7T
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - tool:herb
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    OzhW0Q0nGlLWEh3Z:
+      _id: OzhW0Q0nGlLWEh3Z
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    iGOalKfLT7ZNl2e8:
+      _id: iGOalKfLT7ZNl2e8
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    3RIfvPIVdFfMuOhJ:
+      _id: 3RIfvPIVdFfMuOhJ
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.hfo3RXnHm2xEqMvk
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Diagnostician
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!dHckLB75FahAuKPS'

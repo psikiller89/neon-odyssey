@@ -1,0 +1,50 @@
+_id: gexj8ZG5urm0SWoR
+name: Scrounger
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+folder: zwHjzj1gRncwSsrp
+sort: 0
+effects: []
+system:
+  description:
+    value: <p><em>Origin Feat</em></p><p>You are an expert at finding useful gear or cobbling them together out of the barest scraps. You can craft items without the appropriate tools or time if you can
+      scavenge from a mix of materials. Creating the item takes 1 minute per $100 of the item’s cost (maximum value of $100 times your character level).</p><p>When you finish a Short or Long Rest, make
+      a DC 15 Wisdom (Survival) check. On a failure, all items created with this feat fall apart. On a success, the DC of the next check increases by 5. Once you fail the check, the DC returns to normal.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: feat
+    subtype: origin
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: ''
+  activities: {}
+  enchant: {}
+  identifier: scrounger
+  advancement: {}
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!gexj8ZG5urm0SWoR'

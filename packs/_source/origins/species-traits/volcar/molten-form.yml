@@ -43,8 +43,8 @@ system:
   description:
     value: <p>As a Bonus Action, you can melt your rocky body into lava for 1 minute, until you have the Incapacitated condition, or until you end it early (no action required). For the duration, you have
       Immunity to Fire damage, you can move through spaces as narrow as 1 foot without spending extra movement to do so, and you can move through a creature’s space as if it were Difficult Terrain. When
-      you move through a creature’s space, you can deal 1d4 Fire damage to it. A creature takes this damage only once per turn. The damage increases by 1d4 when you reach character levels 5 (2d4), 11 (3d4),
-      and 17 (4d4). Your equipment shapes with your molten form and is unharmed by this transformation.</p><p>Once you use this Bonus Action, you can’t do so again until you finish a Short or Long Rest.</p>
+      you move through a creature’s space, you can deal 1d6 Fire damage to it. A creature takes this damage only once per turn. The damage increases by 1d6 when you reach character levels 5 (2d6), 11 (3d6),
+      and 17 (4d6). Your equipment shapes with your molten form and is unharmed by this transformation.</p><p>Once you use this Bonus Action, you can’t do so again until you finish a Short or Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -121,14 +121,14 @@ system:
           allow: false
           bonus: ''
         parts:
-        - number: 1
-          denomination: 4
+        - number: null
+          denomination: null
           bonus: ''
           types:
           - fire
           custom:
-            enabled: false
-            formula: ''
+            enabled: true
+            formula: (1 + min(1, floor(@details.level / 5)) + min(1, floor(@details.level / 11)) + min(1, floor(@details.level / 17)))d6
           scaling:
             mode: ''
             number: null

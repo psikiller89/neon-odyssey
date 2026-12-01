@@ -1,0 +1,68 @@
+_id: sp6ezqb2LD4e1rv0
+name: Telekinetic Talent
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+folder: zwHjzj1gRncwSsrp
+sort: 0
+effects: []
+system:
+  description:
+    value: <p><em>Origin Feat</em></p><p>You gain the following benefits.</p><p><strong>Mind Hand.</strong> You learn the <em>Mage Hand</em> cantrip. You can cast it without Verbal or Somatic components,
+      you can make the spectral hand invisible, and if you know the spell from any other source, its range increases by 30 feet when you cast it. Intelligence, Wisdom, or Charisma is your spellcasting ability
+      for it (choose the ability when you select this feat).</p><p><strong>Telekinetic Boost.</strong> You gain proficiency with the Acrobatics or Athletics skill. When you make an ability check using that
+      proficiency, you can use the ability score you chose for Mind Hand instead of the normal ability.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: feat
+    subtype: origin
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: ''
+  activities: {}
+  enchant: {}
+  identifier: telekinetic-talent
+  advancement:
+    0ubzydhm7MC4tqWg:
+      _id: 0ubzydhm7MC4tqWg
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:acr
+          - skills:ath
+      value:
+        chosen: []
+      level: 0
+      title: Telekinetic Boost
+      hint: ''
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!sp6ezqb2LD4e1rv0'

@@ -1,0 +1,206 @@
+_id: M2yAYXDOrITom13c
+name: Envoy
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You spent years using your charm, impressive presence, and carefully chosen words to represent and advance the aims of an organization, cause, or even yourself. You might have worked as a
+      diplomat, negotiator, corporate spokesperson, media personality, or performer. You know how to initiate relationships, influence people, redirect the flow of a negotiation, and say the right thing
+      before a situation turns ugly. While you may no longer serve in your old position, you’ve carried your gift for gab into the wider galaxy.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one
+      and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong> High-Stakes Negotiator</p></li><li><p><strong>Skill Proficiencies:</strong> Insight and Persuasion</p></li><li><p><strong>Tool
+      Proficiency:</strong> Forger’s Kit</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Forger’s Kit, Camera, Datapad (etiquette), Designer Clothes, Disguise; or (B) $2,500</p></li><li><p><strong>Also:</strong>
+      Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Envoy Role table offers some example positions where you learned to represent others.</p><ul><li><p><strong>Envoy
+      Role</strong></p></li><li><p><strong>Role</strong></p></li><li><p><strong>1</strong> Diplomatic attaché</p></li><li><p><strong>2</strong> Corporate or business negotiator</p></li><li><p><strong>3</strong>
+      Media personality, influencer, or performer</p></li><li><p><strong>4</strong> Private liaison or fixer</p></li><li><p><strong>5</strong> Cultural ambassador or socialite</p></li><li><p><strong>6</strong>
+      Peace talks expert</p></li><li><p><strong>Building an Envoy</strong> Envoys know how much a single conversation can change, especially when the stakes are high. Some believe deeply in the causes,
+      clients, or institutions they represent, while others simply love being good at what they do. Characters who take the Envoy background might prefer words over weapons, thrive in the spotlight, or
+      know exactly how to guide a conversation toward their goal. Consider whom you spoke for, what you sought to gain, and how your words affected others.</p></li></ul><p><strong>Suggested Story Threads.</strong>
+      The Envoy Story Threads table suggests events and people who can be the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Envoy Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong>
+      You were accused of taking bribes and resigned your position in disgrace.</p></li><li><p><strong>2</strong> Your position provided access to sensitive information, and one secret still haunts you.</p></li><li><p><strong>3</strong>
+      A charismatic up-and-comer took your place, and you want to get even.</p></li><li><p><strong>4</strong> You were the last person seen speaking with an important figure before they disappeared.</p></li><li><p><strong>5</strong>
+      You refused to lie in a critical negotiation, and now your former employer wants to hold you accountable for the failed deal.</p></li><li><p><strong>6</strong> A peace accord you helped broker is
+      at risk of dissolving unless you step back into the conflict.</p></li></ul><p><strong>Envoy Trinkets.</strong> When you make your character, you can roll once on the Envoy Trinkets table instead of
+      on the normal starting Trinkets table.</p><ul><li><p><strong>Envoy Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong> A photograph of you and an influential
+      or famous individual</p></li><li><p><strong>2</strong> A ceremonial pen or other writing implement used to sign a momentous agreement</p></li><li><p><strong>3</strong> A Data Chip containing the text
+      or audio of your favorite book on charming and influencing people</p></li><li><p><strong>4</strong> An award commending you for outstanding performance above and beyond your position</p></li><li><p><strong>5</strong>
+      A cracked earpiece that once fed you perfect talking points</p></li><li><p><strong>6</strong> A pocket mirror used before meetings or public appearances</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: FNHqXtdBoEWaB8s4
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: E6sgQllMgk8t0SaS
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.8yxOAgALwDE6AMmB
+    count: null
+    group: FNHqXtdBoEWaB8s4
+    sort: 101000
+    requiresProficiency: false
+  - _id: vgXQO3jUPESPQZzi
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.CgF72ur9XV8Oa8K3
+    count: null
+    group: FNHqXtdBoEWaB8s4
+    sort: 102000
+    requiresProficiency: false
+  - _id: aqTYNrW0jHxOggyy
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZZr8UOXjGVMpzeW1
+    count: null
+    group: FNHqXtdBoEWaB8s4
+    sort: 103000
+    requiresProficiency: false
+  - _id: voKGxmVb3BxElTGE
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.RZQ60DBvIQ6qyHuD
+    count: null
+    group: FNHqXtdBoEWaB8s4
+    sort: 104000
+    requiresProficiency: false
+  - _id: gcZtgNhCfNh17hp8
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.Xyrqero5JsPiVD12
+    count: null
+    group: FNHqXtdBoEWaB8s4
+    sort: 105000
+    requiresProficiency: false
+  identifier: envoy
+  advancement:
+    qDoE2XACAxEmmWYM:
+      _id: qDoE2XACAxEmmWYM
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    J6FdNQacDX3e95Tv:
+      _id: J6FdNQacDX3e95Tv
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:ins
+        - skills:per
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    GNuLDMPJbHmFpzI7:
+      _id: GNuLDMPJbHmFpzI7
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    1nRolJVdjSKu8fzk:
+      _id: 1nRolJVdjSKu8fzk
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - tool:forg
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    7yKEU6gzwMIUdQjz:
+      _id: 7yKEU6gzwMIUdQjz
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    w8ufB9EYbxVCop87:
+      _id: w8ufB9EYbxVCop87
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    N4T3SOIytpL3DDAx:
+      _id: N4T3SOIytpL3DDAx
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.r4Ca7ee1TOsw2OR0
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: High-Stakes Negotiator
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!M2yAYXDOrITom13c'

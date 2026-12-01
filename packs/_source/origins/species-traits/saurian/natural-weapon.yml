@@ -58,9 +58,24 @@ system:
         bonus: ''
       damage:
         critical:
+          allow: false
           bonus: ''
-        includeBase: true
-        parts: []
+        includeBase: false
+        parts:
+        - number: 1
+          denomination: 8
+          bonus: '@mod'
+          types:
+          - bludgeoning
+          - piercing
+          - slashing
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
       name: ''
       img: ''
       behaviors: []
@@ -75,8 +90,8 @@ system:
     recovery: []
     max: ''
   description:
-    value: <p>You have a natural weapon you can use to make Unarmed Strikes. It deals 1d6 damage of a type appropriate to the weapon instead of the normal damage; Bludgeoning for a slam (club, tail, or
-      headbutt), Piercing for a bite or gore, or Slashing for a claw. Your Saurian Lineage trait determines your natural weapon.</p>
+    value: <p>You have a natural weapon you can use to make Unarmed Strikes. It deals 1d8 damage of a type appropriate to the weapon plus your Strength modifier; Bludgeoning for a slam (club, tail, or headbutt),
+      Piercing for a bite or gore, or Slashing for a claw. Your Saurian Lineage trait determines your natural weapon (chosen when you select your lineage).</p>
     chat: ''
   identifier: saurian-natural-weapon
   source:

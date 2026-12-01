@@ -1,0 +1,87 @@
+_id: b5YJUEIg3fqxINrf
+name: Amphibious
+type: feat
+img: modules/neon-odyssey/icons/species/oozoid.webp
+folder: G1PDkDhNlTe2b9ll
+sort: 0
+effects:
+- _id: JDZe0D5Rb39B7UFd
+  name: Amphibious
+  img: modules/neon-odyssey/icons/species/oozoid.webp
+  type: base
+  system:
+    changes:
+    - key: system.attributes.movement.swim
+      value: '@attributes.movement.walk'
+      priority: null
+      type: upgrade
+      phase: initial
+      _id: T6zMIQKqcodNvgkR
+  disabled: false
+  transfer: true
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!b5YJUEIg3fqxINrf.JDZe0D5Rb39B7UFd'
+system:
+  description:
+    value: <p>You can breathe air and wather, and you have a Swim Speed equal to your Speed</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: Oozoid
+  activities: {}
+  enchant: {}
+  identifier: amphibious
+  advancement: {}
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!b5YJUEIg3fqxINrf'

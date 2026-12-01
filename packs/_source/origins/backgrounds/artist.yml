@@ -1,0 +1,222 @@
+_id: 5cwiJJXAnFKxdMg8
+name: Artist
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You’ve dedicated yourself to bringing your creativity to life through works of art. Maybe your work paid your bills, gave your soul a means of expression, built a following, or brought beauty
+      to a life of struggle. Your medium might be visual, musical, digital, or fashionable. Whatever form your art takes, you keep searching for new ways to refine and perfect your technique to best express
+      whatever is inside of you.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong> Compelling Artist</p></li><li><p><strong>Skill
+      Proficiencies:</strong> Perception and Performance</p></li><li><p><strong>Tool Proficiency:</strong> Choose one kind of Crafter’s Tools or Musician’s Instrument (see the Equipment section)</p></li><li><p><strong>Equipment:</strong>
+      Choose A or B: (A) Crafter’s Tools or Musician’s Instrument (same as above), 2 Belt Packs, 3 Bottles, Camera, Datapad, Omni Pen, Stationery, $775; or (B) $2,500</p></li><li><p><strong>Also:</strong>
+      Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Artistic Medium table offers some options for your chosen art form.</p><ul><li><p><strong>Artistic
+      Medium</strong></p></li><li><p><strong>Medium</strong></p></li><li><p><strong>1</strong> Painting, illustration, or graffiti</p></li><li><p><strong>2</strong> Music, singing, or instrumentation</p></li><li><p><strong>3</strong>
+      Fashion, cosmetics, or costume design</p></li><li><p><strong>4</strong> Tattooing or body art</p></li><li><p><strong>5</strong> Dance or physical performance</p></li><li><p><strong>6</strong> Graphic
+      design or digital arts</p></li><li><p><strong>Building an Artist</strong> Artists often reveal more of themselves through their work than they ever meant to show. Characters who take the Artist background
+      might crave recognition, reject fame, chase perfection, or find beauty in the flawed. Consider what kind of work you pursue, who first believed in your talent, and what you hope your art will become.</p></li></ul><p><strong>Suggested
+      Story Threads.</strong> The Artist Story Threads table suggests events and people who can be the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Artist
+      Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong> You seek the mysterious patron who generously funds your work.</p></li><li><p><strong>2</strong> You
+      pursued your art despite your family’s objections, and they never saw what you became.</p></li><li><p><strong>3</strong> You took up art as an escape from ordinary life and never expected to be good
+      at it.</p></li><li><p><strong>4</strong> You have surpassed your teacher, and their pride has slowly turned into bitter rivalry.</p></li><li><p><strong>5</strong> A rival sabotaged the most important
+      exhibition, performance, or commission of your career.</p></li><li><p><strong>6</strong> You have many fans, but one of them has become dangerously obsessed with you.</p></li></ul><p><strong>Artist
+      Trinkets.</strong> When you make your character, you can roll once on the Artist Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Artist Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong>
+      The first $ you ever earned from your art</p></li><li><p><strong>2</strong> A note of encouragement from an artist you admire</p></li><li><p><strong>3</strong> A scrap of one of your works, the rest
+      lost or destroyed</p></li><li><p><strong>4</strong> A tiny primer on basic techniques, gifted to you for encouragement</p></li><li><p><strong>5</strong> A photograph or hologram of a landscape that
+      inspires your art</p></li><li><p><strong>6</strong> A copy of a critic’s scathing review of your work</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: MxYGQe0Lr3rvkn0R
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: OlzBz5EcLm280sSN
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.f36spwI7Ihzq8wRk
+    count: 2
+    group: MxYGQe0Lr3rvkn0R
+    sort: 102000
+    requiresProficiency: false
+  - _id: 2IkaJGrasNwz8ptc
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.AuqDWGKzHZCwurC7
+    count: 3
+    group: MxYGQe0Lr3rvkn0R
+    sort: 103000
+    requiresProficiency: false
+  - _id: 8JKFm0A56t3xbBm8
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.CgF72ur9XV8Oa8K3
+    count: null
+    group: MxYGQe0Lr3rvkn0R
+    sort: 104000
+    requiresProficiency: false
+  - _id: HBPeNvOKG9rbqGj5
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZZr8UOXjGVMpzeW1
+    count: null
+    group: MxYGQe0Lr3rvkn0R
+    sort: 105000
+    requiresProficiency: false
+  - _id: NjnuK4SFqACVCm1j
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.srAz4XRaGuCWFhcm
+    count: null
+    group: MxYGQe0Lr3rvkn0R
+    sort: 106000
+    requiresProficiency: false
+  - _id: KXJppXlTOdQxiMEG
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.qwSbmJ4wSuOECmCg
+    count: null
+    group: MxYGQe0Lr3rvkn0R
+    sort: 107000
+    requiresProficiency: false
+  - _id: o0cUzA8KOO98Rxqq
+    type: currency
+    key: gn
+    count: 775
+    group: MxYGQe0Lr3rvkn0R
+    sort: 108000
+    requiresProficiency: false
+  identifier: artist
+  advancement:
+    ijjeAbbYx6rpUHs7:
+      _id: ijjeAbbYx6rpUHs7
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    WOimJjsDsEqEZKM5:
+      _id: WOimJjsDsEqEZKM5
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:prc
+        - skills:prf
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    BFnwpDqnlDNimGDD:
+      _id: BFnwpDqnlDNimGDD
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    g3zH8bYLTm0dca8r:
+      _id: g3zH8bYLTm0dca8r
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:art:*
+          - tool:music:*
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    XA9tmVvH7rOYK0GN:
+      _id: XA9tmVvH7rOYK0GN
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    UlVr0f820prlL5sY:
+      _id: UlVr0f820prlL5sY
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    fMv6KsHxOvk0lymF:
+      _id: fMv6KsHxOvk0lymF
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.jMxwwZOgU4Hf2r8a
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Compelling Artist
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!5cwiJJXAnFKxdMg8'

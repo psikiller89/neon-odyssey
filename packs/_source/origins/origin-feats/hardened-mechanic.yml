@@ -1,0 +1,124 @@
+_id: G1odcn28hMNbIOyr
+name: Hardened Mechanic
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+folder: zwHjzj1gRncwSsrp
+sort: 0
+effects: []
+system:
+  description:
+    value: <p><em>Origin Feat</em></p><p>You gain the following benefits.</p><p><strong>On-the-Job Training.</strong> You gain proficiency with one kind of Crafter’s Tools or one class of Planetary Vehicles
+      of your choice (see the Vehicles section).</p><p><strong>Gear Head.</strong> When you finish a Short Rest, one vehicle you touch gains 2d8 Temporary Hit Points, provided you have a set of Engineer’s
+      Tools or Mechanic’s Tools in hand.</p><p><strong>Kit Upgrade.</strong> When you finish a Long Rest, you can add one temporary mod slot to a Simple or Martial weapon or a suit of Light, Medium, or
+      Heavy armor you touch, provided you have a set of Engineer’s Tools, Polymer-Molding Tools, or Mechanic’s Tools in hand. You can install a module you have as part of adding the slot. The mod slot vanishes
+      when you finish your next Long Rest.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: feat
+    subtype: origin
+  prerequisites:
+    level: null
+    repeatable: false
+  properties: []
+  requirements: ''
+  activities:
+    CMH17jWfMtIeO389:
+      _id: CMH17jWfMtIeO389
+      type: heal
+      name: ''
+      activation:
+        type: ''
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      healing:
+        number: 2
+        denomination: 8
+        bonus: ''
+        types:
+        - temphp
+        custom:
+          enabled: false
+          formula: ''
+        scaling:
+          mode: ''
+          number: null
+          formula: ''
+  enchant: {}
+  identifier: hardened-mechanic
+  advancement:
+    cD8xWNNGcdHL1zgq:
+      _id: cD8xWNNGcdHL1zgq
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:art:*
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: On-the-Job Training
+      hint: ''
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!G1odcn28hMNbIOyr'

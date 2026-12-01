@@ -1,0 +1,210 @@
+_id: VOH2y4z2yrU580wm
+name: Scientist
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You were trained to ask questions, test bold ideas, and trust evidence over assumption. As a scientist, your mentors taught you in laboratories, clinics, field camps, or research stations,
+      where clear notes and sound methods mattered as much as one’s passion for knowledge. Perhaps you fixated on a single discipline or explored a variety of research topics. Whether you practiced your
+      specialty in the lab or in the field, you learned that every discovery begins with the willingness to ask why.</p><ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another, or +1 to
+      three</p></li><li><p><strong>Feat:</strong> Rigorous Study</p></li><li><p><strong>Skill Proficiencies:</strong> Investigation and Medicine</p></li><li><p><strong>Tool Proficiency:</strong> The tool
+      related to your Scientist Fixation (or choose your own)</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) One tool (same as above), Camera, Data Chip, Datapad (field notes or research
+      log), Trench Coat (lab coat), $125; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Scientist
+      Fixation table offers some example fields of study you might have chosen.</p><ul><li><p><strong>Scientist Fixation</strong></p></li><li><p><strong>Field of Study</strong></p></li><li><p><strong>Tool</strong></p></li><li><p><strong>1</strong>
+      Xenobiology Toxin Kit</p></li><li><p><strong>2</strong> Hypergrid systems Spiking Deck</p></li><li><p><strong>3</strong> Robotics Engineer’s Tools</p></li><li><p><strong>4</strong> Bioengineering
+      Chemist’s Supplies</p></li><li><p><strong>5</strong> Regenerative medicine Pharma Kit</p></li><li><p><strong>6</strong> Aetherphysics Navigation Tools</p></li><li><p><strong>Building a Scientist</strong>
+      Scientists are driven to push the boundaries of knowledge in a chosen field. Characters who take the Scientist background might be dutiful researchers, experimental doctors, obsessive theorists, disgraced
+      academics, or practical problem-solvers who learned by testing ideas under pressure. Many hope that their work will help others, but some pursue knowledge for its own sake, not caring about the unintended
+      consequences of their discoveries. Consider what field you devoted your life to, who taught you your methods, and which question you cannot leave unanswered.</p></li></ul><p><strong>Suggested Story
+      Threads.</strong> The Scientist Story Threads table suggests events and people who can be the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Scientist
+      Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong> You released an alien lifeform at a corporation’s request, but the promised payment, data, or containment
+      team never arrived.</p></li><li><p><strong>2</strong> A lab accident harmed someone you cared for, and your research may be the only way to save them.</p></li><li><p><strong>3</strong> You seek the
+      source of a strange signal you decoded that addressed you by name.</p></li><li><p><strong>4</strong> Your research was stolen and published under someone else’s name, and you strive to attain the
+      credit you deserve.</p></li><li><p><strong>5</strong> You are the sole survivor of an expedition to an unknown planet, and the organization that funded it covered it up. You seek to reveal the truth.</p></li><li><p><strong>6</strong>
+      The subject of your study (a disease, organism, or strange energy) has entered your body, and you must find a way to cure yourself before it kills you.</p></li></ul><p><strong>Scientist Trinkets.</strong>
+      When you make your character, you can roll once on the Scientist Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Scientist Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong>
+      A fossilized alien eggshell from a creature that hatched long ago</p></li><li><p><strong>2</strong> A notebook or Datapad with observations that have clear hallmarks of your mentor’s writing</p></li><li><p><strong>3</strong>
+      A specimen tag stamped with an unknown barcode that scanners refuse to read</p></li><li><p><strong>4</strong> A cracked sample vial with a bright red sticker on it</p></li><li><p><strong>5</strong>
+      A strange metal cube that vibrates at random intervals</p></li><li><p><strong>6</strong> A sample of an asteroid containing an unknown mineral</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: X4ezpvVK2S6Q3y4q
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: FevL3dD6U387MbwC
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.CgF72ur9XV8Oa8K3
+    count: null
+    group: X4ezpvVK2S6Q3y4q
+    sort: 102000
+    requiresProficiency: false
+  - _id: PxXb9xGHDvM7lVH6
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.m9NLyMQVFDq6G2ZS
+    count: null
+    group: X4ezpvVK2S6Q3y4q
+    sort: 103000
+    requiresProficiency: false
+  - _id: QnsHLCVg7n6aS0eM
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ZZr8UOXjGVMpzeW1
+    count: null
+    group: X4ezpvVK2S6Q3y4q
+    sort: 104000
+    requiresProficiency: false
+  - _id: zmuKZHJUfN31NpCx
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.UYJycdDN7uZbGwCG
+    count: null
+    group: X4ezpvVK2S6Q3y4q
+    sort: 105000
+    requiresProficiency: false
+  - _id: QmGrm7QjAuWe10j1
+    type: currency
+    key: gn
+    count: 125
+    group: X4ezpvVK2S6Q3y4q
+    sort: 106000
+    requiresProficiency: false
+  identifier: scientist
+  advancement:
+    Zx7K8ZcabQZm5NH9:
+      _id: Zx7K8ZcabQZm5NH9
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    8GjH8QUlwTP3MfBf:
+      _id: 8GjH8QUlwTP3MfBf
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:inv
+        - skills:med
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    rehwX9aOA697q1IL:
+      _id: rehwX9aOA697q1IL
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    SXQzOllLAo24b5q5:
+      _id: SXQzOllLAo24b5q5
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:*
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    iU8Y8F3Axg8dY9oQ:
+      _id: iU8Y8F3Axg8dY9oQ
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    l0xHmYhJPw0I1QaP:
+      _id: l0xHmYhJPw0I1QaP
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    fPjyU95RNAn3yYXb:
+      _id: fPjyU95RNAn3yYXb
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.NWcuT0Gnuk5jWRq9
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Rigorous Study
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!VOH2y4z2yrU580wm'

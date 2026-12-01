@@ -4,11 +4,50 @@ type: feat
 img: modules/neon-odyssey/icons/species/bitling.webp
 folder: WFSGsoVHjaFqQTxv
 sort: 0
-effects: []
+effects:
+- _id: RMLUqmYO4MVsb4lS
+  name: Swift
+  img: modules/neon-odyssey/icons/species/bitling.webp
+  type: base
+  system:
+    changes:
+    - key: system.attributes.movement.walk
+      value: '40'
+      priority: null
+      type: upgrade
+      phase: initial
+      _id: 00FtYolUX6sK7Ere
+  disabled: false
+  transfer: true
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!vEwWysuoi6k1gYHX.RMLUqmYO4MVsb4lS'
 system:
   description:
-    value: <p>Your Speed increases by 5 feet. As a Bonus Action, you can expend a token to take the Dash action. When you do, until the start of your next turn, your Speed is doubled and your movement doesn’t
-      provoke Opportunity Attacks.</p>
+    value: <p>Your Speed is 40 feet. As a Bonus Action, you can expend a token to increase your Speed by 30 feet util the end of your turn, and take the Dash action. Your movement doesn&#x27;t provoke Opportunity
+      Attacks during that turn.</p>
     chat: ''
   source:
     custom: ''

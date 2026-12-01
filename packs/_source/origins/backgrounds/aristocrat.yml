@@ -1,0 +1,202 @@
+_id: gUnS9OAOQNMvckzL
+name: Aristocrat
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You were born or adopted into a family whose name carries weight. Your heritage might be tied to a noble house, diplomatic elite, or high positions of galactic corporations. You have learned
+      to enjoy the finer things in life and understand that your family’s name, wealth, or station opens many doors. These benefits come with strings, however, and you’re expected to maintain the family’s
+      reputation in the wider galaxy. Whatever your standing, you bear a name that others recognize, resent, respect, or want to use for themselves.</p><ul><li><p><strong>Ability Scores:</strong> +2 to
+      one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong> Influential</p></li><li><p><strong>Skill Proficiencies:</strong> History and Persuasion</p></li><li><p><strong>Tool Proficiency:</strong>
+      Choose one kind of Game Set (see the Equipment section)</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Game Set (same as above), Designer Clothes, Fragrance, Personal Communicator,
+      $35; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The Aristocrat Origins table offers some inspiration
+      for your family ties.</p><ul><li><p><strong>Aristocrat Origins</strong></p></li><li><p><strong>Origin</strong></p></li><li><p><strong>1</strong> Cavalon Empire noble house</p></li><li><p><strong>2</strong>
+      Saurok Dynasty ambassador</p></li><li><p><strong>3</strong> Solar Federation patron of the arts</p></li><li><p><strong>4</strong> Nexus Consortium executive family</p></li><li><p><strong>5</strong>
+      Pop star dynasty</p></li><li><p><strong>6</strong> Old money socialite</p></li><li><p><strong>Building an Aristocrat</strong> Aristocrats are rarely self-made and are typically the product of generations
+      of wealth, power, and influence. Characters who take the Aristocrat background might be dutiful heirs, disgraced scions, or public figures expected to play a role in the family story. They may be
+      on good terms with those who came before or are the black sheep of the family. Consider what your family is known for, what they expect of you, and what part of that legacy you intend to embrace or
+      escape.</p></li></ul><p><strong>Suggested Story Threads.</strong> The Aristocrat Story Threads table suggests events and people who can be the start of story threads for your character that weave
+      through the campaign.</p><ul><li><p><strong>Aristocrat Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong> Your family has a dark secret that could ruin
+      its name if it came to light.</p></li><li><p><strong>2</strong> Your family arranged a marriage, alliance, or public partnership you have no interest in honoring.</p></li><li><p><strong>3</strong>
+      You recently learned that the money that has kept your family afloat for generations is gone.</p></li><li><p><strong>4</strong> You discovered the truth of how your family came to power and want nothing
+      to do with its benefits.</p></li><li><p><strong>5</strong> You were raised in luxury and privilege, and you’re still learning how the rest of the galaxy lives.</p></li><li><p><strong>6</strong> A
+      family member has run off with a cherished heirloom, and you’ve been sent to recover it.</p></li></ul><p><strong>Aristocrat Trinkets.</strong> When you make your character, you can roll once on the
+      Aristocrat Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Aristocrat Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong>
+      A ring that holds a Data Chip with your genealogy going back generations</p></li><li><p><strong>2</strong> A luxurious pillow from your home made to your exact preferences</p></li><li><p><strong>3</strong>
+      A letter of introduction and recommendation from an influential mentor</p></li><li><p><strong>4</strong> A lapel pin with the insignia of your family, house, or company</p></li><li><p><strong>5</strong>
+      A lifelike holoprojection of your last happy moment with a loved one</p></li><li><p><strong>6</strong> A makeup auto-applicator that always matches your outfit perfectly</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: dfHJ8Akmw5LnuASu
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: J9gOXPGi1gn5aFlJ
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.RZQ60DBvIQ6qyHuD
+    count: null
+    group: dfHJ8Akmw5LnuASu
+    sort: 102000
+    requiresProficiency: false
+  - _id: ybOqxUKpfXaVSuj6
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.v78tgzAPcqSquUrI
+    count: null
+    group: dfHJ8Akmw5LnuASu
+    sort: 103000
+    requiresProficiency: false
+  - _id: 2nP5dHgOukXCMjjV
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.b8mX7z3Jm77sNXZK
+    count: null
+    group: dfHJ8Akmw5LnuASu
+    sort: 104000
+    requiresProficiency: false
+  - _id: RYIKebP3NmcnSQVL
+    type: currency
+    key: gn
+    count: 35
+    group: dfHJ8Akmw5LnuASu
+    sort: 105000
+    requiresProficiency: false
+  identifier: aristocrat
+  advancement:
+    slZaVrNPoSeHD0IT:
+      _id: slZaVrNPoSeHD0IT
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    W5kY2Ta2J43oGoMJ:
+      _id: W5kY2Ta2J43oGoMJ
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:his
+        - skills:per
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    ikkFBID57QVrU6hT:
+      _id: ikkFBID57QVrU6hT
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    EQRGCfC92gkXjlTb:
+      _id: EQRGCfC92gkXjlTb
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - tool:game:*
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    jpJxMCFzRlZASeCQ:
+      _id: jpJxMCFzRlZASeCQ
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    RphA75iapGq1CbQ5:
+      _id: RphA75iapGq1CbQ5
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    slsWOd0FPL37rqPx:
+      _id: slsWOd0FPL37rqPx
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.9iQa8G7je1zMuNlU
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Influential
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!gUnS9OAOQNMvckzL'

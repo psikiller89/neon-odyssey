@@ -1,0 +1,257 @@
+_id: D7poouiDm7yUYhim
+name: Explorer
+type: background
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: '<p>You have always felt the pull of distant places and unknown horizons. Maybe you were driven by wanderlust, restlessness, curiosity, or the simple desire to know what waits beyond the next
+      solar system. Along the way, you’ve learned how to survive hostile terrain, navigate unfamiliar sectors, or unlock the secrets of cosmic realms to venture to even more remote landscapes. Whether you’re
+      traversing uncharted planets, braving strange nebulae, or delving into ruins lost to memory, you know that when you seek, you rarely find exactly what you expected.</p><ul><li><p><strong>Ability Scores:</strong>
+      +2 to one and +1 to another, or +1 to three</p></li><li><p><strong>Feat:</strong> Trailblazer</p></li><li><p><strong>Skill Proficiencies:</strong> Perception and Survival</p></li><li><p><strong>Tool
+      Proficiency:</strong> Navigation Tools</p></li><li><p><strong>Equipment:</strong> Choose A or B: (A) Combat Knife, Power Cell, Navigation Tools, Breath Mask, Lighter, Med Pack, Shelter Tent, Sleeping
+      Bag, Spring Trap, Thermal Blanket, Trekking Clothes, $190; or (B) $2,500</p></li><li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul><p>The
+      Explorer Specialties table offers some ideas for what drives your character to venture forth.</p><ul><li><p><strong>Explorer Specialties</strong></p></li><li><p><strong>Specialty</strong></p></li><li><p><strong>1</strong>
+      Lost civilization and relic seeker</p></li><li><p><strong>2</strong> Planetary cartographer or liminal pathway mapper</p></li><li><p><strong>3</strong> Wyrmhole or plasma storm chaser</p></li><li><p><strong>4</strong>
+      Alien and xeno-biology researcher</p></li><li><p><strong>5</strong> Exotic resource and element prospector</p></li><li><p><strong>6</strong> Cosmic realm wanderer</p></li><li><p><strong>Building an
+      Explorer</strong> For true explorers, the journey is often the goal in itself. Characters who take the Explorer background relish witnessing the wonders of the galaxy firsthand. Their need to keep
+      moving and seeking makes them excellent candidates to become Outrunners, using contracts, missions, and odd jobs as excuses to never stay in the same place for too long. Consider what first called
+      you to exploration, what kind of places you seek, and what discovery you hope or fear awaits you.</p></li></ul><p><strong>Suggested Story Threads.</strong> The Explorer Story Threads table suggests
+      events and people who can be the start of story threads for your character that weave through the campaign.</p><ul><li><p><strong>Explorer Story Threads</strong></p></li><li><p><strong>Thread</strong></p></li><li><p><strong>1</strong>
+      You’re searching for your family’s lost home, guided by a journal or research notes left to you by your parents.</p></li><li><p><strong>2</strong> Your map of a route you discovered through a supposedly
+      impassable region or sector is sought after by several factions.</p></li><li><p><strong>3</strong> A rival explorer has announced an expedition to seek a discovery you’ve pursued for years, and you
+      must beat them to it.</p></li><li><p><strong>4</strong> A strange relic uncovered in your exploration has cursed you, and you must find a way to break it.</p></li><li><p><strong>5</strong> Every night,
+      you dream of a paradise you’ve never seen, but you’re sure it’s out there somewhere.</p></li><li><p><strong>6</strong> Your former survey team, long presumed dead, has suddenly put out a distress
+      signal.</p></li></ul><p><strong>Explorer Trinkets.</strong> When you make your character, you can roll once on the Explorer Trinkets table instead of on the normal starting Trinkets table.</p><ul><li><p><strong>Explorer
+      Trinkets</strong></p></li><li><p><strong>Trinket</strong></p></li><li><p><strong>1</strong> An ancient map of an unknown planet marked with a treasure no database recognized</p></li><li><p><strong>2</strong>
+      A worn expedition patch from a team that never came home</p></li><li><p><strong>3</strong> A compass, star chart, or navigational beacon that doesn’t work how it should and points toward something
+      unknown</p></li><li><p><strong>4</strong> A scrapbook or collection of pressed flora and insectoid aliens from dozens of planets</p></li><li><p><strong>5</strong> A pair of broken binoculars that
+      supposedly belonged to your explorer idol</p></li><li><p><strong>6</strong> A collection of sealed soil samples from all the planets you’ve visited</p></li></ul>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  startingEquipment:
+  - _id: 1kPxZpgeOrslBJHD
+    type: AND
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - _id: 7o1gQpuarZfVb6MX
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.X5ZXb9kXpoXrQoSL
+    count: null
+    group: 1kPxZpgeOrslBJHD
+    sort: 101000
+    requiresProficiency: false
+  - _id: i9UlPqK1qulpz7E7
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.GoMlQcqqRfMU9TNN
+    count: null
+    group: 1kPxZpgeOrslBJHD
+    sort: 102000
+    requiresProficiency: false
+  - _id: ufDzdZ2uw4sErvLF
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.uBf4FF5qHapyAgXz
+    count: null
+    group: 1kPxZpgeOrslBJHD
+    sort: 103000
+    requiresProficiency: false
+  - _id: P1zIK0dzDJJRZhpK
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.kKzIYUqwX925CWZt
+    count: null
+    group: 1kPxZpgeOrslBJHD
+    sort: 104000
+    requiresProficiency: false
+  - _id: Q6FfAQICXKXm9fXx
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.Sinb3fWWhI3beQ9f
+    count: null
+    group: 1kPxZpgeOrslBJHD
+    sort: 105000
+    requiresProficiency: false
+  - _id: BJnVeplqiDJQu4ge
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.TD2QUoexYggnacpp
+    count: null
+    group: 1kPxZpgeOrslBJHD
+    sort: 106000
+    requiresProficiency: false
+  - _id: vxoXByhRksGt4JJp
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.1GcNRk9nwe21eAQ9
+    count: null
+    group: 1kPxZpgeOrslBJHD
+    sort: 107000
+    requiresProficiency: false
+  - _id: L8tnxv277bMsRtMc
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.FoufupuQWXgB8GHp
+    count: null
+    group: 1kPxZpgeOrslBJHD
+    sort: 108000
+    requiresProficiency: false
+  - _id: fYJ0zZkvirQd4jXQ
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.UEued2xjSnZrBbGf
+    count: null
+    group: 1kPxZpgeOrslBJHD
+    sort: 109000
+    requiresProficiency: false
+  - _id: LVsDgZSOa1xl7k7k
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.qka3SogpbE3LSVpm
+    count: null
+    group: 1kPxZpgeOrslBJHD
+    sort: 110000
+    requiresProficiency: false
+  - _id: r15yl5ySsVh9xCNt
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.ixYJXqpjc1pULxGP
+    count: null
+    group: 1kPxZpgeOrslBJHD
+    sort: 111000
+    requiresProficiency: false
+  - _id: ctLHqbUjU2oD7S0c
+    type: currency
+    key: gn
+    count: 190
+    group: 1kPxZpgeOrslBJHD
+    sort: 112000
+    requiresProficiency: false
+  identifier: explorer
+  advancement:
+    vkRZP9vD4r1qhf5B:
+      _id: vkRZP9vD4r1qhf5B
+      type: AbilityScoreImprovement
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        locked: []
+        points: 3
+      value: {}
+      level: 0
+      title: Background Ability Score Improvement
+      hint: +2 to one ability score and +1 to another, or +1 to three ability scores.
+    uZ95DsFbG0vNxlok:
+      _id: uZ95DsFbG0vNxlok
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - skills:prc
+        - skills:sur
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Skill Proficiencies
+      hint: ''
+    mzI7AvK8XdiFBLxN:
+      _id: mzI7AvK8XdiFBLxN
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+        - count: 1
+          pool:
+          - skills:cmp
+          - skills:tec
+      value:
+        chosen: []
+      level: 0
+      title: Computers or Technology
+      hint: ''
+    tc8NTBtuh6qMEU6Q:
+      _id: tc8NTBtuh6qMEU6Q
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - tool:navg
+        choices: []
+      value:
+        chosen: []
+      level: 0
+      title: Tool Proficiency
+      hint: ''
+    fOsKjnKZcYz3WoPH:
+      _id: fOsKjnKZcYz3WoPH
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: ''
+    qdvDMEPIsR6jgIPl:
+      _id: qdvDMEPIsR6jgIPl
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - languages:standard:common
+        choices:
+        - count: 2
+          pool:
+          - languages:*
+      value:
+        chosen: []
+      level: 0
+      title: Languages
+      hint: ''
+    vNVmU3qeEUxm4mdo:
+      _id: vNVmU3qeEUxm4mdo
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.origins.Item.YDKUMsNOhVa8V8lZ
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 0
+      title: Background Feat
+      hint: Trailblazer
+  wealth: '50'
+effects: []
+folder: vkSQrFbmbz5dpB2I
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!D7poouiDm7yUYhim'
