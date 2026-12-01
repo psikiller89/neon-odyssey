@@ -1,0 +1,1489 @@
+_id: b2Onv5g5abEiIeP7
+name: Cavalon Paladin
+type: vehicle
+img: modules/neon-odyssey/icons/creatures/cavalon-paladin.webp
+system:
+  identifier: cavalon-paladin
+  currency:
+    pp: 0
+    gp: 0
+    ep: 0
+    sp: 0
+    cp: 0
+  abilities:
+    str:
+      value: 20
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+      check:
+        roll:
+          min: null
+          max: null
+          mode: 0
+      save:
+        roll:
+          min: null
+          max: null
+          mode: 0
+    dex:
+      value: 12
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+      check:
+        roll:
+          min: null
+          max: null
+          mode: 0
+      save:
+        roll:
+          min: null
+          max: null
+          mode: 0
+    con:
+      value: 18
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+      check:
+        roll:
+          min: null
+          max: null
+          mode: 0
+      save:
+        roll:
+          min: null
+          max: null
+          mode: 0
+    int:
+      value: 14
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+      check:
+        roll:
+          min: null
+          max: null
+          mode: 0
+      save:
+        roll:
+          min: null
+          max: null
+          mode: 0
+    wis:
+      value: 14
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+      check:
+        roll:
+          min: null
+          max: null
+          mode: 0
+      save:
+        roll:
+          min: null
+          max: null
+          mode: 0
+    cha:
+      value: 14
+      proficient: 0
+      max: null
+      bonuses:
+        check: ''
+        save: ''
+      check:
+        roll:
+          min: null
+          max: null
+          mode: 0
+      save:
+        roll:
+          min: null
+          max: null
+          mode: 0
+  attributes:
+    init:
+      ability: ''
+      roll:
+        min: null
+        max: null
+        mode: 0
+      bonus: ''
+    movement:
+      units: ft
+      hover: true
+      ignoredDifficultTerrain: []
+      fly: 4000
+      walk: 0
+      speeds:
+        fly: '4000'
+    ac:
+      flat: 17
+      calc: flat
+      motionless: ''
+    hp:
+      value: 120
+      max: 120
+      temp: 80
+      tempmax: 0
+      dt: 15
+      mt: 18
+    actions:
+      stations: true
+      thresholds:
+        '0': null
+        '1': null
+        '2': null
+      max: 0
+      spent: 0
+    capacity:
+      creature: '1'
+      cargo:
+        value: 0.05
+        units: tn
+    travel:
+      units: mph
+      paces: {}
+      speeds:
+        air: 800
+      time: 24
+    price:
+      value: null
+      denomination: gp
+    quality:
+      value: 4
+  details:
+    biography:
+      value: <p><strong>Small Starship (Heavy Mech)</strong></p><p>Cavalon Paladin Cavalon Paladin Small Starship (Heavy Mech) AC 17 Initiative +7 (17) SP 80 HP 120 (Mishap Threshold 18) Speed 80 ft., Fly
+        8 hexes (Cruise 800 mph) MOD SAVE MOD SAVE MOD SAVE STR 20 +5 +8 DEX 12 +1 +3 CON 18 +4 +7 INT 14 +2 +5 WIS 14 +2 +5 CHA 14 +2 +5 Immunities Poison, Psychic Cargo Capacity 1 ton Passengers 0 Sensors
+        50 hexes; Passive Perception 15 Crew 1 (1 Pilot Hotshot^; PB +3) Threat 5 (470 points) </p>
+      public: ''
+    type: space
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Cosmic Codex'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  source:
+    revision: 1
+    rules: '2024'
+    license: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: '197'
+    custom: ''
+  traits:
+    size: sm
+    di:
+      bypasses: []
+      value:
+      - poison
+      - psychic
+      custom: ''
+    dr:
+      bypasses: []
+      value: []
+      custom: ''
+    dv:
+      bypasses: []
+      value: []
+      custom: ''
+    dm:
+      amount: {}
+      bypasses: []
+    ci:
+      value:
+      - blinded
+      - charmed
+      - deafened
+      - frightened
+      - paralyzed
+      - petrified
+      - poisoned
+      - stunned
+      - unconscious
+      custom: ''
+    dimensions: ''
+    weight:
+      value: 2500
+      units: lb
+    keel:
+      units: ft
+    beam:
+      units: ft
+  cargo:
+    crew: []
+    passengers: []
+  crew:
+    value: []
+  draft:
+    value: []
+  passengers:
+    value: []
+prototypeToken:
+  name: Cavalon Paladin
+  displayName: 20
+  actorLink: false
+  appendNumber: false
+  prependAdjective: false
+  width: 1
+  height: 1
+  texture:
+    src: modules/neon-odyssey/icons/creatures/cavalon-paladin-token.webp
+    anchorX: 0.5
+    anchorY: 0.5
+    fit: contain
+    scaleX: 1
+    scaleY: 1
+    tint: '#ffffff'
+    alphaThreshold: 0.75
+  lockRotation: false
+  rotation: 0
+  alpha: 1
+  disposition: -1
+  displayBars: 20
+  bar1:
+    attribute: attributes.hp
+  bar2:
+    attribute: null
+  light:
+    negative: false
+    priority: 0
+    alpha: 0.5
+    angle: 360
+    bright: 0
+    color: null
+    coloration: 1
+    dim: 0
+    attenuation: 0.5
+    luminosity: 0.5
+    saturation: 0
+    contrast: 0
+    shadows: 0
+    animation:
+      type: null
+      speed: 5
+      intensity: 5
+      reverse: false
+    darkness:
+      min: 0
+      max: 1
+  sight:
+    enabled: false
+    range: 0
+    angle: 360
+    visionMode: basic
+    color: null
+    attenuation: 0.1
+    brightness: 0
+    saturation: 0
+    contrast: 0
+  detectionModes: {}
+  occludable:
+    radius: 0
+  ring:
+    enabled: false
+    colors:
+      ring: null
+      background: null
+    effects: 1
+    subject:
+      scale: 1
+      texture: null
+  flags: {}
+  randomImg: false
+  turnMarker:
+    mode: 1
+    animation: null
+    src: null
+    disposition: false
+  movementAction: null
+  depth: 2
+items:
+- _id: T1xVXrH5D9HxLEjc
+  name: Pursuit Thrusters
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The paladin’s bonus to establish pursuit is +7. While pursuing a target, the paladin’s Fly Speed is 12 hexes.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: pursuit-thrusters
+  _key: '!actors.items!b2Onv5g5abEiIeP7.T1xVXrH5D9HxLEjc'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: erNVlwWA51VaHaL7
+  name: Quick Pivot
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>While flying, once before it moves on its turn, the paladin can choose which direction it faces without spending movement to turn. A starship without this trait that is pursuing the paladin
+        must succeed on a DC 15 Dexterity saving throw or pursuit ends. This trait doesn’t function if the paladin can’t maneuver.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: quick-pivot
+  _key: '!actors.items!b2Onv5g5abEiIeP7.erNVlwWA51VaHaL7'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: icIh8dG5b5JYO1a6
+  name: Reactive
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The paladin can take one Reaction on every turn of combat.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: reactive
+  _key: '!actors.items!b2Onv5g5abEiIeP7.icIh8dG5b5JYO1a6'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: WRH25mggMmfnS3Ar
+  name: Shield Cycler
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The paladin regains 10 Shield Points at the start of each of its turns.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: shield-cycler
+  _key: '!actors.items!b2Onv5g5abEiIeP7.WRH25mggMmfnS3Ar'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: WH9DaI0s3NbcEDuX
+  name: Boost
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The paladin moves up to its Speed without provoking Opportunity Attacks and ignores movement costs to turn 60 degrees (one hex face). If the paladin is being pursued, the pursuer must succeed
+        on a DC 15 Dexterity saving throw or pursuit ends.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      ceSUa76KEcntj44q:
+        _id: ceSUa76KEcntj44q
+        type: utility
+        name: Boost
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: boost
+  _key: '!actors.items!b2Onv5g5abEiIeP7.WH9DaI0s3NbcEDuX'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: XPFyli0dkRpEMnma
+  name: Damage Control
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The paladin regains 10 Hit Points and ends one Mishap or the ongoing effect of one attack roll that hit it. The paladin can’t take this action again until the start of its next turn.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      jVSipNEWnCvyRfpH:
+        _id: jVSipNEWnCvyRfpH
+        type: utility
+        name: Damage Control
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: damage-control
+  _key: '!actors.items!b2Onv5g5abEiIeP7.XPFyli0dkRpEMnma'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: VwPnDKcSwbPZulG8
+  name: Dynamic Target Lock
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The paladin chooses one target on its sensors. The paladin has Advantage on attack rolls and Dexterity checks to establish and maintain pursuit against the target until the end of the paladin’s
+        next turn. avantris.com/neon-survey PULSE PHANTOM Ghost in the Signal Pulse phantoms are blazingly fast but fragile craft loaded with electronic warfare equipment. By disrupting targeting systems,
+        they easily evade enemy fire while blanketing hostiles in pulsing waves of signal jamming that blocks sensors and communications. A single pulse phantom can sow chaos through an enemy formation
+        while its allies capitalize on the confusion.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      GiH8q5M8W37ZvPQf:
+        _id: GiH8q5M8W37ZvPQf
+        type: utility
+        name: Dynamic Target Lock
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: dynamic-target-lock
+  _key: '!actors.items!b2Onv5g5abEiIeP7.VwPnDKcSwbPZulG8'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: sDdOpsvQHWjx6Vhj
+  name: Crew Stations
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>Controls (all)</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      l5qZ8doe1S0hefyS:
+        _id: l5qZ8doe1S0hefyS
+        type: utility
+        name: Crew Stations
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: crew-stations
+  _key: '!actors.items!b2Onv5g5abEiIeP7.sDdOpsvQHWjx6Vhj'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 4EaSuTl3eN1gV3Xl
+  name: Shields
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>Shield Points (80) are tracked as Temporary Hit Points and absorb damage first.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: shields
+  _key: '!actors.items!b2Onv5g5abEiIeP7.4EaSuTl3eN1gV3Xl'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: L7rMHeA1KT9IXBRu
+  name: Starship Maneuvers
+  type: feat
+  img: icons/svg/wing.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Starships move on a hex grid (1 hex = 500 ft in atmosphere, 1,500 ft in space) and facing matters. Open the <strong>Helm</strong> from the token HUD (ship wheel icon) to move the ship.</p><p><strong>Simple
+        Maneuvers.</strong> <em>Forward</em>: up to Speed; on later turns the ship keeps going the same number of hexes unless the pilot changes course. <em>Reverse</em>: 1 hex backward for all of its Speed.
+        <em>Turn</em>: 1 hex of movement to turn 60°, after moving at least 1 hex forward; or all movement to pivot to any facing. <em>Side Slip</em>: diagonally forward 1 hex for 2 hexes of movement, needing
+        1 hex forward before the next slip. <em>Loop</em>: 12 hexes, ending 1 hex behind its start, same facing. <em>Landing and Docking</em>: at a Speed of 1 hex or less.</p><p><strong>Stunts</strong>
+        (one per move, vehicle Dexterity check): <em>Tight Turn</em> turns in place for free (DC 10 for 60°, 15 for 120°, 20 for 180°). <em>Hard Loop</em> (DC 25) ends 1 hex behind, same facing, for free.
+        <em>Wingover</em> (DC 20) ends 1 hex behind facing the opposite way, for free. <em>Pursuit</em>: move into the enemy''s space from its left, right or rear arc; it makes a vehicle Dexterity save
+        against your check or you shadow it, moving with it and firing one front weapon as a Reaction; two pursuers have Advantage on attacks against it. <em>Skimming Run</em> (DC 10 Gargantuan, 20 Huge,
+        25 Large target): off sensors and untargetable by that target until the end of your next turn; fail by more than 5 and you crash. <em>Fast Landing</em> (DC 15): fail by more than 5 and you crash.</p><p><em>From
+        the Neon Odyssey Pre-Launch playtest starship rules; the current playtest says new starship rules will follow.</em></p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      Y7Y5TgUrZHR8s6mn:
+        _id: Y7Y5TgUrZHR8s6mn
+        type: check
+        name: Tight Turn 60° (DC 10)
+        img: ''
+        sort: 0
+        activation:
+          type: special
+          value: null
+          override: false
+          condition: ''
+        consumption:
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+          targets: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+          value: ''
+          special: ''
+        effects: []
+        range:
+          units: self
+          override: false
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: self
+          override: false
+          prompt: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        flags: {}
+        visibility:
+          level:
+            min: null
+            max: null
+          identifier: ''
+          requireAttunement: false
+          requireIdentification: false
+          requireMagic: false
+        behaviors: []
+        check:
+          ability: dex
+          associated: []
+          dc:
+            calculation: ''
+            formula: '10'
+      Ns0ZU9wyOm9NDuKl:
+        _id: Ns0ZU9wyOm9NDuKl
+        type: check
+        name: Tight Turn 120° (DC 15)
+        img: ''
+        sort: 0
+        activation:
+          type: special
+          value: null
+          override: false
+          condition: ''
+        consumption:
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+          targets: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+          value: ''
+          special: ''
+        effects: []
+        range:
+          units: self
+          override: false
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: self
+          override: false
+          prompt: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        flags: {}
+        visibility:
+          level:
+            min: null
+            max: null
+          identifier: ''
+          requireAttunement: false
+          requireIdentification: false
+          requireMagic: false
+        behaviors: []
+        check:
+          ability: dex
+          associated: []
+          dc:
+            calculation: ''
+            formula: '15'
+      k9ZEVzq8eFzCFf8x:
+        _id: k9ZEVzq8eFzCFf8x
+        type: check
+        name: Tight Turn 180° (DC 20)
+        img: ''
+        sort: 0
+        activation:
+          type: special
+          value: null
+          override: false
+          condition: ''
+        consumption:
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+          targets: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+          value: ''
+          special: ''
+        effects: []
+        range:
+          units: self
+          override: false
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: self
+          override: false
+          prompt: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        flags: {}
+        visibility:
+          level:
+            min: null
+            max: null
+          identifier: ''
+          requireAttunement: false
+          requireIdentification: false
+          requireMagic: false
+        behaviors: []
+        check:
+          ability: dex
+          associated: []
+          dc:
+            calculation: ''
+            formula: '20'
+      gJw1nFtnaizRhMui:
+        _id: gJw1nFtnaizRhMui
+        type: check
+        name: Hard Loop (DC 25)
+        img: ''
+        sort: 0
+        activation:
+          type: special
+          value: null
+          override: false
+          condition: ''
+        consumption:
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+          targets: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+          value: ''
+          special: ''
+        effects: []
+        range:
+          units: self
+          override: false
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: self
+          override: false
+          prompt: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        flags: {}
+        visibility:
+          level:
+            min: null
+            max: null
+          identifier: ''
+          requireAttunement: false
+          requireIdentification: false
+          requireMagic: false
+        behaviors: []
+        check:
+          ability: dex
+          associated: []
+          dc:
+            calculation: ''
+            formula: '25'
+      oyi8qrZqP32BSVY9:
+        _id: oyi8qrZqP32BSVY9
+        type: check
+        name: Wingover (DC 20)
+        img: ''
+        sort: 0
+        activation:
+          type: special
+          value: null
+          override: false
+          condition: ''
+        consumption:
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+          targets: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+          value: ''
+          special: ''
+        effects: []
+        range:
+          units: self
+          override: false
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: self
+          override: false
+          prompt: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        flags: {}
+        visibility:
+          level:
+            min: null
+            max: null
+          identifier: ''
+          requireAttunement: false
+          requireIdentification: false
+          requireMagic: false
+        behaviors: []
+        check:
+          ability: dex
+          associated: []
+          dc:
+            calculation: ''
+            formula: '20'
+      6tgE5yPxTdl30PpM:
+        _id: 6tgE5yPxTdl30PpM
+        type: check
+        name: Pursuit (vs. target's vehicle Dex save)
+        img: ''
+        sort: 0
+        activation:
+          type: special
+          value: null
+          override: false
+          condition: ''
+        consumption:
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+          targets: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+          value: ''
+          special: ''
+        effects: []
+        range:
+          units: self
+          override: false
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: self
+          override: false
+          prompt: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        flags: {}
+        visibility:
+          level:
+            min: null
+            max: null
+          identifier: ''
+          requireAttunement: false
+          requireIdentification: false
+          requireMagic: false
+        behaviors: []
+        check:
+          ability: dex
+          associated: []
+          dc:
+            calculation: ''
+            formula: ''
+      JuNjjl9jdRdlWiIB:
+        _id: JuNjjl9jdRdlWiIB
+        type: check
+        name: 'Skimming Run: Gargantuan (DC 10)'
+        img: ''
+        sort: 0
+        activation:
+          type: special
+          value: null
+          override: false
+          condition: ''
+        consumption:
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+          targets: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+          value: ''
+          special: ''
+        effects: []
+        range:
+          units: self
+          override: false
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: self
+          override: false
+          prompt: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        flags: {}
+        visibility:
+          level:
+            min: null
+            max: null
+          identifier: ''
+          requireAttunement: false
+          requireIdentification: false
+          requireMagic: false
+        behaviors: []
+        check:
+          ability: dex
+          associated: []
+          dc:
+            calculation: ''
+            formula: '10'
+      ztRQJpJIt7LO4Ryn:
+        _id: ztRQJpJIt7LO4Ryn
+        type: check
+        name: 'Skimming Run: Huge (DC 20)'
+        img: ''
+        sort: 0
+        activation:
+          type: special
+          value: null
+          override: false
+          condition: ''
+        consumption:
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+          targets: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+          value: ''
+          special: ''
+        effects: []
+        range:
+          units: self
+          override: false
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: self
+          override: false
+          prompt: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        flags: {}
+        visibility:
+          level:
+            min: null
+            max: null
+          identifier: ''
+          requireAttunement: false
+          requireIdentification: false
+          requireMagic: false
+        behaviors: []
+        check:
+          ability: dex
+          associated: []
+          dc:
+            calculation: ''
+            formula: '20'
+      huEieeF0nm2q9io4:
+        _id: huEieeF0nm2q9io4
+        type: check
+        name: 'Skimming Run: Large (DC 25)'
+        img: ''
+        sort: 0
+        activation:
+          type: special
+          value: null
+          override: false
+          condition: ''
+        consumption:
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+          targets: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+          value: ''
+          special: ''
+        effects: []
+        range:
+          units: self
+          override: false
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: self
+          override: false
+          prompt: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        flags: {}
+        visibility:
+          level:
+            min: null
+            max: null
+          identifier: ''
+          requireAttunement: false
+          requireIdentification: false
+          requireMagic: false
+        behaviors: []
+        check:
+          ability: dex
+          associated: []
+          dc:
+            calculation: ''
+            formula: '25'
+      dZ0zCme7ejCph18I:
+        _id: dZ0zCme7ejCph18I
+        type: check
+        name: Fast Landing (DC 15)
+        img: ''
+        sort: 0
+        activation:
+          type: special
+          value: null
+          override: false
+          condition: ''
+        consumption:
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+          targets: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+          value: ''
+          special: ''
+        effects: []
+        range:
+          units: self
+          override: false
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: self
+          override: false
+          prompt: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        flags: {}
+        visibility:
+          level:
+            min: null
+            max: null
+          identifier: ''
+          requireAttunement: false
+          requireIdentification: false
+          requireMagic: false
+        behaviors: []
+        check:
+          ability: dex
+          associated: []
+          dc:
+            calculation: ''
+            formula: '15'
+    properties: []
+    requirements: ''
+    identifier: sensors
+  _key: '!actors.items!b2Onv5g5abEiIeP7.L7rMHeA1KT9IXBRu'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+folder: QfXrhUDQIZkByruR
+flags:
+  neon-odyssey:
+    vehicleClass: heavy-mech
+    shieldMax: 80
+    hexSpeed: 8
+    powerDice: null
+    maxHeat: null
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+sort: 200000
+ownership:
+  default: 0
+_key: '!actors!b2Onv5g5abEiIeP7'

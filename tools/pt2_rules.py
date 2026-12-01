@@ -16,7 +16,9 @@ pages = [('Computers & Technology Skills, Backgrounds, Languages', cut(X, 'CREAT
          ('Zero Gravity', cut(X, 'NEW SYSTEM: ZERO GRAVITY')),
          ('Equipment Rules (Currency, Weapon Properties, Modules)', [l for l in LM if 186 <= l['p'] <= 190]),
          ('Lifestyle, Hirelings & Spellcasting Services', [l for l in LM if 201 <= l['p'] <= 202]),
-         ('Hypertech Spellcasting', cut(X2, 'HYPERTECH SPELLCASTING', 'SPELL DESCRIPTIONS'))]
+         ('Hypertech Spellcasting', cut(X2, 'HYPERTECH SPELLCASTING', 'SPELL DESCRIPTIONS')),
+         ('Vehicle Rules', EX.extract(HB, range(222, 227))),
+         ('Starship Rules', EX.extract(HB, range(230, 237)))]
 P = os.path.expanduser('~/work/neon-odyssey/packs/_source/rules/neon-odyssey-rules.yml'); J = yaml.safe_load(open(P))
 by = {p['name']: p for p in J['pages']}
 for name, ls in pages:
@@ -25,7 +27,7 @@ for name, ls in pages:
     else:
         pg = dict(J['pages'][0]); pg = json.loads(json.dumps(pg)); pg['_id'] = mkid('rules:' + name); pg['name'] = name; pg['text']['content'] = html
         pg['_key'] = f'!journal.pages!{J["_id"]}.{pg["_id"]}'; J['pages'].append(pg)
-order = [n for n, _ in pages[:3]] + ['Equipment Rules (Currency, Weapon Properties, Modules)', 'Lifestyle, Hirelings & Spellcasting Services', 'Hypertech Spellcasting', 'Vehicle Rules']
+order = [n for n, _ in pages[:3]] + ['Equipment Rules (Currency, Weapon Properties, Modules)', 'Lifestyle, Hirelings & Spellcasting Services', 'Hypertech Spellcasting', 'Vehicle Rules', 'Starship Rules']
 J['pages'].sort(key=lambda p: order.index(p['name']) if p['name'] in order else 99)
 for i, p in enumerate(J['pages']): p['sort'] = (i + 1) * 100000
 yaml.safe_dump(J, open(P, 'w'), sort_keys=False, allow_unicode=True, width=200)

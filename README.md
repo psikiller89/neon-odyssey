@@ -1,6 +1,6 @@
 # Neon Odyssey: Classes, Subclasses & Spells (Foundry VTT module)
 
-For Foundry VTT v14 with the dnd5e system 6.0.6 (2024 rules). Classes, subclasses, spells, species, backgrounds, origin feats, gear, rules and monsters follow *Neon Odyssey Outrunner's Handbook v0.2.0*, *Cosmic Codex v0.2.0* and *Overdrive Expansion v0.2.0* (Playtest 2). Starships still follow the Pre-Launch rules until their update is released.
+For Foundry VTT v14 with the dnd5e system 6.0.6 (2024 rules). Classes, subclasses, spells, species, backgrounds, origin feats, gear, rules, monsters and starships follow *Neon Odyssey Outrunner's Handbook v0.2.0*, *Cosmic Codex v0.2.0* and *Overdrive Expansion v0.2.0* (Playtest 2).
 
 ## Contents
 - **Classes & Subclasses**: 13 classes and 52 subclasses (26 from the Handbook, 26 from Overdrive).
@@ -34,7 +34,7 @@ In the Neon Odyssey DM app, use **Export campaign** to save a `.json` file. In F
 - **Loot & Shop Tables** compendium: roll tables for loot by value, shop stock by category and credits by Challenge Rating, for rolling by hand.
 
 ## Starship combat
-Select a starship token (Interceptor, Superiority Fighter) and click the ship-wheel **Helm** button on its token HUD. Use a hex grid: 1 hex = 500 ft in atmosphere or 1,500 ft in space, so a 5,000 ft Fly Speed is 10 hexes. The Helm tracks movement used and facing, and moves and turns the token for Forward, Keep Course (last turn's momentum), Side Slip, Turn, Reverse, Pivot, Loop and Dash, with Undo. The stunts (Tight Turn, Hard Loop, Wingover, Pursuit, Skimming Run, Fast Landing) roll the vehicle's Dexterity check against their DC; one stunt per move. In combat the Helm resets at the start of the ship's turn and whispers the GM its momentum. The Shields station has **Focus Shields** (double Shield Points on one arc) and **Reset Shields**. The rules come from the Neon Odyssey Pre-Launch playtest; the current playtest says new starship rules will follow. Scripts: `api.openHelm(tokenDocument)`.
+Select a starship token and click the ship-wheel **Helm** button on its token HUD. The 8 Playtest 2 player ships (Interceptor, Striker, Bomber, Duelist, Sentinel, Demolisher, Space Runner, Star Freighter) are in the Vehicles folder and the 24 enemy ships are in the Enemy Starships folder. Use a hex grid: Fly Speed is in hexes, 1 hex = 500 ft in atmosphere or 1,500 ft in space. The Helm has Forward, Keep Course, Turn, Side Slip, Pivot, Drift, Loop and Dash, plus the stunts (Tight Turn, Wingover, Hard Loop, Pursuit, Ram, Skimming, Risky Docking; one per move, two with Dash). Ships with Power Dice get a **Power Dice** item with the 6 Power Die options; at the start of the ship's turn in combat it rolls to regain a die (mechs roll to vent Heat). The Superiority Fighter is from the older Pre-Launch rules.
 
 ## Character creator
 Click **Neon Character Creator** in the Actors tab. It walks through name and ability scores (Standard Array, Point Buy or manual), species, background (with its Homeworld origin feat), class and starting level, then creates the character and opens dnd5e's advancement windows for the species, background and each class level, including the subclass at level 3. Tick **Include dnd5e 2024 content** to also offer the 2024 species, backgrounds and classes. Scripts: `api.characterCreator()`.

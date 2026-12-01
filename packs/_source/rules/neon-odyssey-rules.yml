@@ -430,123 +430,133 @@ pages:
   text:
     format: 1
     content: '<h2>Vehicles</h2><p>Vehicles are woven into every layer of life in the Stardust Rhapsody—from the most commonplace personal commuter car, to rapid air transit across continents, to the wondrous
-      and awe-inspiring starships that carry souls to the farthest reaches of the galaxy. Vehicles of all kinds in Neon Odyssey follow the rules presented in this chapter. Starships will have their own
-      rules which can replace these.</p><h2>Stat Blocks</h2><p>A vehicle’s game statistics function like those for creatures with the following additional considerations.</p><h3>Structures</h3><p>Vehicles
-      are treated as mobile structures. They aren’t subject to effects that target creatures, but some effects can apply conditions to vehicles. Vehicles and Starships are noted as such where a standard
-      creature stat block lists its creature type.</p><h3>Starship Scale</h3><p>Starship sizes operate on a different scale than standard creatures and objects, and use a special notation of size categories
-      relative to other starships. Using standard size categories, starships are Gargantuan. A starship’s stat block lists its starship size category.</p><h3>Vehicle Class</h3><p>Vehicles are divided into
-      nine different classes as shown on the Vehicle Classes table. A vehicle’s class, which is also the proficiency used to operate it, is listed as a tag after its size category entry.</p><p>A creature
-      that has proficiency with a vehicle it is operating can add its Proficiency Bonus to any D20 Tests it makes using the vehicle or its systems. If that creature also has proficiency in a skill the task
-      requires, it makes the check with Advantage.</p><h3>Crew</h3><p>Vehicles generally require one or more creatures to operate them. The Crew entry lists the minimum and maximum number of creatures that
-      can crew the vehicle.</p><h3>Armor Class</h3><p>Planetary vehicles are typically made of steel or similar material and have an AC of 19 plus its Dexterity modifier while moving, or 19 while stationary.
-      Worn or damaged vehicles might have a lower AC. Starship AC is determined differently, and will be included in a later playtest. <strong>Vehicle Classes</strong> <strong>Vehicle Class</strong> <strong>Example</strong>
-      Light Planetary Racing Bike, Cargo Hauler, Defense Airspeeder, Speeder Heavy Planetary Freight Hauler, Bulk Passenger Transport, Tank Light Mech Armored Enforcement Walker, Battle Frame Standard Mech
-      Assault Mech, Construction Walker Heavy Mech Cavalon Questing Knight, Morzebian Hulk Light Starfighter Interceptor, Patrol Craft Standard Starfighter Superiority Fighter, Saurok Sentinel Heavy Starfighter
-      Bomber, Cavalon Lance Light Transport Light Freighter, Passenger Liner Heavy Transport Heavy Freighter, Strike Carrier Capital Ship Cavalon Crownship, GrimCo Destroyer</p><h3>Hit Points</h3><p>The
-      vehicle’s maximum Hit Points. Lost Hit Points can be restored by making repairs to the vehicle (see “Repairs”). When a vehicle drops to 0 Hit Points, it ceases to function and is damaged beyond simple
-      repair. The wreck can be rebuilt or salvaged for scrap at the GM’s discretion.</p><h4>Shield Points</h4><p>Some vehicles and most starships have shield generators that provide Shield Points (SP in
-      the stat block if it has shields) while the vehicle is powered up. Shield Points work like an outer layer of Hit Points, taking any damage dealt to the vehicle first. Once the Shield Points are reduced
-      to 0, any further damage (including excess damage when the Shield Points drop to 0) applies to the vehicle’s Hit Points. After 1 minute without taking damage, the Shield Points are restored to their
-      maximum.</p><h4>Damage Threshold</h4><p>Vehicles have bulk or armor that lets them shrug off minor damage. The vehicle has Immunity to all damage unless it takes an amount of damage equal to or greater
-      than its Damage Threshold value, in which case it takes the damage as normal. Damage that fails to overcome the Damage Threshold is superficial and doesn’t reduce the vehicle’s Hit Points or Shield
-      Points.</p><p>For example, a vehicle has a Damage Threshold of 15. A laser blast hits it and deals 20 Radiant damage. The total exceeds the Damage Threshold, so the vehicle takes the full damage.
-      If instead the blast dealt 14 damage, the vehicle would take no damage.</p><h4>Mishap Threshold</h4><p>If a vehicle’s Hit Points take damage from a single source equal to or greater than its Mishap
-      Threshold, it must roll on the appropriate mishaps table for its type (see “Mishaps”).</p><h3>Speed</h3><p>Planetary vehicles have Speed that works like that of other creatures. Starships are incredibly
-      fast and have special rules for their Speed. If a vehicle’s Speed lists a Cruise Speed, this Speed governs travel outside of combat.</p><h4>Atmospheric Speed</h4><p>Certain flying vehicles are far
-      faster than most ground-based vehicles or even flying creatures can match, so its Fly Speed is given in hexes (which for flying vehicles in atmosphere are 500 ft.). These vehicles are classed as Starfighters
-      despite not being able to travel into space and use those rules (which will appear in a future playtest).</p><h3>Ability Scores</h3><p>A vehicle has ability scores and corresponding modifiers. A creature
-      driving the vehicle typically makes ability checks and maneuvering-related saving throws for the vehicle using the vehicle’s ability scores. When game text calls for a vehicle D20 Test of any variety,
-      a “vehicle Dexterity check” for example, it refers to making that test using the vehicle’s abilities. If a vehicle ability check notes a skill, it uses the creature&#x27;s proficiencies as normal.</p><p>The
-      vehicle’s size and weight determine its Strength. Dexterity represents its handling and maneuverability. Constitution reflects its durability and quality of construction. Vehicles with computers,
-      sensors, or communication systems have Intelligence, Wisdom, and Charisma scores representing those systems, respectively. Vehicles that lack those systems have a score of 0 in the corresponding ability.</p><p>If
-      the vehicle has a 0 in a score, it automatically fails any vehicle D20 Test that uses that score, though it might also be immune to effects that target it. For example, a vehicle with an Intelligence
-      score of 0 lacks a computer system and automatically fails vehicle D20 Tests that use Intelligence, but it also can’t be spiked as it has no computer to hack.</p><h3>Cargo Capacity</h3><p>Cargo Capacity
-      specifies how much cargo the vehicle can carry or tow beyond personal gear carried by passengers.</p><h3>Passengers</h3><p>The Passengers entry lists how many creatures (usually Medium, but this can
-      vary by the vehicle’s construction) can ride in the vehicle comfortably—along with any equipment such creatures can carry. More creatures can potentially fit by squeezing inside or hanging on to the
-      outside of the vehicle.</p><h3>Sensors</h3><p>Most starships and some planetary vehicles, particularly military models, have sensor systems installed. See the “Sensors” crew station for rules on using
-      sensors. The Sensors entry specifies the range of the vehicle’s sensors and its Passive Perception score using sensors.</p><h3>Crew And Stations</h3><p>A vehicle doesn’t take actions on its own and
-      relies on crew to occupy stations and use their turns to operate the vehicle’s functions. Except for Controls, any option that appears in the Crew Stations section of a vehicle stat block requires
-      an action to perform. Some vehicles have Bonus Actions or Reactions, which also require crew to perform as specified, such as the Racing Bike’s Agile Dodge.</p><h4>Cover</h4><p>Crew inside enclosed
-      vehicles usually have at least ThreeQuarters Cover, such as in a Speeder or any typical vehicle with normal windows. Reinforced vehicles, such as military vehicles and starships provide Total Cover
-      to their crew.</p><h2>General Vehicle Rules</h2><p>Rules for vehicles are summarized below.</p><h3>Fire Arcs</h3><p>Vehicle weapons have fire arcs which might restrict the directions from the vehicle
-      in which they can attack. A weapon station’s fire arcs are noted in the station’s name. Typical arcs are Front, Left, Right, and Rear. In the case of weapons that can swivel such as a turret, it might
-      have multiple fire arcs it can cover, or All if it can rotate 360 degrees.</p><h3>Opportunity Attacks</h3><p>Vehicles provoke Opportunity Attacks. When a vehicle provokes an Opportunity Attack, the
-      attacker can target the vehicle or a creature riding on or in the vehicle that doesn’t have Total Cover and is within reach.</p><h3>Vehicle Systems And Crew Stations</h3><p>A creature can use an action
-      of the station it’s occupying. Once a creature uses a station’s functions, that station can’t be used by any other creatures until the start of the first creature’s next turn. Only one creature can
-      control a station at a time.</p><p>A creature not occupying a station is either in an interior space or clinging to the outside of the vehicle.</p><p>Small or larger starships typically have stations
-      for all their systems.</p><h4>Controls</h4><p>A vehicle’s Controls station is typically a chair with a steering wheel or control stick, switches, pedals, and other controls. A vehicle with no driver
-      or pilot automatically fails Dexterity saving throws.</p><p><strong>Control.</strong> A driver or pilot can take a Bonus Action to start or shut down the vehicle’s engine. Some massive vehicles take
-      longer to power up, as noted in their Controls station with a Power Cycle entry. While the engine is on, the driver can use its movement during its turn to control the vehicle instead of moving normally.
-      The driver of a ground vehicle can propel it up to its Speed or bring the vehicle to a dead stop. While the vehicle is moving, the driver can also steer it along any course. The vehicle can reverse
-      by spending 2 feet of movement for every foot moved. Starships have their own rules for movement, presented in a future playtest.</p><p><strong>Actions.</strong> The driver or pilot can use its action
-      as normal while controlling a vehicle, and it can use its action to make the vehicle take the Dash, Disengage, Dodge, or Hide action, or take the Attack action to fire weapons operated by the vehicle’s
-      Controls. If the station controls multiple weapons, the creature can choose which weapon to fire with each attack it makes.</p><p><strong>Systems.</strong> The driver or pilot can operate the communication,
-      engineering, sensor, and shield systems of the vehicle, if any.</p><p>If the driver or pilot has the Incapacitated condition, leaves the Controls, or does nothing to alter the vehicle’s course and
-      speed, the vehicle moves in the same direction and at the same speed as it did during the driver’s last turn until it hits an obstacle big enough to stop it.</p><h4>Communication</h4><p>If a vehicle
-      has a Communication system, a creature crewing it (called a comms operator) can take the Utilize action to use the following features. If the vehicle has an Intelligence score, the comm station functions
-      as a Spiking Deck.</p><p><strong>Jam Comms.</strong> Make a vehicle Charisma (Computers) check and record the total. When an enemy vehicle within 1 mile (or within sensor range for starships) tries
-      to use a Communication station or other transmission system, it must succeed on a vehicle Charisma saving throw with a DC equal to the recorded total or the communication attempt fails, and can’t
-      be tried again until the start of its next turn. Personal Communicators are also affected and don’t function.</p><p><strong>Malware Strike (Requires Intelligence).</strong> Target a powered-up vehicle
-      you can see within 500 feet or on the vehicle’s sensors (if any) and make a vehicle Intelligence (Computers) check. If the target has an Intelligence score, it must succeed on a vehicle Intelligence
-      saving throw with a DC equal to your check total or have Disadvantage on vehicle ability checks, attack rolls, or saving throws (your choice) for 1 minute. The target repeats the save at the end of
-      each of its turns, ending the effect on a success.</p><h4>Engineering</h4><p>If a vehicle has an Engineering system, a creature crewing it (called an engineer) can make Intelligence checks to repair
-      Mishaps and Ion Exhaustion (see “Vehicle Exhaustion” below) without being at the location of the damaged system.</p><h4>Sensors</h4><p>If a vehicle has a Sensors system, a creature crewing it (called
-      a sensor operator) can operate the sensors. Sensors operate in two modes: Passive (the default) and Sweep. An operator can change sensor modes once on its turn (no action required) if it doesn’t have
-      the Incapacitated condition.</p><p>The ability check to operate sensors is a vehicle Wisdom (Computers) check.</p><p><strong>Passive Mode.</strong> Passive sensors produce no signals of their own
-      and read information from the environment including surrounding terrain or conditions in space, positions of Huge or larger objects and vehicles and Gargantuan creatures, and any active transmissions.
-      An operator can take the Search action using the sensors to detect hidden targets or the presence of targets with the Invisible condition. If this detection doesn’t cause the target to lose the Invisible
-      condition, the target doesn’t fully appear on the sensors, but its position is revealed. A vehicle with its sensors in Passive mode imposes Disadvantage on use of sensors to detect it.</p><p><strong>Sweep
-      Mode.</strong> Sweep mode focuses the sensors on one fire arc. The sensors return no information on the other three arcs but have Advantage on Search actions made with the sensors in the targeted
-      arc, and other vehicles have Advantage on use of sensors to detect the sweeping vehicle. The operator can Scan a target (see below) or take the Help action targeting a vehicle on sensors, granting
-      the operator’s vehicle Advantage on the next attack roll it makes against the target before the end of the vehicle&#x27;s next turn. <strong>Scan.</strong> Scan a single object, structure, or a 1-hex
-      area (1,500 ft. in space, 500 ft. in atmosphere) in range. As a Search action, make a DC 10 vehicle Wisdom (Computers) check with Advantage. On a success, and for every 5 by which the total exceeds
-      the DC, you learn one of the following pieces of information of your choice about the target:</p><p>•One ship’s identifying information</p><p>•Amount of cargo in a container or vehicle</p><p>•Type
-      of cargo in a container or vehicle</p><p>•A vehicle’s weapon systems</p><p>•A ship’s FTL systems</p><p>•Presence and number of life forms</p><p>•A vehicle’s current and maximum Hit Points and Shield
-      Points</p><p>•Any active Mishaps or Exhaustion levels</p><p>•Presence of power sources</p><p>•Presence and general shape of structures</p><p>•Environmental hazards (e.g. aether leak in a ship, toxicity
-      in a planet’s atmosphere).</p><h4>Shields</h4><p>If a vehicle has a Shields system, as a Utilize action, the operator can Focus or Reset the vehicle’s shields.</p><p><strong>Focus Shields.</strong>
-      Double the current and maximum Shield Points and apply them to the chosen arc, and the other three arcs aren’t protected by the shields—any incoming damage to those arcs applies directly to the vehicle’s
-      Hit Points.</p><p><strong>Reset Shields.</strong> Halve the current focused Shield Points and apply that protection to all fire arcs, and the maximum Shield Points return to normal.</p><h4>Weapon
-      Stations</h4><p>A creature crewing the station (called a gunner) can fire the station’s weapons using the vehicle’s relevant ability score (the ability modifier is included in the weapon’s attack
-      bonus). If the gunner has proficiency with the weapon as indicated in the station’s name or has proficiency with the vehicle class noted in the vehicle’s stat block, the gunner can add its Proficiency
-      Bonus to attack rolls with the weapon.</p><p><strong>Character-Scale Weapons.</strong> If the station’s weapon is one that appears in the equipment section’s weapon list, a gunner that can make multiple
-      attacks as part of the Attack action, such as with the Extra Attack feature, can fire the weapon as many times as its features allow. If the station controls multiple weapon systems, the gunner chooses
-      which to fire with each attack it can make.</p><h3>Mishaps</h3><p>Roll on the Planetary Vehicle Mishaps table when one of the following occurs to a vehicle (Starships have their own table):</p><p>•The
-      vehicle’s Hit Points (not Shield Points, if any) takes damage from a single source equal to or greater than its Mishap Threshold.</p><p>•The vehicle becomes Bloodied.</p><h3>Vehicle Exhaustion</h3><p>Wear
-      and tear, and some weapons, can cause a vehicle to stop functioning properly. This degradation can be represented by Exhaustion levels as described in the core rules with the following modifications:</p><p>•The
-      Exhaustion penalty applies to any D20 Test made using the vehicle’s stations or ability scores.</p><p>•When the vehicle reaches Exhaustion level 6, its Hit Points drop to 0 and the vehicle breaks
-      down.</p><p>•Exhaustion levels can only be removed from the vehicle by repairing it. <strong>Planetary Vehicle Mishaps</strong></p><h4>1d20</h4><p><strong>Mishap</strong> <strong>Repair DC</strong>
-      <strong>1</strong> <strong>Fire.</strong> A fire breaks out in the vehicle’s engine. A creature that starts its turn in or on the vehicle takes 11 (2d10) Fire damage. 15 (Dex) <strong>2–4</strong>
-      <strong>Frozen Steering.</strong> The vehicle can’t turn. It automatically fails vehicle ability checks and saving throws using Dexterity until repaired. 15 (Str) <strong>5–7</strong> <strong>Power
-      Drain.</strong> The vehicle gains 1 Exhaustion level. See “Repairs” <strong>8–10</strong> <strong>Weapon Malfunction.</strong> One of the vehicle’s weapons (determined randomly) is disabled until
-      repaired. If the vehicle has no functioning weapons, this mishap has no effect. 20 (Str) <strong>11–13</strong> <strong>Sharp Veer.</strong> The driver must take an action at the start of each of
-      its turns to hold the vehicle’s course steady, or the vehicle swerves 45 degrees to one side and moves one-quarter of the Speed it moved during its last turn in that direction. 15 (Dex) <strong>14–16</strong>
-      <strong>Buckled Frame.</strong> The vehicle’s Damage Threshold is reduced by 10 until repaired. 15 (Str) <strong>17–19</strong> <strong>Damaged Drive.</strong> The vehicle shudders uncontrollably
-      until repaired. It has Disadvantage on vehicle Dexterity checks, and creatures riding the vehicle have Disadvantage on ability checks and attack rolls. 20 (Dex) <strong>20</strong> <strong>Roll Over.</strong>
-      The vehicle rolls, has the Prone condition, and comes to a dead stop in an unoccupied space. Creatures holding on to the outside of the vehicle must succeed on a DC 20 Strength saving throw or be
-      thrown off, landing with the Prone condition in a random unoccupied space within 30 feet of the overturned vehicle. Creatures inside the vehicle have the Prone condition and take 11 (2d10) Bludgeoning
-      damage. —</p><h4>Ion Exhaustion</h4><p>Ion weapons, electrical hazards, and other effects can inflict Ion Exhaustion on vehicles. Ion Exhaustion levels are treated the same as standard vehicle Exhaustion
-      but can be repaired more easily (see “Remove Exhaustion” below). If a vehicle reaches 6 Exhaustion levels with any number of Ion Exhaustion levels among them, it shuts down, but can be restarted once
-      at least one level is removed.</p><h3>Repairs</h3><p>When a vehicle is damaged, suffers a mishap, or gains any Exhaustion levels, a creature can attempt to repair the vehicle. The creature making
-      repairs must meet the following criteria:</p><p>•The creature can’t operate any of the vehicle’s stations while making repairs.</p><p>•The creature must be within reach of the damaged area.</p><p>•The
-      creature must have the right tools for the job (usually Mechanic’s Tools or Engineer’s Tools).</p><p>When it begins making repairs, the creature must decide which repair option (presented below) it
-      will use.</p><h4>End a Mishap</h4><p>A creature can take the Utilize action to make an ability check using appropriate tools, determined by the mishap (see the Mishaps table), with Disadvantage if
-      the vehicle is moving. A mishap with no repair DC can’t be repaired.</p><h4>Remove Exhaustion</h4><p>The creature can spend 1 hour or more trying to reduce the vehicle’s Exhaustion level. The vehicle
-      must be stationary, and the creature must have Repair Parts (see the Equipment section). After 1 hour of work, the creature makes a DC 15 Intelligence (Technology) check using Engineer’s Tools or
-      Mechanic’s Tools. On a success, expend 1 Repair Parts and the vehicle’s Exhaustion level decreases by 1. On a failure, the repair fails, but the parts aren’t wasted.</p><p><strong>Removing Ion Exhaustion.</strong>
-      A creature can remove Ion Exhaustion levels from the vehicle as a Utilize action using Engineer’s Tools or an Engineering station. The creature makes a DC 15 Intelligence (Technology) check, removing
-      1 Ion Exhaustion level on a success. For every 5 by which the total exceeds the DC, remove one additional level.</p><h4>Restore Hit Points</h4><p>If the vehicle has at least 1 Hit Point, a creature
-      can spend 1 hour or more trying to patch damaged panels and replaced damaged parts. The vehicle must be stationary, and the creature must have Repair Parts (see &quot;Equipment&quot;). After 1 hour
-      of work, the creature makes a DC 10 Dexterity (Technology) check using Mechanic’s Tools. On a success, the vehicle regains Hit Points appropriate to the Repair Parts used. For every 5 points by which
-      the total exceeds the DC, the Hit Points regained increases by 5. On a failure, the repair fails, but the parts aren’t expended.</p><p>Spells such as the Mending cantrip generally aren’t powerful
-      enough to repair the kind of damage that significantly impairs vehicles unless that damage is especially pinpointed, such as torn cables, cut circuit boards, cracked engine blocks, snapped axles,
-      etc.</p><h3>Planetary Vehicle Crashes</h3><p>When a vehicle crashes into something that could damage it, such as another vehicle, a concrete wall, or a creature one size smaller than the vehicle or
-      larger, the vehicle comes to a sudden stop and takes 1d6 Bludgeoning damage for every 10 feet it moved since its last turn (maximum 20d6). Whatever the vehicle struck takes the same amount of damage.
-      If two vehicles collide head on, add their crash damage together.</p><p>Creatures riding vehicles involved in a crash must make a DC 15 Strength saving throw, taking the same amount of damage the
-      crash dealt on a failed save, or half as much damage on a successful one.</p><h4>Crashing into Creatures</h4><p>A vehicle can crash into a creature by entering its space. The target can take a Reaction
-      to try to evade the vehicle and make a DC 10 Dexterity saving throw. On a failure, the vehicle hits the target, and the target takes damage as a crash and has the Prone condition. On a success, the
-      target moves to the closest unoccupied space out of the vehicle’s path and takes no damage. A creature makes this save only once per turn.</p><p>If the vehicle is at least two size categories bigger
-      than the target, the vehicle can continue moving through the target’s space if it has any movement left. Otherwise, the vehicle comes to a dead stop and crashes.</p><h3>Falling</h3><p>When a vehicle
-      goes over a cliff or otherwise falls, the vehicle and all creatures on or in it take damage from the fall as normal and land with the Prone condition.</p>'
+      and awe-inspiring starships that carry souls to the farthest reaches of the galaxy. Vehicles of all kinds in Neon Odyssey follow the rules presented in this chapter.</p><h2>Stat Blocks</h2><p>A vehicle’s
+      game statistics function like those for creatures with the following additional considerations.</p><h3>Structures</h3><p>Vehicles are treated as mobile structures. They aren’t subject to effects that
+      target creatures, but some effects can apply conditions to vehicles. Vehicles and starships are noted as such where a standard creature stat block lists its creature type.</p><h3>Starship Scale</h3><p>Starship
+      sizes operate on a different scale than standard creatures and objects and use a special notation of size categories relative to other starships. Using standard size categories, starships are Gargantuan.
+      A starship’s stat block lists its starship size category.</p><h3>Vehicle Class</h3><p>Vehicles are divided into nine different classes as shown on the Vehicle Classes table. A vehicle’s class, which
+      is also the proficiency used to operate it, is listed as a tag after its size category entry.</p><p>A creature that has proficiency with a vehicle it is operating can add its Proficiency Bonus to
+      any D20 Tests it makes using the vehicle or its systems. If that creature also has proficiency in a skill the task requires, it makes the check with Advantage.</p><h3>Crew</h3><p>Vehicles generally
+      require one or more creatures to operate them. The Crew entry lists the minimum and maximum number of creatures that can crew the vehicle.</p><h3>Ac</h3><p>Vehicles are typically made of steel or
+      similar material and have an AC of 19 plus its Dexterity modifier while moving, or 19 while stationary. Worn or damaged vehicles might have a lower AC. Starship AC is determined differently (see “Starship
+      Rules”).</p><h3>Initiative</h3><p>A vehicle’s Initiative bonus is its Dexterity modifier plus the driver or pilot’s Proficiency Bonus if they’re proficient with the vehicle’s class. When a rule or
+      a stat block refers to a vehicle’s turn, that’s the pilot’s turn, using the vehicle’s Initiative bonus. <strong>Vehicle Classes</strong> <strong>Vehicle Class</strong> <strong>Example</strong> Light
+      Planetary Cargo Hauler, Defense Airspeeder, Racing Bike, Speeder Heavy Planetary Bulk Passenger Transport, Freight Hauler, Tank Light Mech Armored Enforcement Walker (Planetary), Duelist (Starship)
+      Standard Mech Construction Walker (Planetary), Sentinel (Starship) Heavy Mech Brute Assault Walker (Planetary), Morzebian Hulk (Starship) Light Starfighter Interceptor, Patrol Craft Standard Starfighter
+      Bloodfleet Swarmer, Striker Heavy Starfighter Bomber, Cavalon Lance Light Transport Passenger Liner, Space Runner Heavy Transport Star Freighter, Strike Carrier Capital Ship Cavalon Crownship, GrimCo
+      Destroyer</p><h4>Crew Initiative</h4><p>For vehicles with multiple creatures in it, it can be beneficial to have all the crew take their turns on the vehicle’s Initiative count in an order they agree
+      upon.</p><h3>Shield Points</h3><p>Some vehicles and most starships have shield generators that provide Shield Points (SP in the stat block if it has shields) while the vehicle is powered up. Shield
+      Points work like an outer layer of Hit Points, taking any damage dealt to the vehicle first. Once the Shield Points are reduced to 0, any further damage (including excess damage when the Shield Points
+      drop to 0) applies to the vehicle’s Hit Points. After 1 minute without taking damage, the Shield Points are restored to their maximum.</p><h3>Hit Points</h3><p>The vehicle’s maximum Hit Points. Lost
+      Hit Points can be restored by making repairs to the vehicle (see “Repairs”). When a vehicle drops to 0 Hit Points, it ceases to function and is damaged beyond simple repair. The wreck can be rebuilt
+      or salvaged for scrap at the GM’s discretion.</p><h4>Damage Threshold</h4><p>Vehicles with a Damage Threshold have bulk or armor that lets them shrug off minor damage. The vehicle has Immunity to
+      all damage unless it takes an amount of damage equal to or greater than its Damage Threshold value, in which case it takes the damage as normal. Damage that fails to overcome</p><h4>v0.2.0</h4><p>the
+      Damage Threshold is superficial and doesn’t reduce the vehicle’s Hit Points or Shield Points.</p><p>For example, a vehicle has a Damage Threshold of 15. A laser blast hits it and deals 20 Radiant
+      damage. The total exceeds the Damage Threshold, so the vehicle takes the full damage. If instead the blast dealt 14 damage, the vehicle would take no damage.</p><h4>Mishap Threshold</h4><p>If a vehicle’s
+      Hit Points take damage from a single source equal to or greater than its Mishap Threshold, it must roll on the appropriate mishaps table for its vehicle class (see “Mishaps”).</p><h3>Speed</h3><p>Planetary
+      vehicles have Speed that works like that of other creatures. Starships are incredibly fast and have special rules for their Speed. If a vehicle’s Speed lists a Cruise Speed, this Speed governs travel
+      outside of combat.</p><h4>Atmospheric Speed</h4><p>Certain flying vehicles are far faster than most ground-based vehicles or even flying creatures can match, so its Fly Speed is given in hexes (which
+      for flying vehicles in atmosphere are 500 ft.). These vehicles are classed as Starships (Starfighters) despite not being able to travel into space and use those rules (see “Starship Rules”).</p><h3>Ability
+      Scores</h3><p>A vehicle has ability scores and corresponding modifiers. A creature driving the vehicle typically makes ability checks and maneuvering-related saving throws for the vehicle using the
+      vehicle’s ability scores. When game text calls for a vehicle D20 Test of any variety, a “vehicle Dexterity check” for example, it refers to making that test using the vehicle’s abilities. If a vehicle
+      ability check notes a skill, it uses the creature’s proficiencies as normal.</p><p>The vehicle’s size and weight determine its Strength. Dexterity represents its handling and maneuverability. Constitution
+      reflects its durability and quality of construction. Vehicles with computers, sensors, or communication systems have Intelligence, Wisdom, and Charisma scores representing those systems, respectively.
+      Vehicles that lack those systems have a score of 0 in the corresponding ability.</p><p>If the vehicle has a 0 in a score, it automatically fails any vehicle D20 Test that uses that score, though it
+      might also be immune to effects that target it. For example, a vehicle with an Intelligence score of 0 lacks a computer system and automatically fails vehicle D20 Tests that use Intelligence, but
+      it also can’t be spiked as it has no computer to hack.</p><h3>Cargo Capacity</h3><p>Cargo Capacity specifies how much cargo the vehicle can carry or tow beyond personal gear carried by passengers.</p><h3>Passengers</h3><p>The
+      Passengers entry lists how many creatures (usually Medium, but this can vary by the vehicle’s construction) can ride in the vehicle comfortably—along with any equipment such creatures can carry. More
+      creatures can potentially fit by squeezing inside or hanging on to the outside of the vehicle.</p><h3>Sensors</h3><p>Most starships and some planetary vehicles, particularly military models, have
+      sensor systems installed. See the “Sensors” crew station for rules on using sensors. The Sensors entry specifies the range of the vehicle’s sensors and its Passive Perception score using sensors.</p><h3>Crew
+      And Stations</h3><p>A vehicle doesn’t take actions on its own and relies on crew to occupy stations and use their turns to operate the vehicle’s functions. Except for Controls, any option that appears
+      in the Crew Stations section of a vehicle stat block requires an action to perform. Some vehicles have Bonus Actions or Reactions, which also require crew to perform as specified, such as the Racing
+      Bike’s Agile Dodge.</p><h4>Cover</h4><p>Crew inside enclosed vehicles usually have at least ThreeQuarters Cover, such as in a Speeder or any typical vehicle with normal windows. Reinforced vehicles,
+      such as military vehicles and starships provide Total Cover to their crew.</p><h4>v0.2.0</h4><h2>General Vehicle Rules</h2><p>Rules for vehicles are summarized below.</p><h3>Fire Arcs</h3><p>Vehicle
+      weapons have fire arcs which might restrict the directions from the vehicle in which they can attack. A weapon station’s fire arcs are noted in the station’s name. Typical arcs are Front, Left, Right,
+      and Rear. In the case of weapons that can swivel such as a turret, it might have multiple fire arcs it can cover, or All if it can rotate 360 degrees.</p><h3>Opportunity Attacks</h3><p>Vehicles provoke
+      Opportunity Attacks. When a vehicle provokes an Opportunity Attack, the attacker can target the vehicle or a creature riding on or in the vehicle that doesn’t have Total Cover and is within reach.</p><h3>Vehicle
+      Systems And Crew Stations</h3><p>A creature can use an action of the station it’s occupying. Once a creature uses a station’s functions, that station can’t be used by any other creatures until the
+      start of the first creature’s next turn. Only one creature can control a station at a time.</p><p>A creature not occupying a station is either in an interior space or clinging to the outside of the
+      vehicle.</p><p>Small or larger starships typically have stations for all their systems.</p><h4>Controls</h4><p>A vehicle’s Controls station is typically a chair with a steering wheel or control stick,
+      switches, pedals, and other controls. A vehicle with no driver or pilot automatically fails Dexterity saving throws.</p><p><strong>Control.</strong> A driver or pilot can take a Bonus Action to start
+      or shut down the vehicle’s engine. Some massive vehicles take longer to power up, as noted in their Controls station with a Startup entry. While the engine is on, the driver can spend an amount of
+      movement equal to their Speed to control the vehicle. The driver of a planetary vehicle can propel it up to its Speed or bring the vehicle to a stop. While the vehicle is moving, the driver can also
+      steer it along any course. The vehicle can reverse by spending 2 feet of movement for every foot moved. Starships have their own rules for movement (see “Starship Rules”).</p><p><strong>Actions.</strong>
+      The driver or pilot can use its action as normal while controlling a vehicle, and it can use its action to make the vehicle take the Dash, Disengage, Dodge, or Hide action, or take the Attack action
+      to fire weapons operated by the vehicle’s Controls. If the station controls multiple weapons, the creature can choose which weapon to fire with each attack it makes. The rules in “Weapons Stations”
+      also apply to weapons governed by the Control station.</p><p><strong>Systems.</strong> The driver or pilot can operate the communication, engineering, sensor, and shield systems of the vehicle, if
+      any.</p><p>If the driver or pilot has the Incapacitated condition, leaves the Controls, or does nothing to alter the vehicle’s course and speed, the vehicle moves in the same direction and at the
+      same speed as it did during the driver’s last turn until it hits an obstacle big enough to stop it.</p><h4>Communication</h4><p>If a vehicle has a Communication system, a creature crewing it (called
+      a comms operator) can take the Utilize action to use the following features. If the vehicle has an Intelligence score, the comm station functions as a Spiking Deck.</p><p><strong>Hailing.</strong>
+      The operator can send voice, video, text, or data messages. Alternatively, the operator can create an open channel with another communication system within range.</p><p><strong>Jam Comms.</strong>
+      The operator activates (or deactivates) a jamming field in a 1-mile (or sensor range for starships) Emanation originating from the vehicle. Make a vehicle Charisma check and record the total. While
+      active, Communicators in the area don’t function, and when a vehicle tries to use a Communication or Sensors station, it must succeed on a vehicle Charisma or Wisdom (respectively) saving throw with
+      a DC equal to the recorded total or the attempt fails and can’t be tried again until the start of the vehicle’s next turn.</p><p><strong>Malware Strike (Requires Intelligence).</strong> Target a powered-up
+      vehicle you can see within 500 feet or on the vehicle’s sensors (if any) and make a vehicle Intelligence (Computers) check. If the target has an Intelligence score, it must succeed on a vehicle Intelligence
+      saving throw against a DC equal to your check total or have Disadvantage on vehicle ability checks, attack rolls, or saving throws (your choice) for 1 minute. The target repeats the save at the end
+      of each of its turns, ending the effect on a success.</p><h4>Engineering</h4><p>If a vehicle has an Engineering system, a creature crewing it (called an engineer) can repair Mishaps that require an
+      Intelligence check, and Ion Exhaustion (see “Vehicle Exhaustion” below) without being at the location of the damaged system.</p><h4>Sensors</h4><p>If a vehicle has a Sensors system, a creature crewing
+      it (called a sensor operator) can operate the sensors. Sensors operate in two modes: Passive (the default) and Sweep. An operator can change sensor modes once on its turn (no action required) if it
+      doesn’t have the Incapacitated condition.</p><p>The ability check to operate sensors is a vehicle Wisdom (Computers) check.</p><p><strong>Passive Mode.</strong> Passive sensors produce no signals
+      of their own and read information from the environment including surrounding terrain or conditions in space, positions of Huge or larger objects and vehicles and Gargantuan creatures,</p><h4>Right</h4><h4>Left</h4><h4>Front</h4><h4>Rear</h4><h4>v0.2.0</h4><p>and
+      any active transmissions. An operator can take the Search action using the sensors to detect hidden targets or the presence of targets with the Invisible condition. If this detection doesn’t cause
+      the target to lose the Invisible condition, the target doesn’t fully appear on the sensors, but its position is revealed. A vehicle with its sensors in Passive mode imposes Disadvantage on the use
+      of sensors to detect it.</p><p><strong>Sweep Mode.</strong> Sweep mode focuses the sensors on one fire arc. The sensors return no information on the other three arcs but have Advantage on Search actions
+      made with the sensors in the targeted arc, and other vehicles have Advantage on the use of sensors to detect the sweeping vehicle. The operator can take a Utilize action to Scan (see below) or take
+      the Help action targeting a vehicle on sensors, granting the operator’s vehicle Advantage on the next attack roll it makes against the target before the end of the vehicle’s next turn. <strong>Scan.</strong>
+      Scan a single object, structure, or 1-hex area (1,500 ft. in space, 500 ft. in atmosphere) in sensor range. As a Search action, make a DC 10 vehicle Wisdom (Computers) check with Advantage. On a success,
+      and for every 5 by which the total exceeds the DC, you learn one of the following pieces of information of your choice about the target:</p><p>•One starship’s identifying information</p><p>•Amount
+      of cargo in a container or vehicle</p><p>•Type of cargo in a container or vehicle</p><p>•A vehicle’s weapon systems</p><p>•A starship’s FTL systems</p><p>•Presence and number of life forms</p><p>•A
+      vehicle’s current and maximum Hit Points and Shield Points</p><p>•A vehicle’s active Mishaps or Exhaustion levels</p><p>•Presence of power sources</p><p>•Presence and general shape of structures</p><p>•Environmental
+      hazards (for example, an aether leak in a ship or toxicity in a planet’s atmosphere)</p><h4>Shields</h4><p>If a vehicle has a Shields system, as a Utilize action, the operator can Focus Shields or
+      return them to normal.</p><p><strong>Focus Shields.</strong> Choose one of the vehicle’s fire arcs. Until the shields are reset, the vehicle has Resistance to all damage originating within that arc
+      while it has Shield Points remaining, and the other three arcs aren’t protected by the shields—any incoming damage to those arcs applies directly to the vehicle’s Hit Points.</p><h4>Weapon Stations</h4><p>A
+      creature crewing the station (called a gunner) can fire the station’s weapons using the vehicle’s relevant ability score (the ability modifier is included in the weapon’s attack bonus). If the gunner
+      has proficiency with the weapon as indicated in the station’s name or has proficiency in the vehicle class noted in the vehicle’s stat block, the gunner can add its Proficiency Bonus to attack rolls
+      with the weapon.</p><p><strong>Character-Scale Weapons.</strong> If the station’s weapon is one that appears in the equipment section’s weapon list, a gunner that can make multiple attacks as part
+      of the Attack action, such as with the Extra Attack feature, can fire the weapon as many times as its features allow. If the station controls multiple weapons, the gunner chooses which to fire with
+      each attack it can make.</p><h3>Mishaps</h3><p>Roll on the Planetary Vehicle Mishaps table (or instead on the Starship Mishaps table if the vehicle is a starship) when one of the following occurs
+      to a vehicle:</p><p>•The vehicle’s Hit Points (not Shield Points, if any) takes damage from a single source equal to or greater than its Mishap Threshold.</p><p>•The vehicle becomes Bloodied. <strong>Planetary
+      Vehicle Mishaps</strong></p><h4>1d20</h4><p><strong>Mishap</strong> <strong>Repair DC</strong> <strong>1</strong> <strong>Fire.</strong> A fire breaks out in the vehicle’s engine. A creature that
+      starts its turn in or on the vehicle takes 11 (2d10) Fire damage. 15 (Dex) <strong>2–4</strong> <strong>Frozen Steering.</strong> The vehicle can’t turn. It automatically fails vehicle ability checks
+      and saving throws using Dexterity until repaired. 15 (Str) <strong>5–7</strong> <strong>Power Drain.</strong> The vehicle gains 1 Exhaustion level. See “Repairs” <strong>8–10</strong> <strong>Weapon
+      Malfunction.</strong> One of the vehicle’s weapons (determined randomly) is disabled until repaired. If the vehicle has no functioning weapons, this mishap has no effect. 20 (Str) <strong>11–13</strong>
+      <strong>Sharp Veer.</strong> The driver must take an action at the start of each of its turns to hold the vehicle’s course steady, or the vehicle swerves 45 degrees to one side and moves one-quarter
+      of the Speed it moved during its last turn in that direction. 15 (Dex) <strong>14–16</strong> <strong>Buckled Frame.</strong> The vehicle’s Damage Threshold is reduced by 10 until repaired. 15 (Str)
+      <strong>17–19</strong> <strong>Damaged Drive.</strong> The vehicle shudders uncontrollably until repaired. It has Disadvantage on vehicle Dexterity checks, and creatures riding the vehicle have Disadvantage
+      on ability checks and attack rolls. 20 (Dex) <strong>20</strong> <strong>Roll Over.</strong> The vehicle rolls, has the Prone condition, and comes to a stop in an unoccupied space. Creatures holding
+      on to the outside of the vehicle must succeed on a DC 20 Strength saving throw or be thrown off, landing with the Prone condition in a random unoccupied space within 30 feet of the overturned vehicle.
+      Creatures inside the vehicle have the Prone condition and take 11 (2d10) Bludgeoning damage. —</p><h4>v0.2.0</h4><h3>Vehicle Exhaustion</h3><p>Wear and tear, and some weapons, can cause a vehicle
+      to stop functioning properly. This degradation can be represented by Exhaustion levels as described in the core rules with the following modifications:</p><p>•The Exhaustion penalty applies to any
+      D20 Test made using the vehicle’s stations or ability scores.</p><p>•When the vehicle reaches Exhaustion level 6, its Hit Points drop to 0 and the vehicle breaks down.</p><p>•Exhaustion levels can
+      only be removed from the vehicle by repairing it.</p><h4>Ion Exhaustion</h4><p>Ion weapons, electrical hazards, and other effects can inflict Ion Exhaustion on vehicles. Ion Exhaustion levels are
+      treated the same as standard vehicle Exhaustion but can be repaired more easily (see “Remove Exhaustion” below). If a vehicle reaches 6 Exhaustion levels with any number of Ion Exhaustion levels among
+      them, it shuts down. The vehicle can be restarted once at least one level is removed.</p><h3>Repairs</h3><p>When a vehicle is damaged, suffers a mishap, or gains any Exhaustion levels, a creature
+      can attempt to repair the vehicle. The creature making repairs must meet the following criteria:</p><p>•The creature can’t operate any of the vehicle’s stations while making repairs.</p><p>•The creature
+      must be within reach of the damaged area.</p><p>•The creature must have the right tools for the job (usually Mechanic’s Tools or Engineer’s Tools).</p><p>When it begins making repairs, the creature
+      must decide which repair option (presented below) it will use.</p><h4>End a Mishap</h4><p>A creature can take the Utilize action to make an ability check using appropriate tools, determined by the
+      mishap (see the appropriate mishaps table), with Disadvantage if the vehicle is moving. A mishap with no repair DC can’t be repaired.</p><h4>Remove Exhaustion</h4><p>The creature can spend 1 hour
+      or more trying to reduce the vehicle’s Exhaustion level. The vehicle must be stationary, and the creature must have Repair Parts (see the Equipment section). After 1 hour of work, the creature makes
+      a DC 15 Intelligence (Technology) check using Engineer’s Tools or Mechanic’s Tools. On a success, the Repair Parts are expended and the vehicle’s Exhaustion level decreases by an amount appropriate
+      to the Repair Parts used. On a failure, the repair fails, but the parts aren’t expended.</p><p><strong>Removing Ion Exhaustion.</strong> A creature can remove Ion Exhaustion levels from the vehicle
+      as a Utilize action using Engineer’s Tools or an Engineering station. The creature makes a DC 15 Intelligence (Technology) check, removing 1 Ion Exhaustion level on a success. For every 5 by which
+      the total exceeds the DC, remove one additional level.</p><h4>Restore Hit Points</h4><p>If the vehicle has at least 1 Hit Point, a creature can spend 1 hour or more trying to patch damaged panels
+      and replaced damaged parts. The vehicle must be stationary, and the creature must have Repair Parts (see the Equipment section). After 1 hour of work, the creature makes a DC 10 Dexterity (Technology)
+      check using Mechanic’s Tools. On a success, the Repair Parts are expended, and the vehicle regains Hit Points appropriate to the Repair Parts used. For every 5 points by which the total exceeds the
+      DC, the Hit Points regained increases by 5. On a failure, the repair fails, but the parts aren’t expended.</p><p>Spells such as the Mending cantrip generally aren’t powerful enough to repair the kind
+      of damage that significantly impairs vehicles unless that damage is especially pinpointed, such as torn cables, cut circuit boards, cracked engine blocks, snapped axles, etc.</p><h3>Planetary Vehicle
+      Crashes</h3><p>When a vehicle crashes into something that could damage it, such as another vehicle, a concrete wall, or a creature one size smaller than the vehicle or larger, the vehicle comes to
+      a sudden stop and takes 1d6 Bludgeoning damage for every 10 feet it moved since its last turn (maximum 20d6). Whatever the vehicle struck takes the same amount of damage. If two vehicles collide head
+      on, add their crash damage together.</p><p>Creatures riding vehicles involved in a crash must make a DC 15 Strength saving throw, taking the same amount of damage the crash dealt on a failed save,
+      or half as much damage on a successful one.</p><h4>Crashing into Creatures</h4><p>A vehicle can crash into a creature by entering its space. The target can take a Reaction to try to evade the vehicle
+      and make a DC 10 Dexterity saving throw. On a failure, the vehicle hits the target, and the target takes damage as a crash and has the Prone condition. On a success, the target moves to the nearest
+      unoccupied space out of the vehicle’s path and takes no damage. A creature makes this save only once per turn.</p><p>If the vehicle is at least two size categories bigger than the target, the vehicle
+      can continue moving through the target’s space if it has any movement left. Otherwise, the vehicle comes to a stop and crashes.</p><h3>Falling</h3><p>When a vehicle goes over a cliff or otherwise
+      falls, the vehicle and all creatures on or in it take damage from the fall as normal and land with the Prone condition.</p><h2>Planetary Vehicle Stat Blocks</h2><p>Stat blocks for ground vehicles,
+      and flying vehicles with a Speed expressed in feet, are presented here.  Hovering versions of these vehicles are readily available but are slightly more expensive than their wheeled counterparts.
+      Hovering vehicles have the trait listed below. Versions of usually ground-based vehicles such as Speeders with Fly Speeds exist. They have a Fly Speed equal to their Speed.</p><h4>Hovering. The vehicle
+      levitates 2 feet off the ground on hover</h4><h4>coils instead of wheels, treads, or other ground-based drive</h4><h4>components. It ignores effects on the ground if it completely</h4><h4>clears any
+      area or range of those effects, such as contact-</h4><h4>activated land mines or magically manipulated ground. It</h4><h4>otherwise operates as a wheeled vehicle and must follow the</h4><h4>contours
+      of the ground, including falling.</h4><h4>v0.2.0</h4>'
   image: {}
   video:
     controls: true
@@ -568,6 +578,179 @@ pages:
     exportSource: null
     compendiumSource: null
   _key: '!journal.pages!EAjk051lqUlh64S1.YfIXn15pT1Zv4oXQ'
+- _id: F4U9HeS2t9hpsteb
+  name: Starship Rules
+  type: text
+  sort: 800000
+  title:
+    show: true
+    level: 1
+  text:
+    format: 1
+    content: '<p><strong>S</strong> <strong>t</strong> <strong>a</strong> <strong>r</strong> <strong>s</strong> <strong>h</strong> <strong>i</strong> <strong>p</strong></p><h2>Rules</h2><p>Rules specifically
+      for starships are presented here.</p><h2>Starship Stat Blocks</h2><p>Starships use similar stat blocks to other vehicles and include the following entries.</p><h3>Power Dice And Max Heat</h3><p>Starships
+      have powerful energy systems that can boost their other capabilities. This entry lists the size of a ship’s Power Dice and either the maximum number of dice it has or how much Heat it can safely generate
+      to create Power Dice (see “Power Dice” later in this chapter).</p><h3>Core</h3><p>The Core entry denotes the core construction and systems of the ship. The higher a ship’s Core rating, the more robust
+      its overall systems and structure.</p><h3>Mixed Ranges</h3><p>Some starships have the capability to fight on the ground in the manner of other characters. Such starships have alternative ranges and
+      areas of effect expressed in feet rather than hexes.</p><p>For example, when a Duelist mech lands and walks on the ground fighting other vehicles, its Melee weapon has a reach of 20 feet, and its
+      Ranged weapon has a normal range of 100 feet and a long range of 400 feet.</p><h2>Attacks</h2><p>Starship weapons are immensely powerful compared to weapons that creatures carry. They can target similarly
+      sized targets to the vehicles that carry them: starships of any size. However, they can’t target creatures or objects (including structures) that are Huge or smaller, with some exceptions (see “Bombardment
+      and Strafing”).</p><h3>Attacking Starships</h3><p>Starships are constructed for a very different kind of battle than most troops or even vicious alien monsters are equipped to handle. Under normal
+      circumstances, nonstarships can’t damage starships.</p><p>Some rules provide specific exceptions to this, such as an <strong>Aetherdrift’s</strong>* Ship’s Bane trait. The GM can decide other exceptions
+      exist, such as using a Breaching Charge to blow open a ship’s airlock door, but that damage doesn’t risk destroying the ship itself.</p><h3>Stationary Starships</h3><p>Starships rely on maneuverability
+      to protect themselves as much as defensive systems like hull plating and shield generators. If a starship doesn’t move at least 4 hexes on its turn, attack rolls against it have Advantage until the
+      start of its next turn.</p><h3>Warheads</h3><p>Warhead weapons such as missiles, torpedoes, and mines fly independently of a ship or pilot once the warhead is launched. A warhead with a Speed moves
+      toward its target immediately after it’s fired, and it moves again at the start of each of the firing ship’s turns while the warhead has fuel. A warhead’s stat block entry lists its Speed and how
+      many rounds of fuel it carries, if any. A warhead can’t attempt stunts and doesn’t spend movement to turn, but it otherwise follows all starship movement rules (see “Simple Maneuvers” below). After
+      its fuel is exhausted, a warhead burns out and is inert, but it can be recovered and reused.</p><p>When a missile or torpedo enters the space of its target, it makes an attack roll using its attack
+      bonus. If it misses, it can continue to move and track the target, but it can’t make another attack roll until the start of the firing ship’s next turn.</p><p>For attacks and effects that can target
+      warheads, they are Medium objects with AC 15; HP 10; Immunity to Poison and Psychic damage.</p><h3>Bombardment And Strafing</h3><p>As a special attack using a starship weapon, the pilot or gunner
+      of a starship can make either a strafing run or a bombardment to bring their weapons to bear against targets smaller than they can normally attack. Each creature or non-starship vehicle in the area
+      determined by the type of attack makes a Dexterity saving throw (DC 8 plus the attacker’s Proficiency Bonus and the ship’s ability score used for the attack). A target takes 2d6 damage of the weapon’s
+      type for each damage die the weapon has on a failed save or half as much damage on a successful one.</p><h4>v0.2.0</h4><h3>Instant Destruction</h3><p>Here are the main ways a starship can be instantly
+      destroyed.</p><p><strong>NPC Destruction.</strong> An NPC ship is destroyed the instant it drops to 0 Hit Points, although a GM can ignore this rule for individual ships and treat it like a player-charactercontrolled
+      ship.</p><p><strong>Hit Point Maximum of 0.</strong> A starship is destroyed if its Hit Point maximum reaches 0. Certain effects deal catastrophic damage, reducing a ship’s Hit Point maximum.</p><p><strong>Massive
+      Damage.</strong> When damage reduces a starship to 0 Hit Points and damage remains, the ship is destroyed if the remainder equals or exceeds its Damage Threshold. For example, if a ship has a Damage
+      Threshold of 20, currently has 10 Hit Points, and takes 34 damage, the ship drops to 0 Hit Points, but 24 damage remains. The starship is destroyed since 24 exceeds its Damage Threshold.</p><p>When
+      a character’s starship is destroyed, roll on the Destroyed Starship table to determine what happens to the ship and if anything is recoverable. An NPC ship is usually removed with nothing recoverable,
+      but the GM can decide to roll on the table for it instead.</p><h3>Disabling Starships</h3><p>If your starship reaches 0 Hit Points and isn’t destroyed instantly, it is disabled. Its systems don’t
+      function until it regains any Hit Points, and it now faces making Destruction Saving Throws (see below).</p><h4>DELIBERATELY DISABLING A STARSHIP</h4><p>When you reduce a starship to 0 Hit Points
+      with an attack roll, you can choose to leave it Stable at 0 Hit Points and disabled instead of destroying it. You can do this automatically if the attack was a Melee attack. If it was a Ranged attack
+      with a weapon that isn’t a warhead, you must succeed on a DC 15 vehicle Dexterity check to place the final shot precisely enough to avoid destroying the target.</p><h4>Bombardment</h4><p>A Medium
+      or smaller starship can use missiles or torpedoes to target a point on the ground or other surface within 10 hexes. The bombardment fills a 20-foot-radius Sphere centered on that point.</p><p>For
+      example, a bomber makes a bombardment with its Breach Torpedo. Targets in the Sphere take 10d6 Force damage (2d6 times the torpedo’s 5 damage dice).</p><p><strong>Capital Ship Bombardment.</strong>
+      A Large or larger starship can use missiles, torpedoes, or non-warhead ranged weapons in the same fashion from a distance of up to 50 miles.</p><h4>Strafing</h4><p>A Medium or smaller starship can
+      use non-warhead ranged weapons to rake an area within the weapon’s normal range. The strafing fills a 90-foot Line that is 10 feet wide along the ground or other surface.</p><p>For example, a striker
+      makes a strafing run using its Laser Cannons. Targets in the Line take 6d6 Radiant damage (2d6 times the cannons’ 3 damage dice).</p><h2>Starship Mishaps</h2><p>Roll on the Starship Mishaps table
+      when one of the following occurs to a starship:</p><p>•The starship’s Hit Points (not Shield Points, if any) takes damage from a single source equal to or greater than its Mishap Threshold.</p><p>•The
+      starship becomes Bloodied.</p><h2>Starships Dropping To 0 Hit Points</h2><p>When a starship drops to 0 Hit Points, it’s either destroyed outright or disabled, as explained below. <strong>Starship
+      Mishaps</strong></p><h4>1d20</h4><p><strong>Mishap</strong> <strong>Repair DC</strong> <strong>1</strong> <strong>Fire.</strong> A fire breaks out on the ship. A creature that starts its turn in a
+      burning area takes 11 (2d10) Fire damage. 15 (Dex) <strong>2–4</strong> <strong>Control Burnout.</strong> The ship can’t turn. It automatically fails vehicle ability checks and saving throws using
+      Dexterity until repaired. 15 (Int) <strong>5–7</strong> <strong>Power Surge.</strong> The ship gains 1 Ion Exhaustion level. See “Repairs” <strong>8–10</strong> <strong>Weapon Malfunction.</strong>
+      One of the ship’s weapons (determined randomly) is disabled until repaired. If the ship has no functioning weapons, this mishap has no effect. 15 (Int) <strong>11–13</strong> <strong>Tumble.</strong>
+      The ship tumbles out of control. At the start of its turn, the ship moves in a random direction at the same Speed it moved during its last turn. As an action, the pilot can regain control with a successful
+      DC 15 vehicle Dexterity check. The pilot can’t perform maneuvers or stunts until it regains control. The pilot can face the ship in a direction of its choice when it regains control. — <strong>14–16</strong>
+      <strong>Shields Damaged.</strong> The ship’s shields no longer protect the fire arc where the attack originated. 15 (Str) <strong>17–19</strong> <strong>Drive Damage.</strong> The ship’s Speed is
+      reduced by 1 hex, and its Cruise Speed is reduced by 100 mph. 20 (Dex) <strong>20</strong> <strong>FTL Disabled.</strong> The ship’s FTL system is disabled until repaired. If it has no functioning
+      FTL drive, this mishap has no effect. 25 (Int)</p><h4>v0.2.0</h4><h4>Destruction Saving Throws</h4><p>When your starship starts its turn with 0 Hit Points, it must make a Destruction Saving Throw
+      to determine whether it creeps closer to obliteration or clings to faint function. Destruction Saving Throws follow the same rules as Death Saving Throws for characters. On its third success, it becomes
+      Stable (see “Stabilizing a Starship” below). On its third failure, it is destroyed; roll on the Destroyed Starship table to determine its final disposition. <strong>Destroyed Starship</strong></p><h4>1d20</h4><p><strong>Ship
+      Disposition</strong> <strong>1</strong> <strong>Reactor Overload.</strong> The ship’s reactor core breaches and overloads. In 1d10 rounds, the ship explodes, vaporizing it and everything on board.
+      Nothing is recoverable. <strong>2–7</strong> <strong>Debris Field.</strong> The ship breaks apart rapidly, leaving a debris field covering a number hexes in diameter depending on its size: 1 hex (Tiny
+      or Small); 2 hexes (Medium or Large); 3 hexes (Huge); or 4 hexes (Gargantuan). The field can be salvaged for onetenth of the ship’s Used cost in materials with a number of days of work equal to the
+      diameter of the field. The GM can rule that small pieces of cargo or other items on the ship might be recoverable. <strong>8–13</strong> <strong>Mangled Wreckage.</strong> The ship is damaged beyond
+      hope of repair. It can be salvaged for one-fifth of its Used cost in materials with 1 day of work. Half of any cargo it was carrying is recoverable. <strong>14–19</strong> <strong>Partial Wreckage.</strong>
+      A large section of the ship remains intact. One of the ship’s systems (weapon, drive, shield generator, etc.) remains intact and can be salvaged. The rest of the ship can be salvaged for one-fifth
+      of its Used cost in materials with 1 day of work. Cargo it was carrying is recoverable. <strong>20</strong> <strong>Drifting Hulk.</strong> The ship’s systems permanently go dark, leaving it a drifting
+      hunk of metal, polymer, and glass. The wreck can be salvaged for materials worth one-quarter of the ship’s Used cost, or it can be restored to function with 30 days of work and half the ship’s New
+      cost in materials. Cargo it was carrying is recoverable.</p><h4>Stabilizing a Starship</h4><p>A creature can take the Utilize action with a starship’s Controls or Engineering station, or at a ship’s
+      critical systems (such as in an engineering section of a larger ship) to try to stabilize a ship with 0 Hit Points, which requires a successful DC 10 Intelligence (Technology) check.</p><p>A Stable
+      ship doesn’t make Destruction Saving Throws even though it has 0 Hit Points, but it is still disabled. If the ship takes damage, it stops being Stable and starts making Destruction Saving Throws again.
+      A Stable ship doesn’t regain Hit Points on its own and must be repaired.</p><h2>Movement</h2><p>Combat or other tactical situations where position matters for starships is tracked on a hex grid. Unlike
+      in creature and planetary vehicle combat, facing matters, and maneuvering is more involved than simply moving to a space within range of your Speed.</p><p>The combination of a starship’s Speed and
+      its pilot’s skill determines where and how far it can move. A pilot operating a ship’s Controls station makes decisions for the ship’s maneuvers. The Fly Speed of starships is given in hexes.</p><p><strong>Space
+      Scale.</strong> Hexes in space are 1,500 feet. Starships move at incredible speeds and fight at distances that confound conventional tactics.</p><p><strong>Atmosphere Scale.</strong> Hexes in atmospheric
+      flight are 500 feet. Interference from atmosphere and gravity reduces speeds and the ranges of weapons and sensors. Outside of combat in atmosphere, a starship can reach the speed listed in its Cruise
+      Speed.</p><p>A ship’s movement options are broken into two categories: simple maneuvers and stunts.</p><h3>Simple Maneuvers</h3><p>A pilot operating a ship’s Controls station can make simple maneuvers
+      as part of moving the ship, at the cost of part of the ship’s movement for the turn. Each maneuver details how much movement it costs to execute.</p><h4>Forward</h4><p>A ship flies forward up to its
+      Speed. On each of the ship’s subsequent turns, unless the pilot maneuvers the ship or something else stops it (such as crashing), the ship continues in its current direction the same number of hexes
+      it last moved.</p><h4>Drift</h4><p>If a ship moved no more than 1 hex on its previous turn, it can expend all its movement for the turn to move 1 hex in any direction and turn to face any direction.</p><h4>Turn</h4><p>A
+      ship can spend 1 hex of movement to turn 60 degrees (one hex face). The ship must move at least 1 hex forward before turning. A ship can instead spend all of its movement to pivot in place and face
+      any direction.</p><h4>Side Slip</h4><p>A ship can move diagonally forward one hex at the cost of 2 hexes of movement. It must move at least 1 hex forward before it can side slip again.</p><h4>Loop</h4><p>A
+      ship can spend 12 hexes of movement (possibly requiring the ship to Dash to complete in one turn) to perform a loop. The ship moves in a vertical arc, climbing or diving to complete the loop, ending
+      one hex behind its starting position, facing the same direction.</p><h4>Landing and Docking</h4><p>A ship moving at a Speed no faster than 1 hex can land or dock at a safe, appropriate location (usually
+      a landing pad, space moorings, airlocks, or on clear, level ground). Landing in risky situations is a stunt (see below).</p><h4>v0.2.0</h4><h3>Stunts</h3><p>Stunts are more complex or delicate maneuvers
+      that require a successful vehicle ability check to complete. A pilot can attempt one stunt during its movement. When a pilot takes the Dash action, it can attempt an additional stunt on that turn.
+      Some stunts also require the pilot to use an action.</p><h4>Hard Loop</h4><p>Standard loops are slow, costly maneuvers, but a pilot can pull a faster hard loop for no movement cost with a successful
+      DC 25 vehicle Dexterity check.</p><h4>Pursuit</h4><p>In a dogfight, a pilot can settle in an advantageous position right behind an enemy ship where they can shadow the target’s every move.</p><p><strong>Establish
+      Pursuit.</strong> The pursuer must be adjacent to one of the target’s rear three hex faces, and the target must be within the pursuer’s front fire arc. The pursuing pilot makes a vehicle Dexterity
+      check. The target makes a vehicle Dexterity saving throw against a DC equal to the check’s total. On a failure, the pursuer establishes pursuit.</p><p><strong>Benefits of Pursuit.</strong> When the
+      target ship moves, the pursuing ship moves with it, and the pursuing pilot can take a Reaction to fire one front-facing weapon at the target.</p><p><strong>Maintaining Pursuit.</strong> On the pursuing
+      ship’s turn, the pilot must expend the ship’s movement simply to maintain pursuit, or it breaks off and the pursuit ends. If the target ship moves farther than the pursuing ship’s Speed allows, pursuit
+      ends. Additionally, if the target ship executes a stunt, the pursuing ship must match the stunt or pursuit ends.</p><p><strong>Bracketing Pursuers.</strong> Two or more allied ships in pursuit of
+      the same target have Advantage on attack rolls against that target.</p><p><strong>Ending Pursuit.</strong> When pursuit ends, the pursuer no longer moves with the target. If pursuit ends outside the
+      pursuer’s turn, the pursuer remains in its current hex until it can move on its turn as normal. A pursuer can also voluntarily end pursuit on its turn by maneuvering away.</p><h4>Ram</h4><p>A ship
+      with a Fly Speed of 4+ hexes can attempt to ram a target. A slower ship can only crash into stationary targets. The ramming pilot moves into the target’s hex and can take the Attack action to make
+      a vehicle Dexterity check. The target makes a vehicle Dexterity saving throw with a DC equal to the check’s total. On a failure, the ramming ship crashes into the target. On a success, the ramming
+      ship continues moving out of the target’s space if it has sufficient movement remaining, otherwise it returns to the last hex it occupied, or the nearest unoccupied hex to that one.</p><h4>Risky Docking</h4><p>Landing
+      or docking while moving faster than 1 hex or having to engage in complex maneuvers such as matching a tumbling ship’s spin requires a successful DC 15 vehicle Dexterity check. If the check fails by
+      5 or more, the ship crashes into the landing or docking destination.</p><h4>Skimming</h4><p>Sometimes a ship needs to skim dangerously close to a surface—be it a planet or the hull of a larger ship
+      or space station—to avoid defenses or sensors. The target must be Large or larger (in starship scale) and be at least one size larger than the skimming ship. The skimming ship must be within 1 hex
+      of the target, and it makes a vehicle Dexterity check against a DC determined by the size of the target, as shown on the Skimming table. On a success, until the end of the skimming ship’s next turn,
+      it disappears from sensors X 5 7 1111 3 9</p><h4>Total movement</h4><h4>cost in hexes</h4><h4>1. Starship moves</h4><h4>forward 2 hexes</h4><h4>and turns right 60</h4><h4>degrees (1 hex face)</h4><h4>2.
+      Starship moves</h4><h4>forward 2 hexes</h4><h4>3. Starship</h4><h4>side slips 1 hex</h4><h4>(costs 2 hexes)</h4><h4>4. Starship moves</h4><h4>forward 1 hex and</h4><h4>turns left 1 hex face</h4><h4>5.
+      Starship moves</h4><h4>forward 1 hex and</h4><h4>turns left 1 hex face</h4><p><strong>Movement Example</strong></p><h4>v0.2.0</h4><p>(masked by the larger target) and can’t be targeted by the target’s
+      weapons. If the check fails by 5 or more, the ship crashes against the target. It the target can move, it can make a DC 15 Dexterity saving throw to avoid the crash.</p><p>A ship other than the target
+      can detect the skimming ship with a sensor scan if it succeeds on a vehicle Wisdom (Computers) check against the same DC the skimmer used. <strong>Skimming</strong> <strong>Target Size (Starship Scale)</strong>
+      <strong>DC</strong> Gargantuan 15 Huge 20 Large 25</p><h4>Tight Turn</h4><p>A ship can execute a quick turn in its current hex. The pilot makes a vehicle Dexterity check. Compare the total to the
+      DCs in the Tight Turn table to see how far the ship can turn without moving forward. <strong>Tight Turn</strong> <strong>Turn Degree</strong> <strong>DC</strong> 60 (one hex face) 10 120 (two hex
+      faces) 15 180 (three hex faces) 20</p><h4>Wingover</h4><p>A rapid turn and roll, the wingover leaves a ship facing the opposite direction, one hex behind its original position with no movement cost
+      with a successful DC 20 vehicle Dexterity check.</p><h2>Power Dice</h2><p>Starships have reserves of power they can allocate to systems as needed. Crew operating the appropriate stations can use Power
+      Dice in a variety of ways.</p><h4>Regaining Power Dice</h4><p>At the start of the ship’s turn, roll 1d6. On a 5 or 6, it regains one expended Power Die. If it didn’t expend any Power Dice since the
+      start of its last turn, the roll succeeds automatically.</p><h3>Mechs And Heat</h3><p>Instead of a pool of Power Dice, a Starship (Mech) generates Power Dice when it uses a Power Die option, and it
+      gains Heat for every die generated. The Max Heat entry in each mech’s stat block lists the amount of Heat it can generate safely.</p><h4>Gaining and Venting Heat</h4><p>When a mech generates a Power
+      Die, it gains 1 Heat. If a mech has Heat at the start of its turn, roll 1d6. On a 5 or 6, it vents Heat and reduces its Heat total by 1. If the mech didn’t gain any Heat since the start of its previous
+      turn, the roll succeeds automatically.</p><h4>Overheating</h4><p>A mech with current Heat equal to its Max Heat can still use Power Dice options but strains its systems in doing so. A mech at Max
+      Heat can only generate one Power Die when using an option, even if the option would normally allow the use of more than one. When the mech gains Heat, don’t increase its total. Instead, at the end
+      of the current turn, the mech gains 1 Ion Exhaustion level.</p><h3>Power Die Options</h3><p>Options for using Power Dice are presented here. Multiple uses of the same option don’t stack.</p><h4>Boost
+      Engines</h4><p>Controls, Engineering When the ship moves, expend up to 3 Power Dice to increase the ship’s Speed by 1 hex per die expended until the end of the turn (no action required).</p><h4>Dampen
+      Inertia</h4><p>Controls, Engineering When the pilot fails a vehicle Dexterity check or saving throw, take a Reaction to expend and roll a Power Die and add it to the total, possibly causing the roll
+      to succeed.</p><h4>Isolate Signal</h4><p>Controls, Communication When the ship or an allied ship on sensors fails a vehicle ability check or vehicle saving throw using Intelligence, Wisdom, or Charisma,
+      take a Reaction to expend and roll a Power Die to add it to the total, possibly causing the roll to succeed.</p><h4>Jam Targeting</h4><p>Controls, Sensors When the ship or an allied ship on sensors
+      is hit by an attack roll, take a Reaction to expend and roll a Power Die and subtract it from the attack roll, possibly causing it to miss.</p><h4>Raise Shields</h4><p>Controls, Shields As a Bonus
+      Action, expend and roll any number of Power Dice, adding the ship’s Constitution modifier to each die. The ship regains Shield Points equal to the total rolled.</p><h4>Target Lock</h4><p>Controls,
+      Sensors, Weapon When one of the ship’s weapons misses with an attack roll, take a Reaction to expend and roll a Power Die and add it to the attack roll, possibly causing it to hit.</p><h4>v0.2.0</h4><h2>Starship
+      Crashes</h2><p>When starships crash, the destruction is determined by two factors: the highest speed of the participants and the size of the crashing participant. The Crash Damage by Speed and Crash
+      Damage by Size tables determine the size and number of damage dice the crash deals. <strong>Crash Damage by Speed</strong> <strong>Highest Speed in Hexes</strong> <strong>Damage Die Size</strong>
+      1 d6 2–4 d8 5–8 d10 9+ d12 <strong>Crash Damage by Size</strong> <strong>Crashing Participant Size </strong> <strong>(Starship Scale)</strong> <strong>Number of </strong> <strong>Damage Dice</strong>
+      Gargantuan 20 Huge 16 Large 12 Medium 10 Small 8 Tiny 6 If the target of the collision is moving toward the other crashing participant, double the damage. If the target is moving away, halve the damage.
+      Apply the total to both participants involved in the crash. If the crashing object or ship is at least two sizes larger than the target, it can keep moving if it has any movement left, otherwise it
+      comes to a stop.</p><h2>Acquiring A Starship</h2><p>Creatures can acquire starships in a variety of ways. The costs and consequences of how one gains ownership can vary, but the most universal is
+      the difference between a brand new or well-maintained ship versus a used ship.</p><h3>Starship Flaws</h3><p>When a ship that’s been used is purchased or otherwise acquired, the GM rolls on the Used
+      Starship Flaws table and keeps the result secret until it becomes apparent.</p><h4>Discovering Flaws</h4><p>Starship flaws aren’t readily apparent without close diagnostic inspection. A creature that
+      spends 1d8 hours inspecting a ship’s systems makes a DC 20 Intelligence (Investigation or Technology) check. On a success, the creature discovers a flaw it didn’t previously know, if any. If the ship
+      has multiple flaws, for every 5 by which the check’s total exceeds the DC, the creature discovers one additional flaw.</p><h4>Repairing a Flaw</h4><p>Flaws in a used starship can be repaired, but
+      the endeavor is time consuming and costly. Repairing a flaw takes 2d6 days of work (which need not be completed consecutively). After that time, the creature performing the repairs makes an ability
+      check using Engineer’s Tools or Mechanic’s Tools against the DC listed for the flaw. On a success, the creature expends materials worth 2d6 percent of the ship’s New cost, and the flaw is removed.</p><h3>Starship
+      Maintenance</h3><p>Starships are sophisticated machines that require regular tuning, upkeep, and fueling. Maintenance combines all those requirements into a single cost paid monthly—typically at the
+      same time characters pay for their lifestyle (see the Equipment section).</p><p>Starship maintenance costs 10 percent of the ship’s Used cost in notes. For example, an Interceptor’s maintenance is
+      10 percent of its Used cost of $25,000, for a monthly cost of $2,500.</p><h4>Missed Maintenance</h4><p>Failing to pay a ship’s maintenance cost results in accumulated wear and tear, leading to the
+      eventual breakdown of its systems. A ship stowed for long-term storage doesn’t require maintenance. Otherwise, when you fail to pay a ship’s monthly maintenance cost, the GM secretly rolls 1d10. On
+      a 1, the ship develops a flaw rolled on the Starship Flaws table, rerolling a result of “no flaw.”</p><p>If you fail to pay the maintenance cost beyond the first month, the range of numbers rolled
+      on the d10 that indicates a developed flaw increases by 1 for each missed payment (such as from 1 to 1–2). The number resets to normal after paying the ship’s maintenance.</p><h4>v0.2.0</h4><p><strong>Used
+      Starship Flaws</strong></p><h4>1d100</h4><p><strong>Flaw</strong> <strong>Repair DC</strong> <strong>01–25</strong> No flaw. — <strong>26–35</strong> <strong>Jury-Rigged Systems.</strong> The DC of
+      ability checks to repair the ship is increased by 2 (included in the DC to repair this flaw). 22 (Int) <strong>36–45</strong> <strong>Hull Compromised.</strong> The ship’s Hit Point maximum is reduced
+      by 10 percent (round down new maximum). 25 (Str) <strong>46–50</strong> <strong>Drive Damaged.</strong> The ship’s Fly Speed is reduced by 2 hexes, and its Cruise Speed is reduced by 200 mph. 20 (Dex)
+      <strong>51–55</strong> <strong>Stabilizer Damaged.</strong> The DC of vehicle Dexterity checks and attack rolls using the ship’s weapons is increased by 2. 20 (Dex) <strong>56–60</strong> <strong>Shield
+      Generator Short.</strong> The ship’s Shield Point maximum is reduced by 10 percent (round down new maximum). 20 (Int) <strong>61–65</strong> <strong>Navigation Corruption.</strong> Ability checks
+      to plot a course for the ship subtract 1d6 from the total, and travel times through Liminal Rings or using an FTL drive are doubled. 20 (Int) <strong>66–70</strong> <strong>Fire Control Damaged.</strong>
+      Attack rolls using the ship’s weapons subtract 1d4 from the total. 25 (Int) <strong>71–75</strong> <strong>Comms Damaged.</strong> Whenever the ship’s Communication system is used, roll 1d4. On a
+      1, the use fails. 20 (Int) <strong>76–80</strong> <strong>Power Regulator Burnout.</strong> The first time the ship uses Power Dice on a turn, it must make a DC 15 vehicle Constitution saving throw.
+      On a failed save, a starship expends an extra Power Die, and a Starship (Mech) gains 1 extra Heat. 20 (Int) <strong>81–85</strong> <strong>Failing Systems.</strong> When the ship starts up, roll 1d20.
+      On a 10 or lower, a random system on the ship other than its drive or life support doesn’t function until the ship powers down and restarts. 25 (Int) <strong>86–90</strong> <strong>Sensors Damaged.</strong>
+      The range of the ship’s sensors is halved, and vehicle Wisdom checks to operate the sensors subtract 1d6 from the total. 20 (Int) <strong>91–95</strong> <strong>Weapon Malfunction.</strong> One of
+      the ship’s weapons (randomly determined) functions once, then burns out and is disabled until this flaw is repaired. 25 (Dex) <strong>96–00</strong> Roll twice on this table —</p><h4>v0.2.0</h4>'
+  image: {}
+  video:
+    controls: true
+    volume: 0.5
+  src: null
+  system: {}
+  ownership:
+    default: -1
+  flags: {}
+  category: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!journal.pages!EAjk051lqUlh64S1.F4U9HeS2t9hpsteb'
 folder: null
 flags: {}
 sort: 0

@@ -79,6 +79,7 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
     const shield = this.actor.getFlag(NEON_SHIP, "shieldFocus");
     const btn = (act, label, title, dis = false) => `<button type="button" data-act="${act}" title="${title}" ${dis ? "disabled" : ""}>${label}</button>`;
     const noFwd = s.reverse || s.pivot;
+    const stuntOut = (s.stunts ?? 0) >= (s.dash ? 2 : 1);
     return `<div class="neon-helm-body" style="display:flex;flex-direction:column;gap:6px">
       <p style="margin:0"><b>Speed</b> ${speed} hexes${s.dash ? " (Dash)" : ""} · <b>Used</b> ${s.moved} · <b>Left</b> ${left}<br>
       <b>Facing</b> ${facing} · <b>Last turn</b> ${s.last} hexes${shield ? ` · <b>Shields</b> ${shield}` : ""}${s.freeTurns ? ` · <b>Free turns</b> ${s.freeTurns}` : ""}</p>
@@ -89,20 +90,21 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
         ${btn("turnL", "⟲ Turn Left", "Turn 60° (1 hex of movement, after moving at least 1 hex forward).", !(s.pivot || s.freeTurns || (s.forward && left >= 1)))}
         ${btn("momentum", `⏩ Keep Course (${s.last})`, "Continue the same number of hexes as last turn.", noFwd || !s.last || s.moved || left < s.last)}
         ${btn("turnR", "Turn Right ⟳", "Turn 60° (1 hex of movement, after moving at least 1 hex forward).", !(s.pivot || s.freeTurns || (s.forward && left >= 1)))}
-        ${btn("reverse", "▼ Reverse", "Move 1 hex backward. Costs all movement.", s.moved > 0)}
+        ${btn("drift", "✥ Drift", "Moved no more than 1 hex last turn: spend all movement to move 1 hex in any direction and face any direction.", s.moved > 0 || s.last > 1)}
         ${btn("pivot", "◎ Pivot", "Spend all movement to face any direction.", s.moved > 0)}
         ${btn("loop", "∞ Loop", "12 hexes: end 1 hex behind your start, same facing.", noFwd || left < 12)}
       </div></fieldset>
-      <fieldset><legend>Stunts (vehicle Dexterity check, one per move)</legend><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px">
-        ${btn("tightTurn", "Tight Turn", "Free turn in place: DC 10 for 60°, 15 for 120°, 20 for 180°.", s.stunt)}
-        ${btn("wingover", "Wingover (DC 20)", "End 1 hex behind, facing the opposite way, free.", s.stunt)}
-        ${btn("hardLoop", "Hard Loop (DC 25)", "End 1 hex behind, same facing, free.", s.stunt)}
-        ${btn("pursuit", "Pursuit", "Vehicle Dexterity check; the target makes a vehicle Dexterity save against your total.", s.stunt)}
-        ${btn("skim", "Skimming Run", "DC 10 Gargantuan, 20 Huge, 25 Large target. Fail by more than 5: crash.", s.stunt)}
-        ${btn("landing", "Fast Landing (DC 15)", "Land or dock above 1 hex Speed. Fail by more than 5: crash.", s.stunt)}
+      <fieldset><legend>Stunts (vehicle Dexterity check, one per move, two with Dash)</legend><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px">
+        ${btn("tightTurn", "Tight Turn", "Free turn in place: DC 10 for 60°, 15 for 120°, 20 for 180°.", stuntOut)}
+        ${btn("wingover", "Wingover (DC 20)", "End 1 hex behind, facing the opposite way, free.", stuntOut)}
+        ${btn("hardLoop", "Hard Loop (DC 25)", "End 1 hex behind, same facing, free.", stuntOut)}
+        ${btn("pursuit", "Pursuit", "Vehicle Dexterity check; the target makes a vehicle Dexterity save against your total.", stuntOut)}
+        ${btn("skim", "Skimming Run", "DC 15 Gargantuan, 20 Huge, 25 Large target. Fail by 5 or more: crash.", stuntOut)}
+        ${btn("landing", "Risky Docking (DC 15)", "Land or dock above 1 hex Speed or in complex conditions. Fail by 5 or more: crash.", stuntOut)}
+        ${btn("ram", "Ram", "Fly Speed 4+ hexes: move into the target's hex; the target makes a vehicle Dexterity save against your check.", stuntOut || neonShipHexes(this.actor) < 4)}
       </div></fieldset>
       <div style="display:flex;gap:4px">${btn("dash", s.dash ? "Dash ✓" : "Dash", "The pilot's action: double Speed this turn.", s.dash)}${btn("undo", "Undo", "Undo the last helm move.", !s.log.length)}${btn("newTurn", "New Turn", "Start a new turn (done automatically in combat).")}</div>
-      <p class="hint" style="margin:0">1 hex = 500 ft in atmosphere, 1,500 ft in space. Starship rules are from the Neon Odyssey Pre-Launch playtest.</p>
+      <p class="hint" style="margin:0">1 hex = 500 ft in atmosphere, 1,500 ft in space. Starship rules are from Neon Odyssey Playtest 2 (v0.2.0).</p>
     </div>`;
   }
 
@@ -150,6 +152,7 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
         if ( s.pivot ) {} else if ( s.freeTurns ) s.freeTurns--; else s.moved += 1;
         return this._save(s, { rotation: normDeg(face.ang + 90) }, old);
       }
+      case "drift": { const old = snap(); s.pivot = true; s.moved = this.speed; await this._chat(`${this.token.name} drifts: move it 1 hex in any direction and turn it to face any direction.`); return this._save(s, {}, old); }
       case "reverse": { const old = snap(); s.reverse = true; s.moved = this.speed; return this._save(s, { x: this.token.x - Math.round(h.at(0).dx), y: this.token.y - Math.round(h.at(0).dy) }, old); }
       case "pivot": { const old = snap(); s.pivot = true; s.moved = this.speed; return this._save(s, {}, old); }
       case "loop": { const back = h.at(h.dirs.length / 2); return this._move(s, back, { cost: 12 }); }
@@ -162,31 +165,32 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
       case "tightTurn": {
         const tot = await this._check(null, "Tight Turn"); if ( tot === null ) return;
         const faces = tot >= 20 ? 3 : tot >= 15 ? 2 : tot >= 10 ? 1 : 0;
-        const old = snap(); s.stunt = true; s.freeTurns += faces * (h.dirs.length === 8 ? 1 : 1);
+        const old = snap(); s.stunts = (s.stunts ?? 0) + 1; s.freeTurns += faces * (h.dirs.length === 8 ? 1 : 1);
         await this._save(s, {}, old);
         return this._chat(`Tight Turn: ${tot} — ${faces ? `can turn up to ${faces * 60}° in place for free` : "failed, no free turn"}.`);
       }
       case "wingover": case "hardLoop": {
         const dc = act === "wingover" ? 20 : 25;
         const tot = await this._check(dc, act === "wingover" ? "Wingover" : "Hard Loop"); if ( tot === null ) return;
-        const old = snap(); s.stunt = true;
+        const old = snap(); s.stunts = (s.stunts ?? 0) + 1;
         if ( tot < dc ) { await this._save(s, {}, old); return this._chat(`${act === "wingover" ? "Wingover" : "Hard Loop"} failed (${tot}).`); }
         const back = h.at(h.dirs.length / 2);
         const upd = { x: this.token.x + Math.round(back.dx), y: this.token.y + Math.round(back.dy) };
         if ( act === "wingover" ) upd.rotation = normDeg(back.ang + 90);
         return this._save(s, upd, old);
       }
-      case "pursuit": case "skim": case "landing": {
-        let dc = act === "landing" ? 15 : null, label = { pursuit: "Pursuit", skim: "Skimming Run", landing: "Fast Landing" }[act];
+      case "pursuit": case "skim": case "landing": case "ram": {
+        let dc = act === "landing" ? 15 : null, label = { pursuit: "Pursuit", skim: "Skimming Run", landing: "Risky Docking", ram: "Ram" }[act];
         if ( act === "skim" ) {
           dc = await foundry.applications.api.DialogV2.wait({ window: { title: "Skimming Run" }, content: "<p>Target size (starship scale)?</p>",
-            buttons: [["Gargantuan", 10], ["Huge", 20], ["Large", 25]].map(([l, v]) => ({ action: String(v), label: `${l} (DC ${v})` })) }).catch(() => null);
+            buttons: [["Gargantuan", 15], ["Huge", 20], ["Large", 25]].map(([l, v]) => ({ action: String(v), label: `${l} (DC ${v})` })) }).catch(() => null);
           if ( !dc ) return; dc = Number(dc);
         }
         const tot = await this._check(dc, label); if ( tot === null ) return;
-        const old = snap(); s.stunt = true; await this._save(s, {}, old);
+        const old = snap(); s.stunts = (s.stunts ?? 0) + 1; await this._save(s, {}, old);
         if ( act === "pursuit" ) return this._chat(`Pursuit: the target makes a DC ${tot} vehicle Dexterity saving throw. On a failure, ${this.token.name} is in pursuit: it moves with the target and can use a Reaction to fire one front weapon at it.`);
-        if ( tot < dc - 5 ) return this._chat(`${label} failed by more than 5 (${tot}): ${this.token.name} crashes!`);
+        if ( act === "ram" ) return this._chat(`Ram: the target makes a DC ${tot} vehicle Dexterity saving throw. On a failure, ${this.token.name} crashes into it. On a success, ${this.token.name} keeps moving past it or returns to its last hex.`);
+        if ( tot <= dc - 5 ) return this._chat(`${label} failed by more than 5 (${tot}): ${this.token.name} crashes!`);
         if ( act === "skim" && tot >= dc ) return this._chat(`Skimming Run (${tot}): until the end of ${this.token.name}'s next turn it is off sensors and the target's weapons can't target it.`);
       }
     }
@@ -221,6 +225,16 @@ Hooks.on("combatTurnChange", async (combat, prior, current) => {
   if ( !t || !neonIsShip(t.actor) ) return;
   const s = neonHelmState(t);
   await t.update({ [`flags.${NEON_SHIP}.helm`]: { ...neonHelmState({ getFlag: () => null }), last: s.moved } });
+  const pd = t.actor.items.find(i => i.name === "Power Dice"), heat = t.actor.getFlag(NEON_SHIP, "maxHeat");
+  if ( pd?.system.uses?.spent > 0 && !heat ) {
+    const auto = !s.pdSpent, r = auto ? null : await new Roll("1d6").evaluate();
+    if ( auto || r.total >= 5 ) await pd.update({ "system.uses.spent": pd.system.uses.spent - 1 });
+    ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ token: t }), whisper: ChatMessage.getWhisperRecipients("GM").map(u => u.id), content: `<p><strong>${t.name}</strong> Power Dice: ${auto || r.total >= 5 ? "regains 1 die" : "no die regained"}${r ? ` (d6: ${r.total})` : ""}.</p>` });
+  } else if ( heat && pd?.system.uses?.spent > 0 ) {
+    const r = await new Roll("1d6").evaluate();
+    if ( r.total >= 5 ) await pd.update({ "system.uses.spent": pd.system.uses.spent - 1 });
+    ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ token: t }), whisper: ChatMessage.getWhisperRecipients("GM").map(u => u.id), content: `<p><strong>${t.name}</strong> Heat: ${r.total >= 5 ? "vents 1 Heat" : "no Heat vented"} (d6: ${r.total}).</p>` });
+  }
   if ( s.moved && !s.reverse && !s.pivot ) ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ token: t }), whisper: ChatMessage.getWhisperRecipients("GM").map(u => u.id), content: `<p><strong>${t.name}</strong> keeps moving ${s.moved} hexes forward unless its pilot changes course (Helm → Keep Course).</p>` });
 });
 

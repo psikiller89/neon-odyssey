@@ -29,7 +29,7 @@ system:
           max: null
           mode: 0
     dex:
-      value: 18
+      value: 16
       proficient: 0
       max: null
       bonuses:
@@ -80,7 +80,7 @@ system:
           max: null
           mode: 0
     wis:
-      value: 10
+      value: 12
       proficient: 0
       max: null
       bonuses:
@@ -130,16 +130,16 @@ system:
       speeds:
         fly: '6000'
     ac:
-      flat: 23
+      flat: 15
       calc: flat
-      motionless: 19 while stationary
+      motionless: ''
     hp:
-      value: 50
-      max: 50
-      temp: 30
+      value: 38
+      max: 38
+      temp: 28
       tempmax: 0
       dt: 15
-      mt: 20
+      mt: 10
     actions:
       stations: true
       thresholds:
@@ -166,12 +166,18 @@ system:
       value: 4
   details:
     biography:
-      value: <p>Interceptors are fast, agile starfighters for fast strikes against fighters, weapon emplacements or ground vehicles, and ideal for destroying incoming missiles and torpedoes.</p><p><strong>Class</strong>
-        Light Starfighter (Tiny Starship). <strong>Crew</strong> 1. <strong>Initiative</strong> +4 plus PB. <strong>Power Dice</strong> 3d6. <strong>SP</strong> 30 (Damage Threshold 15) — Shield Points
-        are the Temporary HP. <strong>Speed</strong> Fly 12 hexes (500 ft per hex in atmosphere). <strong>Sensors</strong> 50 hexes; Passive Perception 10 plus crew’s PB.</p><p><em>From the earlier Neon
-        Odyssey playtest (starship rules).</em></p>
+      value: <p><strong>Tiny Starship (Light Starfighter)</strong></p><p>Interceptor Interceptor Tiny Starship (Light Starfighter) AC 15 Initiative +3 plus pilot’s PB Power Dice 3d4 SP 28 HP 38 (Mishap
+        Threshold 10) Speed 0 ft., Fly 12 hexes (Cruise 1,100 mph) MOD SAVE MOD SAVE MOD SAVE STR 14 +2 +2 DEX 16 +3 +3 CON 12 +1 +1 INT 10 +0 +0 WIS 12 +1 +1 CHA 10 +0 +0 Add pilot’s PB to saves if proficient
+        with the vehicle Immunities Poison, Psychic Cargo Capacity 100 lb. Passengers 0 Sensors 50 hexes; Passive Perception 11 plus crew’s PB Crew 1 Core 1 </p>
       public: ''
     type: space
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Outrunner''s Handbook'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
   source:
     revision: 1
     rules: '2024'
@@ -307,987 +313,17 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: 536nfJ8myy50Sb78
-  name: Controls
+- _id: tPqPL7D52g9hfjof
+  name: Radiant damage
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p>Drive or pilot the vehicle (requires 1 crew). The driver can use its movement to move the vehicle up to its Speed, and its action to make the vehicle Dash, Disengage, Dodge or Hide, or Attack
-        with weapons operated from the Controls.</p>
-      chat: ''
-    type:
-      value: vehicle
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: ''
-      value: null
-      condition: ''
-    activities:
-      w1bbLf7GMMX5p3IW:
-        _id: w1bbLf7GMMX5p3IW
-        type: utility
-        name: Start / Stop Engine
-        img: ''
-        sort: 0
-        activation:
-          type: bonus
-          value: null
-          override: false
-          condition: ''
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets: []
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects: []
-        range:
-          units: self
-          override: false
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: self
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        flags: {}
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-      DaiO9g46rwWE7mfK:
-        _id: DaiO9g46rwWE7mfK
-        type: utility
-        name: Dash
-        img: ''
-        sort: 0
-        activation:
-          type: action
-          value: null
-          override: false
-          condition: ''
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets: []
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects: []
-        range:
-          units: self
-          override: false
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: self
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        flags: {}
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-      YWIR44zx4LgQHheT:
-        _id: YWIR44zx4LgQHheT
-        type: utility
-        name: Disengage
-        img: ''
-        sort: 0
-        activation:
-          type: action
-          value: null
-          override: false
-          condition: ''
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets: []
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects: []
-        range:
-          units: self
-          override: false
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: self
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        flags: {}
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-      GpUUtCvkVa6fGCOg:
-        _id: GpUUtCvkVa6fGCOg
-        type: utility
-        name: Dodge
-        img: ''
-        sort: 0
-        activation:
-          type: action
-          value: null
-          override: false
-          condition: ''
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets: []
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects: []
-        range:
-          units: self
-          override: false
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: self
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        flags: {}
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-      8eBJTrKdHUU7sG2D:
-        _id: 8eBJTrKdHUU7sG2D
-        type: utility
-        name: Hide
-        img: ''
-        sort: 0
-        activation:
-          type: action
-          value: null
-          override: false
-          condition: ''
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets: []
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects: []
-        range:
-          units: self
-          override: false
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: self
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        flags: {}
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-    properties: []
-    requirements: ''
-    identifier: controls
-  _key: '!actors.items!MSYDGrsWMO6DaEeI.536nfJ8myy50Sb78'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: 5fJcUVZElbiLaxJn
-  name: Burst Cannon
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Martial Weapon, Front. Ranged Attack Roll: +4 plus crew’s PB, range 5/20 hexes. Hit: 4d10 + 4 Radiant damage.</p>'
-      chat: ''
-    type:
-      value: vehicle
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: ''
-      value: null
-      condition: ''
-    activities:
-      IQTfYC9o7WfHmE2V:
-        _id: IQTfYC9o7WfHmE2V
-        type: attack
-        name: Burst Cannon
-        img: ''
-        sort: 0
-        activation:
-          type: action
-          value: null
-          override: false
-          condition: ''
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets: []
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects: []
-        range:
-          units: ft
-          value: '2500'
-          long: '10000'
-          override: false
-          special: 5/20 hexes
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: '1'
-            type: creature
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        flags: {}
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-        attack:
-          ability: dex
-          bonus: '@flags.neon-odyssey.crewPB'
-          critical:
-            threshold: null
-          flat: false
-          type:
-            value: ranged
-            classification: weapon
-        damage:
-          critical:
-            bonus: ''
-          includeBase: false
-          parts:
-          - number: 4
-            denomination: 10
-            bonus: '4'
-            types:
-            - radiant
-            custom:
-              enabled: false
-              formula: ''
-            scaling:
-              mode: ''
-              number: null
-              formula: ''
-    properties: []
-    requirements: ''
-    identifier: burst-cannon
-  _key: '!actors.items!MSYDGrsWMO6DaEeI.5fJcUVZElbiLaxJn'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: fhhKwthweiR4pHGD
-  name: Flare Missile
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects:
-  - _id: FU6JwsHF3NQOFGNs
-    name: Torpedo/Missile Hit
-    img: icons/svg/upgrade.svg
-    type: base
-    system:
-      changes: []
-    disabled: false
-    transfer: false
-    duration:
-      units: rounds
-      value: '1'
-      expiry: null
-      expired: false
-    description: <p>Disadvantage on attack rolls until the start of the starfighter’s next turn.</p>
-    tint: '#ffffff'
-    statuses: []
-    sort: 0
-    flags: {}
-    origin: null
-    start: null
-    showIcon: 1
-    folder: null
-    _stats:
-      coreVersion: '14.360'
-      systemId: dnd5e
-      systemVersion: 6.0.6
-      createdTime: null
-      modifiedTime: null
-      lastModifiedBy: null
-      duplicateSource: null
-      exportSource: null
-      compendiumSource: null
-    _key: '!actors.items.effects!MSYDGrsWMO6DaEeI.fhhKwthweiR4pHGD.FU6JwsHF3NQOFGNs'
-  sort: 0
-  system:
-    description:
-      value: '<p>Front; 4 missiles. Fires at a target on its sensors; when it enters the target’s space it attacks. Miss: it keeps tracking and can attack again on the starfighter’s next turn.</p>'
-      chat: ''
-    type:
-      value: vehicle
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: ''
-      value: null
-      condition: ''
-    activities:
-      RamoRfHkDQByN7AW:
-        _id: RamoRfHkDQByN7AW
-        type: attack
-        name: Flare Missile
-        img: ''
-        sort: 0
-        activation:
-          type: action
-          value: null
-          override: false
-          condition: ''
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets:
-          - type: activityUses
-            value: '1'
-            target: ''
-            scaling: {}
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects:
-        - _id: FU6JwsHF3NQOFGNs
-          riders:
-            activity: []
-            effect: []
-            item: []
-        range:
-          units: ft
-          value: '2500'
-          long: '10000'
-          override: false
-          special: 5/20 hexes
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: '1'
-            type: creature
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: '4'
-        flags: {}
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-        attack:
-          ability: none
-          bonus: '12'
-          critical:
-            threshold: null
-          flat: true
-          type:
-            value: ranged
-            classification: weapon
-        damage:
-          critical:
-            bonus: ''
-          includeBase: false
-          parts:
-          - number: 6
-            denomination: 10
-            bonus: ''
-            types:
-            - fire
-            custom:
-              enabled: false
-              formula: ''
-            scaling:
-              mode: ''
-              number: null
-              formula: ''
-    properties: []
-    requirements: ''
-    identifier: flare-missile
-  _key: '!actors.items!MSYDGrsWMO6DaEeI.fhhKwthweiR4pHGD'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: Pa2dJofcCCFxxVIH
-  name: Sensors
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>Operate the starfighter’s sensors (requires 1 crew).</p>
-      chat: ''
-    type:
-      value: vehicle
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: ''
-      value: null
-      condition: ''
-    activities:
-      d1zpcd7M9EV02KzD:
-        _id: d1zpcd7M9EV02KzD
-        type: check
-        name: 'Sensors: Search'
-        img: ''
-        sort: 0
-        activation:
-          type: action
-          value: null
-          override: false
-          condition: ''
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets: []
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects: []
-        range:
-          units: self
-          override: false
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: self
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        flags: {}
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-        check:
-          ability: wis
-          associated:
-          - cmp
-          dc:
-            calculation: ''
-            formula: ''
-      F5bRft304SZoGSux:
-        _id: F5bRft304SZoGSux
-        type: check
-        name: 'Sensors: Scan (DC 10, Advantage)'
-        img: ''
-        sort: 0
-        activation:
-          type: action
-          value: null
-          override: false
-          condition: ''
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets: []
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects: []
-        range:
-          units: self
-          override: false
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: self
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        flags: {}
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-        check:
-          ability: wis
-          associated:
-          - cmp
-          dc:
-            calculation: ''
-            formula: '10'
-    properties: []
-    requirements: ''
-    identifier: sensors
-  _key: '!actors.items!MSYDGrsWMO6DaEeI.Pa2dJofcCCFxxVIH'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: UAQCfx2LsMuv8PMe
-  name: Shields
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Shield Points (30) are tracked as Temporary Hit Points and absorb damage first. They have their own Damage Threshold. After 1 minute (10 rounds) of game time without taking damage they
-        return to maximum automatically. Use Restore Shield Points to refill them by hand.</p><p><strong>Focus Shields</strong> (Utilize action): double the current and maximum Shield Points and put them
-        on one fire arc; the other three arcs aren''t protected. <strong>Reset Shields</strong> (Utilize action): halve the focused Shield Points and cover all arcs again; the maximum returns to normal.</p>'
-      chat: ''
-    type:
-      value: vehicle
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: ''
-      value: null
-      condition: ''
-    activities:
-      sW1b8oCB2rK91LMg:
-        _id: sW1b8oCB2rK91LMg
-        type: heal
-        name: Restore Shield Points
-        img: ''
-        sort: 0
-        activation:
-          type: special
-          value: null
-          override: false
-          condition: 1 minute without taking damage
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets: []
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects: []
-        range:
-          units: self
-          override: false
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: self
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        flags: {}
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-        healing:
-          number: null
-          denomination: null
-          bonus: ''
-          types:
-          - temphp
-          custom:
-            enabled: true
-            formula: '@flags.neon-odyssey.shieldMax'
-          scaling:
-            mode: ''
-            number: null
-            formula: ''
-      BYNm7X9A9LkfUrua:
-        _id: BYNm7X9A9LkfUrua
-        type: utility
-        name: Focus Shields
-        img: ''
-        sort: 0
-        activation:
-          type: action
-          value: null
-          override: false
-          condition: ''
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets: []
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects: []
-        range:
-          units: self
-          override: false
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: self
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        flags:
-          neon-odyssey:
-            shields: focus
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-      dWVAGcj5NSd8B8lj:
-        _id: dWVAGcj5NSd8B8lj
-        type: utility
-        name: Reset Shields
-        img: ''
-        sort: 0
-        activation:
-          type: action
-          value: null
-          override: false
-          condition: ''
-        consumption:
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-          targets: []
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-          value: ''
-          special: ''
-        effects: []
-        range:
-          units: self
-          override: false
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: self
-          override: false
-          prompt: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        flags:
-          neon-odyssey:
-            shields: reset
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
-    properties: []
-    requirements: ''
-    identifier: shields
-  _key: '!actors.items!MSYDGrsWMO6DaEeI.UAQCfx2LsMuv8PMe'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: OHoEKsJntPngwmfp
-  name: Fine Targeting
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>The Burst Cannon can target creatures and objects that are Huge or smaller.</p>
+      value: '<p>Flare Missile (Martial Weapon, Front; 2 Missiles). The interceptor launches a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it
+        makes the following attack. Ranged Attack Roll: +7. Hit: 16 (3d10) Fire damage, and the target has Disadvantage on attack rolls until the start of the interceptor’s next turn. Miss: The missile
+        continues to track the target but can’t make this attack again until the interceptor’s next turn.</p>'
       chat: ''
     type:
       value: vehicle
@@ -1303,8 +339,8 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: fine-targeting
-  _key: '!actors.items!MSYDGrsWMO6DaEeI.OHoEKsJntPngwmfp'
+    identifier: radiant-damage
+  _key: '!actors.items!MSYDGrsWMO6DaEeI.tPqPL7D52g9hfjof'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -1315,15 +351,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: 4iIg298Do8skemuF
-  name: Jink
+- _id: xi3kUpjzBBp7tN44
+  name: Trigger
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Trigger: the starfighter is hit by an attack roll from its front fire arc. Response: +5 AC against that attack.</p>'
+      value: '<p>The interceptor is hit by an attack roll originating in its front fire arc. Response: The pilot adds +5 to the interceptor’s AC against that attack, possibly causing it to miss. avantris.com/neon-survey</p>'
       chat: ''
     type:
       value: vehicle
@@ -1337,35 +373,31 @@ items:
       value: null
       condition: ''
     activities:
-      V1she1gXoHDrD1cv:
-        _id: V1she1gXoHDrD1cv
+      bPAR9SFIsvRd7clK:
+        _id: bPAR9SFIsvRd7clK
         type: utility
-        name: Jink
-        img: ''
-        sort: 0
+        name: Trigger
         activation:
           type: reaction
           value: null
+          condition: 'The interceptor is hit by an attack roll originating in its front fire arc. Response: The pilot adds +5 to the intercept'
           override: false
-          condition: Hit by an attack roll originating in the front fire arc
         consumption:
+          targets: []
           scaling:
             allowed: false
             max: ''
           spellSlot: false
-          targets: []
         description:
-          chatFlavor: The pilot adds +5 to AC against that attack.
+          chatFlavor: ''
         duration:
           units: inst
           concentration: false
           override: false
-          value: ''
-          special: ''
         effects: []
         range:
-          units: self
           override: false
+          units: self
           special: ''
         target:
           template:
@@ -1375,27 +407,18 @@ items:
           affects:
             choice: false
             count: ''
-            type: self
+            type: ''
+          prompt: true
           override: false
-          prompt: false
         uses:
           spent: 0
           recovery: []
           max: ''
-        flags: {}
-        visibility:
-          level:
-            min: null
-            max: null
-          identifier: ''
-          requireAttunement: false
-          requireIdentification: false
-          requireMagic: false
-        behaviors: []
+        sort: 0
     properties: []
     requirements: ''
-    identifier: jink
-  _key: '!actors.items!MSYDGrsWMO6DaEeI.4iIg298Do8skemuF'
+    identifier: trigger
+  _key: '!actors.items!MSYDGrsWMO6DaEeI.xi3kUpjzBBp7tN44'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -1406,7 +429,401 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: SZGdzoFUQ4p795SZ
+- _id: irOjUK8ogjIcA0kR
+  name: Shields
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>Shield Points (28) are tracked as Temporary Hit Points and absorb damage first.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: shields
+  _key: '!actors.items!MSYDGrsWMO6DaEeI.irOjUK8ogjIcA0kR'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: jf8j7GCWgCk8XT15
+  name: Power Dice
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Power Dice 3d4. At the start of the ship''s turn roll 1d6: on a 5 or 6 regain one expended die (automatic if none were spent since its last turn).</p><p><strong>Boost Engines.</strong>
+        When the ship moves: +1 hex of Speed per die (up to 3) until the end of the turn.</p><p><strong>Dampen Inertia.</strong> The pilot fails a vehicle Dexterity check or saving throw: add the die to
+        the total.</p><p><strong>Isolate Signal.</strong> The ship or an ally on sensors fails an Int/Wis/Cha vehicle check or save: add the die.</p><p><strong>Jam Targeting.</strong> The ship or an ally
+        on sensors is hit by an attack roll: subtract the die from the roll.</p><p><strong>Raise Shields.</strong> Roll any number of dice, adding the Constitution modifier to each: regain that many Shield
+        Points.</p><p><strong>Target Lock.</strong> One of the ship''s weapons misses: add the die to the attack roll.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: '3'
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      yhC0AW7LahaxcssT:
+        _id: yhC0AW7LahaxcssT
+        type: utility
+        name: Boost Engines
+        activation:
+          type: special
+          value: null
+          condition: 'When the ship moves: +1 hex of Speed per die (up to 3) until the end of the turn.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: amount
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d4
+          name: Boost Engines
+          prompt: false
+          visible: true
+      HY0x2zCNlWV8598Y:
+        _id: HY0x2zCNlWV8598Y
+        type: utility
+        name: Dampen Inertia
+        activation:
+          type: reaction
+          value: null
+          condition: 'The pilot fails a vehicle Dexterity check or saving throw: add the die to the total.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: ''
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d4
+          name: Dampen Inertia
+          prompt: false
+          visible: true
+      Br8xZV1u6SxB7QqY:
+        _id: Br8xZV1u6SxB7QqY
+        type: utility
+        name: Isolate Signal
+        activation:
+          type: reaction
+          value: null
+          condition: 'The ship or an ally on sensors fails an Int/Wis/Cha vehicle check or save: add the die.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: ''
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d4
+          name: Isolate Signal
+          prompt: false
+          visible: true
+      pCU1Lg79H6HR1JvM:
+        _id: pCU1Lg79H6HR1JvM
+        type: utility
+        name: Jam Targeting
+        activation:
+          type: reaction
+          value: null
+          condition: 'The ship or an ally on sensors is hit by an attack roll: subtract the die from the roll.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: ''
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d4
+          name: Jam Targeting
+          prompt: false
+          visible: true
+      jz7lxTN6X4tHkFWx:
+        _id: jz7lxTN6X4tHkFWx
+        type: utility
+        name: Raise Shields
+        activation:
+          type: bonus
+          value: null
+          condition: 'Roll any number of dice, adding the Constitution modifier to each: regain that many Shield Points.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: amount
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d4 + @abilities.con.mod
+          name: Raise Shields
+          prompt: false
+          visible: true
+      leKYpI7XrWdavVNo:
+        _id: leKYpI7XrWdavVNo
+        type: utility
+        name: Target Lock
+        activation:
+          type: reaction
+          value: null
+          condition: 'One of the ship''s weapons misses: add the die to the attack roll.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: ''
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d4
+          name: Target Lock
+          prompt: false
+          visible: true
+    properties: []
+    requirements: ''
+    identifier: power-dice
+  _key: '!actors.items!MSYDGrsWMO6DaEeI.jf8j7GCWgCk8XT15'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: pzxcCfnGJZ6d864f
   name: Starship Maneuvers
   type: feat
   img: icons/svg/wing.svg
@@ -2049,7 +1466,7 @@ items:
     properties: []
     requirements: ''
     identifier: sensors
-  _key: '!actors.items!MSYDGrsWMO6DaEeI.SZGdzoFUQ4p795SZ'
+  _key: '!actors.items!MSYDGrsWMO6DaEeI.pzxcCfnGJZ6d864f'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -2064,8 +1481,11 @@ effects: []
 folder: B7KoyN2Wquc83gzV
 flags:
   neon-odyssey:
-    vehicleClass: lightStarfighter
-    shieldMax: 30
+    vehicleClass: light-starfighter
+    shieldMax: 28
+    hexSpeed: 12
+    powerDice: 3d4
+    maxHeat: null
 _stats:
   coreVersion: '14.360'
   systemId: dnd5e
