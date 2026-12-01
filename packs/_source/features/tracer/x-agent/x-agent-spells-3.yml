@@ -4,8 +4,8 @@ type: feat
 img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
-    value: <p>When you reach a Tracer level specified in the X-Agent Spells table, you thereafter always have the listed spells prepared. <em>Protection from Evil and Good</em> <em>Suggestion</em> <em>Magic
-      Circle</em> <em>Banishment</em> <em>Dispel Evil and Good</em></p>
+    value: <p>When you reach a Tracer level specified in the X-Agent Spells table, you thereafter always have the listed spells prepared. <em>Disguise Self</em> <em>Suggestion</em> <em>Magic Circle</em>
+      <em>Banishment</em> <em>Dispel Evil and Good</em></p>
     chat: ''
   source:
     custom: ''
@@ -36,7 +36,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-        - uuid: Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplDisguiseSe
           optional: false
           sort: 0
         optional: false

@@ -4,8 +4,8 @@ type: feat
 img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
-    value: <p>When you reach a Machinist level specified in the Riveter Spells table, you thereafter always have the listed spells prepared. <em>Burning Hands</em>, <em>Withering Lightning</em>* <em>Swirling
-      Shards</em>*<em>, Web</em> <em>Elemental Wrath</em>*<em>, Fireball</em> <em>Tech Overload</em>*, <em>Vitriolic Sphere</em> <em>Concussive Wave</em>*, <em> Indirect Fire</em>*</p>
+    value: <p>When you reach a Machinist level specified in the Riveter Spells table, you thereafter always have the listed spells prepared. <em>Ice Knife</em>, <em>Withering Lightning</em>* <em>Swirling
+      Shards</em>*<em>, Web</em> <em>Elemental Wrath</em>*, <em>Fireball</em> <em>Tech Overload</em>*, <em>Vitriolic Sphere</em> <em>Flame Strike</em>, <em>Indirect Fire</em>*</p>
     chat: ''
   source:
     custom: ''
@@ -36,10 +36,10 @@ system:
       type: ItemGrant
       configuration:
         items:
-        - uuid: Compendium.neon-odyssey.spells.Item.3NqjXkINWCjCeBSt
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplIceKnife00
           optional: false
           sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplBurningHan
+        - uuid: Compendium.neon-odyssey.spells.Item.3NqjXkINWCjCeBSt
           optional: false
           sort: 0
         optional: false
@@ -136,7 +136,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-        - uuid: Compendium.neon-odyssey.spells.Item.a2YDryfII5qpSLAU
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplFlameStrik
           optional: false
           sort: 0
         - uuid: Compendium.neon-odyssey.spells.Item.3Odo96agiczdAv1b

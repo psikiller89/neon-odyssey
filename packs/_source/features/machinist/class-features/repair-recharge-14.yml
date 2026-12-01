@@ -4,8 +4,8 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You can now replenish your repairing energy more rapidly. When you finish a Short Rest, you can regain a number of Rapid Repair dice equal to your Intelligence modifier (minimum of one). Once
-      you use this feature, you can’t use it again until you finish a Long Rest.</p>
+    value: <p>You can now replenish your repairing energy more rapidly. When you finish a Short Rest, you can regain all expended repair dice. Once you use this feature, you can’t use it again until you
+      finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -33,11 +33,11 @@ system:
     lJPKwq09mQqmFTO4:
       _id: lJPKwq09mQqmFTO4
       type: utility
-      name: ''
+      name: Repair Recharge
       activation:
-        type: ''
+        type: special
         value: null
-        condition: ''
+        condition: 'When you finish a Short Rest: regain all expended repair dice'
         override: false
       consumption:
         targets:

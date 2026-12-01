@@ -5,9 +5,9 @@ img: icons/svg/upgrade.svg
 system:
   description:
     value: <p>You gain the power to mark someone’s soul for Discordant corruption. As a Magic action, you can curse a creature you can see within 60 feet of yourself with a mark of your discordant tone.
-      The target must succeed on a Wisdom saving throw against your spell save DC or be cursed for 1 minute. For the duration, the target must subtract 1d4 from D20 Tests, and it takes 2d8 damage at the
-      start of each of its turns. The damage type is determined by your discordant tone.</p><p>Once a creature fails its saving throw against this curse, you can’t use this feature again until you finish
-      a Short or Long Rest.</p>
+      The target must succeed on a Wisdom saving throw against your spell save DC or take 2d8 damage of your Discordant Tone&#x27;s type and become cursed for 1 minute. while cursed, the target must subtract
+      1d4 from D20 Tests.</p><p>For the duration, a cursed target makes a Wisdom saving throw at the end of each of its turns. On a failed save, it takes the damage again. On a successful save, the target
+      takes half as much damage, and the curse ends.</p><p>Once a creature fails its saving throw against this curse, you can’t use this feature again until you finish a Short or Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -105,35 +105,49 @@ system:
         dc:
           calculation: spellcasting
           formula: ''
-    8ly84nOR1BbA8X3a:
-      _id: 8ly84nOR1BbA8X3a
-      type: damage
-      name: 'Mark of Discord: Start of Turn'
-      img: ''
-      sort: 0
+      damage:
+        onSave: half
+        parts:
+        - number: 2
+          denomination: 8
+          bonus: ''
+          types:
+          - cold
+          - acid
+          - lightning
+          - psychic
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+    ei4K3tv90cHS7Pzy:
+      _id: ei4K3tv90cHS7Pzy
+      type: save
+      name: 'Mark of Discord: End of Turn'
       activation:
         type: special
         value: null
+        condition: 'End of each of the cursed target’s turns (success: half damage, curse ends)'
         override: false
-        condition: Start of the cursed creature’s turn
       consumption:
+        targets: []
         scaling:
           allowed: false
           max: ''
         spellSlot: false
-        targets: []
       description:
         chatFlavor: ''
       duration:
         units: inst
         concentration: false
         override: false
-        value: ''
-        special: ''
       effects: []
       range:
-        units: self
         override: false
+        units: self
         special: ''
       target:
         template:
@@ -142,24 +156,15 @@ system:
           type: ''
         affects:
           choice: false
-          count: '1'
-          type: creature
+          count: ''
+          type: ''
+        prompt: true
         override: false
-        prompt: false
       uses:
         spent: 0
         recovery: []
         max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
+      sort: 0
       damage:
         critical:
           allow: false
@@ -180,6 +185,13 @@ system:
             mode: ''
             number: null
             formula: ''
+        onSave: half
+      save:
+        ability:
+        - wis
+        dc:
+          calculation: spellcasting
+          formula: ''
   enchant: {}
   identifier: mark-of-discord
   advancement: {}

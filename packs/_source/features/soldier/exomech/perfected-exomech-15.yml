@@ -1,0 +1,112 @@
+_id: 5FZxPqZX4KDa1SUs
+name: Perfected Exomech
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>You have perfected the design of your exosuit. While your Exosuit Transformation is active, you can use the benefit determined by your Specialized Chassis.</p><p><strong>Bastion.</strong>
+      You have Resistance to damage dealt by a target marked by your Threat Attractor.</p><p><strong>Comet.</strong> When you take the Bonus Action of your Experimental Systems feature, when you move within
+      5 feet of an enemy during that movement you can deal damage to it equal to your Strength or Dexterity modifier (your choice). The damage is of a type dealt by any of your installed Melee weapons,
+      or Bludgeoning (your choice). A creature takes this damage only once per turn.</p><p><strong>Mortar.</strong> The micro rockets of your Experimental Systems feature now create a 30-foot-radius Sphere,
+      and you can exclude any number of creatures you can see from the Sphere. On a failed save, a target’s AC is reduced by 2 until the start of your next turn, or by 1 on a successful one.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Overdrive Expansion'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 15
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Exomech Soldier
+  activities:
+    9joNKN8b5MkimfvA:
+      _id: 9joNKN8b5MkimfvA
+      type: damage
+      name: 'Comet: Rush Damage'
+      activation:
+        type: special
+        value: null
+        condition: Moving within 5 ft of an enemy during Experimental Systems movement (once per creature)
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: null
+          denomination: null
+          bonus: ''
+          types:
+          - bludgeoning
+          custom:
+            enabled: true
+            formula: max(@abilities.str.mod, @abilities.dex.mod)
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+  enchant: {}
+  identifier: perfected-exomech
+  advancement: {}
+effects: []
+folder: X91gcBRCD5t5HCHj
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!5FZxPqZX4KDa1SUs'

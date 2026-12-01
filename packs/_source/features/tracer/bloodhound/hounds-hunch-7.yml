@@ -4,8 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>The telltale signs of where to strike stand out sharply to you. As a Study action, you can assess the resilience of a creature you can see within 60 feet of yourself. Make a DC 15 Intelligence
-      (Investigation) check. On a success, you learn the creature’s Immunities, Resistances, and Vulnerabilities, if any.</p>
+    value: <p>The telltale signs of where to strike stand out sharply to you. You gain the following benefits.</p><p><strong>Threat Profile.</strong> When you successfully scrutinize a creature using your
+      Streetwise Wits, you learn the creature’s Immunities, Resistances, and Vulnerabilities, if any.</p><p><strong>Weak Spot.</strong> Once on your turn, when you hit a creature under the effect of your
+      Streetwise Wits with an attack roll, the target takes an extra 1d8 damage of the weapon’s damage type.</p>
     chat: ''
   source:
     custom: ''

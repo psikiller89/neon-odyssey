@@ -4,9 +4,10 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You hunt with your packmate in perfect sync. When you hit a creature with an attack roll while your protosaur is within 5 feet of the target and the protosaur doesn’t have the Incapacitated
-      condition, the attack deals an extra 1d8 damage of the attack’s normal type.</p><p>In addition, the first time each turn your protosaur hits a creature under the effect of your <em>Hunter’s Mark</em>
-      spell, it deals extra Force damage equal to the bonus damage of that spell.</p>
+    value: <p>You hunt with your packmate in perfect sync. You gain the following benefits.</p><p><strong>Hunter’s Companion.</strong> The first time each turn your protosaur hits a creature under the effect
+      of your <em>Hunter’s </em> <em>Mark</em> spell, it deals extra Force damage equal to the bonus damage of that spell.</p><p><strong>Tandem Hunt.</strong> When you hit a creature with an attack roll
+      while your protosaur is within 5 feet of the target and the protosaur doesn’t have the Incapacitated condition, the attack deals an extra 1d8 damage of the attack’s normal type.</p><p><strong>Tendon
+      Rip.</strong> While a creature has a bleeding wound from your Savage Wound feature, it’s Speed is reduced by 10 feet.</p>
     chat: ''
   source:
     custom: ''

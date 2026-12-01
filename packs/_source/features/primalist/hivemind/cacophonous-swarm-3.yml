@@ -4,17 +4,16 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>The corruptive swarms of Cacophony respond to your every thought. As a Bonus Action, you can expend a use of your Primal Channel to manifest a 10-foot Emanation that takes <em>Bane</em>, <em>Ray
-      of </em> <em>Enfeeblement</em> <em>Faerie Fire</em>, <em>Web</em> <em>Hold Person</em>, <em>Shield</em> <em>Hideous Laughter</em>, <em>Mirror Image</em> <em>Vampiric Touch</em> <em>Fly</em> <em>Lightning
-      Bolt</em> <em>Hypnotic Pattern</em> <em>Blight</em> <em>Vitriolic Sphere</em> <em>Tech Overload</em>* <em>Confusion</em> <em>Cone of Cold</em> <em>Insect Plague</em> <em>Animate Objects</em> <em>Mislead</em>
-      the form of a swarm that aligns with your Discordant Tone. For example, a Hivemind of Instinct might have a swarm of shimmering beetles or biting flies; Entropy might manifest a host of tiny bat-like
-      creatures or a virulent fog; a Thrill swarm might appear as a cloud of aggressive confetti or animated demonic balloon animals; and a Hivemind of Progress might emit a swarm of tiny robotic entities
-      or even an aura of ionized discharges crackling in the air.</p><p>The swarm surrounds you for 10 minutes. It ends early if you dismiss it (no action required), manifest it again, have the Unconscious
-      condition, or die.</p><p>When you manifest the swarm and as a Bonus Action on your subsequent turns, you can choose another creature you can see in the Emanation. The target must succeed on a Constitution
-      saving throw against your spell save DC or take 1d6 Necrotic damage and suffer an additional effect based on your tone.</p><p><strong>Entropy.</strong> The target takes an extra 1d6 Necrotic damage
-      and gains 1 Exhaustion level (this can’t increase the target’s Exhaustion level higher than 1).</p><p><strong>Instinct.</strong> The target has the Restrained condition until the start of your next
-      turn.</p><p><strong>Progress.</strong> The target has the Blinded condition until the start of your next turn.</p><p><strong>Thrill.</strong> The target takes an extra 1d6 Necrotic damage and has
-      the Frightened condition until the start of your next turn.</p>
+    value: <p>The corruptive swarms of Cacophony respond to your every thought. As a Bonus Action, you can expend a use of your Primal Channel to manifest a swarm in your space that aligns with your Discordant
+      Tone. For example, a Hivemind of Instinct might have a swarm of shimmering beetles or biting flies; Entropy might manifest a host of tiny bat-like creatures or a virulent fog; a Thrill swarm might
+      appear as a cloud of aggressive confetti or animated demonic balloon animals; and a Hivemind of Progress might emit a swarm of tiny robotic entities or even an aura of ionized discharges crackling
+      in the air.</p><p>The swarm surrounds and moves with you for 10 minutes. It ends early if you dismiss it (no action required), manifest it again, have the Unconscious condition, or die. For the duration
+      it grants the following benefits.</p><p><strong>Protective Swarm.</strong> You have a +1 bonus to AC. The bonus increases to +2 when you reach Primalist level 10.</p><p><strong>Ravenous Swarm.</strong>
+      When you manifest the swarm and as a Bonus Action on your subsequent turns, you can send the swarm to devour a creature you can see within 30 feet of yourself. The target must succeed on a Constitution
+      saving throw against your spell save DC or take 1d6 Necrotic damage and suffer an additional effect based on your tone. The swarm returns to your space immediately afterwards. <strong>Entropy.</strong>
+      The target takes an extra 1d6 Necrotic damage and gains 1 Exhaustion level (this can’t increase the target’s Exhaustion level higher than 1). <strong>Instinct.</strong> The target has the Restrained
+      condition until the start of your next turn. <strong>Progress.</strong> The target has the Blinded condition until the start of your next turn. <strong>Thrill.</strong> The target takes an extra 1d6
+      Necrotic damage and has the Frightened condition until the start of your next turn.</p>
     chat: ''
   source:
     custom: ''
@@ -66,7 +65,12 @@ system:
         concentration: false
         override: false
         special: ''
-      effects: []
+      effects:
+      - _id: pHcB4tKeI1USTlGi
+        riders:
+          activity: []
+          effect: []
+          item: []
       range:
         units: self
         override: false
@@ -75,15 +79,15 @@ system:
         template:
           contiguous: false
           units: ft
-          type: radius
-          size: '10'
+          type: ''
+          size: ''
           width: ''
           count: ''
           stationary: false
         affects:
-          choice: true
+          choice: false
           count: ''
-          type: creature
+          type: self
         override: false
         prompt: true
       uses:
@@ -100,299 +104,6 @@ system:
         requireIdentification: false
         requireMagic: false
       behaviors: []
-    mywbbJsIItWCYycz:
-      _id: mywbbJsIItWCYycz
-      type: save
-      name: Cacophonous Swarm (1d6)
-      activation:
-        type: bonus
-        value: null
-        override: false
-        condition: Swarm is active
-      consumption:
-        targets: []
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: false
-      description:
-        chatFlavor: ''
-      duration:
-        units: inst
-        concentration: false
-        override: false
-      effects:
-      - _id: MaTQXch9HwqRrZaw
-        riders:
-          activity: []
-          effect: []
-          item: []
-      - _id: jEaZ3hrO4SvVsopa
-        riders:
-          activity: []
-          effect: []
-          item: []
-      - _id: WozgIp4mdRSmNgam
-        riders:
-          activity: []
-          effect: []
-          item: []
-      - _id: b8QKKsca5ydUJ5RK
-        riders:
-          activity: []
-          effect: []
-          item: []
-      range:
-        value: '10'
-        units: ft
-        special: ''
-        override: false
-      target:
-        template:
-          contiguous: false
-          units: ft
-          type: ''
-        affects:
-          choice: false
-          count: '1'
-          type: creature
-        override: false
-        prompt: false
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      sort: 0
-      save:
-        ability:
-        - con
-        dc: &id001
-          calculation: spellcasting
-          formula: ''
-      damage:
-        critical:
-          allow: false
-          bonus: ''
-        parts:
-        - number: 1
-          denomination: 6
-          bonus: ''
-          types:
-          - necrotic
-          - cold
-          - acid
-          - lightning
-          - psychic
-          custom:
-            enabled: false
-            formula: ''
-          scaling:
-            mode: ''
-            number: null
-            formula: ''
-        onSave: none
-      visibility:
-        level:
-          min: null
-          max: 5
-        identifier: primalist
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-    H2javvTWMoiUInms:
-      _id: H2javvTWMoiUInms
-      type: save
-      name: Cacophonous Swarm (2d6)
-      activation:
-        type: bonus
-        value: null
-        override: false
-        condition: Swarm is active
-      consumption:
-        targets: []
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: false
-      description:
-        chatFlavor: ''
-      duration:
-        units: inst
-        concentration: false
-        override: false
-      effects:
-      - _id: MaTQXch9HwqRrZaw
-        riders:
-          activity: []
-          effect: []
-          item: []
-      - _id: jEaZ3hrO4SvVsopa
-        riders:
-          activity: []
-          effect: []
-          item: []
-      - _id: WozgIp4mdRSmNgam
-        riders:
-          activity: []
-          effect: []
-          item: []
-      - _id: b8QKKsca5ydUJ5RK
-        riders:
-          activity: []
-          effect: []
-          item: []
-      range:
-        value: '15'
-        units: ft
-        special: ''
-        override: false
-      target:
-        template:
-          contiguous: false
-          units: ft
-          type: ''
-        affects:
-          choice: false
-          count: '1'
-          type: creature
-        override: false
-        prompt: false
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      sort: 0
-      save:
-        ability:
-        - con
-        dc: *id001
-      damage:
-        critical:
-          allow: false
-          bonus: ''
-        parts:
-        - number: 2
-          denomination: 6
-          bonus: ''
-          types:
-          - necrotic
-          - cold
-          - acid
-          - lightning
-          - psychic
-          custom:
-            enabled: false
-            formula: ''
-          scaling:
-            mode: ''
-            number: null
-            formula: ''
-        onSave: none
-      visibility:
-        level:
-          min: 6
-          max: 13
-        identifier: primalist
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-    uKqm3lYGFJK2sC69:
-      _id: uKqm3lYGFJK2sC69
-      type: save
-      name: Cacophonous Swarm (4d6)
-      activation:
-        type: bonus
-        value: null
-        override: false
-        condition: Swarm is active
-      consumption:
-        targets: []
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: false
-      description:
-        chatFlavor: ''
-      duration:
-        units: inst
-        concentration: false
-        override: false
-      effects:
-      - _id: MaTQXch9HwqRrZaw
-        riders:
-          activity: []
-          effect: []
-          item: []
-      - _id: jEaZ3hrO4SvVsopa
-        riders:
-          activity: []
-          effect: []
-          item: []
-      - _id: WozgIp4mdRSmNgam
-        riders:
-          activity: []
-          effect: []
-          item: []
-      - _id: b8QKKsca5ydUJ5RK
-        riders:
-          activity: []
-          effect: []
-          item: []
-      range:
-        value: '15'
-        units: ft
-        special: ''
-        override: false
-      target:
-        template:
-          contiguous: false
-          units: ft
-          type: ''
-        affects:
-          choice: false
-          count: '1'
-          type: creature
-        override: false
-        prompt: false
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      sort: 0
-      save:
-        ability:
-        - con
-        dc: *id001
-      damage:
-        critical:
-          allow: false
-          bonus: ''
-        parts:
-        - number: 4
-          denomination: 6
-          bonus: ''
-          types:
-          - necrotic
-          - cold
-          - acid
-          - lightning
-          - psychic
-          custom:
-            enabled: false
-            formula: ''
-          scaling:
-            mode: ''
-            number: null
-            formula: ''
-        onSave: half
-      visibility:
-        level:
-          min: 14
-          max: null
-        identifier: primalist
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
     A1b8l03dBTYVeyzW:
       _id: A1b8l03dBTYVeyzW
       type: damage
@@ -465,6 +176,180 @@ system:
             mode: ''
             number: null
             formula: ''
+    Tz5mJ5vlYckijeNl:
+      _id: Tz5mJ5vlYckijeNl
+      type: save
+      name: Ravenous Swarm (1d6)
+      activation:
+        type: bonus
+        value: null
+        condition: When you manifest the swarm, and as a Bonus Action on later turns
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+      - _id: MaTQXch9HwqRrZaw
+        riders:
+          activity: []
+          effect: []
+          item: []
+      - _id: jEaZ3hrO4SvVsopa
+        riders:
+          activity: []
+          effect: []
+          item: []
+      - _id: WozgIp4mdRSmNgam
+        riders:
+          activity: []
+          effect: []
+          item: []
+      - _id: b8QKKsca5ydUJ5RK
+        riders:
+          activity: []
+          effect: []
+          item: []
+      range:
+        override: false
+        units: ft
+        value: '30'
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: 1
+          denomination: 6
+          bonus: ''
+          types:
+          - necrotic
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        onSave: none
+      save:
+        ability:
+        - con
+        dc:
+          calculation: spellcasting
+          formula: ''
+    yMBQ9tHSku8WOo8m:
+      _id: yMBQ9tHSku8WOo8m
+      type: save
+      name: Ravenous Swarm (2d6, Tide of Discord)
+      activation:
+        type: bonus
+        value: null
+        condition: Swarming Corruption
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+      - _id: MaTQXch9HwqRrZaw
+        riders:
+          activity: []
+          effect: []
+          item: []
+      - _id: jEaZ3hrO4SvVsopa
+        riders:
+          activity: []
+          effect: []
+          item: []
+      - _id: WozgIp4mdRSmNgam
+        riders:
+          activity: []
+          effect: []
+          item: []
+      - _id: b8QKKsca5ydUJ5RK
+        riders:
+          activity: []
+          effect: []
+          item: []
+      range:
+        override: false
+        units: ft
+        value: '60'
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: 2
+          denomination: 6
+          bonus: ''
+          types:
+          - necrotic
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        onSave: none
+      save:
+        ability:
+        - con
+        dc:
+          calculation: spellcasting
+          formula: ''
   enchant: {}
   identifier: cacophonous-swarm
   advancement: {}
@@ -605,6 +490,45 @@ effects:
     exportSource: null
     compendiumSource: null
   _key: '!items.effects!xDDIgCFP2c5oQit3.b8QKKsca5ydUJ5RK'
+- _id: pHcB4tKeI1USTlGi
+  name: Protective Swarm
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.attributes.ac.bonus
+      value: 1 + min(1, floor(@classes.primalist.levels / 10))
+      priority: null
+      type: add
+      phase: initial
+      _id: PrhJY0L4u6g8E66D
+  disabled: false
+  transfer: false
+  duration:
+    value: 10
+    units: minutes
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!xDDIgCFP2c5oQit3.pHcB4tKeI1USTlGi'
 folder: 7uUFt7ms4ofJUUpP
 sort: 0
 _stats:

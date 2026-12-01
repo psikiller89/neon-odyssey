@@ -4,9 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: '<p>Your powers of observation let no detail escape your notice. As a Bonus Action, you can cast one of the following spells without a spell slot: <em>Clairvoyance</em>, <em>Locate Creature</em>,
-      <em>Locate </em> <em>Object</em>, or <em>See Invisibility</em>. When you cast a spell this way, it requires no Material components, and you can’t cast a spell with this feature again until you finish
-      a Long Rest.</p>'
+    value: '<p>Your powers of observation let no detail escape your notice. If you have spell slots of the appropriate level, you always have the following spells prepared: <em>Clairvoyance</em>, <em>Locate
+      Creature</em>, <em>Locate Object</em>, and <em>See Invisibility</em>.</p><p>As a Bonus Action, you can cast one of these spells without a spell slot or Material components. Once you cast a spell in
+      this way, you can’t do so again until you finish a Long Rest.</p>'
     chat: ''
   source:
     custom: ''
@@ -161,6 +161,144 @@ system:
       behaviors: []
       spell:
         uuid: Compendium.dnd5e.spells24.Item.phbsplLocateCrea
+        challenge:
+          override: false
+        properties:
+        - vocal
+        - somatic
+        spellbook: false
+        ability: ''
+        level: 4
+    XBaRKYBwrQ5o02r9:
+      _id: XBaRKYBwrQ5o02r9
+      type: cast
+      name: Locate Object
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        value: ''
+        special: ''
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: self
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      flags: {}
+      visibility:
+        level:
+          min: null
+          max: null
+        identifier: ''
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+      spell:
+        uuid: Compendium.dnd5e.spells24.Item.phbsplLocateObje
+        challenge:
+          override: false
+        properties:
+        - vocal
+        - somatic
+        spellbook: false
+        ability: ''
+        level: 4
+    i4KOZuqeRFfAFKrq:
+      _id: i4KOZuqeRFfAFKrq
+      type: cast
+      name: See Invisibility
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        value: ''
+        special: ''
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: self
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      flags: {}
+      visibility:
+        level:
+          min: null
+          max: null
+        identifier: ''
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+      spell:
+        uuid: Compendium.dnd5e.spells24.Item.phbsplSeeInvisib
         challenge:
           override: false
         properties:

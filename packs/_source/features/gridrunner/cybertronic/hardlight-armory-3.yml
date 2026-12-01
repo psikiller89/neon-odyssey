@@ -4,13 +4,13 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You can render digital armaments out of Hypergrid hardlight. Your creations with this feature shed Dim Light in a 10-foot radius, in a color of your choice. As a Bonus Action, you create one
-      of the options below of your choice that lasts for 10 minutes or until you use this feature again.</p><p>You can use this feature twice, and you regain all expended uses when you finish a Short or
-      Long Rest. You can regain one expended use by expending a spell slot (no action required).</p><p><strong>Digi-Disc.</strong> A Tiny disc of neon hardlight appears, floating around you. When you activate
-      this option and as a Bonus Action on your subsequent turns while it lasts, you can make a ranged spell attack, firing a bolt of data-infused light with a range of 60 feet. On a hit, the target takes
-      Force damage equal to 1d8 plus your Intelligence modifier.</p><p><strong>Gridblade.</strong> A blade or similar armament appears around your hand. When you activate this option and as a Bonus Action
-      on your subsequent turns while it lasts, you can make a melee spell attack using the gridblade. On a hit, the target takes Force damage equal to 1d8 plus your Intelligence modifier, and it can’t make
-      Opportunity Attacks until the start of your next turn.</p>
+    value: <p>You can render digital armaments out of Hypergrid hardlight. You always have the <em>Mage Armor</em> spell prepared. As a Bonus Action, you can create a digital arsenal that lasts for 10 minutes
+      or until you use this feature again. Your creations with this feature shed Dim Light in a 10-foot radius, in a color of your choice.</p><p>While the arsenal is active, you gain the following benefits.
+      You can use this feature a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long Rest. You regain one expended use when you
+      use Cashe Refresh.</p><p><strong>Digital Deflection.</strong> You have a +2 bonus to Armor Class while you are the target of the <em>Mage Armor</em> spell.</p><p><strong>Gridblade.</strong> You conjure
+      an armament of Hypergrid hardlight. You decide how it looks—they often take the form of a blade or similar construction around the hand, or an orbiting disc of hardlight. The Gridblade is a Simple
+      Melee weapon with the Thrown property and a range of 120 feet. You can use your Intelligence modifier for attack and damage rolls with it. On a hit, the target takes Force damage equal to 1d8 plus
+      your Intelligence modifier, and it can’t make Opportunity Attacks until the start of its next turn. Immediately after hitting or missing with a ranged attack, the weapon returns to your hand.</p>
     chat: ''
   source:
     custom: ''
@@ -20,10 +20,10 @@ system:
     rules: '2024'
     revision: 1
   uses:
-    max: '2'
+    max: max(1, @abilities.int.mod)
     spent: 0
     recovery:
-    - period: sr
+    - period: lr
       type: recoverAll
   type:
     value: class
@@ -37,8 +37,8 @@ system:
   activities:
     yAzlNM5Li4GCbrls:
       _id: yAzlNM5Li4GCbrls
-      type: attack
-      name: ''
+      type: utility
+      name: Create Digital Arsenal
       activation:
         type: bonus
         value: null
@@ -81,20 +81,11 @@ system:
         recovery: []
         max: ''
       sort: 0
-      attack:
-        ability: ''
-        bonus: ''
-        critical:
-          threshold: null
-        flat: false
-        type:
-          value: ranged
-          classification: spell
-      damage:
-        critical:
-          bonus: ''
-        includeBase: false
-        parts: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
   enchant: {}
   identifier: hardlight-armory
   advancement: {}

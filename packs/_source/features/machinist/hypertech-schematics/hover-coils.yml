@@ -4,8 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: '<p><em>Prerequisite: Level 5+ Machinist</em></p><p><strong>Gear:</strong> Belt; boots; device The item gains 1 charge and regains its expended charge daily at dawn. A creature wearing the item
-      can expend 1 charge to cast <em>Levitate</em> on itself without a spell slot. When you use the item to cast the spell, the charge isn’t expended.</p>'
+    value: '<p><em>Prerequisite: Level 5+ Machinist</em></p><p><strong>Gear:</strong> Belt; boots; device A creature wearing the enhanced item can cast <em>Levitate</em> on itself without a spell slot.
+      Once the item has been used to cast the spell, it can’t do so again until the next dawn.</p><p>When you use the item to cast the spell, the use isn’t expended, but no other creature can use it until
+      the next dawn.</p>'
     chat: ''
   source:
     custom: ''

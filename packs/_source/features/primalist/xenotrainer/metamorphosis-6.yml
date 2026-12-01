@@ -4,10 +4,13 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Your bond with your xenomon deepens, and they metamorphosize into their next stage, granting the following benefits.</p><p><strong>Second Stage.</strong> The size of each of your xenomon increases
-      to Medium and it Hit Dice becomes d8s.</p><p><strong>Switch Out.</strong> As a Bonus Action while you have a xenomon summoned, you can replace it with a different xenomon. Each creature (other than
-      you) in a 10-foot Emanation originating from the new xenomon must succeed on a Dexterity saving throw against your spell save DC or take 2d6 damage of the same type the xenomon’s Elemental attack
-      deals. You can command the xenomon as part of the same Bonus Action.</p>
+    value: '<p>Your bond with your xenomon deepens, and they metamorphosize into their next stage, granting the following benefits.</p><p><strong>Second Stage.</strong> Your xenomon’s Hit Dice become d8s.
+      When you summon a xenomon, you can increase its size to Medium.</p><p><strong>Switch Out.</strong> As a Bonus Action while you have a xenomon summoned, you can change its form to one of the other
+      stat blocks. When you do, you can expend a number of its Hit Dice up to your Wisdom modifier (minimum of 1). For each Hit Die expended, you can roll it to restore Hit Points as if it finished a Short
+      Rest, or you can end one of the following conditions affecting it: Charmed, Frightened, Poisoned, Stunned.</p><p>Each creature (other than you) in a 10-foot Emanation originating from the new xenomon
+      must succeed on a Dexterity saving throw against your spell save DC or take 2d6 damage of the same type the xenomon’s Elemental attack deals.</p><p>You can command the xenomon as part of the same
+      Bonus Action.</p><p>You can use this Bonus Action twice, and you regain all expended uses when you finish a Long Rest or when you summon a new xenomon.</p><p><strong>Synchronize.</strong> You can
+      cast spells as if you were in your xenomon’s space.</p>'
     chat: ''
   source:
     custom: ''
@@ -17,9 +20,11 @@ system:
     rules: '2024'
     revision: 1
   uses:
-    max: ''
+    max: '2'
     spent: 0
-    recovery: []
+    recovery:
+    - period: lr
+      type: recoverAll
   type:
     value: class
     subtype: ''
@@ -40,7 +45,11 @@ system:
         condition: Replace your summoned xenomon (damage type of the new xenomon)
         override: false
       consumption:
-        targets: []
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling: {}
         scaling:
           allowed: false
           max: ''

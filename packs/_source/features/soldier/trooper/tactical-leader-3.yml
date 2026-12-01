@@ -4,16 +4,21 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You can lead your team through battle and other high-pressure situations. You teach them tactics that are fueled by special dice called Tactical Dice. You can choose yourself as a target of
-      tactics.</p><p>You have four Tactical Dice, which are d6s. You regain all expended Tactical Dice when you finish a Short or Long Rest.</p><p>You gain an additional Tactical Die when you reach Soldier
-      levels 7 (five dice total) and 15 (six dice total).</p><p><strong>Advance.</strong> As a Bonus Action, you can expend one Tactical Die to choose one ally within 30 feet of yourself that can see or
-      hear you. The chosen creature can take a Reaction to move up to its Speed, gaining your Tactical Die as a bonus to its AC against Opportunity Attacks until the end of the turn. If a creature makes
-      an Opportunity Attack against your target and misses, attack rolls against that creature have Advantage until the end of your next turn.</p><p><strong>Focus Fire.</strong> As a Bonus Action, you can
-      expend one Tactical Die to choose two allies within 30 feet of yourself that can see or hear you. One target can add your Tactical Die to one attack roll it makes before the end of its next turn.
-      The other target can add your Tactical Die to one damage roll it makes before the end of its next turn.</p><p><strong>Hold Position.</strong> As a Bonus Action, you can expend one Tactical Die to
-      choose two allies within 30 feet of yourself that are within 5 feet of each other. Each chosen creature that can see or hear you gains Temporary Hit Points equal to two rolls of your Tactical Die.</p><p><strong>Push
-      Through.</strong> When you or one of your allies within 30 feet of yourself that can see or hear you makes an ability check that uses a skill proficiency, you can take a Reaction to expend one Tactical
-      Die, which the target adds to its roll.</p>
+    value: <p>You can lead your team through battle and other highpressure situations through the use of tactical commands called Formations. As a Bonus Action, you can enter a Formation for 1 minute. It
+      ends early if you enter a different Formation, you have the Unconscious condition, or you die. For the duration, you project an aura of command in a 30foot Emanation originating from yourself. Choose
+      one of the Formations below and gain its benefits.</p><p>You can enter a Formation twice, and you regain all expended uses when you finish a Short or Long Rest. You can also expend a use of your Frontline
+      Rally feature to use it again.</p><p><strong>Strike Formation.</strong> Offensive tactics grant you the following benefits. <strong>Focus Fire.</strong> When you activate this Formation, or as a Bonus
+      Action on a later turn, choose yourself or an ally in your aura. It adds 1d6 to the next attack roll it makes before the start of your next turn. <strong>On Target.</strong> When you or an ally in
+      your aura makes a damage roll, you can take a Reaction to encourage the target. It can then reroll the damage roll and choose which total to use. <strong>Training Drills.</strong> Once per turn, when
+      you or an ally in your aura hits with an attack roll, it can activate the Push, Slow, or Vex mastery property instead of another mastery property it’s using, even if it didn’t hit with a weapon.</p><p><strong>Shield
+      Formation.</strong> Defensive tactics grant you the following benefits. <strong>Bolster.</strong> When you activate this Formation, or as a Bonus Action on a later turn, choose yourself or an ally
+      in your aura. It gains Temporary Hit Points equal to 1d6 plus half your Soldier level (round down). <strong>Timely Warning.</strong> When you or an ally in your aura is hit by an attack roll, you
+      can take a Reaction to add 1d6 to the target’s AC, possibly causing the attack to miss. <strong>Hold the Line.</strong> You and each ally in your aura have Advantage on saving throws against the Frightened
+      condition and against being moved against your will.</p><p><strong>Skirmish Formation.</strong> Maneuvering tactics grant you the following benefits. <strong>Advance. </strong> When you activate this
+      Formation, or as a Bonus Action on a later turn, choose yourself or one ally in your aura that can see or hear you. The target can take a Reaction to move up to its Speed. Opportunity Attacks against
+      it during this movement subtract 1d6 from the total. <strong>Cover Order.</strong> When you or an ally in your aura fails a Dexterity saving throw, you can take a reaction to add 1d6 to the total,
+      possibly causing it to succeed. <strong>Swift Cadence.</strong> Your Speed increases by 5 feet. Whenever an ally enters your aura for the first time on a turn or starts its turn there, the ally’s
+      Speed increases by 5 feet until the end of its next turn.</p>
     chat: ''
   source:
     custom: ''
@@ -23,12 +28,10 @@ system:
     rules: '2024'
     revision: 1
   uses:
-    max: '@scale.trooper.dice'
+    max: '2'
     spent: 0
     recovery:
     - period: sr
-      type: recoverAll
-    - period: lr
       type: recoverAll
   type:
     value: class

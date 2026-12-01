@@ -4,9 +4,11 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: '<p>You have brewed a particularly volatile toxin that induces an involuntary rage. You gain the following Dirty Trick option.</p><p><strong>Berserk Toxin (Cost: 3d6).</strong> The target must
-      succeed on a Wisdom saving throw or take a Reaction to make one attack against one of its allies. If it has no allies within its reach or range, it wastes its Reaction (if it has one) and takes 2d6
-      Psychic damage.</p>'
+    value: '<p>You have brewed particularly volatile toxins that induce crippling effects. You gain the following Dirty Trick options.</p><p><strong>Berserk Toxin (Cost: 3d6).</strong> The target must succeed
+      on a Wisdom saving throw or take a Reaction to make one attack against one of its allies. If it has no allies within its reach or range, it wastes its Reaction (if it has one) and takes 2d6 Psychic
+      damage.</p><p><strong>Null Suspension (Cost: 4d6).</strong> Until the start of your next turn, when the target casts a spell, it must succeed on a Charisma saving throw or the spell fails (the spell
+      slot or use isn’t wasted).</p><p><strong>Panic Agent (Cost: 4d6).</strong> The target must succeed on a Wisdom saving throw or have the Frightened condition until the start of your next turn, and
+      it must immediately take a Reaction to move as far as it can away from you, up to its Speed.</p>'
     chat: ''
   source:
     custom: ''

@@ -4,9 +4,9 @@ type: subclass
 img: modules/neon-odyssey/icons/subclasses/echo.webp
 system:
   description:
-    value: <p><em>Tamper with the Timeline to Rewind Fate</em> While time flows in one set direction for nearly all things in the galaxy, Echoes can manipulate their place in the timeline. They can glimpse
-      alternative possibilities, skipping forward or rewinding to make their preferred future a reality. Some Echoes deliberately sought to control the force of time, but many unlocked their abilities through
-      accidental meddling in powers they did not fully comprehend.</p>
+    value: <p><em>Tamper with the Timeline to </em> <em>Rewind Fate</em> While time flows in one set direction for nearly all things in the galaxy, Echoes can manipulate their place in the timeline. They
+      can glimpse alternative possibilities, skipping forward or rewinding to make their preferred future a reality. Some Echoes deliberately sought to control the force of time, but many unlocked their
+      abilities through accidental meddling in powers they did not fully comprehend.</p>
     chat: ''
   source:
     custom: ''
@@ -29,24 +29,13 @@ system:
         - uuid: Compendium.neon-odyssey.features.Item.mUmZ0Dd2zTFTGXEx
           optional: false
           sort: 0
-        optional: false
-        spell: null
-      value: {}
-      level: 3
-      title: Subclass Features
-      hint: ''
-    9wZMhlZZJJcroRKh:
-      _id: 9wZMhlZZJJcroRKh
-      type: ItemGrant
-      configuration:
-        items:
-        - uuid: Compendium.neon-odyssey.features.Item.4fbn8T4SOJKaLipL
+        - uuid: Compendium.neon-odyssey.features.Item.d3Bq6lQjqX1bciEV
           optional: false
           sort: 0
         optional: false
         spell: null
       value: {}
-      level: 9
+      level: 3
       title: Subclass Features
       hint: ''
     oAI5x9YNt6zsKbAg:
@@ -75,6 +64,20 @@ system:
         spell: null
       value: {}
       level: 17
+      title: Subclass Features
+      hint: ''
+    445iCkApJauuVmhA:
+      _id: 445iCkApJauuVmhA
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.features.Item.4fbn8T4SOJKaLipL
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 6
       title: Subclass Features
       hint: ''
   spellcasting:

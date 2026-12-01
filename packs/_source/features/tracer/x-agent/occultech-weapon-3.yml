@@ -5,10 +5,13 @@ img: icons/svg/upgrade.svg
 system:
   description:
     value: <p>You have access to esoteric, alien, or occult technology. When you finish a Long Rest, you can integrate this strange technology into a weapon to create an occultech weapon. If you make an
-      occultech weapon while you already have one, the first weapon is no longer an occultech weapon. Your occultech weapon gains the following benefits.</p><p><strong>Occult Round.</strong> Choose a level
-      1 spell from the Cryptist spell list such as <em>Withering Lightning</em>*; you always have that spell prepared. While you are holding the weapon, you can cast that spell once without a spell slot,
-      and you regain the ability to do so when you finish a Long Rest.</p><p><strong>Uncanny Intrusion.</strong> When you hit with an attack roll using the occultech weapon, you can cause it to deal Psychic
-      damage instead of the normal damage type.</p>
+      occultech weapon while you already have one, the first weapon is no longer an occultech weapon. Your occultech weapon gains the following benefits. If a benefit requires a saving throw, it uses your
+      spell save DC.</p><p><strong>Eldritch Weapon.</strong> When you hit with an attack roll using the occultech weapon, you can cause it to deal Psychic damage instead of the normal damage type.</p><p><strong>Occultech
+      Shot.</strong> When you hit a creature with an attack roll using the occultech weapon, you can use one of the following options.</p><p>You can use this feature a number of times equal to your Wisdom
+      modifier (minimum of once), and you regain all expended uses when you finish a Short or Long Rest. You can also regain a use by expending a use of your Hunter’s Eye feature (no action required). <strong>Containment
+      Round.</strong> The target must succeed on a Strength saving throw or have the Restrained condition until the end of your next turn. <strong>Redaction Round.</strong> One creature of your choice that
+      you can see has the Invisible condition until the start of your next turn, or until it deals damage or forces a creature to make a saving throw. <strong>Exposure Round.</strong> The target must succeed
+      on a Dexterity saving throw or until the end of your next turn, it can’t benefit from the Invisible condition and attack rolls against it have Advantage.</p>
     chat: ''
   source:
     custom: ''

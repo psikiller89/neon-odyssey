@@ -1,0 +1,167 @@
+_id: QvRxlVHKz2B3ck2n
+name: Devastating Rampage
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>You can unleash your Surge in a cataclysmic display of power and destruction. When you activate your Surge, or at the start of your turn while your Surge is active you can push your Surge
+      beyond its limits, empowering your Rampager features in the following ways for 1 minute.</p><p>Once you use this feature, you can’t use it again until you finish a Long Rest unless you expend a use
+      of your Surge (no action required) to restore your use of it.</p><p><strong>Smash Apart.</strong> The extra damage becomes d6s, and you can use it on each attack during your turn.</p><p><strong>Titanic
+      Surge.</strong> You become Huge if there is room for you to do so. You can use Gargantuan creatures and objects as improvised weapons, and your improvised weapons gain the Thrown property with a normal
+      range of 30 feet and a long range of 60 feet.</p><p><strong>Crash Through.</strong> You can now move through an object up to a 15-foot Cube.</p><p><strong>Earthshaking Leap.</strong> The Emanation
+      increases to 20 feet.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+    - period: lr
+      type: recoverAll
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 14
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Rampager Juggernaut
+  activities:
+    HdpTmRLCLdhIZhPL:
+      _id: HdpTmRLCLdhIZhPL
+      type: utility
+      name: Restore (expend a Surge)
+      img: ''
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: After your Surge ends
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets:
+        - type: itemUses
+          value: '-1'
+          target: ''
+          scaling: {}
+        - type: itemUses
+          value: '1'
+          target: feat:surge
+          scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        value: ''
+        special: ''
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: self
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      flags: {}
+      visibility:
+        level:
+          min: null
+          max: null
+        identifier: ''
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+    Mbi46SlnoxSTlk2E:
+      _id: Mbi46SlnoxSTlk2E
+      type: utility
+      name: Devastating Rampage
+      activation:
+        type: special
+        value: null
+        condition: When you activate your Surge, or at the start of your turn while it is active (1 minute)
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+  enchant: {}
+  identifier: devastating-rampage
+  advancement: {}
+effects: []
+folder: hLU5UDAQzd80GlTj
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!QvRxlVHKz2B3ck2n'

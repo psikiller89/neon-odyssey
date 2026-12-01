@@ -4,8 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>When you mark your prey, there is no escape. When you cast <em>Hunter’s Mark</em>, you can modify the spell so it doesn’t require Concentration. If you do so, the spell’s duration becomes
-      1 minute for that casting, and it ends early if you cast <em>Hunter’s </em> <em>Mark</em> again.</p>
+    value: <p>When you mark your prey, there is no escape. You gain the following benefits.</p><p><strong>Deadly Mark.</strong> The damage die of your Hunter’s Mark is a d8 rather than a d6.</p><p><strong>Hunter’s
+      Brand.</strong> When you cast <em>Hunter’s Mark</em>, you can modify the spell so it doesn’t require Concentration. If you do so, the spell’s duration becomes 1 minute for that casting, and it ends
+      early if you cast <em>Hunter’s Mark</em> again.</p>
     chat: ''
   source:
     custom: ''

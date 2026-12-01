@@ -4,9 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: '<p><em>Prerequisite: Level 5+ Machinist</em></p><p><strong>Gear:</strong> Shield; device You gain a +1 bonus to AC while wielding this Shield or holding the device. The item has 3 charges, and
-      it regains all expended charges daily at dawn. When a creature using the item is hit by a Melee attack roll by a Large or smaller creature, it can take a Reaction to expend 1 charge and push the attacker
-      up to 15 feet straight away.</p>'
+    value: '<p><em>Prerequisite: Level 5+ Machinist</em></p><p><strong>Gear:</strong> Shield; device You gain a +1 bonus to AC while wielding this Shield or holding the device. When a creature using the
+      item is hit by a Melee attack roll by a Large or smaller creature, it can take a Reaction to push the attacker up to 15 feet straight away. This Reaction can be used three times, and it regains all
+      expended uses at the next dawn.</p>'
     chat: ''
   source:
     custom: ''

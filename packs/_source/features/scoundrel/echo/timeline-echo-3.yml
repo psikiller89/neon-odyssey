@@ -1,0 +1,151 @@
+_id: d3Bq6lQjqX1bciEV
+name: Timeline Echo
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>You can pull the threads of an alternate timeline into this reality. As a Bonus Action, you magically create an echo in an unoccupied space you can see within 30 feet of yourself. The echo
+      is an exact duplicate of you, but it is intangible, can’t take damage or be targeted by any effects, and can’t affect the world. The echo lasts for 1 minute, until you dismiss it early (no action
+      required), or until you have the Incapacitated condition. Once you create an echo, you can’t do so again until you finish a Short or Long Rest. While it persists, you gain the following benefits.</p><p><strong>Move.</strong>
+      Once on your turn, you can move the echo up to your Speed.</p><p><strong>Try Again.</strong> When you fail a D20 Test while the echo is within 30 feet of you, you can take a Reaction to reroll the
+      d20 and use the higher roll.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Overdrive Expansion'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+    - period: sr
+      type: recoverAll
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Echo Scoundrel
+  activities:
+    vmFz01yVZc3WDYvd:
+      _id: vmFz01yVZc3WDYvd
+      type: utility
+      name: Try Again
+      activation:
+        type: reaction
+        value: null
+        condition: 'You fail a D20 Test while the echo is within 30 ft: reroll, use the higher roll'
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+    l9fziiUouGNdjiyQ:
+      _id: l9fziiUouGNdjiyQ
+      type: utility
+      name: Create Echo
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: ft
+        value: '30'
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+  enchant: {}
+  identifier: timeline-echo
+  advancement: {}
+effects: []
+folder: FdzKYNMlQWd7KSiC
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+_key: '!items!d3Bq6lQjqX1bciEV'
+flags: {}
+ownership:
+  default: 0

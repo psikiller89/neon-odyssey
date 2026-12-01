@@ -5,7 +5,7 @@ img: icons/svg/upgrade.svg
 system:
   description:
     value: '<p><em>Prerequisite: Level 9+ Machinist</em></p><p><strong>Gear:</strong> Belt; boots; device The item gains 3 charges, and it regains 1d3 expended charges daily at dawn. As a Bonus Action,
-      a creature wearing or carrying the item can expend 1 charge to gain a Fly Speed equal to twice its Speed for 1 minute.</p>'
+      a creature wearing or carrying the item can expend 1 charge to gain a Fly Speed of 60 feet and can hover for 1 minute.</p>'
     chat: ''
   source:
     custom: ''
@@ -31,7 +31,7 @@ system:
     XbLXHHLi8ZMGw9oi:
       _id: XbLXHHLi8ZMGw9oi
       type: utility
-      name: ''
+      name: Antigrav Flight (1 charge)
       activation:
         type: bonus
         value: null

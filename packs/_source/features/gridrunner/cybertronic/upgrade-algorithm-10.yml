@@ -4,10 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You have developed new and improved rendering techniques, granting the following benefits.</p><p><strong>Charge Sequence.</strong> You always have the <em>Magic Weapon</em> spell prepared.
-      You can cast it once without a spell slot, and you can’t cast it in this way again until you finish a Long Rest. You can cast <em>Magic Weapon</em> as part of the same Bonus Action you use to activate
-      Hardlight Armory, and you can target your armory as if it were a weapon.</p><p><strong>Digital Deflection.</strong> While your Hardlight Armory is active, you gain a +2 bonus to AC.</p><p><strong>Honed
-      Light.</strong> The damage of your Hardlight Armory options increases by 1d8 (2d8 total).</p>
+    value: <p>You have developed new and improved rendering techniques, granting the following benefits.</p><p><strong>Dancing Edge.</strong> As a Bonus Action, you can make one attack with your Gridblade.
+      You can use this benefit a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p><p><strong>Hardened Armory.</strong>
+      While your Hardlight Armory is active, you gain a +2 bonus to Armor Class.</p><p><strong>Intensified Gridlight.</strong> The damage of your Gridline Trail feature increases to 2d6.</p>
     chat: ''
   source:
     custom: ''
@@ -33,14 +32,18 @@ system:
     OSdi4Rz2JjwE8GGn:
       _id: OSdi4Rz2JjwE8GGn
       type: utility
-      name: ''
+      name: 'Dancing Edge: Gridblade Attack'
       activation:
         type: bonus
         value: null
         condition: ''
         override: false
       consumption:
-        targets: []
+        targets:
+        - type: activityUses
+          value: '1'
+          target: ''
+          scaling: {}
         scaling:
           allowed: false
           max: ''
@@ -69,8 +72,10 @@ system:
         override: false
       uses:
         spent: 0
-        recovery: []
-        max: ''
+        max: max(1, @abilities.int.mod)
+        recovery:
+        - period: lr
+          type: recoverAll
       sort: 0
       roll:
         formula: ''

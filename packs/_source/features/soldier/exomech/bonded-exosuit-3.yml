@@ -4,16 +4,18 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Through neural integration, you bond to an advanced piece of machinery known as an exosuit. The exosuit is fitted to you alone, and it responds only to your commands.</p><p>You can create
-      a new exosuit using Mechanics Tools and a suit of Heavy Armor when you finish a Long Rest. If you already have one, the existing exosuit vanishes and any weapons, modules, or magic armor installed
-      in it appear in its former space. Your exosuit has the following properties.</p><p><strong>Steel Skin.</strong> Your exosuit is Heavy Armor with an Environment Seals module and a Dynasteel Plating
-      module, both of which can’t be removed, and it has two additional open mod slots. While piloting your exosuit, you are wearing the armor and use its Armor Class, and ignore its Strength requirement.</p><p>Using
-      Mechanic’s Tools, with 1 hour of work that can be done during a Short or Long Rest, you can build a suit of magic armor into your exosuit or remove it. The exosuit gains the magical properties of
-      the built-in armor.</p><p><strong>Hulking Form.</strong> While piloting your exosuit, your size is Large. You have Advantage on Strength checks and Strength saving throws, and your Unarmed Strikes
-      deal 1d8 Bludgeoning instead of the normal damage for the strike.</p><p><strong>Piloting.</strong> You can enter your exosuit while you are within 5 feet of it, or exit it, by spending an amount of
-      movement equal to half your Speed. Your hands operate the controls of the exosuit to control its hands as if they were your own.</p><p><strong>Weapon Installation.</strong> Using Mechanic’s Tools,
-      with 1 hour of work you can build up to three items into your exosuit or remove them. Each item can be a Simple or Martial weapon or a Shield. While piloting your exosuit, you can use the gear normally,
-      and you can draw or stow any number of the weapons at the same time (you don or doff a Shield as normal).</p>
+    value: '<p>Through neural integration, you enhance and bond to a suit of Heavy Armor, making it your exosuit.</p><p>You can create a new exosuit using Mechanic’s Tools when you finish a Long Rest. If
+      you already have one, the previous armor loses all benefits of being your exosuit, and any equipment installed in it appears in its space. Your exosuit has the following properties.</p><p><strong>Steel
+      Skin.</strong> Your exosuit has three armor modules installed that don’t take up mod slots: Dynasteel Plating, Environment Seals, and Powered Exoskeleton. These modules can’t be removed, and they
+      vanish if the armor is no longer your exosuit.</p><p><strong>Quick Access.</strong> You can don and doff your exosuit by spending an amount of movement equal to half your Speed.</p><p><strong>Armament
+      Installation.</strong> Using Mechanic’s Tools, with 1 hour of work you can install up to four items into your exosuit or remove them. Each item can be a Simple or Martial weapon or a Shield. While
+      wearing the exosuit, you can draw or stow any number of installed weapons simultaneously (you don or doff a Shield as normal), and you can’t drop an installed item.</p><p><strong>Exomech Transformation.</strong>
+      While wearing your exosuit, you can use a Bonus Action to expand your exosuit into its hulking true form, the exomech, granting you the benefits below. This transformation lasts until you use a Bonus
+      Action to revert to your normal size, you doff your exosuit, or you die. <strong>Hulking Form.</strong> Your size is Large, your reach increases by 5 feet, your weight increases by 10 times, you have
+      Advantage on Strength checks and Strength saving throws, and Unarmed Strikes deal 1d8 Bludgeoning damage plus your ability modifier instead of the normal damage for the strike. <strong>Support Frame.</strong>
+      When using an installed weapon, you can use either your Strength or Dexterity modifier for attack rolls and damage rolls with it, and you ignore the penalties of the Heavy property. <strong>Storage.</strong>
+      Your exomech has a storage compartment to stow your excess gear, up to your Carrying Capacity. When you become Large with Exomech Transformation, you can stow any amount of carried gear in the compartment
+      (no action required). Thereafter, you can stow or retrieve gear from the compartment as normal. When you revert to normal size, any stored gear in excess of your carrying capacity falls at your feet.</p>'
     chat: ''
   source:
     custom: ''

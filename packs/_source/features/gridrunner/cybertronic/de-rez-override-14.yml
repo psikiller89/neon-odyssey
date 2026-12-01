@@ -1,0 +1,50 @@
+_id: EhSn9p8oxAPpZNvi
+name: De-Rez Override
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>Your hardlight weaponry now destabilizes the very existence of your foes. When you damage a creature with your Gridblade, the target has Disadvantage on the next saving throw it makes against
+      your spells before the end of your next turn.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Overdrive Expansion'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 14
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Cybertronic Gridrunner
+  activities: {}
+  enchant: {}
+  identifier: de-rez-override
+  advancement: {}
+effects: []
+folder: 5VLOMVrwRFpYo4cB
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+_key: '!items!EhSn9p8oxAPpZNvi'
+flags: {}
+ownership:
+  default: 0

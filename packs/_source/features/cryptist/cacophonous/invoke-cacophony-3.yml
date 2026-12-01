@@ -4,18 +4,16 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You call forth Discordant powers to corrupt your foes. When you damage an enemy, you can take a Reaction to tear a hole in the cosmos and invite in Cacophony, gaining a benefit based on your
-      Discordant tone. You can also take this Reaction if another creature reduces an enemy within 10 feet of you or a creature summoned by you to 0 Hit Points. If a benefit requires a saving throw, the
-      DC equals your spell save DC.</p><p>You can take this Reaction a number of times equal to your Occult Magic spellcasting ability modifier (minimum of once), and you regain all expended uses when you
-      finish a Long Rest.</p><p><strong>Entropy.</strong> Each creature of your choice within 10 feet of the triggering creature takes 1d6 Cold damage, and its Speed is reduced by 10 feet until the end
-      of its next turn.</p><p><strong>Instinct.</strong> Each creature of your choice within 10 feet of the triggering creature must make a Constitution saving throw. On a failed save, a target takes Acid
-      damage equal to your Occult Magic spellcasting ability modifier (minimum of 1) and has the Poisoned condition until the start of your next turn.</p><p><strong>Progress.</strong> Each creature of your
-      choice within 10 feet of the triggering creature takes 1d8 Lightning damage and can’t take Reactions until the start of your next turn. <em>Bane</em>,<em> Malignant </em> <em>Spray</em>* <em>Dissonant
-      Whispers</em>, <em>Silence</em> <em>Acid Arrow</em>,<em> Ray of </em> <em>Sickness</em> <em>Command</em>, <em>Power Sag</em>* <em>Hideous Laughter</em>, <em>Mirror Image</em> <em>Summon Lesser </em>
-      <em>Discordant</em>* <em>Slow</em> <em>Haste</em> <em>Raking Shot</em>* <em>Hypnotic Pattern</em> <em>Dimension Door</em> <em>Phantasmal Killer</em> <em>Vitriolic Sphere</em> <em>Resilient Sphere</em>
-      <em>Confusion</em> <em>Forceful Majesty</em>* <em>Antilife Shell</em> <em>Insect Plague</em> <em>Wall of Force </em> <em>Mislead</em></p><p><strong>Thrill.</strong> Each creature of your choice within
-      10 feet of the triggering creature must make a Wisdom saving throw. On a failed save, a target takes 1d6 Psychic damage and must take a Reaction to move up to half its Speed in a direction of your
-      choice. Your allies who fail this save take no damage.</p>
+    value: <p>You call forth Discordant powers to corrupt your foes. Once on your turn, when you damage an enemy, you can tear a hole in the cosmos and invite in Cacophony. You create the invocation listed
+      below determined by your discordant tone. The target and each creature of your choice in a 10-foot-Emanation originating from it takes 1d6 damage of the type determined by your Discordant Tone and
+      suffers the invocation&#x27;s effect. If an invocation requires a saving throw, the DC equals your spell save DC. <em>Bane</em>, <em>Malignant </em> <em>Spray</em>* <em>Dissonant Whispers</em>, <em>Silence</em>
+      <em>Acid Arrow</em>, <em>Ray of </em> <em>Sickness</em> <em>Command</em>, <em>Power </em> <em>Sag</em>* <em>Hideous Laughter</em>, <em>Mirror Image</em> <em>Summon Lesser </em> <em>Discordant</em>*
+      <em>Slow</em> <em>Haste</em> <em>Raking Shot</em>* <em>Hypnotic Pattern</em> <em>Dimension Door</em> <em>Phantasmal Killer</em> <em>Vitriolic Sphere</em> <em>Resilient Sphere</em> <em>Confusion</em>
+      <em>Contagion</em> <em>Antilife Shell</em> <em>Insect Plague</em> <em>Wall of Force </em> <em>Mislead</em></p><p>When you reach Cryptist level 10, the damage each effect deals increases to 2d6.</p><p>You
+      can use this feature a number of times equal to your Occult Magic spellcasting ability modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p><p><strong>Entropy.</strong>
+      You gain Temporary Hit Points equal to the damage rolled plus your Occult Magic spellcasting ability modifier.</p><p><strong>Instinct.</strong> A target must succeed on a Constitution saving throw
+      or have the Poisoned condition until the start of your next turn.</p><p><strong>Progress.</strong> A target has the Prone condition.</p><p><strong>Thrill.</strong> A target must succeed on a Wisdom
+      saving throw or immediately take a Reaction to move as far as it can, to a maximum of half its Speed, in a direction of your choice. Your affected allies take no damage from this invocation.</p>
     chat: ''
   source:
     custom: ''
@@ -47,10 +45,10 @@ system:
       img: ''
       sort: 0
       activation:
-        type: reaction
+        type: special
         value: null
         override: false
-        condition: You damage an enemy (or an enemy within 10 ft dies)
+        condition: Once on your turn, when you damage an enemy
       consumption:
         scaling:
           allowed: false
@@ -62,7 +60,7 @@ system:
           target: ''
           scaling: {}
       description:
-        chatFlavor: Targets’ Speed is reduced by 10 feet until the end of their next turn.
+        chatFlavor: Gain Temporary Hit Points equal to the damage rolled + your spellcasting modifier.
       duration:
         units: inst
         concentration: false
@@ -108,14 +106,14 @@ system:
           allow: false
           bonus: ''
         parts:
-        - number: 1
-          denomination: 6
+        - number: null
+          denomination: null
           bonus: ''
           types:
           - cold
           custom:
-            enabled: false
-            formula: ''
+            enabled: true
+            formula: (1 + min(1, floor(@classes.cryptist.levels / 10)))d6
           scaling:
             mode: ''
             number: null
@@ -127,10 +125,10 @@ system:
       img: ''
       sort: 0
       activation:
-        type: reaction
+        type: special
         value: null
         override: false
-        condition: You damage an enemy (or an enemy within 10 ft dies)
+        condition: Once on your turn, when you damage an enemy
       consumption:
         scaling:
           allowed: false
@@ -190,7 +188,7 @@ system:
           - acid
           custom:
             enabled: true
-            formula: max(1, @attributes.spell.mod)
+            formula: (1 + min(1, floor(@classes.cryptist.levels / 10)))d6
           scaling:
             mode: ''
             number: null
@@ -202,10 +200,10 @@ system:
       img: ''
       sort: 0
       activation:
-        type: reaction
+        type: special
         value: null
         override: false
-        condition: You damage an enemy (or an enemy within 10 ft dies)
+        condition: Once on your turn, when you damage an enemy
       consumption:
         scaling:
           allowed: false
@@ -249,14 +247,14 @@ system:
           allow: false
           bonus: ''
         parts:
-        - number: 1
-          denomination: 8
+        - number: null
+          denomination: null
           bonus: ''
           types:
           - lightning
           custom:
-            enabled: false
-            formula: ''
+            enabled: true
+            formula: (1 + min(1, floor(@classes.cryptist.levels / 10)))d6
           scaling:
             mode: ''
             number: null
@@ -268,10 +266,10 @@ system:
       img: ''
       sort: 0
       activation:
-        type: reaction
+        type: special
         value: null
         override: false
-        condition: You damage an enemy (or an enemy within 10 ft dies)
+        condition: Once on your turn, when you damage an enemy
       consumption:
         scaling:
           allowed: false
@@ -319,14 +317,14 @@ system:
       damage:
         onSave: none
         parts:
-        - number: 1
-          denomination: 6
+        - number: null
+          denomination: null
           bonus: ''
           types:
           - psychic
           custom:
-            enabled: false
-            formula: ''
+            enabled: true
+            formula: (1 + min(1, floor(@classes.cryptist.levels / 10)))d6
           scaling:
             mode: ''
             number: null

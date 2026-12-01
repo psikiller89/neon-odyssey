@@ -4,8 +4,10 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Your commanding whispers echo and cling. When you cast <em>Dominate Person</em>, you can modify the spell to have a duration of Concentration, up to 1 hour.</p><p>Additionally, if you cast
-      the spell using your Insidious Whispers feature, the spell doesn’t end early.</p>
+    value: <p>Your commanding whispers echo and cling, granting you the following benefits.</p><p><strong>Piercing Words.</strong> Your spells and features can now impose the Charmed condition on creatures
+      with Immunity to it. Such a creature has Advantage on saving throws to avoid or end the Charmed condition, and it can repeat the saving throw at the end of each of its turns, even if a repeat save
+      isn’t normally allowed.</p><p><strong>Lingering Domination.</strong> When you cast <em>Dominate Person</em>, you can modify the spell to have a duration of Concentration, up to 1 hour. Additionally,
+      if you cast the spell using your Insidious Whispers feature, that feature doesn’t shorten the spell’s duration.</p>
     chat: ''
   source:
     custom: ''

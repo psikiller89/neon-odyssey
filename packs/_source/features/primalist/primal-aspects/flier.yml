@@ -1,0 +1,133 @@
+_id: V5pWKqkos05XRwaD
+name: Flier
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: '<p><em>Prerequisite: Level 8+ Primalist</em></p><p>You gain a Fly Speed of 40 feet. Alternatively, your Speed is halved and you gain a Fly Speed of 80 feet.</p>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: primalAspect
+  prerequisites:
+    level: 8
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Primalist
+  activities: {}
+  enchant: {}
+  identifier: flier
+  advancement: {}
+effects:
+- _id: q6PLd6xOanbzgy70
+  name: Flier
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.attributes.movement.speeds.fly
+      value: '40'
+      priority: null
+      type: upgrade
+      phase: initial
+      _id: Imqmkzz9QgcJJ37W
+  disabled: false
+  transfer: true
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!V5pWKqkos05XRwaD.q6PLd6xOanbzgy70'
+- _id: cvSuDptYBVDv7git
+  name: Flier (Speed halved, Fly 80)
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.attributes.movement.speeds.fly
+      value: '80'
+      priority: null
+      type: upgrade
+      phase: initial
+      _id: k6LXAcZL9bmWZfwD
+    - key: system.attributes.movement.speeds.walk
+      value: '0.5'
+      priority: null
+      type: multiply
+      phase: initial
+      _id: WnGAXWwcfnOo7ObY
+  disabled: true
+  transfer: true
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!V5pWKqkos05XRwaD.cvSuDptYBVDv7git'
+folder: 6paiNqmrbvrvrO5j
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!V5pWKqkos05XRwaD'

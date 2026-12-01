@@ -4,8 +4,8 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>The inner code of the Hypergrid follows you wherever you go. While your Hardlight Armory is active, you can leave a trail of damaging energy behind. When you move to a space within 5 feet
-      of an enemy during this time, you can deal 1d6 Lightning damage to it. A creature takes this damage only once per turn.</p>
+    value: <p>The inner code of the Hypergrid follows you wherever you go. When you move to a space within 5 feet of an enemy while your Hardlight Armory is active, you can deal 1d6 Lightning damage to
+      it. A creature takes this damage only once per turn.</p>
     chat: ''
   source:
     custom: ''
@@ -31,11 +31,11 @@ system:
     WONSDMVlwfszKZAb:
       _id: WONSDMVlwfszKZAb
       type: damage
-      name: ''
+      name: Gridline Trail
       activation:
-        type: ''
+        type: special
         value: null
-        condition: ''
+        condition: Move within 5 ft of an enemy while Hardlight Armory is active (once per turn per creature)
         override: false
       consumption:
         targets: []
@@ -75,14 +75,14 @@ system:
           allow: false
           bonus: ''
         parts:
-        - number: 1
-          denomination: 6
+        - number: null
+          denomination: null
           bonus: ''
           types:
           - lightning
           custom:
-            enabled: false
-            formula: ''
+            enabled: true
+            formula: (1 + min(1, floor(@classes.gridrunner.levels / 10)))d6
           scaling:
             mode: ''
             number: null

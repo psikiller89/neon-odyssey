@@ -4,10 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Your nanite cluster now replicates more rapidly to spread when deployed. You gain the following benefits.</p><p><strong>Infectious Intervention.</strong> When a creature regains Hit Points
-      from the Lingering Nanites benefit of your Surgical Swarm feature, up to two other creatures of your choice within 10 feet of it also regain the same number of Hit Points. A creature can’t be affected
-      by this benefit again until the start of its next turn.</p><p><strong>Rapid Replenishment.</strong> When you roll Initiative, you can expend any number of Hit Point Dice. Your nanite cluster regains
-      a number of expended Hit Points equal to five times the Hit Dice expended. To use this benefit, you must have a Pharma Kit on your person.</p>
+    value: <p>Your nanite cluster now replicates more rapidly to spread when deployed. You gain the following benefits.</p><p><strong>Rapid Replenishment.</strong> When you roll Initiative, if you have
+      fewer than 50 Hit Points remaining in your nanite cluster, it regains Hit Points until it reaches 50. To use this benefit, you must have a Pharma Kit on your person.</p><p><strong>Restoring Cloud.</strong>
+      As a Magic action, you can target up to 5 creatures you can see within 60 feet of yourself with your Medical Nanites benefit.</p>
     chat: ''
   source:
     custom: ''
@@ -29,7 +28,55 @@ system:
     repeatable: false
   properties: []
   requirements: Nanomedic Soldier
-  activities: {}
+  activities:
+    QOYkl2P5HeHv4pKc:
+      _id: QOYkl2P5HeHv4pKc
+      type: utility
+      name: Restoring Cloud
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: ft
+        value: '60'
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
   enchant: {}
   identifier: exponential-replication
   advancement: {}

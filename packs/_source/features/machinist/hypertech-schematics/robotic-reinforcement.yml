@@ -1,0 +1,50 @@
+_id: ZVlKVifFSdF1BQcZ
+name: Robotic Reinforcement
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: '<p><em>Prerequisite: Level 2+ Machinist, Invention Specialist (Robotics)</em></p><p><strong>Gear:</strong> Light, Medium, or Heavy armor; Simple or Martial weapon; device Only you can use this
+      schematic’s benefit. While holding or wearing the enhanced item, your assistant’s maximum Hit Points increases by twice your Machinist level.</p>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: hypertechSchematic
+  prerequisites:
+    level: 2
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Machinist
+  activities: {}
+  enchant: {}
+  identifier: robotic-reinforcement
+  advancement: {}
+effects: []
+folder: rDqiq6VUZzbEUanT
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+_key: '!items!ZVlKVifFSdF1BQcZ'
+flags: {}
+ownership:
+  default: 0

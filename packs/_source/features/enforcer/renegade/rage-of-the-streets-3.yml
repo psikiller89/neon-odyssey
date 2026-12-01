@@ -4,8 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You solve your problems with fists and fury. As a Bonus Action, you can expend one use of your Cosmic Conduit to fill yourself with fury for 1 minute. When you activate this feature, and as
-      a Bonus Action on your subsequent turns for the duration, you can make one attack with an Unarmed Strike or an improvised weapon.</p>
+    value: <p>You solve your problems with fists and fury. When you take the Attack action, you can expend one use of your Cosmic Conduit to fill yourself with fury for 1 minute. For the duration, when
+      you take the Attack action you can make one extra attack with an Unarmed Strike or an improvised weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is
+      negative.</p>
     chat: ''
   source:
     custom: ''
@@ -35,10 +36,10 @@ system:
       img: ''
       sort: 0
       activation:
-        type: bonus
+        type: special
         value: null
         override: false
-        condition: ''
+        condition: When you take the Attack action
       consumption:
         scaling:
           allowed: false
@@ -99,10 +100,10 @@ system:
       img: ''
       sort: 0
       activation:
-        type: bonus
+        type: special
         value: null
         override: false
-        condition: While Rage of the Streets is active
+        condition: Extra attack when you take the Attack action
       consumption:
         scaling:
           allowed: false
@@ -169,7 +170,7 @@ system:
           - bludgeoning
           custom:
             enabled: true
-            formula: '@scale.renegade.street-brawler + @abilities.str.mod'
+            formula: '@scale.renegade.street-brawler + min(0, @abilities.str.mod)'
           scaling:
             mode: ''
             number: null

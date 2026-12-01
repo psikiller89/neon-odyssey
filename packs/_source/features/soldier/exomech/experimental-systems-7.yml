@@ -4,13 +4,13 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You discover new system enhancements to make your exosuit deadlier. You can use one of the options below based on your exosuit’s chassis. You can use this feature a number of times equal to
-      your Strength or Dexterity modifier (your choice), and you regain all expended uses when you finish a Long Rest.</p><p><strong>Bastion.</strong> When you use Evasion Circuits, you can project a defensive
-      screen in a 10-foot Emanation originating from you until the start of your next turn. You and your allies in that area have Half Cover.</p><p><strong>Comet.</strong> As a Bonus Action, you can move
-      up to your Speed without provoking Opportunity Attacks. If you then hit a creature with a melee weapon attack or an Unarmed Strike before the end of your turn, you can activate the Push or Topple
-      mastery property, in addition to another mastery property you’re using.</p><p><strong>Mortar.</strong> When you take the Attack action on your turn, you can replace one attack with a spread of micro
-      rockets. Each creature in a 30-foot Cone makes a Dexterity saving throw (DC 8 plus your Strength or Dexterity modifier [your choice] and Proficiency Bonus), taking 4d6 Fire damage on a failed save
-      or half as much damage on a successful one.</p>
+    value: <p>You discover new system enhancements to make your exomech deadlier. While your Exosuit Transformation is active, you can use the option below determined by your Specialized Chassis.</p><p><strong>Bastion.</strong>
+      When you take the Dodge action, you can project a defensive screen in a 10-foot Emanation originating from yourself until the start of your next turn. You and your allies in that area have Half Cover.</p><p><strong>Comet.</strong>
+      As a Bonus Action, you can move up to your Speed without provoking Opportunity Attacks. If you then hit a creature with a Melee weapon attack or an Unarmed Strike before the end of your turn, you
+      can activate the Push or Topple mastery property, in addition to another mastery property you’re using.</p><p><strong>Mortar.</strong> When you take the Attack action on your turn, you can replace
+      one attack with a volley of micro rockets. Choose a point within 150 feet of yourself. Each creature in a 15-foot Sphere centered on that point makes a Dexterity saving throw (DC 8 plus your Proficiency
+      Bonus and Strength or Dexterity modifier [your choice]), taking 4d6 Fire damage on a failed save or half as much damage on a successful one. You can use this benefit a number of times equal to your
+      Strength or Dexterity modifier (your choice), and you regain all expended uses when you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -20,11 +20,9 @@ system:
     rules: '2024'
     revision: 1
   uses:
-    max: max(1, max(@abilities.str.mod, @abilities.dex.mod))
+    max: ''
     spent: 0
-    recovery:
-    - period: lr
-      type: recoverAll
+    recovery: []
   type:
     value: class
     subtype: ''
@@ -51,11 +49,7 @@ system:
           allowed: false
           max: ''
         spellSlot: false
-        targets:
-        - type: itemUses
-          value: '1'
-          target: ''
-          scaling: {}
+        targets: []
       description:
         chatFlavor: You and allies in a 10-foot Emanation have Half Cover until the start of your next turn.
       duration:
@@ -110,11 +104,7 @@ system:
           allowed: false
           max: ''
         spellSlot: false
-        targets:
-        - type: itemUses
-          value: '1'
-          target: ''
-          scaling: {}
+        targets: []
       description:
         chatFlavor: Move up to your Speed without provoking Opportunity Attacks. Your next melee hit this turn can also apply Push or Topple.
       duration:
@@ -170,7 +160,7 @@ system:
           max: ''
         spellSlot: false
         targets:
-        - type: itemUses
+        - type: activityUses
           value: '1'
           target: ''
           scaling: {}
@@ -191,8 +181,8 @@ system:
         template:
           contiguous: false
           units: ft
-          type: cone
-          size: '30'
+          type: sphere
+          size: '20'
           width: ''
           count: ''
           stationary: false
@@ -204,8 +194,10 @@ system:
         prompt: true
       uses:
         spent: 0
-        recovery: []
-        max: ''
+        max: '@prof'
+        recovery:
+        - period: lr
+          type: recoverAll
       flags: {}
       visibility:
         level:

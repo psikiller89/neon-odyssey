@@ -17,9 +17,9 @@ system:
     rules: '2024'
     revision: 1
   activation:
-    type: special
+    type: action
     value: null
-    condition: 1 Action
+    condition: ''
   duration:
     value: ''
     units: spec

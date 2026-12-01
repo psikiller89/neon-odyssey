@@ -5,10 +5,11 @@ img: icons/svg/upgrade.svg
 system:
   description:
     value: <p>You can command the stage and captivate your audience with your glam. You know the <em>Minor Illusion</em> cantrip. If you already know it, you learn a different Icon cantrip of your choice.
-      The cantrip doesn’t count against your number of cantrips known. Additionally, you always have the <em>Enthrall</em> and <em>Silent Image</em> spells prepared, and you gain the following benefits.</p><p><strong>Lightshow.</strong>
-      When you cast <em>Silent Image</em>, you can modify the spell so it doesn’t require Concentration. If you do so, the spell’s duration becomes 10 minutes for that casting. Once you use this benefit,
-      you can’t use it again until you finish a Long Rest. You can also restore your use of it by expending one use of your Iconic Inspiration (no action required).</p><p><strong>Starstruck.</strong> When
-      you cast <em>Enthrall</em>, creatures you or your companions are fighting don’t automatically succeed on the saving throw against the spell.</p>
+      The cantrip doesn’t count against your number of cantrips known.</p><p>Additionally, while your Prismatic Hologram is active, as a Bonus Action, or as part of the Bonus Action you use to grant an
+      Iconic Inspiration die, you can empower the hologram with the benefits below for 1 minute. Once you empower the hologram, you can’t do so again until you finish a Short or Long Rest. You can also
+      expend a spell slot (no action required) to empower it again.</p><p><strong>Backup.</strong> You can speak and cast spells as though you were in the hologram’s space, but you must use your own senses.</p><p><strong>Harmonize.</strong>
+      When a creature you can see within 30 feet of the hologram succeeds or fails on a D20 Test, you can take a Reaction to roll 1d4 and add it to or subtract it from the total (your choice), potentially
+      changing the result.</p>
     chat: ''
   source:
     custom: ''
@@ -21,7 +22,7 @@ system:
     max: '1'
     spent: 0
     recovery:
-    - period: lr
+    - period: sr
       type: recoverAll
   type:
     value: class
@@ -33,25 +34,27 @@ system:
   properties: []
   requirements: Holostar Icon
   activities:
-    z7KdTVKmYWytgIzJ:
-      _id: z7KdTVKmYWytgIzJ
+    EyaOo4cKInLtNDqC:
+      _id: EyaOo4cKInLtNDqC
       type: utility
-      name: Lightshow (Silent Image, no Concentration, 10 min)
+      name: Empower Hologram
       activation:
-        type: special
+        type: bonus
         value: null
-        condition: ''
+        condition: While your Prismatic Hologram is active (1 minute)
         override: false
       consumption:
         targets:
         - type: itemUses
           value: '1'
           target: ''
-          scaling: {}
+          scaling:
+            mode: ''
+            formula: ''
         scaling:
           allowed: false
           max: ''
-        spellSlot: true
+        spellSlot: false
       description:
         chatFlavor: ''
       duration:
@@ -79,32 +82,26 @@ system:
         recovery: []
         max: ''
       sort: 0
-      roll:
-        formula: ''
-        name: ''
-        prompt: false
-        visible: false
-    gZu0bb1opkDRa8cz:
-      _id: gZu0bb1opkDRa8cz
+    e9Mwpik3LwVieXxr:
+      _id: e9Mwpik3LwVieXxr
       type: utility
-      name: Restore Use (Iconic Inspiration)
-      img: ''
-      sort: 0
+      name: Restore Use (Spell Slot)
       activation:
         type: none
         value: null
-        override: false
         condition: ''
+        override: false
       consumption:
         scaling:
-          allowed: false
-          max: ''
+          allowed: true
+          max: '8'
         spellSlot: false
         targets:
-        - type: itemUses
+        - type: spellSlots
           value: '1'
-          target: feat:iconic-inspiration
-          scaling: {}
+          target: '2'
+          scaling:
+            mode: level
         - type: itemUses
           value: '-1'
           target: ''
@@ -115,12 +112,10 @@ system:
         units: inst
         concentration: false
         override: false
-        value: ''
-        special: ''
       effects: []
       range:
-        units: self
         override: false
+        units: self
         special: ''
       target:
         template:
@@ -130,23 +125,62 @@ system:
         affects:
           choice: false
           count: ''
-          type: self
+          type: ''
+        prompt: true
         override: false
-        prompt: false
       uses:
         spent: 0
         recovery: []
         max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
+      sort: 0
+    GA0nlmwkm4itEU4T:
+      _id: GA0nlmwkm4itEU4T
+      type: utility
+      name: Harmonize
+      activation:
+        type: reaction
+        value: null
+        condition: A creature within 30 ft of the hologram succeeds or fails a D20 Test
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: ft
+        value: '30'
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      roll:
+        formula: 1d4
+        name: Add or subtract
+        prompt: false
+        visible: true
   enchant: {}
   identifier: glitz-and-glamour
   advancement:

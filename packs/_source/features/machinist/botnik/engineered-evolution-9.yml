@@ -4,14 +4,16 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You have invented upgrades to your buddy bot. Your bot gains one of the options below (your choice). You can change the selection with 10 minutes of work using Electronics Tools.</p><p><strong>Calibrated
-      Sensors.</strong> The bot can see Invisible creatures and objects within 60 feet of itself, and it adds twice your Proficiency Bonus to Intelligence (Investigation) and Wisdom (Perception) checks.</p><p><strong>Grabber
-      Claw.</strong> A Large or smaller creature hit by the Bot Bash attack has the Grappled condition from one of two arms (escape DC equals your spell save DC). Until the grapple ends, the target has
-      the Restrained condition.</p><p><strong>Powered Drive.</strong> The bot’s Speed increases by 20 feet.</p><ul><li><p><strong>Traits Actions Reactions</strong></p></li></ul>
+    value: '<p>You have invented upgrades to your buddy bot. Your bot gains one of the options below determined by its model.</p><p><strong>Blast Amplifier (Assault Only).</strong> When the bot hits a creature
+      with an attack roll, the bot can cause one of the following effects:</p><ul><li><p>The next attack roll against the target made by you or the bot has Advantage, provided it’s made before the end of
+      the bot’s next turn.</p></li><li><p>The target has Disadvantage on the next attack roll it makes before the start of the bot’s next turn.</p></li><li><p>If the target is Large or smaller, it’s Pushed
+      up to 10 feet straight away from the bot.</p></li></ul><p><strong>Grabber Claw (Defender Only).</strong> A Large or smaller creature hit by the Bot Bash attack has the Grappled condition from one
+      of two arms (escape DC equals your spell save DC). Until the grapple ends, the target has the Restrained condition.</p><p><strong>Stim Flush (Medic Only).</strong> When the bot uses First Aid, it
+      can end one of the following conditions affecting the target: Charmed, Exhaustion (reduce target’s level by 1) Frightened, Paralyzed, Poisoned, Stunned.</p>'
     chat: ''
   source:
     custom: ''
-    book: 'Neon Odyssey: Overdrive Expansion'
+    book: 'Neon Odyssey: Outrunner’s Handbook'
     page: ''
     license: ''
     rules: '2024'

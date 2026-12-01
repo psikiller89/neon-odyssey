@@ -4,11 +4,10 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You become a living bomb of psionic annihilation. As a Magic action, you create a 30-foot Emanation originating from yourself that lasts for 1 minute. Each creature that enters the Emanation
-      for the first time on a turn (including when the Emanation appears) or that starts its turn there makes a Constitution saving throw against your spell save DC. On a failed save, the target takes 1d10
-      Force damage and is pushed up to 10 feet in a horizontal direction of your choice. On a successful save, the target takes half as much damage only. The Emanation ends early if you dismiss it (no action
-      required) or have the Incapacitated condition.</p><p>Once you use this feature, you can’t use it again until you finish a Long Rest unless you spend 5 Psi Points (no action required) to restore your
-      use of it.</p>
+    value: <p>You become a living bomb of psionic annihilation. As a Magic action, you unleash a 60-foot Emanation originating from yourself. Each creature in that area must make a Constitution saving throw
+      against your spell save DC. On a failed save, the target takes 7d10 Force damage and is pushed up to 30 feet in a horizontal direction of your choice. On a successful save, the target takes half as
+      much damage only. When you take this Magic action, you can choose to control the explosion of energy and exclude any number of creatures you can see from the Emanation. If you do, make a Constitution
+      saving throw against your spell save DC. On a failed save, you take Force damage equal to half the total rolled.</p><p>Once you use this feature, you can’t use it again until you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -70,7 +69,7 @@ system:
           contiguous: false
           units: ft
           type: radius
-          size: '30'
+          size: '60'
           width: ''
           count: ''
           stationary: false
@@ -94,7 +93,7 @@ system:
       damage:
         onSave: half
         parts:
-        - number: 1
+        - number: 7
           denomination: 10
           bonus: ''
           types:
@@ -106,43 +105,31 @@ system:
             mode: ''
             number: null
             formula: ''
-    aKanN8WW2Xjhijpw:
-      _id: aKanN8WW2Xjhijpw
-      type: utility
-      name: Restore Use (5 Psi Points)
-      img: ''
-      sort: 0
+    PfTvtQ2pma6f1zDV:
+      _id: PfTvtQ2pma6f1zDV
+      type: save
+      name: 'Go Nuclear: Excluding Creatures (you)'
       activation:
-        type: none
+        type: special
         value: null
+        condition: 'If you excluded creatures: on a failed save you take Force damage equal to half the total rolled'
         override: false
-        condition: ''
       consumption:
+        targets: []
         scaling:
           allowed: false
           max: ''
         spellSlot: false
-        targets:
-        - type: itemUses
-          value: '5'
-          target: feat:psionic-wellspring
-          scaling: {}
-        - type: itemUses
-          value: '-1'
-          target: ''
-          scaling: {}
       description:
         chatFlavor: ''
       duration:
         units: inst
         concentration: false
         override: false
-        value: ''
-        special: ''
       effects: []
       range:
-        units: self
         override: false
+        units: self
         special: ''
       target:
         template:
@@ -152,23 +139,26 @@ system:
         affects:
           choice: false
           count: ''
-          type: self
+          type: ''
+        prompt: true
         override: false
-        prompt: false
       uses:
         spent: 0
         recovery: []
         max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts: []
+        onSave: none
+      save:
+        ability:
+        - con
+        dc:
+          calculation: spellcasting
+          formula: ''
   enchant: {}
   identifier: go-nuclear
   advancement: {}

@@ -5,7 +5,10 @@ img: icons/svg/upgrade.svg
 system:
   description:
     value: <p>Your mutated body stretches to impossible proportions and delivers corrosive destruction. While your Surge is active, your Abhorrent Mutations benefit now increases your reach by 10 feet,
-      and when you hit with a melee attack roll, you deal an extra 1d8 Acid damage.</p>
+      and you gain the following benefits. <strong>Caustic Secretions.</strong> When you damage a creature with your secretions, it must succeed on a Constitution saving throw (DC 8 plus your Strength modifier
+      and Proficiency Bonus) or gain 1 Exhaustion level. This can’t increase a creature’s total Exhaustion level above 1. <strong>Shrieking Mouths.</strong> An enemy that ends its turn in a 5-foot Emanation
+      originating from you must subtract 1d4 from saving throws until the end of its next turn. <strong>Sprouted Appendage.</strong> The Damage option of your appendage deals an extra 1d8 Acid or Necrotic
+      damage (choose when you activate your Surge) on a hit.</p>
     chat: ''
   source:
     custom: ''
@@ -31,11 +34,11 @@ system:
     Ox9UDcfeqfAfSB3w:
       _id: Ox9UDcfeqfAfSB3w
       type: damage
-      name: ''
+      name: 'Sprouted Appendage: Extra Damage'
       activation:
-        type: ''
+        type: special
         value: null
-        condition: ''
+        condition: Damage option hits
         override: false
       consumption:
         targets: []
@@ -80,6 +83,7 @@ system:
           bonus: ''
           types:
           - acid
+          - necrotic
           custom:
             enabled: false
             formula: ''
@@ -87,6 +91,60 @@ system:
             mode: ''
             number: null
             formula: ''
+    YLYJuoGCo9SypY36:
+      _id: YLYJuoGCo9SypY36
+      type: save
+      name: 'Caustic Secretions: Exhaustion'
+      activation:
+        type: special
+        value: null
+        condition: When you damage a creature with your secretions (max 1 Exhaustion level)
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts: []
+        onSave: none
+      save:
+        ability:
+        - con
+        dc:
+          calculation: str
+          formula: ''
   enchant: {}
   identifier: warping-form
   advancement: {}

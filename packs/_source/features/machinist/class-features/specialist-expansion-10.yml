@@ -4,9 +4,10 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You discover an advanced technique that upgrades your chosen invention specialty.</p><p><strong>Armory.</strong> Once on each of your turns when you hit a creature with an attack roll using
-      a weapon, you can cause the target to take an extra 1d8 Force damage.</p><p><strong>Hypertech.</strong> Add your Intelligence modifier to the damage you deal with any Machinist cantrip.</p><p><strong>Robotics.</strong>
-      When you give up one of your attacks to command your assistant to attack, it can now attack twice.</p>
+    value: <p>You discover an advanced technique that upgrades your chosen invention specialty.</p><p><strong>Armory.</strong> Once on each of your turns when you hit with an attack roll using a weapon,
+      the target takes an extra 1d8 Force damage.</p><p><strong>Hypertech.</strong> When you deal damage with a Machinist spell, you can add a bonus equal to your Intelligence modifier to one damage roll
+      of that spell.</p><p><strong>Robotics.</strong> Your assistant uses your spell attack bonus for its attack rolls instead of its own bonus, and when it forces a creature to make a saving throw it uses
+      your spell save DC.</p>
     chat: ''
   source:
     custom: ''
@@ -32,11 +33,11 @@ system:
     3sKQOCKXuvTWKfyU:
       _id: 3sKQOCKXuvTWKfyU
       type: damage
-      name: ''
+      name: 'Armory: Extra Force Damage'
       activation:
-        type: ''
+        type: special
         value: null
-        condition: ''
+        condition: Once on each of your turns when you hit with a weapon attack
         override: false
       consumption:
         targets: []
@@ -84,6 +85,64 @@ system:
           custom:
             enabled: false
             formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+    6Lmunz9nw2s9FemN:
+      _id: 6Lmunz9nw2s9FemN
+      type: damage
+      name: 'Hypertech: Spell Damage Bonus'
+      activation:
+        type: special
+        value: null
+        condition: One damage roll of a Machinist spell
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: null
+          denomination: null
+          bonus: ''
+          types: []
+          custom:
+            enabled: true
+            formula: '@abilities.int.mod'
           scaling:
             mode: ''
             number: null

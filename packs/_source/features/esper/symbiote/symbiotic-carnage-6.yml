@@ -5,7 +5,8 @@ img: icons/svg/upgrade.svg
 system:
   description:
     value: <p>You and your parasite can devour the minds of your enemies. Once per turn when you deal damage to an enemy with an Unarmed Strike, you can choose to deal an extra 1d6 damage of the same type
-      or regain 1 expended Psi Point. You can use this feature to regain Psi Points a number of times equal to half your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
+      or regain 1 expended Psi Point. You can use this feature to regain Psi Points a number of times equal to your spellcasting ability modifier, and you regain all expended uses when you finish a Long
+      Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -15,7 +16,7 @@ system:
     rules: '2024'
     revision: 1
   uses:
-    max: max(1, floor(@prof / 2))
+    max: max(1, @attributes.spell.mod)
     spent: 0
     recovery:
     - period: lr

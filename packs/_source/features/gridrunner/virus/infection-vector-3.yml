@@ -4,10 +4,10 @@ type: feat
 img: modules/neon-odyssey/icons/neon/s-shield-virus-lime.webp
 system:
   description:
-    value: <p>You can incubate your malware within a host to infect those it comes into contact with. You can touch a creature (you can target yourself) to infuse it with dormant, malicious code that protects
+    value: <p>You can incubate your malware within a host to infect those it comes into contact with. As a Magic action, you can touch a creature to infuse it with dormant, malicious code that protects
       it for 1 hour or until you use this feature again. When a creature hits the protected target with an attack roll, the target can take a Reaction to force the attacker to make an Intelligence saving
-      throw against your spell save DC. On a failed save, the triggering attack misses instead, and the attacker has Disadvantage on ability checks and attack rolls until the start of its next turn.</p><p>Once
-      you use this feature, you can’t use it again until you finish a Long Rest. You can also restore your use of it by expending a level 2+ spell slot (no action required).</p>
+      throw against your spell save DC. On a failed save, the triggering attack misses instead, and the attacker has Disadvantage on ability checks and attack rolls until the end of its next turn.</p><p>Once
+      you use this Magic action, you can’t use it again until you finish a Short or Long Rest. You can also restore your use of it by expending a level 2+ spell slot (no action required).</p>
     chat: ''
   source:
     custom: ''
@@ -20,7 +20,7 @@ system:
     max: '1'
     spent: 0
     recovery:
-    - period: lr
+    - period: sr
       type: recoverAll
   type:
     value: class

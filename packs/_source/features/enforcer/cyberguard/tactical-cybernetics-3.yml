@@ -6,12 +6,15 @@ system:
   description:
     value: <p>Your cybernetic enhancements give you an edge in the pursuit of justice. You gain a set of Engineer’s Tools and you have proficiency with them, and you choose two cybernetic systems from the
       list below with which you enhance your body. When you finish a Long Rest, you can use Engineer’s Tools to change one implant to a different one.</p><p><strong>Dermal-Fused Armor.</strong> You have
-      your armor integrated into your body. This armor is part of you, and it can’t be doffed except with surgery.</p><p>In addition, when you use Invigorate to target another creature, you can regain half
-      as many Hit Points (rounded down).</p><p><strong>Optical Scanner.</strong> Scanner implants boost your senses. You gain Darkvision with a range of 60 feet, and you have Advantage on Intelligence (Investigation)
-      and Wisdom (Perception) checks.</p><p><strong>Pursuit Chassis.</strong> Your legs are enhanced for high-speed chases. As a Bonus Action, you can take the Dash action, and your jump distance is doubled
-      until the end of your turn.</p><p><strong>Vox Amplifier.</strong> This vocal implant allows you to increase the volume of your voice beyond its normal range. When you speak, you can choose to do so
-      through the amplifier to make your voice audible to a range of 300 feet. Additionally, you can cast <em>Command</em> once without a spell slot, and you regain the ability to do so when you finish
-      a Long Rest.</p><p>When you cast <em>Command</em>, a target has Disadvantage on the saving throw against the spell.</p>
+      your armor integrated into your body, and it can only be removed with 1 hour of work using Engineer’s Tools.</p><p>In addition, when you use Invigorate to target another creature, you can regain half
+      as many Hit Points (rounded down).</p><p><strong>Optical Scanner.</strong> Scanner implants boost your senses. You gain Darkvision with a range of 60 feet (if you already have Darkvision when you
+      gain this cybernetic, its range increases by 60 feet), and you have Advantage on Intelligence (Investigation) and Wisdom (Perception) checks.</p><p><strong>Pursuit Chassis.</strong> Your legs are
+      enhanced for high-speed chases. As a Bonus Action, you can take the Dash action, and your jump distance is doubled until the end of your turn.</p><p><strong>Tactical Computer.</strong> You have Advantage
+      on Initiative rolls, and Ranged weapons you are holding gain the Close Quarters property.</p><p><strong>Vox Amplifier.</strong> This vocal implant allows you to increase the volume of your voice beyond
+      its normal range, granting the following benefits. <strong>Booming Voice.</strong> When you speak, you can choose to do so through the amplifier to make your voice audible to a range of 300 feet.
+      <strong>Commanding Authority.</strong> You can cast <em>Command</em> once without a spell slot, and you regain the ability to do so when you finish a Long Rest. The target has Disadvantage on its
+      saving throw. <strong>Panic Inducer.</strong> When a creature succeeds on a saving throw you forced it to make, you can take a Reaction to give the target the Frightened condition until the start
+      of your next turn. You can use this benefit a number of times equal to your Charisma modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -55,6 +58,8 @@ system:
         - uuid: Compendium.neon-odyssey.features.Item.r11CIgAgA8jlwpTG
           sort: 0
         - uuid: Compendium.neon-odyssey.features.Item.mNWT9Lulnxut43bj
+          sort: 0
+        - uuid: Compendium.neon-odyssey.features.Item.DZCcEp6HWuLlhBV8
           sort: 0
         spell: null
         restriction:

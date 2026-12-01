@@ -4,8 +4,7 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Your technomancy packs a potent blast. When you cast a cantrip at a creature and you miss with the attack roll or the target succeeds on a saving throw against the spell, the target takes
-      half damage (if any) but suffers no other effect from the cantrip.</p>
+    value: <p>Your technomancy packs a potent blast. Once on your turn when you make a damage roll for a Machinist cantrip or an Impromptu Bomb, you deal an extra 1d6 Force damage.</p>
     chat: ''
   source:
     custom: ''
@@ -27,7 +26,66 @@ system:
     repeatable: false
   properties: []
   requirements: Boomdoctor Machinist
-  activities: {}
+  activities:
+    QOYkl2P5HeHv4pKc:
+      _id: QOYkl2P5HeHv4pKc
+      type: damage
+      name: Unstable Reactions
+      activation:
+        type: special
+        value: null
+        condition: 'Once on your turn: Machinist cantrip or Impromptu Bomb damage roll'
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: 1
+          denomination: 6
+          bonus: ''
+          types:
+          - force
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
   enchant: {}
   identifier: unstable-reactions
   advancement: {}

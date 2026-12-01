@@ -5,7 +5,7 @@ img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
     value: <p>When you reach a Tracer level specified in the Powertech Spells table, you thereafter always have the listed spells prepared. <em>Magic Missile</em> <em>See Invisibility</em> <em>Fireball</em>
-      <em>Stoneskin</em> <em>Wall of Force</em></p>
+      <em>Greater Invisibility</em> <em>Wall of Force</em></p>
     chat: ''
   source:
     custom: ''
@@ -102,7 +102,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplStoneskin0
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplGreaterInv
           optional: false
           sort: 0
         optional: false

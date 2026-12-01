@@ -5,8 +5,10 @@ img: icons/svg/upgrade.svg
 system:
   description:
     value: <p>Your volatile psionics become even more destructive. As a Bonus Action, or as part of the Bonus Action you use to activate Unbound Psyche, you can unleash a telekinetic burst. Each creature
-      in a 20-foot Emanation originating from you must succeed on a Strength saving throw against your spell save DC or take 2d6 Force damage and be pushed up to 10 feet away from you.</p><p>You can use
-      this feature a number of times equal to your spellcasting ability modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p>
+      in a 20-foot Emanation originating from you must make a Strength saving throw against your spell save DC. On a failed save, a target takes 2d6 Force damage and is pushed up to 10 feet away from you.
+      On a successful save, the target takes half as much damage only. If you choose to take 1d6 Force damage that ignores Resistance and Immunity, you can exclude any number of creatures you can see from
+      the Emanation.</p><p>You can use this feature a number of times equal to your spellcasting ability modifier (minimum of once), and you regain all expended uses when you finish a Long Rest. While your
+      Unbound Psyche feature is active, you don’t expend a use of this feature, and you can use it even with no uses remaining.</p>
     chat: ''
   source:
     custom: ''
@@ -91,6 +93,65 @@ system:
         onSave: none
         parts:
         - number: 2
+          denomination: 6
+          bonus: ''
+          types:
+          - force
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+    kGiTGhEZhtUwYrAN:
+      _id: kGiTGhEZhtUwYrAN
+      type: damage
+      name: 'Unstable Detonation: Exclude Creatures'
+      activation:
+        type: special
+        value: null
+        condition: Take 1d6 Force damage (ignores Resistance and Immunity) to exclude creatures
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: 1
           denomination: 6
           bonus: ''
           types:

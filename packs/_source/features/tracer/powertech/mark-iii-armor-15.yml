@@ -4,11 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You have developed the ultimate upgrades to your Power Armor and gain the following benefits.</p><p><strong>Overcharged Pulse.</strong> On a hit, your Charge Burst Bonus Action attack now
-      deals 2d8 Force damage on a hit, and you add Topple to the mastery property options you can activate on a hit.</p><p><strong>Reinforced Plating.</strong> While wearing your Power Armor, it provides
-      the <em>M</em> component when you cast <em>Stoneskin</em>. You can also cast it once without a spell slot, and you regain the ability to cast it in this way when you finish a Long Rest.</p><p>Whenever
-      you start casting the spell while wearing your Power Armor, you can modify it so that it doesn’t require Concentration. If you do so, the spell’s duration becomes 1 minute for that casting, and you
-      gain Resistance to Radiant damage for the duration.</p>
+    value: <p>You have developed the ultimate upgrades to your Power Armor and gain the following benefits while wearing it.</p><p><strong>Overcharged Burst.</strong> On a hit, your Charge Burst Bonus Action
+      attack now deals 2d8 Force damage on a hit, and you add Topple to the mastery property options you can activate on a hit.</p><p><strong>Reinforced Plating.</strong> As a Magic action, you reinforce
+      the plating of your armor for 1 minute. For the duration, while wearing your Power Armor, you have Resistance to Bludgeoning, Piercing, Radiant, and Slashing damage.</p>
     chat: ''
   source:
     custom: ''
@@ -33,109 +31,42 @@ system:
   properties: []
   requirements: Powertech Tracer
   activities:
-    tgLcV3Gz5NzGBDPh:
-      _id: tgLcV3Gz5NzGBDPh
-      type: cast
-      name: Reinforced Plating (Stoneskin)
-      img: ''
-      sort: 0
+    F1KaJLUNKjXa5jEJ:
+      _id: F1KaJLUNKjXa5jEJ
+      type: utility
+      name: Reinforced Plating
       activation:
         type: action
         value: null
-        override: false
         condition: ''
+        override: false
       consumption:
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: false
         targets:
         - type: itemUses
           value: '1'
           target: ''
-          scaling: {}
+          scaling:
+            mode: ''
+            formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
       description:
         chatFlavor: ''
       duration:
         units: inst
         concentration: false
         override: false
-        value: ''
-        special: ''
-      effects: []
-      range:
-        units: self
-        override: false
-        special: ''
-      target:
-        template:
-          contiguous: false
-          units: ft
-          type: ''
-        affects:
-          choice: false
-          count: ''
-          type: self
-        override: false
-        prompt: true
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
-      spell:
-        uuid: Compendium.dnd5e.spells24.Item.phbsplStoneskin0
-        challenge:
-          override: false
-        properties:
-        - vocal
-        - somatic
-        spellbook: false
-        ability: ''
-        level: 4
-    tufBMKvpw9FeWIfd:
-      _id: tufBMKvpw9FeWIfd
-      type: utility
-      name: 'Reinforced Plating: Radiant Resistance'
-      img: ''
-      sort: 0
-      activation:
-        type: special
-        value: null
-        override: false
-        condition: Stoneskin cast without Concentration (1 minute)
-      consumption:
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: false
-        targets: []
-      description:
-        chatFlavor: ''
-      duration:
-        units: minute
-        value: '1'
-        concentration: false
-        override: false
-        special: ''
       effects:
-      - _id: vzhJN5pgLcA2zBCm
+      - _id: DzZ0WCopWgj7Jffa
         riders:
           activity: []
           effect: []
           item: []
       range:
-        units: self
         override: false
+        units: self
         special: ''
       target:
         template:
@@ -146,43 +77,52 @@ system:
           choice: false
           count: ''
           type: self
+        prompt: true
         override: false
-        prompt: false
       uses:
         spent: 0
         recovery: []
         max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
+      sort: 0
   enchant: {}
   identifier: mark-iii-armor
   advancement: {}
 effects:
-- _id: vzhJN5pgLcA2zBCm
+- _id: DzZ0WCopWgj7Jffa
   name: Reinforced Plating
   img: icons/svg/upgrade.svg
   type: base
   system:
     changes:
     - key: system.traits.dr.value
+      value: bludgeoning
+      priority: null
+      type: add
+      phase: initial
+      _id: 02wUwLFRWly3qg8X
+    - key: system.traits.dr.value
+      value: piercing
+      priority: null
+      type: add
+      phase: initial
+      _id: 02wUwLFRWly3qg8X
+    - key: system.traits.dr.value
       value: radiant
       priority: null
       type: add
       phase: initial
-      _id: T3ax96tBPrQAcoU0
+      _id: 02wUwLFRWly3qg8X
+    - key: system.traits.dr.value
+      value: slashing
+      priority: null
+      type: add
+      phase: initial
+      _id: 02wUwLFRWly3qg8X
   disabled: false
   transfer: false
   duration:
-    value: 60
-    units: seconds
+    value: 1
+    units: minutes
     expiry: null
     expired: false
   description: ''
@@ -204,7 +144,7 @@ effects:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-  _key: '!items.effects!VPTqa2jAHSvyZdfu.vzhJN5pgLcA2zBCm'
+  _key: '!items.effects!VPTqa2jAHSvyZdfu.DzZ0WCopWgj7Jffa'
 folder: X4HPIohiyzVSXvRW
 sort: 0
 _stats:

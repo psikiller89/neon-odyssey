@@ -4,8 +4,8 @@ type: feat
 img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
-    value: <p>When you reach an Esper level specified in the Symbiote Spells table, you thereafter always have the listed spells prepared. <em>Gene Splicing</em>*<em>, Mage Armor, Mirror </em> <em>Image</em>,
-      <em>Void Lash</em>* <em>Hungering Void</em>*, <em>Void Warp</em>* <em>Black Tentacles</em>, <em>Freedom of Movement</em> <em>Contagion</em>, <em>Mislead</em></p>
+    value: <p>When you reach an Esper level specified in the Symbiote Spells table, you thereafter always have the listed spells prepared. <em>Armor of Secrets</em>*<em>, Gene Splicing</em>*<em>, Mirror
+      </em> <em>Image, Void Lash</em>* <em>Hungering Void</em>*, <em>Void Warp</em>* <em>Black Tentacles</em>, <em>Freedom of Movement</em> <em>Contagion</em>, <em>Mislead</em></p>
     chat: ''
   source:
     custom: ''
@@ -36,13 +36,13 @@ system:
       type: ItemGrant
       configuration:
         items:
+        - uuid: Compendium.neon-odyssey.spells.Item.77mz5K6LX1804EeD
+          optional: false
+          sort: 0
         - uuid: Compendium.neon-odyssey.spells.Item.jmoK10tOb35X80uj
           optional: false
           sort: 0
         - uuid: Compendium.dnd5e.spells24.Item.phbsplMirrorImag
-          optional: false
-          sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplMageArmor0
           optional: false
           sort: 0
         - uuid: Compendium.neon-odyssey.spells.Item.RixDonTjNecGTNDP

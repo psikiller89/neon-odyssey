@@ -4,7 +4,8 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You gain Darkvision with a range of 60 feet, and you have Advantage on Intelligence (Investigation) and Wisdom (Perception) checks.</p>
+    value: <p>You gain Darkvision with a range of 60 feet (if you already have Darkvision, its range increases by 60 feet), and you have Advantage on Intelligence (Investigation) and Wisdom (Perception)
+      checks.</p>
     chat: ''
   source:
     custom: ''
@@ -40,7 +41,7 @@ effects:
     - key: system.attributes.senses.ranges.darkvision
       value: '60'
       priority: null
-      type: upgrade
+      type: add
       phase: initial
       _id: Qwjy8xhZu73XSSfs
     - key: system.skills.inv.roll.mode

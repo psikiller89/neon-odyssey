@@ -5,7 +5,7 @@ img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
     value: <p>When you reach a Cryptist level specified in the Primeval Spells table, you thereafter always have the listed spells prepared. <em>Chromatic Orb</em>, <em>Flame Blade</em>, <em>Scorching </em>
-      <em>Ray</em>, <em>Thunderwave</em> <em>Call Lightning</em>, <em>Elemental Wrath</em>*, <em>Fireball</em> <em>Ice Storm</em>, <em>Summon Primordial</em>* <em>Cone of Cold</em>, <em>Conjure Elemental</em></p>
+      <em>Ray</em>, <em>Thunderwave</em> <em>Elemental Wrath</em>*, <em>Energized Weapon</em>*, <em>Fireball</em> <em>Ice Storm</em>, <em>Summon Primordial</em>* <em>Cone of Cold</em>, <em>Conjure Elemental</em></p>
     chat: ''
   source:
     custom: ''
@@ -39,10 +39,13 @@ system:
         - uuid: Compendium.dnd5e.spells24.Item.phbsplChromaticO
           optional: false
           sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplThunderwav
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplFlameBlade
           optional: false
           sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplFlameBlade
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplScorchingR
+          optional: false
+          sort: 0
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplThunderwav
           optional: false
           sort: 0
         optional: false
@@ -67,7 +70,7 @@ system:
         - uuid: Compendium.neon-odyssey.spells.Item.I55GXJPjj1aqzIIs
           optional: false
           sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplCallLightn
+        - uuid: Compendium.neon-odyssey.spells.Item.OAIT2MMEqhBAd5T6
           optional: false
           sort: 0
         - uuid: Compendium.dnd5e.spells24.Item.phbsplFireball00

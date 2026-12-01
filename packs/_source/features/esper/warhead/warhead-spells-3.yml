@@ -4,7 +4,7 @@ type: feat
 img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
-    value: <p>When you reach an Esper level specified in the Warhead Spells table, you thereafter always have the listed spells prepared. <em>Disruption</em>*, <em>Levitate</em>, <em>Magic Missile</em>,
+    value: <p>When you reach an Esper level specified in the Warhead Spells table, you thereafter always have the listed spells prepared. <em>Kinetic Propulsion</em>*, <em>Levitate</em>, <em>Magic Missile</em>,
       <em>Shatter</em>, <em>Thunderwave</em> <em>G-Force Crush</em>*, <em>Fireball</em> <em>Tidal Compression</em>*, <em>Vortex</em>* <em>Concussive Wave</em>*, <em>Telekinesis</em></p>
     chat: ''
   source:
@@ -36,19 +36,19 @@ system:
       type: ItemGrant
       configuration:
         items:
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplMagicMissi
-          optional: false
-          sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplThunderwav
-          optional: false
-          sort: 0
-        - uuid: Compendium.neon-odyssey.spells.Item.cAhBBvloJ13pb899
+        - uuid: Compendium.neon-odyssey.spells.Item.xiBfq4gdVxNRi4jR
           optional: false
           sort: 0
         - uuid: Compendium.dnd5e.spells24.Item.phbsplLevitate00
           optional: false
           sort: 0
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplMagicMissi
+          optional: false
+          sort: 0
         - uuid: Compendium.dnd5e.spells24.Item.phbsplShatter000
+          optional: false
+          sort: 0
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplThunderwav
           optional: false
           sort: 0
         optional: false

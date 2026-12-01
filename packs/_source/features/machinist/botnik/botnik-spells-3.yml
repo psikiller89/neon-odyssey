@@ -5,11 +5,11 @@ img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
     value: <p>When you reach a Machinist level specified in the Botnik Spells table, you thereafter always have the listed spells prepared. <em>Burning Hands, Grease</em> <em>Heat Metal, Scorching Ray</em>
-      <em>Haste, Lightning Bolt</em> <em>Stoneskin, Summon Gridwrought</em>* <em>Animate Objects, Arcane Hand</em></p>
+      <em>Haste, Lightning Bolt</em> <em>Stoneskin, Summon Gridwrought</em>* <em>Concussive Wave</em>*<em>, Grid Storm</em>*</p>
     chat: ''
   source:
     custom: ''
-    book: 'Neon Odyssey: Overdrive Expansion'
+    book: 'Neon Odyssey: Outrunner’s Handbook'
     page: ''
     license: ''
     rules: '2024'
@@ -136,10 +136,10 @@ system:
       type: ItemGrant
       configuration:
         items:
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplAnimateObj
+        - uuid: Compendium.neon-odyssey.spells.Item.a2YDryfII5qpSLAU
           optional: false
           sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplBigbysHand
+        - uuid: Compendium.neon-odyssey.spells.Item.6pOg3gbpUqTr4M2Y
           optional: false
           sort: 0
         optional: false

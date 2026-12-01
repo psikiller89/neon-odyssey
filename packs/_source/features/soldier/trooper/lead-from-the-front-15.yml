@@ -4,12 +4,11 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>When the odds are against you, you push yourself to lead your squad to victory. Whenever you have no Tactical Dice remaining, you can expend a Hit Die to regain one expended Tactical Die (no
-      action required). Additionally, you gain the following tactics.</p><p><strong>Create Diversion.</strong> As a Bonus Action, you can expend one Tactical Die and choose two allies within 30 feet of
-      yourself that can see or hear you. The next time a chosen creature deals damage before the start of your next turn, another chosen creature can take a Reaction to take the Hide action, adding your
-      Tactical Die to its Dexterity (Stealth) check.</p><p><strong>Cut Them Off.</strong> As a Bonus Action, you can expend one Tactical Die to choose two allies within 30 feet of yourself that can see
-      or hear you. For 1 minute, each chosen creature adds your Tactical Die to the attack rolls of any Opportunity Attacks it makes against creatures within 5 feet of another creature you chose. When any
-      chosen creature hits with an Opportunity Attack, the target’s Speed is reduced to 0 until the end of the turn.</p>
+    value: <p>When the odds are against you, you push yourself to lead your squad to victory. You gain the following benefits.</p><p><strong>Twin Orders.</strong> When you use the Bolster, Focus Fire, or
+      Advance Formation benefits, you can target a second creature in your aura.</p><p><strong>Bombard.</strong> While you’re in a formation, when a creature succeeds on a Dexterity saving throw caused
+      by you or an ally in your aura, subtract 1d8 from the total, possibly causing the save to fail.</p><p><strong>Iron Morale.</strong> When you enter a Formation, or as a Bonus Action on a later turn
+      while in a Formation, choose yourself or an ally in your aura that has the Charmed, Frightened, or Stunned conditions. The target makes a new save against the effect that caused the condition, or
+      a DC 15 Wisdom saving throw if there was no initial save, and adds 1d8 to the total. On a success, the condition ends.</p>
     chat: ''
   source:
     custom: ''
@@ -32,43 +31,31 @@ system:
   properties: []
   requirements: Trooper Soldier
   activities:
-    YYscSOeciPqhL22w:
-      _id: YYscSOeciPqhL22w
+    PtTj6rmPTiR5sJLa:
+      _id: PtTj6rmPTiR5sJLa
       type: utility
-      name: Regain Tactical Die (Hit Die)
-      img: ''
-      sort: 0
+      name: Bombard
       activation:
         type: special
         value: null
+        condition: A creature succeeds on a Dex save caused by you or an ally in your aura
         override: false
-        condition: When you have no Tactical Dice left
       consumption:
+        targets: []
         scaling:
           allowed: false
           max: ''
         spellSlot: false
-        targets:
-        - type: hitDice
-          value: '1'
-          target: smallest
-          scaling: {}
-        - type: itemUses
-          value: '-1'
-          target: feat:tactical-leader
-          scaling: {}
       description:
         chatFlavor: ''
       duration:
         units: inst
         concentration: false
         override: false
-        value: ''
-        special: ''
       effects: []
       range:
-        units: self
         override: false
+        units: self
         special: ''
       target:
         template:
@@ -78,58 +65,46 @@ system:
         affects:
           choice: false
           count: ''
-          type: self
+          type: ''
+        prompt: true
         override: false
-        prompt: false
       uses:
         spent: 0
         recovery: []
         max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
-    mTLV6OFWwW9kqAwa:
-      _id: mTLV6OFWwW9kqAwa
-      type: utility
-      name: Create Diversion
-      img: ''
       sort: 0
+      roll:
+        formula: 1d8
+        name: Subtract
+        prompt: false
+        visible: true
+    YhIWX1xA5nIAVdkH:
+      _id: YhIWX1xA5nIAVdkH
+      type: utility
+      name: Iron Morale
       activation:
         type: bonus
         value: null
+        condition: Target repeats its save against Charmed, Frightened or Stunned
         override: false
-        condition: ''
       consumption:
+        targets: []
         scaling:
           allowed: false
           max: ''
         spellSlot: false
-        targets:
-        - type: itemUses
-          value: '1'
-          target: feat:tactical-leader
-          scaling: {}
       description:
-        chatFlavor: When one chosen ally deals damage before your next turn, the other can react to Hide, adding the die to Stealth.
+        chatFlavor: ''
       duration:
         units: inst
         concentration: false
         override: false
-        value: ''
-        special: ''
       effects: []
       range:
-        value: '30'
-        units: ft
-        special: ''
         override: false
+        units: ft
+        value: '30'
+        special: ''
       target:
         template:
           contiguous: false
@@ -137,94 +112,15 @@ system:
           type: ''
         affects:
           choice: false
-          count: '2'
-          type: ally
-        override: false
-        prompt: false
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
-      roll:
-        formula: '@scale.trooper.die'
-        name: Tactical Die
-        prompt: false
-        visible: true
-    HBn58b6qzKcy4F4G:
-      _id: HBn58b6qzKcy4F4G
-      type: utility
-      name: Cut Them Off
-      img: ''
-      sort: 0
-      activation:
-        type: bonus
-        value: null
-        override: false
-        condition: ''
-      consumption:
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: false
-        targets:
-        - type: itemUses
-          value: '1'
-          target: feat:tactical-leader
-          scaling: {}
-      description:
-        chatFlavor: For 1 minute, the allies add the die to Opportunity Attacks; a hit reduces the target’s Speed to 0.
-      duration:
-        units: inst
-        concentration: false
-        override: false
-        value: ''
-        special: ''
-      effects: []
-      range:
-        value: '30'
-        units: ft
-        special: ''
-        override: false
-      target:
-        template:
-          contiguous: false
-          units: ft
+          count: ''
           type: ''
-        affects:
-          choice: false
-          count: '2'
-          type: ally
+        prompt: true
         override: false
-        prompt: false
       uses:
         spent: 0
         recovery: []
         max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
-      roll:
-        formula: '@scale.trooper.die'
-        name: Tactical Die
-        prompt: false
-        visible: true
+      sort: 0
   enchant: {}
   identifier: lead-from-the-front
   advancement: {}

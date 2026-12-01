@@ -1,0 +1,92 @@
+_id: uKTA3UysKDuPncvc
+name: Infectious Intervention
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>Your Lingering Nanites now spread to nearby creatures. When a creature regains Hit Points from your Regeneration Stim benefit or takes damage from your Tissue Inhibitor benefit, choose up
+      to two creatures you can see within 10 feet of the target. The chosen creatures regain the same number of Hit Points or take the same amount of Necrotic damage as the original target.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Overdrive Expansion'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 15
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Nanomedic Soldier
+  activities:
+    BoyJjhFXhVeoH786:
+      _id: BoyJjhFXhVeoH786
+      type: utility
+      name: Infectious Intervention
+      activation:
+        type: special
+        value: null
+        condition: Up to two creatures within 10 ft of the target regain the same HP or take the same Necrotic damage
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+  enchant: {}
+  identifier: infectious-intervention
+  advancement: {}
+effects: []
+folder: Zo9hh6MVnLQdRBie
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!uKTA3UysKDuPncvc'

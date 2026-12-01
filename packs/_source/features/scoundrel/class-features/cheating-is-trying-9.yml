@@ -1,0 +1,106 @@
+_id: H9qo3aL6Ce1SPVS4
+name: Cheating is Trying
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>You use every trick up your sleeve to get ahead. Once on your turn when you use a Dirty Trick option, you can reduce the Cheap Shot damage cost by 1d6. You can use this feature a number of
+      times equal to your Dexterity modifier (minimum of once). You regain one expended use when you finish a Short Rest, and all expended uses when you finish a Long Rest.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: max(1, @abilities.dex.mod)
+    spent: 0
+    recovery:
+    - period: lr
+      type: recoverAll
+    - period: sr
+      type: formula
+      formula: '1'
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 9
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Scoundrel
+  activities:
+    Ti3sqfZPhPqmbqlg:
+      _id: Ti3sqfZPhPqmbqlg
+      type: utility
+      name: Cheating is Trying
+      activation:
+        type: special
+        value: null
+        condition: Once on your turn when you use a Dirty Trick option
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      roll:
+        formula: 1d6
+        name: Cheap Shot cost reduced by
+        prompt: false
+        visible: true
+  enchant: {}
+  identifier: cheating-is-trying
+  advancement: {}
+effects: []
+folder: j6YF29pRbUYjmFid
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+_key: '!items!H9qo3aL6Ce1SPVS4'
+flags: {}
+ownership:
+  default: 0

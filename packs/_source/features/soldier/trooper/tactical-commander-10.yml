@@ -4,12 +4,11 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Your tactical mind becomes sharper. Your Tactical Die increases to a d8, and you gain the following tactics.</p><p><strong>Bombard.</strong> As a Bonus Action, you can expend one Tactical
-      Die to choose two allies within 60 feet of yourself that can see or hear you. One target can add a roll of your Tactical Die to one attack roll it makes before the start of your next turn. When another
-      target forces creatures to make a Dexterity saving throw before the start of your next turn, one of the creatures subtracts a roll of your Tactical Die from the total.</p><p><strong>Secure the Area.</strong>
-      As a Bonus Action or when you roll Initiative, you can expend one Tactical Die to choose two allies within 30 feet of yourself and enhance their tactics for 1 minute. For the duration, one target
-      adds a roll of your Tactical Die to ability checks it makes for the Search action and gains Blindsight with a range of 10 feet, and another target can choose to add a roll of your Tactical Die to
-      Initiative rolls and Dexterity saving throws.</p>
+    value: <p>Your command of Formations grows more formidable, gaining the following benefits.</p><p><strong>Battlefield Command.</strong> When you would roll a d6 for your Formation benefits, you now
+      roll 1d8 instead.</p><p><strong>Counterattack.</strong> While you are in a Formation, when a creature damages you or an ally in your aura, you can take a Reaction to reduce the damage by 1d8. The
+      target can then take a Reaction (or as part of the same Reaction if you chose yourself) to make one attack against the creature.</p><p><strong>Medevac.</strong> While you are in a Formation, when
+      allies in your aura have 0 Hit Points, attack rolls against them subtract 1d8, their Death Saving Throws add 1d8, and the first time they regain Hit Points, they increase the number regained by 1d8.</p><p>Additionally,
+      when you and your allies in the aura move, you can drag an ally that has the Unconscious condition that is within reach at full Speed, provided it is Medium or smaller.</p>
     chat: ''
   source:
     custom: ''
@@ -32,41 +31,33 @@ system:
   properties: []
   requirements: Trooper Soldier
   activities:
-    wbRkntmp0aUiyMGC:
-      _id: wbRkntmp0aUiyMGC
+    QxrD5jeuGRYf4Z61:
+      _id: QxrD5jeuGRYf4Z61
       type: utility
-      name: Bombard
-      img: ''
-      sort: 0
+      name: Counterattack
       activation:
-        type: bonus
+        type: reaction
         value: null
+        condition: A creature damages you or an ally in your aura
         override: false
-        condition: ''
       consumption:
+        targets: []
         scaling:
           allowed: false
           max: ''
         spellSlot: false
-        targets:
-        - type: itemUses
-          value: '1'
-          target: feat:tactical-leader
-          scaling: {}
       description:
-        chatFlavor: One ally adds a die to an attack roll; one creature subtracts a die from a Dexterity save forced by another ally.
+        chatFlavor: ''
       duration:
         units: inst
         concentration: false
         override: false
-        value: ''
-        special: ''
       effects: []
       range:
-        value: '30'
-        units: ft
-        special: ''
         override: false
+        units: ft
+        value: '30'
+        special: ''
       target:
         template:
           contiguous: false
@@ -74,92 +65,18 @@ system:
           type: ''
         affects:
           choice: false
-          count: '2'
-          type: ally
-        override: false
-        prompt: false
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
-      roll:
-        formula: '@scale.trooper.die'
-        name: Tactical Die
-        prompt: false
-        visible: true
-    49A2BWf8UH6mtGUc:
-      _id: 49A2BWf8UH6mtGUc
-      type: utility
-      name: Secure the Area
-      img: ''
-      sort: 0
-      activation:
-        type: bonus
-        value: null
-        override: false
-        condition: Or when you roll Initiative
-      consumption:
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: false
-        targets:
-        - type: itemUses
-          value: '1'
-          target: feat:tactical-leader
-          scaling: {}
-      description:
-        chatFlavor: For 1 minute, one ally adds a die to Search checks and gains 10 ft Blindsight; the other adds a die to Initiative and Dexterity saves.
-      duration:
-        units: inst
-        concentration: false
-        override: false
-        value: ''
-        special: ''
-      effects: []
-      range:
-        value: '30'
-        units: ft
-        special: ''
-        override: false
-      target:
-        template:
-          contiguous: false
-          units: ft
+          count: ''
           type: ''
-        affects:
-          choice: false
-          count: '2'
-          type: ally
+        prompt: true
         override: false
-        prompt: false
       uses:
         spent: 0
         recovery: []
         max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
+      sort: 0
       roll:
-        formula: '@scale.trooper.die'
-        name: Tactical Die
+        formula: 1d8
+        name: Damage reduced
         prompt: false
         visible: true
   enchant: {}

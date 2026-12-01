@@ -4,7 +4,8 @@ type: feat
 img: icons/skills/melee/strike-sword-dagger-runes-yellow.webp
 system:
   description:
-    value: <p>The authority of the cosmos suffuses you and your strikes. When you hit a target with an attack roll using a weapon or an Unarmed Strike, the target takes an extra 1d8 Radiant damage.</p>
+    value: <p>The authority of the cosmos suffuses you and your strikes. When you hit a target with an attack roll using a weapon or an Unarmed Strike, the target takes an extra 1d8 Lightning, Necrotic,
+      or Radiant damage (choose when you deal damage).</p>
     chat: ''
   source:
     custom: ''
@@ -26,57 +27,73 @@ system:
     repeatable: false
   properties: []
   requirements: Enforcer
-  activities: {}
+  activities:
+    uQs6EO51ZhmlSp3w:
+      _id: uQs6EO51ZhmlSp3w
+      type: damage
+      name: Cosmic Wrath
+      activation:
+        type: special
+        value: null
+        condition: When you hit with a weapon or an Unarmed Strike
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: 1
+          denomination: 8
+          bonus: ''
+          types:
+          - lightning
+          - necrotic
+          - radiant
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
   enchant: {}
   identifier: cosmic-wrath
   advancement: {}
   crewed: false
-effects:
-- name: Radiant Strikes
-  img: icons/skills/melee/strike-sword-dagger-runes-yellow.webp
-  _id: peNRQizvyp2vL84H
-  type: base
-  system:
-    changes:
-    - key: system.bonuses.mwak.damage
-      value: 1d8[radiant]
-      priority: null
-      type: add
-      phase: initial
-      _id: JKWU4vaFkZ5wX8L3
-    - key: system.bonuses.rwak.damage
-      value: 1d8[radiant]
-      priority: null
-      type: add
-      phase: initial
-      _id: QWmKlqN8Y2H31W9E
-    origin:
-      actor: null
-      behavior: null
-      effect: null
-      item: null
-      message: null
-    conditions: '{}'
-    magical: false
-    rider:
-      statuses: []
-  disabled: false
-  duration:
-    value: null
-    units: seconds
-    expiry: null
-    expired: false
-  description: ''
-  origin: null
-  tint: '#ffffff'
-  transfer: true
-  statuses: []
-  sort: 0
-  flags: {}
-  start: null
-  showIcon: 1
-  folder: null
-  _key: '!items.effects!gpUXPznCf3b9lgUe.peNRQizvyp2vL84H'
+effects: []
 flags:
   neon-odyssey:
     srcIdentifier: radiant-strikes

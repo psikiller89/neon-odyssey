@@ -4,7 +4,7 @@ type: feat
 img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
-    value: <p>When you reach a Primalist level specified in the Xenotrainer Spells table, you thereafter always have the listed spells prepared. <em>Aid</em>, <em>Barkskin</em>, <em>Healing Word</em>, <em>Shield
+    value: <p>When you reach a Primalist level specified in the Xenotrainer Spells table, you thereafter always have the listed spells prepared. <em>Aid</em>, <em>Healing Word</em>, <em>Heroism</em>, <em>Shield
       of Faith</em> <em>Mass Healing Word, Protection from Energy</em> <em>Death Ward</em>, <em>Freedom of Movement</em> <em>Greater Restoration</em>, <em>Mass Cure Wounds</em></p>
     chat: ''
   source:
@@ -36,16 +36,16 @@ system:
       type: ItemGrant
       configuration:
         items:
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplShieldofFa
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplAid0000000
           optional: false
           sort: 0
         - uuid: Compendium.dnd5e.spells24.Item.phbsplHealingWor
           optional: false
           sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplBarkskin00
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplHeroism000
           optional: false
           sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplAid0000000
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplShieldofFa
           optional: false
           sort: 0
         optional: false

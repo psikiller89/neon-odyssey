@@ -4,9 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Your mutation becomes fully unleashed and slithers into the minds and bodies of your foes. You gain the following benefits while your Surge is active.</p><p><strong>Oozing Flesh.</strong>
-      The area within 15 feet of you is Difficult Terrain for your enemies.</p><p><strong>Sanity Shred.</strong> When a creature starts its turn with the Frightened or Grappled conditions from you, it takes
-      2d8 Psychic damage.</p>
+    value: <p>Your mutation becomes fully unleashed and slithers into the minds and bodies of your foes. You gain the following benefits while your Surge is active.</p><p><strong>Myriad Mutation.</strong>
+      Roll twice on each Abhorrent Mutations table and gain both results. If you roll doubles, reroll one die until you get a different number.</p><p><strong>Oozing Flesh.</strong> The area within 15 feet
+      of you is Difficult Terrain for your enemies.</p><p><strong>Sanity Shred.</strong> When a creature starts its turn with the Frightened or Grappled condition imposed by you, it takes 2d8 Psychic damage.</p>
     chat: ''
   source:
     custom: ''
@@ -32,11 +32,11 @@ system:
     GTJtvEh5Km6LtWgB:
       _id: GTJtvEh5Km6LtWgB
       type: damage
-      name: ''
+      name: Sanity Shred
       activation:
-        type: ''
+        type: special
         value: null
-        condition: ''
+        condition: A creature Frightened or Grappled by you starts its turn
         override: false
       consumption:
         targets: []

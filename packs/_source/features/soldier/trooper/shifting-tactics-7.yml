@@ -1,0 +1,143 @@
+_id: lmfxegpNQuR0W1je
+name: Shifting Tactics
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>You know an effective team must be ready to change approach at a moment’s notice. You gain the following benefits.</p><p><strong>Coordinate.</strong> When you enter a Formation or take a Bonus
+      Action to use a Formation’s benefit, you can take the Help action as part of the same Bonus Action.</p><p><strong>Fluid Command.</strong> While you are in a Formation, you can take a Bonus Action
+      to choose a different Formation. You enter that Formation and remain in it for the remaining duration of the original one.</p><p>Once you use this benefit, you can’t use it again until you expend
+      a use of Tactical Leader to enter a new Formation.</p><p><strong>Forked Orders.</strong> When you take the Help action, choose a different creature within 30 feet of yourself that can see or hear
+      you. The chosen target adds 1d6 to the next ability check it makes within 1 minute.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 7
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Trooper Soldier
+  activities:
+    1ng5jsNfSHR3Zhg1:
+      _id: 1ng5jsNfSHR3Zhg1
+      type: utility
+      name: 'Coordinate: Help'
+      activation:
+        type: special
+        value: null
+        condition: Part of the Bonus Action to enter or use a Formation
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+    J6RtiLYiz6KDFXPp:
+      _id: J6RtiLYiz6KDFXPp
+      type: utility
+      name: Fluid Command
+      activation:
+        type: bonus
+        value: null
+        condition: 'While in a Formation: switch Formation for the remaining duration'
+        override: false
+      consumption:
+        targets:
+        - type: activityUses
+          value: '1'
+          target: ''
+          scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: '1'
+        recovery:
+        - period: sr
+          type: recoverAll
+      sort: 0
+  enchant: {}
+  identifier: shifting-tactics
+  advancement: {}
+effects: []
+folder: W5aOFEPr4VrQ1en8
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!lmfxegpNQuR0W1je'

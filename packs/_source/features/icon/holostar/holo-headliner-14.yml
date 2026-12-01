@@ -4,9 +4,10 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You shine with star power, and your hologram perfectly duets your performance. When you grant a creature an Iconic Inspiration die, you can cause your hologram to also grant a die to a creature
-      within 60 feet of it that can see or hear it (you can choose yourself).</p><p>You can use this feature a number of times equal to your Charisma modifier (minimum of once), and you regain all expended
-      uses when you finish a Long Rest.</p>
+    value: <p>You shine with star power, and your hologram perfectly duets your performance, granting the following benefits.</p><p><strong>Light Up the Night.</strong> Your Lightshow feature now affects
+      each creature in a 30-foot Cone originating from your hologram.</p><p><strong>Shared Spotlight.</strong> When you grant a creature an Iconic Inspiration die, you can cause your hologram to also grant
+      a die to a creature within 60 feet of it that can see or hear it (you can choose yourself). You don’t spend an additional Iconic Inspiration die to use this benefit.</p><p>You can use this feature
+      a number of times equal to your Charisma modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -83,10 +84,104 @@ system:
         name: ''
         prompt: false
         visible: false
+    zOSvMxEa2ACpwDY1:
+      _id: zOSvMxEa2ACpwDY1
+      type: save
+      name: Lightshow (30-ft Cone)
+      activation:
+        type: action
+        value: null
+        condition: Once per Glitz and Glamour; originates from your hologram
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+      - _id: 3GTrMrx1vD2JFzTC
+        riders:
+          activity: []
+          effect: []
+          item: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: cone
+          size: '30'
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts: []
+        onSave: none
+      save:
+        ability:
+        - con
+        dc:
+          calculation: spellcasting
+          formula: ''
   enchant: {}
   identifier: holo-headliner
   advancement: {}
-effects: []
+effects:
+- _id: 3GTrMrx1vD2JFzTC
+  name: 'Lightshow: Blinded'
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes: []
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses:
+  - blinded
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!1Lzrxa6fSc2rqC7c.3GTrMrx1vD2JFzTC'
 folder: gHY5pYrSBJNC2d2E
 sort: 0
 _stats:

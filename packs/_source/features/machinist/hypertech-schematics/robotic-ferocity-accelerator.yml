@@ -5,8 +5,8 @@ img: icons/svg/upgrade.svg
 system:
   description:
     value: '<p><em>Prerequisite: Level 5+ Machinist, Invention Specialist (Robotics)</em></p><p><strong>Gear:</strong> Light, Medium, or Heavy armor; Simple or Martial weapon; device Only you can use this
-      schematic’s benefit. While holding or wearing the item, you can take a Bonus Action to command your assistant to attack instead of giving up one of your own attacks during the Attack action. When
-      you command your assistant to attack, it can make two attacks instead of one.</p>'
+      schematic’s benefit. While holding or wearing the enhanced item, you can take a Bonus Action to command your assistant to attack instead of giving up one of your own attacks during the Attack action.
+      When you command your assistant to attack, it can take a Reaction to make two attacks instead of one.</p>'
     chat: ''
   source:
     custom: ''
@@ -32,7 +32,7 @@ system:
     Van8jVDtzIW2cnKk:
       _id: Van8jVDtzIW2cnKk
       type: utility
-      name: ''
+      name: Command Assistant to Attack
       activation:
         type: bonus
         value: null

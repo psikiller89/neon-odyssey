@@ -4,7 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Your voice can be audible to 300 feet. You can cast Command once without a spell slot (regained on a Long Rest), and a target of your Command has Disadvantage on the save.</p>
+    value: <p><strong>Booming Voice.</strong> Your voice can be audible to 300 feet.</p><p><strong>Commanding Authority.</strong> You can cast <em>Command</em> once without a spell slot (regained on a Long
+      Rest); the target has Disadvantage on its save.</p><p><strong>Panic Inducer.</strong> When a creature succeeds on a saving throw you forced it to make, you can take a Reaction to give it the Frightened
+      condition until the start of your next turn. Charisma modifier (min 1) uses per Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -98,10 +100,97 @@ system:
         spellbook: false
         ability: ''
         level: 1
+    beB04zSqQoX9dJzm:
+      _id: beB04zSqQoX9dJzm
+      type: utility
+      name: Panic Inducer
+      activation:
+        type: reaction
+        value: null
+        condition: A creature succeeds on a saving throw you forced it to make
+        override: false
+      consumption:
+        targets:
+        - type: activityUses
+          value: '1'
+          target: ''
+          scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+      - _id: rctrLLvTK5IB8cvJ
+        riders:
+          activity: []
+          effect: []
+          item: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: max(1, @abilities.cha.mod)
+        recovery:
+        - period: lr
+          type: recoverAll
+      sort: 0
   enchant: {}
   identifier: implant-vox-amplifier
   advancement: {}
-effects: []
+effects:
+- _id: rctrLLvTK5IB8cvJ
+  name: 'Panic Inducer: Frightened'
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes: []
+  disabled: false
+  transfer: false
+  duration:
+    value: 1
+    units: rounds
+    expiry: turnStart
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses:
+  - frightened
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!mNWT9Lulnxut43bj.rctrLLvTK5IB8cvJ'
 folder: VAgsVJenCJRIz7GM
 sort: 0
 _stats:

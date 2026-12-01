@@ -4,9 +4,10 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: '<p><em>Prerequisite: Level 5+ Machinist</em></p><p><strong>Gear:</strong> Light, Medium, or Heavy armor; Shield; Spellcasting Focus; device The item has 1 charge and regains its expended charge
-      daily at dawn. A creature wearing this item can expend 1 charge to use one of the following options:</p><ul><li><p>When it casts a spell that restores Hit Points to a creature, it can remove one of
-      the following conditions from one of the targets: Blinded, Deafened, Paralyzed, or Poisoned.</p></li><li><p>When it casts <em>Lesser Restoration</em>, it can target a second creature in reach.</p></li></ul>'
+    value: '<p><em>Prerequisite: Level 5+ Machinist</em></p><p><strong>Gear:</strong> Light, Medium, or Heavy armor; Shield; Spellcasting Focus; device A creature holding or wearing the enhanced item can
+      use one of the following options, and the item can&#x27;t be used to activate these options again until the next dawn:</p><ul><li><p>When it casts a spell that restores Hit Points to a creature, it
+      can remove one of the following conditions from one target: Blinded, Deafened, Paralyzed, or Poisoned.</p></li><li><p>When it casts <em>Lesser Restoration</em>, it can target a second creature in
+      range.</p></li></ul>'
     chat: ''
   source:
     custom: ''

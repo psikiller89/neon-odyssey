@@ -6,7 +6,8 @@ system:
   description:
     value: <p>You have a knack for swiftly repairing damage to constructed objects and creatures through targeted technomancy. You have a pool of repair dice (d6s) equal to twice your Intelligence modifier
       (minimum of 2).</p><p>As a Bonus Action while holding tools you can use as a Spellcasting Focus, you can repair one Construct, object, structure, or vehicle you can see within 30 feet of yourself.
-      Expend and roll any number of repair dice from the pool and restore a number of Hit Points equal to the total. Your pool regains all expended dice when you finish a Long Rest.</p>
+      Expend and roll any number of repair dice from the pool and restore a number of Hit Points equal to the total. If the target isn’t a creature, add your Intelligence modifier to each die rolled. You
+      regain one expended die when you finish a Short Rest, and all expended dice when you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -32,7 +33,7 @@ system:
     qXaeTPT8NlwBR4yu:
       _id: qXaeTPT8NlwBR4yu
       type: utility
-      name: ''
+      name: Rapid Repair
       activation:
         type: bonus
         value: null
@@ -53,7 +54,8 @@ system:
       effects: []
       range:
         override: false
-        units: self
+        units: ft
+        value: '30'
         special: ''
       target:
         template:
@@ -72,10 +74,10 @@ system:
         max: ''
       sort: 0
       roll:
-        formula: ''
-        name: ''
-        prompt: false
-        visible: false
+        formula: 1d6
+        name: Repair dice (+Int each for non-creatures)
+        prompt: true
+        visible: true
   enchant: {}
   identifier: rapid-repair
   advancement: {}

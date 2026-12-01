@@ -4,8 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Your inner hero comes forth the moment danger arises. When you take damage while your Surge isn’t active, you can take a Reaction to halve the damage and activate your Surge. Once you use
-      this feature, you can’t use it again until you finish a Long Rest.</p>
+    value: <p>Your mystic awareness grants you impossible knowledge and protects you the moment danger arises.</p><p><strong>Instant Power.</strong> When you take damage while your Surge isn’t active, you
+      can take a Reaction to activate your Surge, provided you have your Vessel of Power on your person. You can apply your Resistances from your Surge to the triggering damage.</p><p><strong>Mystic Knowledge.</strong>
+      You can cast the <em>Commune</em> spell once without a spell slot, and you regain the ability to do so when you finish a Long Rest. Strength is your spellcasting ability for it.</p>
     chat: ''
   source:
     custom: ''
@@ -15,11 +16,9 @@ system:
     rules: '2024'
     revision: 1
   uses:
-    max: '1'
+    max: ''
     spent: 0
-    recovery:
-    - period: lr
-      type: recoverAll
+    recovery: []
   type:
     value: class
     subtype: ''
@@ -40,11 +39,7 @@ system:
         condition: ''
         override: false
       consumption:
-        targets:
-        - type: itemUses
-          value: '1'
-          target: ''
-          scaling: {}
+        targets: []
         scaling:
           allowed: false
           max: ''

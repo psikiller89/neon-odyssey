@@ -4,8 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>The forbidden whispers of the void grant you additional knowledge in certain domains. You gain proficiency in the Arcana and Religion skills. If you already have proficiency, you gain Expertise
-      instead.</p>
+    value: <p>The forbidden whispers of the void grant you the following benefits.</p><p><strong>Eldritch Understanding.</strong> You gain proficiency in the Arcana and Religion skills. If you already have
+      proficiency, you gain Expertise instead.</p><p><strong>Intrusion from Beyond. </strong>When you cast a Conjuration spell that summons a creature, you can change the creature’s type to Aberration.
+      When you do so, you can empower it to gain Temporary Hit Points equal to your Oracle level, have Resistance to Psychic damage, and deal Psychic damage instead of its normal damage type.</p>
     chat: ''
   source:
     custom: ''

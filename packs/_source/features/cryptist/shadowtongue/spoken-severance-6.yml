@@ -4,9 +4,11 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You can temporarily sever a creature from the Harmony in the moment of its transition from living existence. When a creature that isn’t Undead that you can see within 30 feet of you dies,
-      you can take a Reaction to cast <em>Summon Silent</em>* without a spell slot or Material components, requiring no Concentration. When you cast the spell in this way, its duration becomes 1 minute.
-      Once you use this Reaction, you can’t use it again until you finish a Long Rest.</p>
+    value: <p>Your voice can permanently sever a creature’s remains from the Harmony, or temporarily sever its body or spirit in the moment of its transition from living existence.</p><p><strong>Silent
+      Animation.</strong> You can cast <em>Animate Dead</em> once without a spell slot, and you can’t do so again until you finish a Long Rest. When you cast the spell in this way, its level is equal to
+      your Occult Magic slot level.</p><p><strong>Instant Sever.</strong> When a creature you can see within 30 feet of you dies, provided it isn’t Undead and has a CR greater than 0, you can take a Reaction
+      to cast <em>Summon Silent</em>* without a spell slot or Material components, requiring no Concentration. When you cast the spell in this way, its duration becomes 1 minute. Once you use this Reaction,
+      you can’t use it again until you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''

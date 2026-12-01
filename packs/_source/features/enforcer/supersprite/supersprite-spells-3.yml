@@ -5,7 +5,7 @@ img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
     value: <p>The magic of Arcadia is yours to command. When you reach an Enforcer level specified in the Supersprite Spells table, you thereafter always have the listed spells prepared. <em>Heroism</em>,
-      <em>Jump</em> <em>Aid</em>, <em>Blur</em> <em>Blink</em>, <em>Haste</em> <em>Freedom of Movement</em>, <em>Temporal </em> <em>Lifeline</em>* <em>Flame Strike</em>, <em>Hardlight Strikes</em>*</p>
+      <em>Jump</em> <em>Aid</em>, <em>Inventory</em>* <em>Blink</em>, <em>Haste</em> <em>Freedom of Movement</em>, <em>Temporal Lifeline</em>* <em>Flame Strike</em>, <em>Hardlight Strikes</em>*</p>
     chat: ''
   source:
     custom: ''
@@ -61,10 +61,10 @@ system:
       type: ItemGrant
       configuration:
         items:
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplBlur000000
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplAid0000000
           optional: false
           sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplAid0000000
+        - uuid: Compendium.neon-odyssey.spells.Item.u3wawXu2GD7UytW0
           optional: false
           sort: 0
         optional: false

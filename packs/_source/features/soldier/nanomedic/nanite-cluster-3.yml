@@ -1,0 +1,596 @@
+_id: QPkwuE3FS2uLEaBY
+name: Nanite Cluster
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>You have a cluster of nanites you can direct to stimulate healing in wounds, or to break down tissue. Your nanites are stored in a container of your choice, which you can replenish using a
+      Pharma Kit when you finish a Long Rest. Your cluster has a total number of Hit Points equal to ten times your Soldier level you can use to fuel the benefits below.</p><p>To use this feature, you must
+      have a Pharma Kit on your person.</p><p><strong>Medical Nanites.</strong> As a Bonus Action, or in place of an attack when you take the Attack action on your turn, you can direct some of your nanites
+      at a creature you can see within 30 feet of yourself and restore a number of Hit Points to that creature, up to the maximum amount remaining in the cluster.</p><p>You can also expend 5 Hit Points
+      from the cluster to remove the Poisoned condition from the creature; those points don’t also restore Hit Points to the creature.</p><p><strong>Nanite Erosion.</strong> When you hit a creature within
+      30 feet of yourself with an attack roll, you can expend 5 Hit Points from your nanite cluster to deal 1d10 Necrotic damage to the target, or to give the target the Poisoned condition until the start
+      of your next turn.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Overdrive Expansion'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: 10 * @classes.soldier.levels
+    spent: 0
+    recovery:
+    - period: lr
+      type: recoverAll
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Nanomedic Soldier
+  activities:
+    WfGMm9GwMMi9sAWi:
+      _id: WfGMm9GwMMi9sAWi
+      type: heal
+      name: 'Medical Nanites: Heal'
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        override: false
+        condition: Or in place of an attack when you take the Attack action
+      consumption:
+        scaling:
+          allowed: true
+          max: '@item.uses.value'
+        spellSlot: false
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling: {}
+      description:
+        chatFlavor: Scale the use up to spend more Hit Points from the cluster (1 point = 1 Hit Point).
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        value: ''
+        special: ''
+      effects: []
+      range:
+        value: 30 + 30 * min(1, floor(@classes.soldier.levels / 10))
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: creature
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      flags: {}
+      visibility:
+        level:
+          min: null
+          max: null
+        identifier: ''
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+      healing:
+        number: null
+        denomination: null
+        bonus: ''
+        types:
+        - healing
+        custom:
+          enabled: true
+          formula: '1'
+        scaling:
+          mode: whole
+          number: null
+          formula: '1'
+    JOxBUH5qm3NUGIaa:
+      _id: JOxBUH5qm3NUGIaa
+      type: heal
+      name: 'Nano-Stim: Temporary Hit Points'
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        override: false
+        condition: Or in place of an attack when you take the Attack action
+      consumption:
+        scaling:
+          allowed: true
+          max: '@item.uses.value'
+        spellSlot: false
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling: {}
+      description:
+        chatFlavor: Scale the use up to spend more Hit Points from the cluster (1 point = 1 Hit Point).
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        value: ''
+        special: ''
+      effects: []
+      range:
+        value: 30 + 30 * min(1, floor(@classes.soldier.levels / 10))
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: creature
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      flags: {}
+      visibility:
+        level:
+          min: 7
+          max: null
+        identifier: soldier
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+      healing:
+        number: null
+        denomination: null
+        bonus: ''
+        types:
+        - temphp
+        custom:
+          enabled: true
+          formula: '1'
+        scaling:
+          mode: whole
+          number: null
+          formula: '1'
+    Fp6i8Zl4ByD2qlwz:
+      _id: Fp6i8Zl4ByD2qlwz
+      type: utility
+      name: 'Medical Nanites: Cure Poisoned (5 HP)'
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets:
+        - type: itemUses
+          value: '5'
+          target: ''
+          scaling: {}
+      description:
+        chatFlavor: Remove the Poisoned condition.
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        value: ''
+        special: ''
+      effects: []
+      range:
+        value: '30'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: creature
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      flags: {}
+      visibility:
+        level:
+          min: null
+          max: null
+        identifier: ''
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+    Km2YbSU7ORhXMlur:
+      _id: Km2YbSU7ORhXMlur
+      type: utility
+      name: Cure-All (5 HP)
+      img: ''
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets:
+        - type: itemUses
+          value: '5'
+          target: ''
+          scaling: {}
+      description:
+        chatFlavor: Remove Blinded, Deafened or Frightened.
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        value: ''
+        special: ''
+      effects: []
+      range:
+        value: '30'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: creature
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      flags: {}
+      visibility:
+        level:
+          min: 7
+          max: null
+        identifier: soldier
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+    5zG04jxQLa93BtZk:
+      _id: 5zG04jxQLa93BtZk
+      type: utility
+      name: Trauma Triage (5 HP)
+      img: ''
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets:
+        - type: itemUses
+          value: '5'
+          target: ''
+          scaling: {}
+      description:
+        chatFlavor: Remove Charmed, Paralyzed or Stunned.
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        value: ''
+        special: ''
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: creature
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      flags: {}
+      visibility:
+        level:
+          min: 10
+          max: null
+        identifier: soldier
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+    O2oJnSbuLXX88BS8:
+      _id: O2oJnSbuLXX88BS8
+      type: utility
+      name: Sustaining Cluster (+15 HP)
+      img: ''
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: When you expend an Adrenaline Rush use
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets:
+        - type: itemUses
+          value: '-15'
+          target: ''
+          scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        value: ''
+        special: ''
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: self
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      flags: {}
+      visibility:
+        level:
+          min: 10
+          max: null
+        identifier: soldier
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+    EIuPIkU2nr0Sn7qn:
+      _id: EIuPIkU2nr0Sn7qn
+      type: damage
+      name: Nanite Erosion (5 HP)
+      activation:
+        type: special
+        value: null
+        condition: When you hit a creature within 30 ft with an attack roll
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '5'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: ft
+        value: '30'
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: 1
+          denomination: 10
+          bonus: ''
+          types:
+          - necrotic
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+    2Mj8Y1kfXDToGtMY:
+      _id: 2Mj8Y1kfXDToGtMY
+      type: utility
+      name: 'Nanite Erosion: Poisoned (5 HP)'
+      activation:
+        type: special
+        value: null
+        condition: Instead of the damage
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '5'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+      - _id: fpvtx9BuG9uFzzJi
+        riders:
+          activity: []
+          effect: []
+          item: []
+      range:
+        override: false
+        units: ft
+        value: '30'
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+  enchant: {}
+  identifier: nanite-cluster
+  advancement: {}
+effects:
+- _id: fpvtx9BuG9uFzzJi
+  name: 'Nanite Erosion: Poisoned'
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes: []
+  disabled: false
+  transfer: false
+  duration:
+    value: 1
+    units: rounds
+    expiry: turnStart
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses:
+  - poisoned
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!QPkwuE3FS2uLEaBY.fpvtx9BuG9uFzzJi'
+folder: Zo9hh6MVnLQdRBie
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!QPkwuE3FS2uLEaBY'

@@ -1,0 +1,98 @@
+_id: JN9DjbVbENaFq4gT
+name: Powerful Telekinesis
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>Your telekinetic force pushes the limits, granting you the following benefits.</p><p><strong>Psionic Thrust.</strong> Once per turn when you deal Force damage to a Large or smaller creature
+      with a spell, you can push the target up to 10 feet in a horizontal direction of your choice.</p><p><strong>Strength of Mind.</strong> You can cast and control <em>Mage Hand</em> as a Bonus Action,
+      and the maximum weight it can carry is 10 pounds times your spellcasting ability score.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Warhead Esper
+  activities:
+    iTwXtvI7ho38wTOE:
+      _id: iTwXtvI7ho38wTOE
+      type: utility
+      name: 'Strength of Mind: Mage Hand'
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: Cast and control Mage Hand as a Bonus Action; it can carry 10 lb × your spellcasting ability score.
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+  enchant: {}
+  identifier: powerful-telekinesis
+  advancement: {}
+effects: []
+folder: rox6ZyB1LxbRugjH
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+_key: '!items!JN9DjbVbENaFq4gT'
+flags: {}
+ownership:
+  default: 0

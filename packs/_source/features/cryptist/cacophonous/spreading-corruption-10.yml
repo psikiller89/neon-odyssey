@@ -4,9 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Discordant are vengeful and hard to kill—and so are you. You gain Resistance to a damage type based on your discordant tone.</p><p>Additionally, when a creature that you can see within 90
-      feet of yourself damages you, you can take a Reaction to cast <em>Hex</em> on that creature without expending a spell slot. Once you use this Reaction, you can’t do so again until you finish a Long
-      Rest.</p>
+    value: <p>Discordant are vengeful and hard to kill—and so are you. You gain Resistance to the damage type of your Discordant Tone.</p><p>Additionally, when a creature that you can see within 90 feet
+      of yourself damages you, you can take a Reaction to cast <em>Hex</em> on that creature without expending a spell slot. When you cast the spell in this way it doesn’t require Concentration, and its
+      duration becomes 1 minute. Once you use this Reaction, you can’t do so again until you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -53,7 +53,7 @@ system:
           target: ''
           scaling: {}
       description:
-        chatFlavor: ''
+        chatFlavor: No Concentration; duration 1 minute.
       duration:
         units: inst
         concentration: false
@@ -97,9 +97,11 @@ system:
         properties:
         - vocal
         - somatic
+        - concentration
         spellbook: false
         ability: ''
         level: 1
+      rng: null
   enchant: {}
   identifier: spreading-corruption
   advancement: {}

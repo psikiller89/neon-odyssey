@@ -4,9 +4,11 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You unravel the song of creation within your foes. You can cast <em>Hex</em> without a spell slot once, and you regain the ability to do so when you finish a Long Rest.</p><p>A creature cursed
-      by your <em>Hex</em> must make a Constitution saving throw against your spell save DC at the start of each of its turns. On a failed save, its Armor Class is reduced by 1 until the <em>Hex</em> ends.
-      Successive failures worsen the penalty by 1 to a maximum of 5. On a success, this effect ends and its Armor Class returns to normal (but the spell remains).</p>
+    value: <p>You unravel the song of creation within your foes. As a Bonus Action, you can curse a creature you can see within 60 feet of yourself with a mark of destruction. When you hit the target with
+      an attack roll, it takes an extra 1d6 Force or Psychic damage (your choice). The cursed target makes a Constitution saving throw against your spell save DC at the start of each of its turns. On a
+      failed save, its Armor Class is reduced by 1 until the curse ends. Successive failures worsen the penalty by 1 to a maximum of 5. On a success, its Armor Class returns to normal and it no longer makes
+      these saving throws (but it remains cursed for the duration).</p><p>You can use this feature once, and you regain the ability to do so when you finish a Long Rest, or when you expend an Occult Magic
+      spell slot to use it again (no action required).</p>
     chat: ''
   source:
     custom: ''
@@ -31,75 +33,6 @@ system:
   properties: []
   requirements: Deepsworn Cryptist
   activities:
-    DsCh74AP3W7HLRR8:
-      _id: DsCh74AP3W7HLRR8
-      type: cast
-      name: Hex (free)
-      img: ''
-      sort: 0
-      activation:
-        type: bonus
-        value: null
-        override: false
-        condition: ''
-      consumption:
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: false
-        targets:
-        - type: itemUses
-          value: '1'
-          target: ''
-          scaling: {}
-      description:
-        chatFlavor: ''
-      duration:
-        units: inst
-        concentration: false
-        override: false
-        value: ''
-        special: ''
-      effects: []
-      range:
-        units: self
-        override: false
-        special: ''
-      target:
-        template:
-          contiguous: false
-          units: ft
-          type: ''
-        affects:
-          choice: false
-          count: ''
-          type: self
-        override: false
-        prompt: true
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
-      spell:
-        uuid: Compendium.dnd5e.spells24.Item.phbsplHex0000000
-        challenge:
-          override: false
-        properties:
-        - vocal
-        - somatic
-        spellbook: false
-        ability: ''
-        level: 1
     BXY5L90bQfASVjVv:
       _id: BXY5L90bQfASVjVv
       type: save
@@ -110,7 +43,7 @@ system:
         type: special
         value: null
         override: false
-        condition: Start of each turn of a creature cursed by your Hex
+        condition: Start of each turn of the cursed creature
       consumption:
         scaling:
           allowed: false
@@ -166,35 +99,38 @@ system:
         dc:
           calculation: spellcasting
           formula: ''
-    n4PYvV8JMtB6zP9G:
-      _id: n4PYvV8JMtB6zP9G
+    UNtnlnCQVeVY8WI2:
+      _id: UNtnlnCQVeVY8WI2
       type: utility
-      name: Consuming Annihilation (-1d6 saves)
-      img: ''
-      sort: 0
+      name: Sign of Annihilation
       activation:
-        type: special
+        type: bonus
         value: null
+        condition: ''
         override: false
-        condition: The affected creature makes a saving throw
       consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
         scaling:
           allowed: false
           max: ''
         spellSlot: false
-        targets: []
       description:
         chatFlavor: ''
       duration:
         units: inst
         concentration: false
         override: false
-        value: ''
-        special: ''
       effects: []
       range:
-        units: self
         override: false
+        units: ft
+        value: '60'
         special: ''
       target:
         template:
@@ -203,29 +139,75 @@ system:
           type: ''
         affects:
           choice: false
-          count: '1'
-          type: creature
+          count: ''
+          type: ''
+        prompt: true
         override: false
-        prompt: false
       uses:
         spent: 0
         recovery: []
         max: ''
-      flags: {}
-      visibility:
-        level:
-          min: 10
-          max: null
-        identifier: cryptist
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
-      roll:
-        formula: 1d6
-        name: Subtract from save
-        prompt: false
-        visible: true
+      sort: 0
+    galyIieBb2dqxZpe:
+      _id: galyIieBb2dqxZpe
+      type: damage
+      name: 'Sign of Annihilation: Extra Damage'
+      activation:
+        type: special
+        value: null
+        condition: When you hit the cursed target with an attack roll
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: 1
+          denomination: 6
+          bonus: ''
+          types:
+          - force
+          - psychic
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
   enchant: {}
   identifier: sign-of-annihilation
   advancement: {}

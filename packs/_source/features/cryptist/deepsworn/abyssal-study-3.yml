@@ -1,0 +1,96 @@
+_id: Mr8clzJ659VsYwJ6
+name: Abyssal Study
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>You have delved forbidden secrets in search of the Deep’s power gaining the following benefits.</p><p><strong>Abyssal Disintegration.</strong> When you deal damage with a Cryptist spell, you
+      can change the damage type to Force or Necrotic.</p><p><strong>Deeptouched Thoughts.</strong> You have Telepathy with a range of 30 feet.</p><p><strong>Forbidden Tongues.</strong> You know Hadalic
+      and Ryliath.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Overdrive Expansion'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Deepsworn Cryptist
+  activities: {}
+  enchant: {}
+  identifier: abyssal-study
+  advancement: {}
+effects:
+- _id: p094GLzJjXnFkexV
+  name: Abyssal Study
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.traits.languages.communication.telepathy.value
+      value: '30'
+      priority: null
+      type: upgrade
+      phase: initial
+      _id: jqHak0RkQgjm8T8n
+    - key: system.traits.languages.custom
+      value: Hadalic;Ryliath
+      priority: null
+      type: add
+      phase: initial
+      _id: DSLWz7BakxDcJ8v7
+  disabled: false
+  transfer: true
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!Mr8clzJ659VsYwJ6.p094GLzJjXnFkexV'
+folder: eLWbUPabyo7jvGuT
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!Mr8clzJ659VsYwJ6'

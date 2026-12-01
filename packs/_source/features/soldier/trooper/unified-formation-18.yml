@@ -4,8 +4,10 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You have become a master tactician. Your Tactical Die becomes a d10. Additionally, when you use a tactics option, you can choose an additional creature and give it one of the benefits of the
-      tactic.</p>
+    value: <p>You have become a master tactician. You gain the following benefits.</p><p><strong>Supreme Commander.</strong> When you would roll a d6 or a d8 for your Formation benefits, you now roll 1d10
+      instead.</p><p><strong>All-Out Attack.</strong> When you enter a Formation, or as a Bonus Action on a later turn while in a Formation, you and each of your allies in your aura can take a Reaction
+      to make one attack. Each ally can add 1d10 to the attack roll or damage roll (but not both). Once you use this benefit, you can’t use it again until you finish a Long Rest.</p><p><strong>Inexhaustible
+      Tactician.</strong> When you roll Initiative, if you have no uses of Tactical Leader remaining, you regain one expended use.</p>
     chat: ''
   source:
     custom: ''
@@ -15,9 +17,11 @@ system:
     rules: '2024'
     revision: 1
   uses:
-    max: ''
+    max: '1'
     spent: 0
-    recovery: []
+    recovery:
+    - period: lr
+      type: recoverAll
   type:
     value: class
     subtype: ''
@@ -27,7 +31,58 @@ system:
     repeatable: false
   properties: []
   requirements: Trooper Soldier
-  activities: {}
+  activities:
+    QOYkl2P5HeHv4pKc:
+      _id: QOYkl2P5HeHv4pKc
+      type: utility
+      name: All-Out Attack
+      activation:
+        type: special
+        value: null
+        condition: 'When you enter a Formation, or as a Bonus Action later: you and allies in your aura can make one attack (Reaction)'
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      roll:
+        formula: 1d10
+        name: Ally bonus (attack or damage)
+        prompt: false
+        visible: true
   enchant: {}
   identifier: unified-formation
   advancement: {}

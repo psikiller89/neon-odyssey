@@ -4,9 +4,12 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Your occultech weapon is perfected to initiate containment protocols against the unexplained. When you use your occultech weapon as a Spellcasting Focus to cast a level 1+ spell with a casting
-      time of an action, you can use your Bonus Action to make one attack with the weapon.</p><p>If the attack hits a creature and the target is Bloodied after taking damage, you can force it to make a
-      Constitution saving throw against your spell save DC. On a failure, it has the Incapacitated condition until the start of your next turn.</p>
+    value: <p>You unlock greater power from your occultech, gaining the following benefits.</p><p><strong>Containment Protocol.</strong> When you cast a level 1+ spell with a spell slot using your occultech
+      weapon as a Spellcasting Focus, you can take a Bonus Action to make one attack with the weapon.</p><p>If the attack hits a creature and the target is Bloodied after taking damage, you can force it
+      to make a Constitution saving throw against your spell save DC. On a failure, it has the Incapacitated condition until the start of your next turn.</p><p><strong>Unbound Cipher.</strong> Choose a
+      level 3 spell from the Cryptist spell list such as <em>Hungering Void</em>*; you always have that spell prepared. While you are holding your cipher, you can cast that spell once without a spell slot,
+      and you regain the ability to do so when you finish a Long Rest. When you cast a spell in this way, you can modify it so it doesn’t require Concentration, and if its duration is longer than 1 minute,
+      it becomes 1 minute for that casting.</p>
     chat: ''
   source:
     custom: ''

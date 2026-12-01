@@ -4,8 +4,8 @@ type: feat
 img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
-    value: <p>When you reach a Primalist level specified in the Splicer Spells table, you thereafter always have the listed spells prepared. <em>Acid Splash</em>,<em> Dragon’s Breath</em>, <em>Grease</em>,
-      <em>Void </em> <em>Lash</em>*<em>,</em> <em>Web</em> <em>Blink</em>, <em>Vampiric Touch</em> <em>Black Tentacles</em>, <em>Polymorph</em> <em>Contagion</em>, <em>Hold Monster</em></p>
+    value: <p>When you reach a Primalist level specified in the Splicer Spells table, you thereafter always have the listed spells prepared. <em>Acid Splash</em>,<em> Dragon’s Breath</em>, <em>Gene Splicing</em>*,
+      <em>Grease</em>, <em>Void Lash</em>* <em>Blink</em>, <em>Vampiric Touch</em> <em>Black Tentacles</em>, <em>Polymorph</em> <em>Contagion</em>, <em>Hold Monster</em></p>
     chat: ''
   source:
     custom: ''
@@ -36,19 +36,19 @@ system:
       type: ItemGrant
       configuration:
         items:
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplAcidSplash
+          optional: false
+          sort: 0
         - uuid: Compendium.dnd5e.spells24.Item.phbsplDragonsBre
           optional: false
           sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplAcidSplash
+        - uuid: Compendium.neon-odyssey.spells.Item.jmoK10tOb35X80uj
           optional: false
           sort: 0
         - uuid: Compendium.dnd5e.spells24.Item.phbsplGrease0000
           optional: false
           sort: 0
         - uuid: Compendium.neon-odyssey.spells.Item.RixDonTjNecGTNDP
-          optional: false
-          sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplWeb0000000
           optional: false
           sort: 0
         optional: false

@@ -4,10 +4,11 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You have created an experimental ray that causes unpredictable effects. As a Magic action, you can expend one Composition to prime and fire the ray. Make a ranged spell attack against one
-      creature within 90 feet of you. On a hit, roll 1d6 and consult the table below to determine which spell the gun replicates. Alternatively, you can expend one additional Composition to select the effect
-      rather than rolling.</p><p>The target is affected as if it had failed a saving throw against the replicated spell. The spell doesn’t require Concentration and instead has a duration of 1 minute. At
-      the start of each of your turns, roll 1d6. On a 1, the spell ends early. <em>Sleep</em> <em>Hold Person</em> <em>Ray of Enfeeblement</em> <em>Slow</em> <em>Bestow Curse</em> <em>Fear</em></p>
+    value: <p>You have created an experimental ray that causes unpredictable effects. As a Magic action, you can expend one Composition to prime and fire the ray at a target you can see within 90 feet of
+      yourself. The target makes a Dexterity saving throw against your spell save DC. On a failure, roll 1d6 and consult the table below to determine which spell the gun replicates. Alternatively, you can
+      expend one additional Composition to select the effect rather than rolling.</p><p>The target is affected as if it had failed a saving throw against the replicated spell. The spell doesn’t require
+      Concentration and instead has a duration of 1 minute. At the start of each of your turns, roll 1d6. On a 1, the spell ends early. The target still makes any saving throws for the spell at the end
+      of its turn as normal. <em>Sleep</em> <em>Slow</em> <em>Hold Person</em> <em>Bestow Curse</em> <em>Ray of Enfeeblement</em> <em>Fear</em></p>
     chat: ''
   source:
     custom: ''
@@ -30,67 +31,6 @@ system:
   properties: []
   requirements: Boomdoctor Machinist
   activities:
-    04z83oXFOoVEDgaI:
-      _id: 04z83oXFOoVEDgaI
-      type: attack
-      name: Fire Ray Gun
-      activation:
-        type: action
-        value: null
-        override: false
-        condition: Magic action
-      consumption:
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: false
-        targets:
-        - type: itemUses
-          value: '1'
-          target: feat:experimental-composition
-          scaling: {}
-      description:
-        chatFlavor: On a hit, use Roll Ray Effect (1d6) or spend a Composition to choose.
-      duration:
-        units: inst
-        concentration: false
-        override: false
-      effects: []
-      range:
-        value: '90'
-        units: ft
-        special: ''
-        override: false
-      target:
-        template:
-          contiguous: false
-          units: ft
-          type: ''
-        affects:
-          choice: false
-          count: '1'
-          type: creature
-        override: false
-        prompt: false
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      sort: 0
-      attack:
-        ability: ''
-        bonus: ''
-        critical:
-          threshold: null
-        flat: false
-        type:
-          value: ranged
-          classification: spell
-      damage:
-        critical:
-          bonus: ''
-        includeBase: false
-        parts: []
     d9KaADyaPlMd5y5r:
       _id: d9KaADyaPlMd5y5r
       type: utility
@@ -649,6 +589,67 @@ system:
         name: 'Ray Gun: does the effect end? (1 = ends)'
         prompt: false
         visible: true
+    3W3j82Kbt6pkAOzG:
+      _id: 3W3j82Kbt6pkAOzG
+      type: save
+      name: Fire Ray Gun
+      activation:
+        type: action
+        value: null
+        condition: On a failure, roll 1d6 for the replicated spell
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: feat:experimental-composition
+          scaling:
+            mode: ''
+            formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: ft
+        value: '90'
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts: []
+        onSave: none
+      save:
+        ability:
+        - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
   enchant: {}
   identifier: ray-gun
   advancement: {}

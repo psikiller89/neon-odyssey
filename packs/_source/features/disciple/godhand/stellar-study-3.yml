@@ -1,0 +1,71 @@
+_id: FwQxfExVuIcxOQcK
+name: Stellar Study
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>You gain proficiency in the Religion skill (or another skill of your choice if you already have it). When you make an Intelligence (Religion) check, you can use your Wisdom in place of Intelligence.
+      You also know the <em>Thaumaturgy</em> cantrip. If you already know it, you learn a different cantrip of your choice from the Oracle spell list. Wisdom is your spellcasting ability for it.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Godhand Disciple
+  activities: {}
+  enchant: {}
+  identifier: stellar-study
+  advancement:
+    IJWjUVne8IKNAzsO:
+      _id: IJWjUVne8IKNAzsO
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplThaumaturg
+          optional: false
+          sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: true
+          method: spell
+          prepared: 2
+      value: {}
+      level: 3
+      title: Stellar Study
+      hint: ''
+effects: []
+folder: Nhk9pe5HQ8Aa5HxI
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+_key: '!items!FwQxfExVuIcxOQcK'
+flags: {}
+ownership:
+  default: 0

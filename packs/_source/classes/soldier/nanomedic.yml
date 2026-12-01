@@ -4,9 +4,9 @@ type: subclass
 img: modules/neon-odyssey/icons/subclasses/nanomedic.webp
 system:
   description:
-    value: <p><em>Treat the Wounded with Nanite Field Medicine</em> Nanomedics are Soldiers who use highly advanced nanomachines to save the dying on battlefields across the galaxy. Equal parts warrior
-      and healer, these field medics perform critical triage and direct their countless microscopic bots to close wounds, neutralize infections, and even snatch mortally wounded comrades from the brink
-      of death. Their nanite clusters can take a variety of forms when deployed, appearing as billowing clouds, crawling swarms, or beams of gel-like material.</p>
+    value: <p><em>Treat the Wounded with Nanite Field Medicine</em> Nanomedics are Soldiers who use highly advanced nanomachines to save the dying on battlefields across the galaxy, or to erode the bodies
+      of their enemies. Equal parts warrior and healer, these field medics perform critical triage and direct their countless microscopic bots to close wounds, neutralize infections, and even snatch mortally
+      wounded comrades from the brink of death. Their nanite clusters can take a variety of forms when deployed, appearing as billowing clouds, crawling swarms, or beams of gel-like material.</p>
     chat: ''
   source:
     custom: ''
@@ -41,6 +41,9 @@ system:
       configuration:
         items:
         - uuid: Compendium.neon-odyssey.features.Item.XfQISy2GX5feyf4Q
+          optional: false
+          sort: 0
+        - uuid: Compendium.neon-odyssey.features.Item.JBZOUOKrxQncKAbG
           optional: false
           sort: 0
         optional: false

@@ -11,7 +11,7 @@ system:
       at any time, no action required). You must have a Holoprojector on your person to use this contingency. <strong>The Best Defense.</strong> You enact an emergency offensive. As a Bonus Action, you
       set off a device that creates one of the following spell effects of your choice: <em>Chain Lightning</em>, <em>Cloudkill </em>(1 minute with no Concentration; the cloud is stationary), <em>Cone of
       Cold</em>, <em>Fireball</em>, or <em>Psychic Storm</em>* (save DC equals 8 plus your Dexterity modifier and Proficiency Bonus). You must have a Ranged weapon or a Grenade on your person to use this
-      contingency. Once you use this feature, you can’t do so again until you finish a Long Rest.</p>'
+      contingency. Once you use one of these contingencies, you can’t use that option again until you finish a Long Rest.</p>'
     chat: ''
   source:
     custom: ''
@@ -21,11 +21,9 @@ system:
     rules: '2024'
     revision: 1
   uses:
-    max: '1'
+    max: ''
     spent: 0
-    recovery:
-    - period: lr
-      type: recoverAll
+    recovery: []
   type:
     value: class
     subtype: ''
@@ -53,7 +51,7 @@ system:
           max: ''
         spellSlot: false
         targets:
-        - type: itemUses
+        - type: activityUses
           value: '1'
           target: ''
           scaling: {}
@@ -83,8 +81,10 @@ system:
         prompt: true
       uses:
         spent: 0
-        recovery: []
-        max: ''
+        max: '1'
+        recovery:
+        - period: lr
+          type: recoverAll
       flags: {}
       visibility:
         level:
@@ -122,7 +122,7 @@ system:
           max: ''
         spellSlot: false
         targets:
-        - type: itemUses
+        - type: activityUses
           value: '1'
           target: ''
           scaling: {}
@@ -152,8 +152,10 @@ system:
         prompt: true
       uses:
         spent: 0
-        recovery: []
-        max: ''
+        max: '1'
+        recovery:
+        - period: lr
+          type: recoverAll
       flags: {}
       visibility:
         level:
@@ -191,7 +193,7 @@ system:
           max: ''
         spellSlot: false
         targets:
-        - type: itemUses
+        - type: activityUses
           value: '1'
           target: ''
           scaling: {}
@@ -221,8 +223,10 @@ system:
         prompt: true
       uses:
         spent: 0
-        recovery: []
-        max: ''
+        max: '1'
+        recovery:
+        - period: lr
+          type: recoverAll
       flags: {}
       visibility:
         level:
@@ -260,7 +264,7 @@ system:
           max: ''
         spellSlot: false
         targets:
-        - type: itemUses
+        - type: activityUses
           value: '1'
           target: ''
           scaling: {}
@@ -290,8 +294,10 @@ system:
         prompt: true
       uses:
         spent: 0
-        recovery: []
-        max: ''
+        max: '1'
+        recovery:
+        - period: lr
+          type: recoverAll
       flags: {}
       visibility:
         level:
@@ -329,7 +335,7 @@ system:
           max: ''
         spellSlot: false
         targets:
-        - type: itemUses
+        - type: activityUses
           value: '1'
           target: ''
           scaling: {}
@@ -359,8 +365,10 @@ system:
         prompt: true
       uses:
         spent: 0
-        recovery: []
-        max: ''
+        max: '1'
+        recovery:
+        - period: lr
+          type: recoverAll
       flags: {}
       visibility:
         level:
@@ -398,7 +406,7 @@ system:
           max: ''
         spellSlot: false
         targets:
-        - type: itemUses
+        - type: activityUses
           value: '1'
           target: ''
           scaling: {}
@@ -428,8 +436,10 @@ system:
         prompt: true
       uses:
         spent: 0
-        recovery: []
-        max: ''
+        max: '1'
+        recovery:
+        - period: lr
+          type: recoverAll
       flags: {}
       visibility:
         level:
@@ -467,7 +477,7 @@ system:
           max: ''
         spellSlot: false
         targets:
-        - type: itemUses
+        - type: activityUses
           value: '1'
           target: ''
           scaling: {}
@@ -497,8 +507,10 @@ system:
         prompt: true
       uses:
         spent: 0
-        recovery: []
-        max: ''
+        max: '1'
+        recovery:
+        - period: lr
+          type: recoverAll
       flags: {}
       visibility:
         level:

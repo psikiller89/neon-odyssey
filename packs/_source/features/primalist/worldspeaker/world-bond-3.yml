@@ -5,8 +5,10 @@ img: icons/svg/upgrade.svg
 system:
   description:
     value: '<p>You have a strong bond with the world soul of a planet important to you. You know the <em>Elementalism</em> cantrip or another Primalist cantrip of your choice. When you finish a Long Rest,
-      choose a bond: Abundant, Defiled, Turbulent, or Unforgiving. You form a bond with a matching world soul (you needn’t be on such a world at the time) until you finish your next Long Rest. When you
-      deal damage with a spell, you can change the spell’s damage type to one associated with your bond.</p>'
+      choose a bond: Abundant, Turbulent, Unforgiving, Unnatural (from the perspective of world souls, not a value judgement). You form a bond with a matching world soul (you needn’t be on such a world
+      at the time) until you finish your next Long Rest. When you deal damage with a spell, you can change the spell’s damage type to one associated with your bond. Abundant Acidic, Idyllic, Verdant Acid,
+      Piercing, Poison Turbulent Airy, Frigid, Oceanic, Storming Cold, Lightning, Thunder Unforgiving Luminous, Rocky, Scorching Bludgeoning, Fire, Radiant Unnatural Cacophonous, Deathly, Eldritch, Radioactive,
+      Space, Technological, Toxic Necrotic, Psychic, Slashing</p>'
     chat: ''
   source:
     custom: ''
@@ -84,7 +86,7 @@ effects:
     compendiumSource: null
   _key: '!items.effects!s0Y6FYhKiqYr1RQ8.c29ANSQ8NG0PaCNE'
 - _id: 8kZGfQhVXQDF2FWn
-  name: 'World Bond: Defiled'
+  name: 'World Bond: Unnatural'
   img: icons/svg/upgrade.svg
   type: base
   system:
@@ -96,7 +98,7 @@ effects:
     units: seconds
     expiry: null
     expired: false
-  description: '<p>Turn on after a Long Rest to mark your Defiled bond. Damage types: Necrotic, Psychic, Slashing.</p>'
+  description: '<p>Turn on after a Long Rest to mark your Unnatural bond. Damage types: Necrotic, Psychic, Slashing.</p>'
   tint: '#ffffff'
   statuses: []
   sort: 0

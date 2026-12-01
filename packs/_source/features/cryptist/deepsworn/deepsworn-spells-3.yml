@@ -4,8 +4,8 @@ type: feat
 img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
-    value: <p>When you reach a Cryptist level specified in the Deepsworn Spells table, you thereafter always have the listed spells prepared. <em>Bane, Hex, Ray of Enfeeblement, Silence</em> <em>Counterspell,
-      Dispel Magic</em> <em>Banishment, Summon Void-Dweller</em>* <em>Antilife Shell, Psychic Storm</em>*</p>
+    value: <p>When you reach a Cryptist level specified in the Deepsworn Spells table, you thereafter always have the listed spells prepared. Additionally, <em>Disintegrate</em> is a Cryptist spell for
+      you. <em>Bane, Ray of Enfeeblement, Silence</em>, <em>Void </em> <em>Lash</em>* <em>Counterspell, Dispel Magic</em> <em>Banishment, Summon Void-Dweller</em>* <em>Antilife Shell, Psychic Storm</em>*</p>
     chat: ''
   source:
     custom: ''
@@ -36,16 +36,16 @@ system:
       type: ItemGrant
       configuration:
         items:
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplBane000000
+          optional: false
+          sort: 0
         - uuid: Compendium.dnd5e.spells24.Item.phbsplRayofEnfee
           optional: false
           sort: 0
         - uuid: Compendium.dnd5e.spells24.Item.phbsplSilence000
           optional: false
           sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplBane000000
-          optional: false
-          sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplHex0000000
+        - uuid: Compendium.neon-odyssey.spells.Item.RixDonTjNecGTNDP
           optional: false
           sort: 0
         optional: false

@@ -1,0 +1,228 @@
+_id: rS2Nq4fJPp1OTFvy
+name: Rivet Turrets
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>You have invented easily deployable turrets to blast your foes, gaining the following benefits.</p><p><strong>Deploy Turret.</strong> Using Engineer’s Tools or Mechanic’s Tools, you can take
+      a Bonus Action to create a <strong>Rivet Turret</strong> (see game statistics below) in an unoccupied space within 5 feet of you. You determine its appearance. If the turret would fall when it appears
+      in the space, the action fails without expending its use.</p><p>You can use this benefit a number of times equal to your Intelligence modifier (minimum 1). You regain one expended use when you finish
+      a Short Rest, and all expended uses when you finish a Long Rest. You can also use it again by expending a spell slot.</p><p><strong>Maximum Turrets.</strong> You can have up to two turrets at a time.
+      If you create a new turret while you already have two, the oldest collapses into worthless scrap metal. A turret also collapses into worthless scrap metal if it is reduced to 0 Hit Points, after 1
+      hour, or if you dismiss it (no action required).</p><p><strong>Transmit Spells.</strong> When you cast a Machinist spell while within 60 feet of a turret, you can cast it as if you were in the turret’s
+      space.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: max(1, @abilities.int.mod)
+    spent: 0
+    recovery:
+    - period: lr
+      type: recoverAll
+    - period: sr
+      type: formula
+      formula: '1'
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Riveter Machinist
+  activities:
+    mzOaJ12vwh3ABEir:
+      _id: mzOaJ12vwh3ABEir
+      type: utility
+      name: Deploy Turret
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          target: ''
+          value: '1'
+          scaling:
+            mode: ''
+            formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+    kGU4CJSoOXuf23hA:
+      _id: kGU4CJSoOXuf23hA
+      type: summon
+      name: Summon
+      activation:
+        type: bonus
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        targets:
+        - type: itemUses
+          target: ''
+          value: '1'
+          scaling:
+            mode: ''
+            formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        override: false
+      range:
+        override: false
+        units: self
+      target:
+        override: false
+        prompt: false
+      effects: []
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      bonuses:
+        ac: ''
+        hd: ''
+        hp: 5 * @classes.machinist.levels - 5
+        attackDamage: ''
+        saveDamage: ''
+        healing: ''
+      match:
+        attacks: true
+        proficiency: true
+        saves: true
+        ability: ''
+      profiles:
+      - _id: XGMWsIe6luHvHuax
+        count: '1'
+        cr: ''
+        level:
+          min: null
+          max: null
+        name: Rivet Turret
+        uuid: Compendium.neon-odyssey.bestiary.Actor.bnY5vMbCYJ6j4A8r
+      summon:
+        mode: ''
+        prompt: true
+      creatureSizes: []
+      creatureTypes: []
+    0pvQ9HEjpTnKRf9T:
+      _id: 0pvQ9HEjpTnKRf9T
+      type: utility
+      name: Restore Use (Spell Slot)
+      activation:
+        type: none
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: true
+          max: '8'
+        spellSlot: false
+        targets:
+        - type: spellSlots
+          value: '1'
+          target: '2'
+          scaling:
+            mode: level
+        - type: itemUses
+          value: '-1'
+          target: ''
+          scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+  enchant: {}
+  identifier: rivet-turrets
+  advancement: {}
+effects: []
+folder: 2QlK6RvbP5omfpcX
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!rS2Nq4fJPp1OTFvy'

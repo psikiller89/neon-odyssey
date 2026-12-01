@@ -4,8 +4,10 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: '<p><em>Prerequisite: Machinist Level 5+, Invention Specialist (Hypertech)</em></p><p><strong>Gear:</strong> Armor; jewelry; device Only you can use this schematic’s benefit. While holding or
-      wearing the enhanced item, when you deal damage with a Machinist spell, you can add a bonus equal to your Intelligence modifier to one target damaged by the spell.</p>'
+    value: '<p><em>Prerequisite: Machinist Level 5+, Invention Specialist (Hypertech)</em></p><p><strong>Gear:</strong> Armor; jewelry; device Only you can use this schematic’s benefits. While holding or
+      wearing the enhanced item, you gain the following benefits.</p><p><strong>Hypertech Innovation.</strong> When you finish a Long Rest, choose two cantrips from any of the following class’s spell lists:
+      Esper, Gridrunner, Icon, Machinist, Oracle, or Primalist. You know the cantrips, and they are Machinist spells for you.</p><p><strong>Intensify Cantrips.</strong> When you cast a cantrip at a creature
+      and you miss with the attack roll or the target succeeds on a saving throw against the cantrip, the target takes half the cantrip’s damage (if any) but suffers no additional effect from it.</p>'
     chat: ''
   source:
     custom: ''

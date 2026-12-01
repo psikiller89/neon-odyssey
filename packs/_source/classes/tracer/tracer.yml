@@ -457,9 +457,6 @@ system:
         - uuid: Compendium.neon-odyssey.features.Item.8rWJ0XXiRjMWN56P
           optional: false
           sort: 0
-        - uuid: Compendium.neon-odyssey.features.Item.vTd91dxFOaKHBizT
-          optional: false
-          sort: 0
         optional: false
         spell: null
       value: {}
@@ -576,6 +573,20 @@ system:
         spell: null
       value: {}
       level: 20
+      title: Class Features
+      hint: ''
+    u4R7I7K3kC5LZO9q:
+      _id: u4R7I7K3kC5LZO9q
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.features.Item.vTd91dxFOaKHBizT
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 3
       title: Class Features
       hint: ''
   spellcasting:

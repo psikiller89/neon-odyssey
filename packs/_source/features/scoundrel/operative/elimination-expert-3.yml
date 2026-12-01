@@ -1,0 +1,205 @@
+_id: WWzvhIKM6kygxcq0
+name: Elimination Expert
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>When the mission is to eliminate a target, your skills are unsurpassed. You gain the following benefits.</p><p><strong>Cold Precision.</strong> You can apply a specialized technique when you
+      hit or miss a creature with an attack roll using a weapon or an Unarmed Strike. On a hit, you can activate the Sap mastery property in addition to a different mastery property you’re using with that
+      weapon. On a miss, you can activate the Graze mastery property. If you can already activate the Graze mastery property with a weapon you’re using, you deal 1d6 plus your ability modifier instead of
+      the normal damage for Graze.</p><p>You can use this benefit a number of times equal to your Dexterity modifier (minimum of once). You regain one expended use when you finish a Short Rest, and you
+      regain all expended uses when you finish a Long Rest.</p><p><strong>Sniper Training.</strong> You have proficiency with Sniper Rifles.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: max(1, @abilities.dex.mod)
+    spent: 0
+    recovery:
+    - period: lr
+      type: recoverAll
+    - period: sr
+      type: formula
+      formula: '1'
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Operative Scoundrel
+  activities:
+    UWnHpwQWPWfAD7aT:
+      _id: UWnHpwQWPWfAD7aT
+      type: utility
+      name: Cold Precision
+      activation:
+        type: special
+        value: null
+        condition: 'Hit: also activate Sap. Miss: activate Graze'
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+    e9HhR8LQrPsxmDqu:
+      _id: e9HhR8LQrPsxmDqu
+      type: damage
+      name: 'Cold Precision: Graze (1d6 + mod)'
+      activation:
+        type: special
+        value: null
+        condition: Miss with a weapon that already has Graze
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: 1
+          denomination: 6
+          bonus: '@mod'
+          types: []
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+  enchant: {}
+  identifier: elimination-expert
+  advancement:
+    guG6vglnlg190uce:
+      _id: guG6vglnlg190uce
+      type: Trait
+      level: 3
+      title: Precision Protocol
+      hint: Sniper Rifles, Forger's Kit, Infiltrator's Kit (Disguise Kit).
+      icon: null
+      classRestriction: ''
+      flags: {}
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+        - weapon:mar:sniperrifle
+        - tool:forg
+        - tool:disg
+        choices: []
+      value: {}
+    etjZgGCVTdoVQpZq:
+      _id: etjZgGCVTdoVQpZq
+      type: ItemGrant
+      configuration:
+        items:
+        - uuid: Compendium.neon-odyssey.items.Item.8yxOAgALwDE6AMmB
+          optional: false
+          sort: 0
+        - uuid: Compendium.neon-odyssey.items.Item.zc9lxJDbkrn3oAq8
+          optional: false
+          sort: 0
+        - uuid: Compendium.neon-odyssey.items.Item.xOz8LRmBRgySduYQ
+          optional: false
+          sort: 0
+        optional: false
+        spell: null
+      value: {}
+      level: 3
+      title: Tools of the Trade
+      hint: ''
+      icon: null
+      classRestriction: ''
+      flags: {}
+effects: []
+folder: 5aLGQfj1PneVxUbs
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!WWzvhIKM6kygxcq0'

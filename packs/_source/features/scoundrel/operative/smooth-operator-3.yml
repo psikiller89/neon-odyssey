@@ -4,12 +4,10 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Your skills can see you through any covert assignment, granting you the following benefits.</p><p><strong>Grace Under Pressure.</strong> When a creature you can see succeeds on a Wisdom (Perception)
-      check to find you, or when you fail a Charisma (Deception or Persuasion) check, you can roll a d20 and force the ability check to use the new number instead of the original d20 roll. Once you use
-      this benefit, you can’t use it again until you finish a Short or Long Rest.</p><p><strong>One Shot, One Kill.</strong> You can apply a specialized technique when you hit or miss a creature with an
-      attack roll using a weapon or an Unarmed Strike. On a hit, you can activate the Sap mastery property in addition to a different mastery property you’re using with that weapon. On a miss, you can activate
-      the Graze mastery property. You can use this benefit a number of times equal to your Dexterity modifier (minimum of once). You regain one expended use when you finish a Short Rest, and you regain
-      all expended uses when you finish a Long Rest.</p><p><strong>Overwatch.</strong> You add your Proficiency Bonus to Initiative rolls.</p>
+    value: <p>You have cultivated the following techniques to support your missions.</p><p><strong>Gadget Savvy.</strong> As a Bonus Action, you can take the Utilize action, or take the Magic action to
+      use a magic item that requires that action.</p><p><strong>Grace Under Pressure.</strong> When a creature you can see succeeds on a Wisdom (Perception) check to find you, or when you fail a Charisma
+      (Deception or Persuasion) check, you can roll a d20 and force the ability check to use the new number instead of the original d20 roll. Once you use this benefit, you can’t use it again until you
+      finish a Short or Long Rest.</p><p><strong>Tools of the Trade.</strong> You gain a Forger’s Kit and an Infiltrator’s Kit, and you have proficiency with them. You also gain an Ascension Gun.</p>
     chat: ''
   source:
     custom: ''
@@ -19,14 +17,9 @@ system:
     rules: '2024'
     revision: 1
   uses:
-    max: max(1, @abilities.dex.mod)
+    max: ''
     spent: 0
-    recovery:
-    - period: lr
-      type: recoverAll
-    - period: sr
-      type: formula
-      formula: '1'
+    recovery: []
   type:
     value: class
     subtype: ''
@@ -105,39 +98,31 @@ system:
         name: New d20
         prompt: false
         visible: true
-    TokjesCXHTczkNe6:
-      _id: TokjesCXHTczkNe6
+    aaqgYlWWf8dksjzx:
+      _id: aaqgYlWWf8dksjzx
       type: utility
-      name: One Shot, One Kill
-      img: ''
-      sort: 0
+      name: Gadget Savvy
       activation:
-        type: special
+        type: bonus
         value: null
+        condition: Take the Utilize action, or the Magic action to use a magic item
         override: false
-        condition: Hit (add Sap) or miss (Graze) with a weapon or Unarmed Strike
       consumption:
+        targets: []
         scaling:
           allowed: false
           max: ''
         spellSlot: false
-        targets:
-        - type: itemUses
-          value: '1'
-          target: ''
-          scaling: {}
       description:
         chatFlavor: ''
       duration:
         units: inst
         concentration: false
         override: false
-        value: ''
-        special: ''
       effects: []
       range:
-        units: self
         override: false
+        units: self
         special: ''
       target:
         template:
@@ -146,67 +131,19 @@ system:
           type: ''
         affects:
           choice: false
-          count: '1'
-          type: creature
+          count: ''
+          type: ''
+        prompt: true
         override: false
-        prompt: false
       uses:
         spent: 0
         recovery: []
         max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
+      sort: 0
   enchant: {}
   identifier: smooth-operator
   advancement: {}
-effects:
-- _id: BTjo4Mky3wnW6Er5
-  name: Overwatch
-  img: icons/svg/upgrade.svg
-  type: base
-  system:
-    changes:
-    - key: system.attributes.init.bonus
-      value: '@prof'
-      priority: null
-      type: add
-      phase: initial
-      _id: RZ0uz6ZMn8zaGHWd
-  disabled: false
-  transfer: true
-  duration:
-    value: null
-    units: seconds
-    expiry: null
-    expired: false
-  description: ''
-  tint: '#ffffff'
-  statuses: []
-  sort: 0
-  flags: {}
-  origin: null
-  start: null
-  showIcon: 1
-  folder: null
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-  _key: '!items.effects!1Mgn6RyqqUyTeikw.BTjo4Mky3wnW6Er5'
+effects: []
 folder: 5aLGQfj1PneVxUbs
 sort: 0
 _stats:

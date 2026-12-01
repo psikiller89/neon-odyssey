@@ -4,9 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: '<p><em>Prerequisite: Level 9+ Machinist</em></p><p><strong>Gear:</strong> Light, Medium, or Heavy armor; jewelry; device This item gains 1 charge and regains its expended charge daily at dawn.
-      When a creature wearing the item is hit by an attack roll, it can expend 1 charge to take a Reaction to teleport to an unoccupied space it can see within 30 feet of itself. If the space is out of
-      range of the triggering attack, the attack misses.</p>'
+    value: '<p><em>Prerequisite: Level 9+ Machinist</em></p><p><strong>Gear:</strong> Light, Medium, or Heavy armor; jewelry; device When a creature wearing the enhanced item is hit by an attack roll, it
+      can take a Reaction to teleport to an unoccupied space it can see within 30 feet of itself. If the space is out of range of the triggering attack, the attack misses. Once this Reaction has been used,
+      it can’t be used again until the next dawn.</p>'
     chat: ''
   source:
     custom: ''

@@ -5,8 +5,8 @@ img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
     value: <p>When you reach out to the Void, its eldritch magic answers your call. When you reach an Oracle level specified in the Voidcaller Spells table, you thereafter always have the listed spells
-      prepared. <em>Bane</em>, <em>Darkness</em>, <em>Silence</em>, <em>Void Lash</em>* <em>Hungering Void</em>*, <em>Hypnotic Pattern</em> <em>Black Tentacles</em>, <em>Summon Void-Dweller</em>* <em>Forceful
-      Majesty</em>*<em>, Psychic Storm</em>*</p>
+      prepared. <em>Bane</em>, <em>Darkness</em>, <em>Silence</em>, <em>Summon </em> <em>Wildlife</em>*, <em>Void Lash</em>* <em>Hungering Void</em>*, <em>Void Warp</em>* <em>Black Tentacles</em>, <em>Summon
+      Void-Dweller</em>* <em>Forceful Majesty</em>*<em>, Psychic Storm</em>*</p>
     chat: ''
   source:
     custom: ''
@@ -37,16 +37,19 @@ system:
       type: ItemGrant
       configuration:
         items:
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplDarkness00
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplBane000000
           optional: false
           sort: 0
-        - uuid: Compendium.neon-odyssey.spells.Item.RixDonTjNecGTNDP
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplDarkness00
           optional: false
           sort: 0
         - uuid: Compendium.dnd5e.spells24.Item.phbsplSilence000
           optional: false
           sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplBane000000
+        - uuid: Compendium.neon-odyssey.spells.Item.or2IiLF4cMFbLkbX
+          optional: false
+          sort: 0
+        - uuid: Compendium.neon-odyssey.spells.Item.RixDonTjNecGTNDP
           optional: false
           sort: 0
         optional: false
@@ -68,10 +71,10 @@ system:
       type: ItemGrant
       configuration:
         items:
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplHypnoticPa
+        - uuid: Compendium.neon-odyssey.spells.Item.Gm5OXs0BUV02je4J
           optional: false
           sort: 0
-        - uuid: Compendium.neon-odyssey.spells.Item.Gm5OXs0BUV02je4J
+        - uuid: Compendium.neon-odyssey.spells.Item.5PwDjHz2GhK4bvBl
           optional: false
           sort: 0
         optional: false

@@ -4,9 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You’ve learned to repurpose your repairing energies into bolstering yourself or your allies. When you or a creature you can see within 30 feet of you fails a saving throw or is hit by an attack
-      roll, you can take a Reaction and expend one of your Rapid Repair dice. Roll and add it to the target’s saving throw or AC as appropriate to the trigger, potentially turning a failure into a success
-      or causing the attack to miss.</p>
+    value: <p>You’ve learned to repurpose your repairing energies into bolstering yourself or your allies. When you or a creature you can see within 30 feet of you fails an ability check or a saving throw,
+      or is hit by an attack roll, you can take a Reaction and expend one of your Rapid Repair dice. Roll and add it to the target’s total or AC as appropriate to the trigger, potentially turning a failure
+      into a success or causing the attack to miss.</p>
     chat: ''
   source:
     custom: ''
@@ -32,7 +32,7 @@ system:
     t89mEc63hpFIWeQQ:
       _id: t89mEc63hpFIWeQQ
       type: utility
-      name: ''
+      name: Divert Energy
       activation:
         type: reaction
         value: null
@@ -72,10 +72,10 @@ system:
         max: ''
       sort: 0
       roll:
-        formula: ''
-        name: ''
+        formula: 1d6
+        name: Repair die
         prompt: false
-        visible: false
+        visible: true
   enchant: {}
   identifier: divert-energy
   advancement: {}

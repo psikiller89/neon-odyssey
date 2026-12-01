@@ -4,9 +4,9 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You upgrade your exosuit with utility and traversal systems, granting you the following benefits while piloting it.</p><p><strong>Compression Form.</strong> As a Bonus Action, you can engage
-      miniaturization systems. For 1 minute, you ignore the Hulking Form feature of your Bonded Exosuit. Once you use this benefit, you can’t use it again until you finish a Short or Long Rest.</p><p><strong>Thruster
-      Jets.</strong> You can expend 10 feet of movement to jump up to 30 feet.</p>
+    value: <p>You upgrade your exosuit with traversal systems. You gain the following benefits.</p><p><strong>Jump Jets.</strong> Once on your turn, you can expend 10 feet of movement to jump up to 30 feet.</p><p><strong>Overcharged
+      Jets.</strong> When you activate your Exomech Transformation, or as a Bonus Action while it is active, you can empower your Jump Jets to grant you a Fly Speed of 60 feet for 1 minute. Once you use
+      this benefit, you can’t use it again until you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -19,8 +19,6 @@ system:
     max: '1'
     spent: 0
     recovery:
-    - period: sr
-      type: recoverAll
     - period: lr
       type: recoverAll
   type:
@@ -33,70 +31,6 @@ system:
   properties: []
   requirements: Exomech Soldier
   activities:
-    RqTQDt8BQ90t1wcI:
-      _id: RqTQDt8BQ90t1wcI
-      type: utility
-      name: Compression Form
-      img: ''
-      sort: 0
-      activation:
-        type: bonus
-        value: null
-        override: false
-        condition: ''
-      consumption:
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: false
-        targets:
-        - type: itemUses
-          value: '1'
-          target: ''
-          scaling: {}
-      description:
-        chatFlavor: ''
-      duration:
-        units: minute
-        value: '1'
-        concentration: false
-        override: false
-        special: ''
-      effects:
-      - _id: E5jqmvRDsaJc1Dp5
-        riders:
-          activity: []
-          effect: []
-          item: []
-      range:
-        units: self
-        override: false
-        special: ''
-      target:
-        template:
-          contiguous: false
-          units: ft
-          type: ''
-        affects:
-          choice: false
-          count: ''
-          type: self
-        override: false
-        prompt: false
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      flags: {}
-      visibility:
-        level:
-          min: null
-          max: null
-        identifier: ''
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
     naC2emz2LrYnusjr:
       _id: naC2emz2LrYnusjr
       type: utility
@@ -152,27 +86,80 @@ system:
         requireIdentification: false
         requireMagic: false
       behaviors: []
+    Y9Xnv8eXqy1TZ6o4:
+      _id: Y9Xnv8eXqy1TZ6o4
+      type: utility
+      name: Overcharged Jets
+      activation:
+        type: bonus
+        value: null
+        condition: When you activate Exomech Transformation, or as a Bonus Action while active
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+      - _id: MlhDGsOHqtOjjn4w
+        riders:
+          activity: []
+          effect: []
+          item: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: self
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
   enchant: {}
   identifier: mobile-frame
   advancement: {}
 effects:
-- _id: E5jqmvRDsaJc1Dp5
-  name: Compression Form
+- _id: MlhDGsOHqtOjjn4w
+  name: Overcharged Jets
   img: icons/svg/upgrade.svg
   type: base
   system:
     changes:
-    - key: system.traits.size
-      value: med
-      priority: 40
-      type: override
+    - key: system.attributes.movement.speeds.fly
+      value: '60'
+      priority: null
+      type: upgrade
       phase: initial
-      _id: CQ5j9LZgVi4vFLLt
+      _id: 2BPiDgzX6R1TzC9K
   disabled: false
   transfer: false
   duration:
-    value: 60
-    units: seconds
+    value: 1
+    units: minutes
     expiry: null
     expired: false
   description: ''
@@ -194,7 +181,7 @@ effects:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-  _key: '!items.effects!oEKJrkmhxhMLVvze.E5jqmvRDsaJc1Dp5'
+  _key: '!items.effects!oEKJrkmhxhMLVvze.MlhDGsOHqtOjjn4w'
 folder: X91gcBRCD5t5HCHj
 sort: 0
 _stats:

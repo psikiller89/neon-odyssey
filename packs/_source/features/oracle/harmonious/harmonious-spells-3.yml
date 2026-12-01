@@ -5,8 +5,8 @@ img: icons/sundries/books/book-embossed-bound-brown.webp
 system:
   description:
     value: <p>Vital and Somber aspects of the Harmony respond to your call. When you reach an Oracle level specified in the Harmonious Spells table, you thereafter always have the listed spells prepared.
-      <em>Harmonic Bond</em>*, <em>Inflict Wounds</em>, <em>Life </em> <em>Cycle</em>*, <em>Withering Lightning</em>* <em>Revivify</em>, <em>Somber Extraction</em>* <em>Aura of Life</em>, <em>Luminous Wind</em>*
-      <em>Mass Cure Wounds</em>, <em>Raise Dead</em></p>
+      <em>Cure Wounds</em>, <em>Harmonic Bond</em>*, <em>Life Cycle</em>*, <em>Withering Lightning</em>*, <em>Spare the Dying</em> <em>Revivify</em>, <em>Somber Extraction</em>* <em>Aura of Life</em>, <em>Luminous
+      Wind</em>* <em>Mass Cure Wounds</em>, <em>Raise Dead</em></p>
     chat: ''
   source:
     custom: ''
@@ -37,16 +37,19 @@ system:
       type: ItemGrant
       configuration:
         items:
-        - uuid: Compendium.neon-odyssey.spells.Item.3NqjXkINWCjCeBSt
-          optional: false
-          sort: 0
-        - uuid: Compendium.dnd5e.spells24.Item.phbsplInflictWou
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplCureWounds
           optional: false
           sort: 0
         - uuid: Compendium.neon-odyssey.spells.Item.4FFg2gtVtRPWV5RA
           optional: false
           sort: 0
         - uuid: Compendium.neon-odyssey.spells.Item.YxNHOl26EJMFmv4N
+          optional: false
+          sort: 0
+        - uuid: Compendium.neon-odyssey.spells.Item.3NqjXkINWCjCeBSt
+          optional: false
+          sort: 0
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplSparetheDy
           optional: false
           sort: 0
         optional: false

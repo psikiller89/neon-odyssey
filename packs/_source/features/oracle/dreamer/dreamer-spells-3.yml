@@ -71,6 +71,9 @@ system:
       type: ItemGrant
       configuration:
         items:
+        - uuid: Compendium.dnd5e.spells24.Item.phbsplFly0000000
+          optional: false
+          sort: 0
         - uuid: Compendium.neon-odyssey.spells.Item.0OvApnAane31lFqg
           optional: false
           sort: 0

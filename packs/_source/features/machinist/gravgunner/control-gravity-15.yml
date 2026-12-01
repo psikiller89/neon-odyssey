@@ -4,13 +4,14 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You have mastered your control over gravity. You can cast <em>Reverse Gravity</em> once without a spell slot, and you regain the ability to do so when you finish a Long Rest.</p><p>When you
-      cast the spell in this way, the spell creates a 100foot Cube instead of a Cylinder. You have a Fly Speed equal to your Speed while you’re in the Cube, and for the duration, you can take a Bonus Action
-      to change the direction of gravity’s pull to any face of the Cube. When gravity changes in this way, creatures don’t take damage from falling.</p>
+    value: <p>Your mastery over gravity is unmatched. You can cast <em>Reverse </em> <em>Gravity</em> once without a spell slot, and you can’t do so again until you finish a Long Rest.</p><p>When you cast
+      the spell using this feature, you gain the following benefits:</p><ul><li><p>Its area becomes a 100-foot Cube.</p></li><li><p>While you’re in the Cube you have a Fly Speed of 60 feet.</p></li><li><p>As
+      a Bonus Action or as part of the Bonus Action you use to activate Singularity Cannon, you can change the direction gravity pulls to any face of the Cube. When gravity changes using this Bonus Action,
+      creatures don’t take damage from falling.</p></li></ul>
     chat: ''
   source:
     custom: ''
-    book: 'Neon Odyssey: Outrunner’s Handbook'
+    book: 'Neon Odyssey: Overdrive Expansion'
     page: ''
     license: ''
     rules: '2024'

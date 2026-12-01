@@ -4,16 +4,15 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: '<p>You have discovered the formula to volatile chemical Compositions that make a big boom. You create a number of Compositions equal to twice your Intelligence modifier (minimum of 2). These
-      Compositions fuel your other features. If you have Chemist’s Supplies on your person, you regain one expended Composition when you finish a Short Rest, and you regain all expended Compositions when
-      you finish a Long Rest.</p><p><strong>Impromptu Bomb.</strong> As a Magic action, you can expend a Composition to create and throw a Tiny bomb. Choose two damage types from the following: Acid, Cold,
-      Fire, Lightning, Piercing, Poison, or Thunder.</p><p>You throw the bomb at a point you can see up to 60 feet away from yourself. Each creature in a 10-foot-Sphere originating from that point makes
-      a Dexterity saving throw against your spell save DC, taking 2d6 damage of each chosen type (total of 4d6) on a failed save or half as much damage on a successful one. If the total of each damage type
-      is equal, this bomb doesn’t expend a Composition. For example, if the bomb deals Fire and Acid damage, and both types roll a total of 8 damage each, the bomb’s Composition isn’t expended.</p><p>Compare
-      the damage rolls to the table below to see if the bomb has any additional effects (multiple effects can trigger at one time). If any of the damage type’s dice rolled the same number, that type’s additional
-      effect triggers. Acid A creature that failed the save takes 1d4 Acid damage at the start of its next turn. Cold A creature that failed the save has its Speed halved until the start of your next turn.
-      Fire A creature that failed the save starts burning. Lightning A creature that failed the save can’t take Reactions until the start of your next turn. Piercing A creature that failed the save is pushed
-      10 feet away from the bomb. Poison A creature that failed the save has the Poisoned condition until the start of your next turn. Thunder A creature that failed the save has the Prone condition.</p>'
+    value: '<p>You have discovered the formula to volatile chemical Compositions that make a big boom. You create a number of Compositions equal to your Intelligence modifier (minimum of 1). These Compositions
+      fuel your other features. If you have Chemist’s Supplies on your person, you regain one expended Composition when you finish a Short Rest, and you regain all expended Compositions when you finish
+      a Long Rest. You can also regain one Composition by expending a spell slot (no action required).</p><p><strong>Impromptu Bomb.</strong> As a Bonus Action, you can expend a Composition to create and
+      throw a magical bomb. Choose two damage types from the following: Acid, Cold, Fire, Lightning, Piercing, Poison, or Thunder.</p><p>You throw the bomb at a point you can see up to 60 feet away from
+      yourself. Each creature in a 10-foot-radius Sphere originating from that point makes a Dexterity saving throw against your spell save DC. On a failure, a target takes 2d6 damage of each chosen type
+      (total of 4d6) and suffers an additional effect if one damage type rolled a higher total (see the table below). On a success, the target takes half as much damage only.</p><p>When you roll damage
+      for the bomb, If any of the damage dice roll the same number, the bomb’s Composition isn’t expended. Acid The target takes 1d6 Acid damage at the start of its next turn. Cold The target’s Speed is
+      halved until the start of your next turn. Fire The target starts burning. Lightning The target can’t take Reactions until the start of your next turn. Piercing The target is pushed 10 feet straight
+      away from the bomb’s origin point. Poison The target has the Poisoned condition until the start of your next turn. Thunder The target has the Prone condition.</p>'
     chat: ''
   source:
     custom: ''
@@ -23,7 +22,7 @@ system:
     rules: '2024'
     revision: 1
   uses:
-    max: max(2, 2 * @abilities.int.mod)
+    max: max(1, @abilities.int.mod)
     spent: 0
     recovery:
     - period: lr
@@ -46,7 +45,7 @@ system:
       type: save
       name: Impromptu Bomb
       activation:
-        type: action
+        type: bonus
         value: null
         override: false
         condition: Magic action
@@ -139,6 +138,57 @@ system:
             mode: ''
             number: null
             formula: ''
+    qVD4fpfki7D9Yxq0:
+      _id: qVD4fpfki7D9Yxq0
+      type: utility
+      name: Regain Composition (Spell Slot)
+      activation:
+        type: none
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        scaling:
+          allowed: true
+          max: '8'
+        spellSlot: false
+        targets:
+        - type: spellSlots
+          value: '1'
+          target: '2'
+          scaling:
+            mode: level
+        - type: itemUses
+          value: '-1'
+          target: ''
+          scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
   enchant: {}
   identifier: experimental-composition
   advancement: {}

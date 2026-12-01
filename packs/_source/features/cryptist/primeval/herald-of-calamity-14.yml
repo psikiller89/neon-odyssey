@@ -7,9 +7,10 @@ system:
     value: <p>Natural disasters manifest at your call. You can cast <em>Earthquake</em> once without a spell slot, and you regain the ability to do so when you finish a Long Rest.</p><p>When you cast the
       spell in this way and choose the Fissures option, you can choose one of your Archaic Element damage types. The fissures are filled with the chosen element. A creature in a fissure that fails its saving
       throw against the spell takes 3d10 damage of the chosen type and suffers the corresponding effect below. On a successful save, it takes half as much damage only.</p><p><strong>Acid.</strong> The target
-      has the Poisoned condition until the start of your next turn.</p><p><strong>Cold.</strong> The target’s Speed is reduced by 10 feet until the start of your next turn.</p><p><strong>Fire.</strong>
-      The target starts burning.</p><p><strong>Lightning.</strong> The target can’t take Reactions until the start of your next turn.</p><p><strong>Thunder. </strong>The target has the Deafened condition
-      until the start of your next turn. While Deafened in this way, the target can’t cast spells with Verbal components.</p>
+      has the Poisoned condition until the start of your next turn.</p><p><strong>Cold.</strong> The target takes an extra 1d10 Cold damage and its Speed is reduced by 10 feet until the start of your next
+      turn.</p><p><strong>Fire.</strong> The target starts burning, taking 1d10 Fire damage at the start of each of its turns instead of the normal burning damage.</p><p><strong>Lightning.</strong> The
+      target can’t take Reactions until the start of your next turn.</p><p><strong>Thunder. </strong>The target has the Deafened condition until the start of your next turn. While Deafened in this way,
+      the target can’t cast spells with Verbal components.</p>
     chat: ''
   source:
     custom: ''
@@ -188,6 +189,124 @@ system:
         dc:
           calculation: spellcasting
           formula: ''
+    2UPRRVzc87UHmhKz:
+      _id: 2UPRRVzc87UHmhKz
+      type: damage
+      name: 'Herald: Cold (extra)'
+      activation:
+        type: special
+        value: null
+        condition: Creature fails its save in a Cold fissure
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: 1
+          denomination: 10
+          bonus: ''
+          types:
+          - cold
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+    487V8gc2F1AuxPNZ:
+      _id: 487V8gc2F1AuxPNZ
+      type: damage
+      name: 'Herald: Burning'
+      activation:
+        type: special
+        value: null
+        condition: Start of each turn of a burning creature
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: 1
+          denomination: 10
+          bonus: ''
+          types:
+          - fire
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
   enchant: {}
   identifier: herald-of-calamity
   advancement: {}

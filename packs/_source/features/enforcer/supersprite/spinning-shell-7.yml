@@ -5,8 +5,8 @@ img: icons/svg/upgrade.svg
 system:
   description:
     value: <p>A shielding power-up encircles you and your allies. You gain three tokens that take the form of baubles, markings, or Tiny sprites. When you or an ally in your Zone of Safety is hit by an
-      attack roll, that creature can take a Reaction to add a bonus up to the number of remaining tokens to its AC against that attack, possibly causing it to miss. A number of tokens equal to the bonus
-      added interpose themselves to stop the attack and then vanish. At the start each of your turns, vanished tokens reappear.</p>
+      attack roll, if that creature doesn’t have the Incapacitated condition, it can add a bonus up to the number of remaining tokens to its AC against that attack, potentially causing it to miss. A number
+      of tokens equal to the bonus added interpose themselves to stop the attack and then vanish. At the start each of your turns, vanished tokens reappear.</p>
     chat: ''
   source:
     custom: ''
@@ -36,10 +36,10 @@ system:
       type: utility
       name: Spinning Shell
       activation:
-        type: reaction
+        type: special
         value: null
         override: false
-        condition: You or an ally in your Zone of Safety is hit by an attack roll
+        condition: When you or an ally in your Zone of Safety (not Incapacitated) is hit by an attack roll
       consumption:
         targets:
         - type: itemUses

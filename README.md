@@ -1,13 +1,13 @@
 # Neon Odyssey: Classes, Subclasses & Spells (Foundry VTT module)
 
-For Foundry VTT v14 with the dnd5e system 6.0.6 (2024 rules). Content comes from *Neon Odyssey Outrunner's Handbook v0.1.1* and *Overdrive Expansion v0.1.1* (Playtest 1).
+For Foundry VTT v14 with the dnd5e system 6.0.6 (2024 rules). Classes, subclasses and spells follow *Neon Odyssey Outrunner's Handbook v0.2.0* and *Overdrive Expansion v0.2.0* (Playtest 2). Species, backgrounds, gear, monsters and starships still follow Playtest 1 until their updates are released.
 
 ## Contents
 - **Classes & Subclasses**: 13 classes and 52 subclasses (26 from the Handbook, 26 from Overdrive).
 - **Class & Subclass Features**: all class features, subclass features and option lists (Esoteric Secrets, Psi Shaping, Hypertech Schematics, Primal Forms, Primal Aspects).
 - **Species**: 21 species with all their traits (Size choice, speeds, Darkvision, skill choices, trait activities and uses). Laika and Saurian lineage tables are included in the Lineage trait.
 - **Backgrounds & Origin feats**: the book's custom "Outrunner" background (ASI, skills, Computers/Technology, tool, languages, Origin feat choice) and the 14 Homeworld Origin feats. Neon Odyssey languages are registered.
-- **Spells**: 94 new Neon Odyssey spells.
+- **Spells**: 95 new Neon Odyssey spells (including Cosmic Smite).
 - **Equipment**: 49 weapons, 5 armors, 10 weapon/armor modules, 21 tools, ammunition and 94 pieces of outrunning gear, priced in Galactic Notes ($).
 - **Art**: class emblems and subclass portraits taken from the books.
 - **Spell Lists**: one class spell list per spellcasting class, registered with dnd5e so the spell browser and preparation filters work.

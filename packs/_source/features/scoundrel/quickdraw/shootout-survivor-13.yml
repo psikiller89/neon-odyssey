@@ -1,0 +1,147 @@
+_id: EMqPYORXr0exIFhB
+name: Shootout Survivor
+type: feat
+img: icons/svg/upgrade.svg
+system:
+  description:
+    value: <p>You are prepared for gunfights and shootouts to keep your enemies pinned down. You gain the following benefits.</p><p><strong>Heads Down.</strong> When you hit a creature with an attack roll,
+      you can force the target to make a Wisdom saving throw against your Dirty Trick save DC. On a failed save, the target has Disadvantage on attack rolls and ability checks until the start of your next
+      turn.</p><p>You can use this benefit a number of times equal to your Dexterity modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p><p><strong>Run for Cover.</strong>
+      When you use your Lucky Break feature, you can move up to half your Speed without provoking Opportunity Attacks as part of the same Reaction.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  uses:
+    max: max(1, @abilities.dex.mod)
+    spent: 0
+    recovery:
+    - period: lr
+      type: recoverAll
+  type:
+    value: class
+    subtype: ''
+  prerequisites:
+    level: 13
+    items: []
+    repeatable: false
+  properties: []
+  requirements: Quickdraw Scoundrel
+  activities:
+    XLpPLnDEipxaw6dV:
+      _id: XLpPLnDEipxaw6dV
+      type: save
+      name: Heads Down
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: When you hit a creature with an attack roll
+      consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+      - _id: 7NjNFJhc0viFLRfY
+        riders:
+          activity: []
+          effect: []
+          item: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: creature
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      save:
+        ability:
+        - wis
+        dc:
+          calculation: dex
+          formula: ''
+      damage:
+        onSave: none
+        parts: []
+  enchant: {}
+  identifier: shootout-survivor
+  advancement: {}
+effects:
+- _id: 7NjNFJhc0viFLRfY
+  name: Heads Down
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes: []
+  disabled: false
+  transfer: false
+  duration:
+    units: rounds
+    value: '1'
+    expiry: null
+    expired: false
+  description: <p>Disadvantage on attack rolls and ability checks until the start of the Quickdraw’s next turn.</p>
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!EMqPYORXr0exIFhB.7NjNFJhc0viFLRfY'
+folder: c6BNif2mWF4lJyqj
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!EMqPYORXr0exIFhB'

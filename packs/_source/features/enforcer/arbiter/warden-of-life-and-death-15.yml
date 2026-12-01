@@ -4,10 +4,11 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>You are especially attuned to the Harmony within your allies. You gain the following benefit determined by your Aspect of Balance.</p><p><strong>Somber Retribution.</strong> When a creature
-      hits you or an ally in your Zone of Safety, you can take a Reaction to make one melee attack against that creature if it’s within your reach or to use Harmony’s Grasp on it without requiring or expending
-      a use of that feature.</p><p><strong>Vital Deflection.</strong> When you or an ally in your Zone of Safety takes damage, you can take a Reaction to reduce the damage taken by 2d8 plus your Charisma
-      modifier (minimum of +1).</p>
+    value: <p>You are especially attuned to the Harmony within your allies. You gain the following benefit determined by your Aspect of Balance.</p><p><strong>Vital Deflection.</strong> When you or an ally
+      in your Zone of Safety takes damage, you can take a Reaction to reduce the damage taken by 2d8 plus your Charisma modifier (minimum of +1). If the damage is reduced to 0, you can deflect Radiant energy
+      at a creature you can see within 30 feet of yourself. The target must succeed on a Dexterity saving throw against your spell save DC or take Radiant damage equal to your Charisma modifier (minimum
+      of 1).</p><p><strong>Somber Retribution.</strong> When a creature hits you or an ally in your Zone of Safety, you can take a Reaction to make one melee attack against that creature if it’s within
+      your reach or to use Harmony’s Grasp on it without requiring or expending a use of that feature.</p>
     chat: ''
   source:
     custom: ''
@@ -145,6 +146,73 @@ system:
         name: Damage Reduced
         prompt: false
         visible: true
+    mQ0P0B2XuxQlkTGy:
+      _id: mQ0P0B2XuxQlkTGy
+      type: save
+      name: 'Vital Deflection: Radiant'
+      activation:
+        type: special
+        value: null
+        condition: If the damage is reduced to 0
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: ft
+        value: '30'
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: null
+          denomination: null
+          bonus: ''
+          types:
+          - radiant
+          custom:
+            enabled: true
+            formula: max(1, @abilities.cha.mod)
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+        onSave: none
+      save:
+        ability:
+        - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
   enchant: {}
   identifier: warden-of-life-and-death
   advancement: {}

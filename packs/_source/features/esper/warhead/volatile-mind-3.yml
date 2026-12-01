@@ -4,10 +4,10 @@ type: feat
 img: icons/svg/upgrade.svg
 system:
   description:
-    value: <p>Your psionics are explosive and unmaking. You gain the following benefits.</p><p><strong>Blast Radius.</strong> While your Unbound Psyche feature is active, your <em>Disruption</em> cantrip
-      has a range of 120 feet.</p><p><strong>Destructive Psi.</strong> When you deal Force damage with a spell, you deal extra Force damage equal to your spellcasting ability modifier to one of the spell’s
-      targets. Additionally, you can spend 1 Psi Point to choose another creature within 20 feet of a target that took Force damage. The chosen creature takes 1d10 Force damage.</p><p><strong>Violent Telekinesis.</strong>
-      You can cast and control <em>Mage Hand</em> as a Bonus Action, and the maximum weight it can carry is 10 pounds times your Proficiency Bonus.</p>
+    value: <p>Your psionics are explosive and unmaking. You gain the following benefits.</p><p><strong>Blast Radius.</strong> While your Unbound Psyche feature is active, your <em>Kinetic Propulsion</em>*
+      cantrip has a range of 90 feet, and when you push a creature with your Psionic Thrust feature, if you push it into another creature or an object, the pushed target takes 1d6 Force damage.</p><p><strong>Destructive
+      Psi.</strong> When you deal Force damage with a spell, you deal extra Force damage equal to your spellcasting ability modifier to one of the spell’s targets. When you deal damage with a spell, you
+      can spend 1 Psi Point to change the damage type to Force.</p>
     chat: ''
   source:
     custom: ''
@@ -102,25 +102,21 @@ system:
             mode: ''
             number: null
             formula: ''
-    qLUmYKYaiDd57Zmq:
-      _id: qLUmYKYaiDd57Zmq
+    6WhpkYY2mlunUXP7:
+      _id: 6WhpkYY2mlunUXP7
       type: damage
-      name: 'Destructive Psi: Spread (1 Psi Point)'
+      name: 'Blast Radius: Collision'
       activation:
-        type: none
+        type: special
         value: null
+        condition: 'Unbound Psyche active: a creature pushed by Psionic Thrust hits a creature or object'
         override: false
-        condition: A creature within 20 ft of a target that took Force damage
       consumption:
-        targets:
-        - type: itemUses
-          value: '1'
-          target: feat:psionic-wellspring
-          scaling: {}
+        targets: []
         scaling:
           allowed: false
           max: ''
-        spellSlot: true
+        spellSlot: false
       description:
         chatFlavor: ''
       duration:
@@ -139,10 +135,10 @@ system:
           type: ''
         affects:
           choice: false
-          count: '1'
-          type: creature
+          count: ''
+          type: ''
+        prompt: true
         override: false
-        prompt: false
       uses:
         spent: 0
         recovery: []
@@ -154,7 +150,7 @@ system:
           bonus: ''
         parts:
         - number: 1
-          denomination: 10
+          denomination: 6
           bonus: ''
           types:
           - force
@@ -165,6 +161,52 @@ system:
             mode: ''
             number: null
             formula: ''
+    16FAXQbTmevrRXSE:
+      _id: 16FAXQbTmevrRXSE
+      type: utility
+      name: 'Destructive Psi: Change to Force (1 Psi Point)'
+      activation:
+        type: none
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+        - type: itemUses
+          value: '1'
+          target: feat:psionic-wellspring
+          scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
   enchant: {}
   identifier: volatile-mind
   advancement: {}
