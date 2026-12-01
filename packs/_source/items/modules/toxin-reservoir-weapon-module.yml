@@ -1,6 +1,6 @@
 _id: DNbTG99FD2NCjFh0
 name: Toxin Reservoir (Weapon Module)
-type: loot
+type: equipment
 img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
 system:
   quantity: 1
@@ -30,11 +30,175 @@ system:
     rules: '2024'
     revision: 1
   type:
-    value: gear
-    subtype: ''
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
   properties: []
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    tPzf2Vb4hymZoNFQ:
+      _id: tPzf2Vb4hymZoNFQ
+      type: enchant
+      name: Install on Weapon
+      img: ''
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: perm
+        concentration: false
+        override: false
+      effects:
+      - _id: 2ZBk0plMK73WTEIA
+        uuid: null
+        level:
+          min: null
+          max: null
+        riders:
+          activity:
+          - FfbltMyM0SEcIb6r
+          effect: []
+          item: []
+      range:
+        override: false
+        units: touch
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: object
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      enchant:
+        self: false
+      restrictions:
+        allowMagical: true
+        categories: []
+        properties: []
+        type: weapon
+      visibility:
+        level:
+          min: null
+          max: null
+        identifier: ''
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    FfbltMyM0SEcIb6r:
+      _id: FfbltMyM0SEcIb6r
+      type: utility
+      name: 'Toxin Reservoir: Administer Poison'
+      activation:
+        type: special
+        value: null
+        condition: On a hit; reload a dose as a Bonus Action
+        override: false
+      consumption:
+        targets:
+        - type: activityUses
+          value: '1'
+          target: ''
+          scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: '3'
+      sort: 0
   identifier: toxin-reservoir-weapon-module
-effects: []
+effects:
+- _id: 2ZBk0plMK73WTEIA
+  name: Toxin Reservoir
+  img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+  type: enchantment
+  system:
+    magical: false
+    changes:
+    - key: name
+      value: ' (Toxin Reservoir)'
+      priority: null
+      type: add
+      phase: initial
+      _id: YX0QJeVyqNS3yOge
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!DNbTG99FD2NCjFh0.2ZBk0plMK73WTEIA'
 folder: wwiINoc0nKMcIjvz
 sort: 0
 _stats:

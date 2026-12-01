@@ -804,3 +804,32 @@ async function neonExosuitDon(effect, piloting) {
 }
 Hooks.on("createActiveEffect", (effect, options, userId) => { if ( userId === game.user.id ) neonExosuitDon(effect, true); });
 Hooks.on("deleteActiveEffect", (effect, options, userId) => { if ( userId === game.user.id ) neonExosuitDon(effect, false); });
+
+/* Tracer: Hunter's Mark's die becomes a d8 at Tracer level 13 and a d10 at level 20. */
+Hooks.on("dnd5e.preRollDamageV2", config => {
+  const item = config.subject?.item;
+  if ( (item?.type !== "spell") || (item.system.identifier !== "hunters-mark") ) return;
+  const lvl = item.actor?.classes?.tracer?.system.levels ?? 0;
+  const die = lvl >= 20 ? "d10" : lvl >= 13 ? "d8" : null;
+  if ( !die ) return;
+  for ( const r of config.rolls ?? [] ) r.parts = (r.parts ?? []).map(p => String(p).replace(/(\d*)d6\b/g, `$1${die}`));
+});
+
+/* Varg Siphoned Vitality: Drain Energy damage gives half as Temporary Hit Points to a creature within 30 feet. */
+Hooks.on("dnd5e.rollDamageV2", (rolls, data) => {
+  const item = data?.subject?.item, actor = item?.actor;
+  if ( !actor || !/drain energy/i.test(item.name) ) return;
+  if ( !actor.items.some(i => i.system.identifier === "siphoned-vitality") ) return;
+  const half = Math.floor(rolls.reduce((t, r) => t + (r.total ?? 0), 0) / 2);
+  const btn = `<button type="button" data-neon-siphon="${half}"><i class="fa-solid fa-heart"></i> Give ${half} Temp HP to targeted creature</button>`;
+  ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor }),
+    content: `<p><strong>Siphoned Vitality:</strong> if Drain Energy damaged a creature, one creature of your choice within 30 feet gains ${half} Temporary Hit Points.</p>${btn}` });
+});
+Hooks.on("renderChatMessageHTML", (msg, html) => {
+  html.querySelector("[data-neon-siphon]")?.addEventListener("click", async ev => {
+    const amt = Number(ev.currentTarget.dataset.neonSiphon);
+    const targets = [...game.user.targets].map(t => t.actor).filter(Boolean);
+    if ( !targets.length ) return ui.notifications.warn("Target the creature that gains the Temporary Hit Points first.");
+    for ( const a of targets ) if ( (a.system.attributes.hp.temp ?? 0) < amt ) await a.update({ "system.attributes.hp.temp": amt });
+  });
+});

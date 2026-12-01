@@ -1,6 +1,6 @@
 _id: RL1EpJLrBs3K2UEO
 name: Bombard Array (Armor Module)
-type: loot
+type: equipment
 img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
 system:
   quantity: 1
@@ -30,11 +30,178 @@ system:
     rules: '2024'
     revision: 1
   type:
-    value: gear
-    subtype: ''
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
   properties: []
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    M31Izrhp8Mgprdo0:
+      _id: M31Izrhp8Mgprdo0
+      type: enchant
+      name: Install on Armor
+      img: ''
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: perm
+        concentration: false
+        override: false
+      effects:
+      - _id: 7Pts0DsZsScL8swe
+        uuid: null
+        level:
+          min: null
+          max: null
+        riders:
+          activity:
+          - n5rXlT9n8lhOIq2z
+          effect: []
+          item: []
+      range:
+        override: false
+        units: touch
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: object
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      enchant:
+        self: false
+      restrictions:
+        allowMagical: true
+        categories:
+        - medium
+        - heavy
+        properties: []
+        type: equipment
+      visibility:
+        level:
+          min: null
+          max: null
+        identifier: ''
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    n5rXlT9n8lhOIq2z:
+      _id: n5rXlT9n8lhOIq2z
+      type: utility
+      name: 'Bombard Array: Fire Grenade'
+      activation:
+        type: action
+        value: null
+        condition: Utilize action; uses the grenade's own effect
+        override: false
+      consumption:
+        targets:
+        - type: activityUses
+          value: '1'
+          target: ''
+          scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: true
+        units: ft
+        value: '120'
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: '5'
+      sort: 0
   identifier: bombard-array-armor-module
-effects: []
+effects:
+- _id: 7Pts0DsZsScL8swe
+  name: Bombard Array
+  img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+  type: enchantment
+  system:
+    magical: false
+    changes:
+    - key: name
+      value: ' (Bombard Array)'
+      priority: null
+      type: add
+      phase: initial
+      _id: VSOSjtY4SZ6oxWcG
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!RL1EpJLrBs3K2UEO.7Pts0DsZsScL8swe'
 folder: wwiINoc0nKMcIjvz
 sort: 0
 _stats:

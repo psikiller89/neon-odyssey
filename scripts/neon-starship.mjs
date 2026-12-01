@@ -242,3 +242,14 @@ Hooks.once("init", () => {
   const mod = game.modules.get(NEON_SHIP);
   mod.api = { ...(mod.api ?? {}), openHelm: neonOpenHelm, Helm: NeonHelm, focusShields: neonFocusShields, resetShields: neonResetShields };
 });
+
+/* Mechs: Power Dice track Heat; at Max Heat an option still works but adds 1 Ion Exhaustion level. */
+Hooks.on("dnd5e.preUseActivity", (activity, usage) => {
+  const item = activity.item, actor = item?.actor;
+  if ( (item?.name !== "Power Dice") || !actor?.getFlag(NEON_SHIP, "maxHeat") ) return;
+  const u = item.system.uses;
+  if ( (u.spent ?? 0) < (u.max ?? 0) ) return;
+  usage.consume = { ...(typeof usage.consume === "object" ? usage.consume : {}), resources: false };
+  actor.update({ "system.attributes.exhaustion": Math.min(6, (actor.system.attributes.exhaustion ?? 0) + 1) });
+  ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<p><strong>${actor.name}</strong> is at Max Heat: it generates only one Power Die and gains 1 level of Ion Exhaustion.</p>` });
+});

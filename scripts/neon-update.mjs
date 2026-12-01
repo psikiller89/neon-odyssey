@@ -17,6 +17,15 @@ async function neonSourceFor(item) {
   return null;
 }
 
+async function neonIsObsolete(item) {
+  const src = item._stats?.compendiumSource ?? item.flags?.dnd5e?.sourceId ?? item.flags?.core?.sourceId;
+  const m = src?.match(/^Compendium\.neon-odyssey\.([\w-]+)\.Item\.(\w+)$/);
+  const pack = m && game.packs.get(`${NEON_ID}.${m[1]}`);
+  if ( !pack ) return false;
+  const index = await pack.getIndex();
+  return !index.has(m[2]);
+}
+
 function neonMergeSystem(item, fresh) {
   const sys = fresh.toObject().system;
   const old = item.toObject().system;
@@ -91,9 +100,16 @@ async function neonGrantMissing(actor, item) {
 }
 
 export async function neonUpdateActor(actor, { notify = true } = {}) {
-  const refreshed = []; const added = [];
+  const refreshed = []; const added = []; const removed = [];
   const items = actor.items.filter(i => !i.flags?.dnd5e?.cachedFor);
+  const obsolete = [];
+  for ( const item of items ) if ( (item.type !== "class") && await neonIsObsolete(item) ) obsolete.push(item);
+  if ( obsolete.length ) {
+    removed.push(...obsolete.map(i => i.name));
+    await actor.deleteEmbeddedDocuments("Item", obsolete.map(i => i.id));
+  }
   for ( const item of items ) {
+    if ( obsolete.includes(item) ) continue;
     const fresh = await neonSourceFor(item);
     if ( !fresh || (fresh.type !== item.type) ) continue;
     const flags = foundry.utils.mergeObject(fresh.toObject().flags ?? {}, item.toObject().flags ?? {}, { inplace: false });
@@ -102,15 +118,15 @@ export async function neonUpdateActor(actor, { notify = true } = {}) {
     refreshed.push(item.name);
   }
   for ( const item of actor.items.filter(i => ["class", "subclass"].includes(i.type)) ) added.push(...await neonGrantMissing(actor, item));
-  if ( notify ) ui.notifications.info(`Neon Odyssey: updated ${refreshed.length} item(s) on ${actor.name}${added.length ? `, added ${added.join(", ")}` : ""}.`);
-  return { refreshed, added };
+  if ( notify ) ui.notifications.info(`Neon Odyssey: updated ${refreshed.length} item(s) on ${actor.name}${added.length ? `, added ${added.join(", ")}` : ""}${removed.length ? `, removed ${removed.join(", ")}` : ""}.`, { permanent: removed.length > 0 });
+  return { refreshed, added, removed };
 }
 
 async function neonConfirmUpdate(actor) {
   const ok = await foundry.applications.api.DialogV2.confirm({
     window: { title: "Update from Compendium" },
     content: `<p>Refresh <strong>${foundry.utils.escapeHTML(actor.name)}</strong>'s Neon Odyssey classes, subclasses, features, species, spells and gear from the latest module version?</p>
-      <p>Levels, choices and spent uses are kept, and missing features for the current level are added. Edits you made to those items' text or activities are replaced.</p>`,
+      <p>Levels, choices and spent uses are kept, and missing features for the current level are added. Features, traits, feats and gear that the latest book removed are deleted. Edits you made to those items' text or activities are replaced.</p>`,
     rejectClose: false
   });
   if ( ok ) return neonUpdateActor(actor);

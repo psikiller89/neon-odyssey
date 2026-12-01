@@ -1,6 +1,6 @@
 _id: havMSLelFgqA43CO
 name: Power Converter (Weapon Module)
-type: loot
+type: equipment
 img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
 system:
   quantity: 1
@@ -30,11 +30,409 @@ system:
     rules: '2024'
     revision: 1
   type:
-    value: gear
-    subtype: ''
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
   properties: []
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    OyvQbRXoCOvxmvtl:
+      _id: OyvQbRXoCOvxmvtl
+      type: enchant
+      name: Install on Weapon
+      img: ''
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: perm
+        concentration: false
+        override: false
+      effects:
+      - _id: 5l3DLtauaUyQribq
+        uuid: null
+        level:
+          min: null
+          max: null
+        riders:
+          activity: []
+          effect: []
+          item: []
+      - _id: c1tFaQOdpZooZ3De
+        uuid: null
+        level:
+          min: null
+          max: null
+        riders:
+          activity: []
+          effect: []
+          item: []
+      - _id: 7SKPRoagDRbONwgJ
+        uuid: null
+        level:
+          min: null
+          max: null
+        riders:
+          activity: []
+          effect: []
+          item: []
+      - _id: h2wBz8uCZ3gmIIE8
+        uuid: null
+        level:
+          min: null
+          max: null
+        riders:
+          activity: []
+          effect: []
+          item: []
+      - _id: 0ncEklq9HTRBX8id
+        uuid: null
+        level:
+          min: null
+          max: null
+        riders:
+          activity: []
+          effect: []
+          item: []
+      - _id: 6Me87suKi3kMjJlS
+        uuid: null
+        level:
+          min: null
+          max: null
+        riders:
+          activity: []
+          effect: []
+          item: []
+      range:
+        override: false
+        units: touch
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: object
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      enchant:
+        self: false
+      restrictions:
+        allowMagical: true
+        categories: []
+        properties: []
+        type: weapon
+      visibility:
+        level:
+          min: null
+          max: null
+        identifier: ''
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
   identifier: power-converter-weapon-module
-effects: []
+effects:
+- _id: 5l3DLtauaUyQribq
+  name: Power Converter (Acid)
+  img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+  type: enchantment
+  system:
+    magical: false
+    changes:
+    - key: name
+      value: ' (Power Converter (Acid))'
+      priority: null
+      type: add
+      phase: initial
+      _id: EHh5aEVYfLXRItJn
+    - key: system.damage.base.types
+      value: acid
+      priority: null
+      type: add
+      phase: initial
+      _id: lnXP8zVF8KtLqWD8
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!havMSLelFgqA43CO.5l3DLtauaUyQribq'
+- _id: c1tFaQOdpZooZ3De
+  name: Power Converter (Fire)
+  img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+  type: enchantment
+  system:
+    magical: false
+    changes:
+    - key: name
+      value: ' (Power Converter (Fire))'
+      priority: null
+      type: add
+      phase: initial
+      _id: PywA7fsLuFOuGZI6
+    - key: system.damage.base.types
+      value: fire
+      priority: null
+      type: add
+      phase: initial
+      _id: XKni10hvL2h2JXTL
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!havMSLelFgqA43CO.c1tFaQOdpZooZ3De'
+- _id: 7SKPRoagDRbONwgJ
+  name: Power Converter (Cold)
+  img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+  type: enchantment
+  system:
+    magical: false
+    changes:
+    - key: name
+      value: ' (Power Converter (Cold))'
+      priority: null
+      type: add
+      phase: initial
+      _id: 7EPFwrR7Qpr7CRO7
+    - key: system.damage.base.types
+      value: cold
+      priority: null
+      type: add
+      phase: initial
+      _id: O1oyL96S03e6Ms0Z
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!havMSLelFgqA43CO.7SKPRoagDRbONwgJ'
+- _id: h2wBz8uCZ3gmIIE8
+  name: Power Converter (Lightning)
+  img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+  type: enchantment
+  system:
+    magical: false
+    changes:
+    - key: name
+      value: ' (Power Converter (Lightning))'
+      priority: null
+      type: add
+      phase: initial
+      _id: RzNgt0J2UFeSt459
+    - key: system.damage.base.types
+      value: lightning
+      priority: null
+      type: add
+      phase: initial
+      _id: sWyOSvMla7YUXwjU
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!havMSLelFgqA43CO.h2wBz8uCZ3gmIIE8'
+- _id: 0ncEklq9HTRBX8id
+  name: Power Converter (Thunder)
+  img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+  type: enchantment
+  system:
+    magical: false
+    changes:
+    - key: name
+      value: ' (Power Converter (Thunder))'
+      priority: null
+      type: add
+      phase: initial
+      _id: dWM1DbShQXbaSDEp
+    - key: system.damage.base.types
+      value: thunder
+      priority: null
+      type: add
+      phase: initial
+      _id: QGZvYYPzlJXxGARG
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!havMSLelFgqA43CO.0ncEklq9HTRBX8id'
+- _id: 6Me87suKi3kMjJlS
+  name: Power Converter (Radiant)
+  img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+  type: enchantment
+  system:
+    magical: false
+    changes:
+    - key: name
+      value: ' (Power Converter (Radiant))'
+      priority: null
+      type: add
+      phase: initial
+      _id: 3JtIh5oHkWLseSKL
+    - key: system.damage.base.types
+      value: radiant
+      priority: null
+      type: add
+      phase: initial
+      _id: sqgzL5chL4kU2Sjh
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!havMSLelFgqA43CO.6Me87suKi3kMjJlS'
 folder: wwiINoc0nKMcIjvz
 sort: 0
 _stats:

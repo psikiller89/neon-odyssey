@@ -1,6 +1,6 @@
 _id: PWStTwpNOKLoecku
 name: Contact Threat Deterrence (Armor Module)
-type: loot
+type: equipment
 img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
 system:
   quantity: 1
@@ -30,11 +30,191 @@ system:
     rules: '2024'
     revision: 1
   type:
-    value: gear
-    subtype: ''
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
   properties: []
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    JmFOy03x1iDKQQ5p:
+      _id: JmFOy03x1iDKQQ5p
+      type: enchant
+      name: Install on Armor
+      img: ''
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: perm
+        concentration: false
+        override: false
+      effects:
+      - _id: WFdrbdYkhRzT6Xu5
+        uuid: null
+        level:
+          min: null
+          max: null
+        riders:
+          activity:
+          - 8JDHm0hMNuiG5XbD
+          effect: []
+          item: []
+      range:
+        override: false
+        units: touch
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: object
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      enchant:
+        self: false
+      restrictions:
+        allowMagical: true
+        categories:
+        - light
+        - medium
+        - heavy
+        properties: []
+        type: equipment
+      visibility:
+        level:
+          min: null
+          max: null
+        identifier: ''
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    8JDHm0hMNuiG5XbD:
+      _id: 8JDHm0hMNuiG5XbD
+      type: damage
+      name: Contact Spikes
+      activation:
+        type: special
+        value: null
+        condition: Start your turn Grappled or Restrained
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      damage:
+        critical:
+          allow: false
+          bonus: ''
+        parts:
+        - number: 1
+          denomination: 8
+          bonus: ''
+          types:
+          - piercing
+          custom:
+            enabled: false
+            formula: ''
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
   identifier: contact-threat-deterrence-armor-module
-effects: []
+effects:
+- _id: WFdrbdYkhRzT6Xu5
+  name: Contact Threat Deterrence
+  img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+  type: enchantment
+  system:
+    magical: false
+    changes:
+    - key: name
+      value: ' (Contact Threat Deterrence)'
+      priority: null
+      type: add
+      phase: initial
+      _id: YlmneVg4touR8KTn
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!PWStTwpNOKLoecku.WFdrbdYkhRzT6Xu5'
 folder: wwiINoc0nKMcIjvz
 sort: 0
 _stats:

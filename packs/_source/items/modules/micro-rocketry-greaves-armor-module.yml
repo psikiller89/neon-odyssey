@@ -1,6 +1,6 @@
 _id: j8BlLnXjuSbV1AIU
 name: Micro-Rocketry Greaves (Armor Module)
-type: loot
+type: equipment
 img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
 system:
   quantity: 1
@@ -30,11 +30,178 @@ system:
     rules: '2024'
     revision: 1
   type:
-    value: gear
-    subtype: ''
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
   properties: []
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    e8gElFtmH1kEyWH8:
+      _id: e8gElFtmH1kEyWH8
+      type: enchant
+      name: Install on Armor
+      img: ''
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: perm
+        concentration: false
+        override: false
+      effects:
+      - _id: cGJrDewJ0zHRonkX
+        uuid: null
+        level:
+          min: null
+          max: null
+        riders:
+          activity:
+          - uAc7YjbK8zsdQLAO
+          effect: []
+          item: []
+      range:
+        override: false
+        units: touch
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: object
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      enchant:
+        self: false
+      restrictions:
+        allowMagical: true
+        categories:
+        - light
+        - medium
+        - heavy
+        properties: []
+        type: equipment
+      visibility:
+        level:
+          min: null
+          max: null
+        identifier: ''
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    uAc7YjbK8zsdQLAO:
+      _id: uAc7YjbK8zsdQLAO
+      type: utility
+      name: Micro-Rocket Jump
+      activation:
+        type: special
+        value: null
+        condition: 'When you move: jump up to your Speed'
+        override: false
+      consumption:
+        targets:
+        - type: activityUses
+          value: '1'
+          target: ''
+          scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: '5'
+      sort: 0
   identifier: micro-rocketry-greaves-armor-module
-effects: []
+effects:
+- _id: cGJrDewJ0zHRonkX
+  name: Micro-Rocketry Greaves
+  img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+  type: enchantment
+  system:
+    magical: false
+    changes:
+    - key: name
+      value: ' (Micro-Rocketry Greaves)'
+      priority: null
+      type: add
+      phase: initial
+      _id: zaZRQlLnS4Cqy7oG
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!j8BlLnXjuSbV1AIU.cGJrDewJ0zHRonkX'
 folder: wwiINoc0nKMcIjvz
 sort: 0
 _stats:

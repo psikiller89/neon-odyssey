@@ -1,6 +1,6 @@
 _id: gX4j3a3QYGPa8ToT
 name: Composite Weave (Armor Module)
-type: loot
+type: equipment
 img: modules/neon-odyssey/icons/neon/i-user-shield-cyan.webp
 system:
   quantity: 1
@@ -30,11 +30,137 @@ system:
     rules: '2024'
     revision: 1
   type:
-    value: gear
-    subtype: ''
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
   properties: []
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    mAUfyneUbfXjpJJb:
+      _id: mAUfyneUbfXjpJJb
+      type: enchant
+      name: Install on Armor
+      img: ''
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: perm
+        concentration: false
+        override: false
+      effects:
+      - _id: 5J6nIDugTGJtS8Yy
+        uuid: null
+        level:
+          min: null
+          max: null
+        riders:
+          activity: []
+          effect: []
+          item: []
+      range:
+        override: false
+        units: touch
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: '1'
+          type: object
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      enchant:
+        self: false
+      restrictions:
+        allowMagical: true
+        categories:
+        - light
+        - medium
+        - heavy
+        properties: []
+        type: equipment
+      visibility:
+        level:
+          min: null
+          max: null
+        identifier: ''
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
   identifier: composite-weave
-effects: []
+effects:
+- _id: 5J6nIDugTGJtS8Yy
+  name: Composite Weave
+  img: modules/neon-odyssey/icons/neon/i-user-shield-cyan.webp
+  type: enchantment
+  system:
+    magical: false
+    changes:
+    - key: name
+      value: ' (Composite Weave)'
+      priority: null
+      type: add
+      phase: initial
+      _id: L6GpbUnaDtneJf5D
+    - key: system.armor.value
+      value: '1'
+      priority: null
+      type: add
+      phase: initial
+      _id: N7VVyDkYZrkt46QC
+  disabled: false
+  transfer: false
+  duration:
+    value: null
+    units: seconds
+    expiry: null
+    expired: false
+  description: ''
+  tint: '#ffffff'
+  statuses: []
+  sort: 0
+  flags: {}
+  origin: null
+  start: null
+  showIcon: 1
+  folder: null
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+  _key: '!items.effects!gX4j3a3QYGPa8ToT.5J6nIDugTGJtS8Yy'
 folder: wwiINoc0nKMcIjvz
 sort: 0
 _stats:
