@@ -73,8 +73,11 @@ system:
     di:
       value:
       - poison
+      - psychic
     ci:
       value:
+      - charmed
+      - frightened
       - poisoned
     languages:
       value: []

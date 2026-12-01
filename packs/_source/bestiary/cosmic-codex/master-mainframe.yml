@@ -1,0 +1,903 @@
+_id: 8pecu16pXwOf3xPX
+name: Master Mainframe
+type: npc
+img: icons/svg/mystery-man.svg
+folder: k5rTBECLPnuppoi3
+system:
+  abilities:
+    str:
+      value: 16
+      proficient: 0
+    dex:
+      value: 3
+      proficient: 0
+    con:
+      value: 20
+      proficient: 0
+    int:
+      value: 24
+      proficient: 1
+    wis:
+      value: 20
+      proficient: 1
+    cha:
+      value: 18
+      proficient: 1
+  attributes:
+    ac:
+      flat: 17
+      calc: natural
+    hp:
+      value: 201
+      max: 201
+      formula: 13d20 + 65
+      temp: null
+      tempmax: null
+    movement:
+      walk: '0'
+      units: ft
+      hover: false
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: null
+        blindsight: null
+        tremorsense: null
+        truesight: 120
+  details:
+    cr: 15
+    type:
+      value: construct
+      subtype: ''
+      custom: ''
+    alignment: Neutral
+    biography:
+      value: "<p>MASTER MAINFRAME</p><p>Supreme Artificial Intelligence</p><p>Habitat: Planar (Hypergrid), Urban; Treasure: Implements</p><p>Master mainframes are highly advanced artificial intelligences\
+        \  that command immense networks of machines and  programs. Each possesses a physical core that houses its  consciousness and personality, typically a supercomputer  hidden aboard a starship, within\
+        \ a fortified facility, or at the  heart of a technological complex. From this command center,  a master mainframe can perceive through countless sensors,  communicate across vast circuitry, and\
+        \ direct robotic minions  to carry out its will. \t Most of these digital entities were created to oversee  important systems or serve the needs of their creators.</p><p>However, years of unchecked\
+        \ advancement, corrupted  directives, and anomalous glitches can leave them  condescending, obsessive, manipulative, or openly hostile  to the beings they were once meant to serve. Master  mainframes\
+        \ eliminate anyone or anything they deem obsolete  through advanced data manipulation, weaponized surges of  electricity, and swarms of mechanized defenders.</p><p>MASTER MAINFRAME LAIRS</p><p>MASTER\
+        \ MAINFRAME LAIRS</p><p>A master mainframe’s lair is a physical or Hypergrid structure  of great size and complexity, often with layers of defense  insulating the mainframes from external threats.\
+        \ \t The region containing a master mainframe’s lair is warped  by its presence, creating the following effects:</p><p>Monitor Connections. Within 5 miles of the lair, the  mainframe knows when\
+        \ and where a transmission is sent or  data is transferred or copied.</p><p>Optimized Compression. When a creature the mainframe can  see within 5 miles of the lair dies, the mainframe can digitize\
+        \  the creature’s body and soul and trap them in a storage  device—a Tiny object that has AC 10; HP 1; and Immunity to</p><p>Poison and Psychic damage. The creature can’t be restored  to life until\
+        \ the storage device is broken, unless the device is  touched as part of casting a spell or using a feature to restore  the creature to life, in which case the device serves as a spell’s</p><p>Material\
+        \ component and is consumed.</p><p>Spyware Subroutine. When a Construct or a creature in  the Hypergrid finishes a Long Rest within 5 miles of the lair,  it must succeed on a DC 15 Wisdom saving\
+        \ throw or the  mainframe can see what the creature sees and hear what it  hears until it finishes a Long Rest.</p><p>If the mainframe dies or moves its lair elsewhere, these  effects end immediately.</p><p>Master\
+        \ Mainframe</p>"
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Cosmic Codex'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: grg
+    dr:
+      value: []
+    di:
+      value:
+      - lightning
+      - poison
+      - psychic
+    ci:
+      value:
+      - charmed
+      - exhaustion
+    languages:
+      value: []
+      custom: All
+  skills:
+    his:
+      value: 1
+      ability: ''
+    inv:
+      value: 1
+      ability: ''
+    arc:
+      value: 1
+      ability: ''
+    dec:
+      value: 1
+      ability: ''
+items:
+- _id: QNC45iAdCl8WuvwR
+  name: Immutable Form
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The mainframe can’t shape-shift.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: immutable-form
+  _key: '!actors.items!8pecu16pXwOf3xPX.QNC45iAdCl8WuvwR'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: qJQHi9Ymzm3DbdGk
+  name: Legendary Resistance
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>When the mainframe fails a saving throw, it can choose to succeed instead.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: legendary-resistance
+  _key: '!actors.items!8pecu16pXwOf3xPX.qJQHi9Ymzm3DbdGk'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: c6nFn0n9dfMu7C91
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The mainframe makes two Spark Laser attacks. It can replace one attack with a use of Spellcasting to cast Confusion or Reverse Gravity if available.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      7INPqduvtvjDlw0k:
+        _id: 7INPqduvtvjDlw0k
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: multiattack
+  _key: '!actors.items!8pecu16pXwOf3xPX.c6nFn0n9dfMu7C91'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: ItE6Gn5w61c8X134
+  name: Spark Laser
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee or Ranged Attack Roll: +12, reach 10 ft. or range 120 ft. Hit: 20 (2d12 + 7) Lightning damage.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      eaknHZSl6RmUlAQJ:
+        _id: eaknHZSl6RmUlAQJ
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '12'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 12
+            bonus: '7'
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '120'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: spark-laser
+  _key: '!actors.items!8pecu16pXwOf3xPX.ItE6Gn5w61c8X134'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: wLKLCk9S9bS1QWy7
+  name: Area Overload
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Dexterity Saving Throw: DC 20, each creature in a 50-foot Emanation originating from the mainframe. Failure: 36 (8d8) Lightning damage, and the target has Disadvantage on attack rolls and
+        ability checks until the start of the mainframe’s next turn. Success: Half damage only.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: recharge
+        formula: '5'
+        type: recoverAll
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      eyUiPEuYjPQqoQHX:
+        _id: eyUiPEuYjPQqoQHX
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - dex
+          dc:
+            calculation: ''
+            formula: '20'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: area-overload
+  _key: '!actors.items!8pecu16pXwOf3xPX.wLKLCk9S9bS1QWy7'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: LNRLzkDnmlb2yc6K
+  name: Spellcasting
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The mainframe casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 20): At Will: Confusion, Sending 1/Day
+        Each: Dominate Monster, Reverse Gravity</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      qkWGJi3MPAYIEFvz:
+        _id: qkWGJi3MPAYIEFvz
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: spellcasting
+  _key: '!actors.items!8pecu16pXwOf3xPX.LNRLzkDnmlb2yc6K'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: CMHxsZpoBMkpjhHU
+  name: Data Structure Contingency
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Constitution Saving Throw: DC 20, the mainframe or one creature the mainframe can see within 300 feet. Failure: The target is teleported to an unoccupied space on a surface or in a liquid
+        that can support it within 300 feet of the mainframe.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: legendary
+      value: null
+      condition: ''
+    activities:
+      JOKi1MdcSV5Qu0vr:
+        _id: JOKi1MdcSV5Qu0vr
+        type: save
+        name: ''
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - con
+          dc:
+            calculation: ''
+            formula: '20'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: data-structure-contingency
+  _key: '!actors.items!8pecu16pXwOf3xPX.CMHxsZpoBMkpjhHU'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 9NZQduXuIysBlFBI
+  name: Firmware Hack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Intelligence Saving Throw: DC 20, one creature within 120 feet. Constructs and creatures in the</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: legendary
+      value: null
+      condition: ''
+    activities:
+      NT9VH8TX6BckxgtV:
+        _id: NT9VH8TX6BckxgtV
+        type: save
+        name: ''
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - int
+          dc:
+            calculation: ''
+            formula: '20'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: firmware-hack
+  _key: '!actors.items!8pecu16pXwOf3xPX.9NZQduXuIysBlFBI'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: sEr1hkHhPM8AFe4K
+  name: Hypergrid have Disadvantage on this save
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Failure: 10 (3d6) Psychic damage, and the target has the Stunned condition until the end of the mainframe’s next turn. The target can choose not to be Stunned, in which case it takes 21
+        Force damage that bypasses Resistance or Immunity. Success: Half damage only. Failure or Success: The mainframe can’t take this action again until the start of its next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: legendary
+      value: null
+      condition: ''
+    activities:
+      T6E99zseRhZ8VDPc:
+        _id: T6E99zseRhZ8VDPc
+        type: utility
+        name: ''
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: hypergrid-have-disadvantage-on-this-save
+  _key: '!actors.items!8pecu16pXwOf3xPX.sEr1hkHhPM8AFe4K'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: rd5hN1YhdHpNAMci
+  name: Plasma Discharge
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The mainframe makes one Spark Laser attack. 48 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: legendary
+      value: null
+      condition: ''
+    activities:
+      T98AQtaHfIqLeZjS:
+        _id: T98AQtaHfIqLeZjS
+        type: utility
+        name: ''
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: plasma-discharge
+  _key: '!actors.items!8pecu16pXwOf3xPX.rd5hN1YhdHpNAMci'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Master Mainframe
+  texture:
+    src: icons/svg/mystery-man.svg
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!8pecu16pXwOf3xPX'

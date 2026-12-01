@@ -5,10 +5,10 @@ img: modules/neon-odyssey/icons/neon/i-bolt-lightning-cyan.webp
 system:
   quantity: 1
   weight:
-    value: 3.0
+    value: 4.0
     units: lb
   price:
-    value: 250
+    value: 500
     denomination: gn
   rarity: ''
   attunement: ''
@@ -49,8 +49,8 @@ system:
         number: null
         formula: ''
     versatile:
-      number: null
-      denomination: null
+      number: 1
+      denomination: 8
       bonus: ''
       types: []
       custom:
@@ -67,6 +67,7 @@ system:
     reach: null
   properties:
   - powered
+  - ver
   mastery: sap
   uses:
     max: '25'

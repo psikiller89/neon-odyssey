@@ -1,0 +1,596 @@
+_id: r6XwAPHDT5vJQjiv
+name: Electric Eye
+type: npc
+img: icons/svg/mystery-man.svg
+folder: k5rTBECLPnuppoi3
+system:
+  abilities:
+    str:
+      value: 12
+      proficient: 0
+    dex:
+      value: 16
+      proficient: 0
+    con:
+      value: 14
+      proficient: 0
+    int:
+      value: 16
+      proficient: 1
+    wis:
+      value: 17
+      proficient: 1
+    cha:
+      value: 8
+      proficient: 0
+  attributes:
+    ac:
+      flat: 15
+      calc: natural
+    hp:
+      value: 97
+      max: 97
+      formula: 13d10 + 26
+      temp: null
+      tempmax: null
+    movement:
+      walk: '20'
+      fly: '60'
+      units: ft
+      hover: true
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: null
+        blindsight: 120
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 5
+    type:
+      value: construct
+      subtype: ''
+      custom: ''
+    alignment: Unaligned
+    biography:
+      value: '<p>ELECTRIC EYE</p><p>All-Seeing Anti-Intrusion Program</p><p>Habitat: Planar (Hypergrid); Treasure: Data</p><p>Electric eyes are vigilant surveillance programs that cast their  gaze across
+        the Hypergrid to detect intruders, malware, and  all types of corrupted code. Their forms vary by customized  function, but most resemble uncanny digital eyes surrounded  by geometric sensors and
+        targeting reticles. They exist to  observe, identify, and tag intruders with persistent tracking  code, calling nearby security programs to eliminate the  threat. Though highly intelligent, electric
+        eyes possess deeply  unnatural minds, consumed almost entirely by the pursuit of  their singular focus.</p><p>Electric Eye</p>'
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Cosmic Codex'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: lg
+    dr:
+      value:
+      - force
+      - psychic
+    di:
+      value:
+      - lightning
+      - poison
+    ci:
+      value:
+      - charmed
+      - frightened
+    languages:
+      value: []
+      custom: Common, SIGNAL
+  skills:
+    prc:
+      value: 1
+      ability: ''
+items:
+- _id: jt84j0diL38ye2oF
+  name: Tracking Tag
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>When the eye deals damage to a creature, for the next 24 hours, it knows the distance and direction to the creature while it remains in the Hypergrid, and it is aware when it leaves or returns
+        to the Hypergrid.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: tracking-tag
+  _key: '!actors.items!r6XwAPHDT5vJQjiv.jt84j0diL38ye2oF'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: wIvdPXaW1MOUT3Uv
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The eye makes two Electric Arc attacks. It can replace one attack with a use of Junk Data Stream.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      L0mFi0WgCeoriqhW:
+        _id: L0mFi0WgCeoriqhW
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: multiattack
+  _key: '!actors.items!r6XwAPHDT5vJQjiv.wIvdPXaW1MOUT3Uv'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: qisznmq3Ek3LsbRo
+  name: Electric Arc
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee or Ranged Attack Roll: +6, reach 10 ft. or range 120 ft. Hit: 12 (2d8 + 3) Lightning damage. Miss: The eye makes an Electric Arc attack against a creature within 15 feet of the first
+        target.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      k1td98bMr4ZXu0NO:
+        _id: k1td98bMr4ZXu0NO
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '6'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 8
+            bonus: '3'
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '120'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: electric-arc
+  _key: '!actors.items!r6XwAPHDT5vJQjiv.qisznmq3Ek3LsbRo'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: Q338eiQMR9o0UjK1
+  name: Electrocute
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Constitution Saving Throw: DC 14, each creature in a 30-foot Cone. Failure: 14 (4d6) Lightning damage, and the target has the Incapacitated condition until the start of the eye’s next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: day
+        type: recoverAll
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      8NnoC1GAMsqc6t5W:
+        _id: 8NnoC1GAMsqc6t5W
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - con
+          dc:
+            calculation: ''
+            formula: '14'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: electrocute
+  _key: '!actors.items!r6XwAPHDT5vJQjiv.Q338eiQMR9o0UjK1'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: skLHoEhKbwtz0SnO
+  name: Junk Data Stream
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Intelligence Saving Throw: DC 14, one creature the eye can see within 60 feet. Failure: 16 (3d10) Force damage, and the target has the Blinded condition until the start of the eye’s next
+        turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      aidLJnJZCVNHaoCX:
+        _id: aidLJnJZCVNHaoCX
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - int
+          dc:
+            calculation: ''
+            formula: '14'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: junk-data-stream
+  _key: '!actors.items!r6XwAPHDT5vJQjiv.skLHoEhKbwtz0SnO'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: ahanlAWrOfolHCnq
+  name: Tracing Dash
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: A creature ends its turn and had moved out of the eye’s reach during that turn Response: The eye moves up to its Speed, ending within reach of the triggering creature if possible.
+        This movement doesn’t provoke Opportunity Attacks. 31 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: reaction
+      value: null
+      condition: ''
+    activities:
+      n4ZlB50mKxE5tkEA:
+        _id: n4ZlB50mKxE5tkEA
+        type: utility
+        name: ''
+        activation:
+          type: reaction
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: tracing-dash
+  _key: '!actors.items!r6XwAPHDT5vJQjiv.ahanlAWrOfolHCnq'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Electric Eye
+  texture:
+    src: icons/svg/mystery-man.svg
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!r6XwAPHDT5vJQjiv'

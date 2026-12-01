@@ -1,0 +1,700 @@
+_id: GXqo10G7RfLEOKuZ
+name: Ocular Inquisitor
+type: npc
+img: modules/neon-odyssey/icons/creatures/ocular-inquisitor.webp
+folder: GY2nBRXLDJYO4G8A
+system:
+  abilities:
+    str:
+      value: 18
+      proficient: 0
+    dex:
+      value: 17
+      proficient: 0
+    con:
+      value: 14
+      proficient: 1
+    int:
+      value: 19
+      proficient: 0
+    wis:
+      value: 16
+      proficient: 0
+    cha:
+      value: 15
+      proficient: 1
+  attributes:
+    ac:
+      flat: 16
+      calc: natural
+    hp:
+      value: 135
+      max: 135
+      formula: 18d10 + 36
+      temp: null
+      tempmax: null
+    movement:
+      walk: '30'
+      fly: '60'
+      swim: '60'
+      burrow: '30'
+      units: ft
+      hover: true
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: 120
+        blindsight: null
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 10
+    type:
+      value: aberration
+      subtype: ''
+      custom: ''
+    alignment: Lawful Evil
+    biography:
+      value: '<p>OCULAR INQUISITOR</p><p>Interrogator of Mind and Matter</p><p>Habitat: Planar (Abyssal Void); Treasure: Arcana</p><p>Ocular inquisitors are enigmatic beings from the Abyssal</p><p>Void,
+        driven by an insatiable need to understand the galaxy  down to its smallest constituent parts. They peer into the</p><p>Stardust Rhapsody from beyond or cross into it themselves,  incessantly pursuing
+        obscure truths, unanswered questions,  and taboo secrets to preserve within their seemingly endless  minds. Those who draw an ocular inquisitor’s attention are  subjected to rigorous telepathic
+        interrogation before being  disintegrated, allowing the creature to study what remains at  a molecular level.</p><p>Ocular Inquisitor</p>'
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Overdrive Expansion'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: lg
+    dr:
+      value:
+      - force
+      - psychic
+    di:
+      value: []
+    ci:
+      value:
+      - frightened
+      - prone
+    languages:
+      value: []
+      custom: Hadalic; telepathy 90 ft.
+  skills:
+    prc:
+      value: 1
+      ability: ''
+    ins:
+      value: 1
+      ability: ''
+    itm:
+      value: 1
+      ability: ''
+items:
+- _id: aVYnG6BWBGDI176A
+  name: Magic Resistance. The inquisitor has Advantage on saving throws against spells and other magical effects.
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p></p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: magic-resistance-the-inquisitor-has-advantage-on-saving-throws-against-spells-and-other-magical-effects
+  _key: '!actors.items!GXqo10G7RfLEOKuZ.aVYnG6BWBGDI176A'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: EmxkHzxG4hhFhKL5
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The inquisitor makes three Tentacles attacks, or it makes one Tentacles attack and uses Disintegration Beam if available.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      H7kkA5ZQRQQCo9QC:
+        _id: H7kkA5ZQRQQCo9QC
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: multiattack
+  _key: '!actors.items!GXqo10G7RfLEOKuZ.EmxkHzxG4hhFhKL5'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: ewmdlrkjhqg4GbOz
+  name: Tentacles
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +8, reach 10 ft. Hit: 13 (2d8 + 4) Bludgeoning damage plus 10 (3d6) Psychic damage. If the target is Medium or smaller, it has the Grappled condition (escape DC 14).</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      0wkmzuZF5Mjg4t57:
+        _id: 0wkmzuZF5Mjg4t57
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '8'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 8
+            bonus: '4'
+            types:
+            - bludgeoning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+          - number: 3
+            denomination: 6
+            bonus: ''
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '10'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: tentacles
+  _key: '!actors.items!GXqo10G7RfLEOKuZ.ewmdlrkjhqg4GbOz'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: Xj4PeA4q3SsCu8jx
+  name: Disintegration Beam
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Dexterity Saving Throw: DC 16, one creature the inquisitor can see within 90 feet. Failure: 48 (8d6 + 20) Force damage. If the target is a nonmagical object or a creation of magical force,
+        a 10-foot Cube of it disintegrates into dust. Success: Half damage. Failure or Success: If the target is a creature and this damage reduces it to 0 Hit Points, it disintegrates into dust.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: recharge
+        formula: '5'
+        type: recoverAll
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      0m3Jn0OZf3y3YuhU:
+        _id: 0m3Jn0OZf3y3YuhU
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - dex
+          dc:
+            calculation: ''
+            formula: '16'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: disintegration-beam
+  _key: '!actors.items!GXqo10G7RfLEOKuZ.Xj4PeA4q3SsCu8jx'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: TMf2WnuW3xZclPxW
+  name: Spellcasting
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The inquisitor casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save DC 16): At Will: Detect Thoughts 1/Day Each:
+        Dominate Person, Suggestion</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      XsW7YUcPgFo9RUnk:
+        _id: XsW7YUcPgFo9RUnk
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: spellcasting
+  _key: '!actors.items!GXqo10G7RfLEOKuZ.TMf2WnuW3xZclPxW'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: LLj2Un3B1R4Edsx2
+  name: Interrogate
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The inquisitor can telepathically ask a creature it can see within 90 feet a question. The target takes 18 (4d8) Psychic damage unless it gives an honest telepathic reply. If the target
+        doesn’t know the answer, it takes half as much damage instead.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: bonus
+      value: null
+      condition: ''
+    activities:
+      lsA8QW8szuS6JRUF:
+        _id: lsA8QW8szuS6JRUF
+        type: utility
+        name: ''
+        activation:
+          type: bonus
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: interrogate
+  _key: '!actors.items!GXqo10G7RfLEOKuZ.LLj2Un3B1R4Edsx2'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: GMUbSR4DPfQe6vpU
+  name: Piercing Sight
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: The inquisitor gains the Blinded condition or a creature the inquisitor can see gains the Invisible condition. Response: The triggering condition ends. 77 Neon ODyssey Playtest
+        2 v0.2.0 avantris.com/neon-survey </p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: day
+        type: recoverAll
+    activation:
+      type: reaction
+      value: null
+      condition: ''
+    activities:
+      UyH5SbmVa8UzeYMK:
+        _id: UyH5SbmVa8UzeYMK
+        type: utility
+        name: ''
+        activation:
+          type: reaction
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: piercing-sight
+  _key: '!actors.items!GXqo10G7RfLEOKuZ.GMUbSR4DPfQe6vpU'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Ocular Inquisitor
+  texture:
+    src: modules/neon-odyssey/icons/creatures/ocular-inquisitor-token.webp
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!GXqo10G7RfLEOKuZ'

@@ -1,0 +1,520 @@
+_id: 4YoehesNOMtl0ue6
+name: Prismastrider
+type: npc
+img: modules/neon-odyssey/icons/creatures/prismastrider.webp
+folder: GY2nBRXLDJYO4G8A
+system:
+  abilities:
+    str:
+      value: 16
+      proficient: 0
+    dex:
+      value: 14
+      proficient: 1
+    con:
+      value: 14
+      proficient: 0
+    int:
+      value: 5
+      proficient: 0
+    wis:
+      value: 14
+      proficient: 0
+    cha:
+      value: 9
+      proficient: 0
+  attributes:
+    ac:
+      flat: 12
+      calc: natural
+    hp:
+      value: 30
+      max: 30
+      formula: 4d10 + 8
+      temp: null
+      tempmax: null
+    movement:
+      walk: '40'
+      climb: '40'
+      swim: '40'
+      units: ft
+      hover: false
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: null
+        blindsight: null
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 0.5
+    type:
+      value: monstrosity
+      subtype: ''
+      custom: ''
+    alignment: Unaligned
+    biography:
+      value: '<p>PRISMASTRIDERS</p><p>Colorful Racing Birds</p><p>Habitat: Any; Treasure: None</p><p>Prismastriders are large, mostly flightless avian creatures  known for the wide variety of colorful hues
+        found in their  plumage. They are social creatures that form tightly knit flocks  for protection and can develop strong emotional bonds with  other species, especially the sapient denizens of the
+        Stardust</p><p>Rhapsody. Due to their love of running, prismastrider racing  has become one of the most popular pastimes of the galaxy.</p><p>PRISMASTRIDER</p><p>PRISMASTRIDER</p><p>Prismastriders
+        are highly adaptable to their environment  and can develop unique traits suited to their habitats,  typically reflected in the color of their feathers. Common  prismastriders are used by a variety
+        of cultures as trusted  steeds and beasts of burden. Their plumage features shades  of yellow, blue, green, red, or purple.</p><p>PRISMASTRIDER ACE</p><p>PRISMASTRIDER ACE</p><p>Prismastrider aces
+        are considerably rarer than their standard  counterparts. They possess a cosmic connection to the  worldsoul of their home planet, granting them heightened  intelligence and speed as well as mystical
+        powers beyond  ordinary adaptive biology. Aces arise naturally in the wild,  but many creature handlers breed prismastriders in hopes  that these extraordinary traits will manifest. An ace can be  identified
+        through the colors of its feathers, which can be  shades of black, pink, teal, silver, or gold.</p><p>Prismastrider</p>'
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Overdrive Expansion'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: lg
+    dr:
+      value:
+      - acid
+      - cold
+      - fire
+    di:
+      value: []
+    ci:
+      value:
+      - poisoned
+    languages:
+      value: []
+      custom: Understands Clysmic but can’t speak
+  skills:
+    sur:
+      value: 1
+      ability: ''
+    acr:
+      value: 1
+      ability: ''
+    ath:
+      value: 1
+      ability: ''
+items:
+- _id: ULYq9nEB7ccY70vA
+  name: Amphibious
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The prismastrider can breathe both air and water.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: amphibious
+  _key: '!actors.items!4YoehesNOMtl0ue6.ULYq9nEB7ccY70vA'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: ocESNxQO2DdbGW25
+  name: Color Traits
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>A prismastrider can have feathers that are blue, green, purple, red, or yellow (GM’s choice), which determines some of its game statistics.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: color-traits
+  _key: '!actors.items!4YoehesNOMtl0ue6.ocESNxQO2DdbGW25'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 3A6hkmng6TiIoEeH
+  name: Charge Feathers
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>When a yellow prismastrider takes Lightning damage, its feathers charge up. Until the end of its next turn, the prismastrider’s Speed is doubled.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: charge-feathers
+  _key: '!actors.items!4YoehesNOMtl0ue6.3A6hkmng6TiIoEeH'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 5FE3SmPV26pqaepD
+  name: Talon Kick
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +5, reach 5 ft. Hit: 8 (1d10 + 3) Slashing damage.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      fyNF0dlW64CyDowF:
+        _id: fyNF0dlW64CyDowF
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '5'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 10
+            bonus: '3'
+            types:
+            - slashing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '5'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: talon-kick
+  _key: '!actors.items!4YoehesNOMtl0ue6.5FE3SmPV26pqaepD'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: HemgS7KBZRlBiLjG
+  name: Fire Burst
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee or Ranged Attack Roll: +5, reach 5 ft. or range 20 ft. Hit: 7 (2d6) Fire damage.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      AXQ1M2M0n2eR2pzu:
+        _id: AXQ1M2M0n2eR2pzu
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '5'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '20'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: fire-burst
+  _key: '!actors.items!4YoehesNOMtl0ue6.HemgS7KBZRlBiLjG'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: mfqMCf8gnhEF6VzI
+  name: Spit Poison
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +4, range 20 ft. Hit: 2 (1d4) Poison damage, and the target has the Poisoned condition until the start of the prismastrider’s next turn. 78 Neon ODyssey Playtest 2 v0.2.0
+        avantris.com/neon-survey </p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      ArpVZBW1oAkp1sRd:
+        _id: ArpVZBW1oAkp1sRd
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '4'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 4
+            bonus: ''
+            types:
+            - poison
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '20'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: spit-poison
+  _key: '!actors.items!4YoehesNOMtl0ue6.mfqMCf8gnhEF6VzI'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Prismastrider
+  texture:
+    src: modules/neon-odyssey/icons/creatures/prismastrider-token.webp
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!4YoehesNOMtl0ue6'

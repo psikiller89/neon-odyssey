@@ -25,7 +25,7 @@ system:
       proficient: 1
   attributes:
     ac:
-      flat: 15
+      flat: 17
       calc: natural
     hp:
       value: 201
@@ -73,6 +73,7 @@ system:
       - bludgeoning
       - cold
       - piercing
+      - radiant
       - slashing
     di:
       value:

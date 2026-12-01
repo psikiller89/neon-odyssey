@@ -487,15 +487,17 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The creature regains 2 (1d4) Hit Points.</p>
+      value: <p>The creature regains 3 (1d6) Hit Points.</p>
       chat: ''
     type:
       value: monster
       subtype: ''
     uses:
-      max: ''
+      max: '3'
       spent: 0
-      recovery: []
+      recovery:
+      - period: day
+        type: recoverAll
     activation:
       type: action
       value: null
@@ -511,7 +513,11 @@ items:
           condition: ''
           override: false
         consumption:
-          targets: []
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
           scaling:
             allowed: false
             max: ''

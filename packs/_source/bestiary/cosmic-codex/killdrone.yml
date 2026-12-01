@@ -1,0 +1,416 @@
+_id: 62G6pA20t4uhPiDM
+name: Killdrone
+type: npc
+img: icons/svg/mystery-man.svg
+folder: k5rTBECLPnuppoi3
+system:
+  abilities:
+    str:
+      value: 12
+      proficient: 0
+    dex:
+      value: 16
+      proficient: 1
+    con:
+      value: 14
+      proficient: 0
+    int:
+      value: 9
+      proficient: 0
+    wis:
+      value: 16
+      proficient: 0
+    cha:
+      value: 9
+      proficient: 0
+  attributes:
+    ac:
+      flat: 13
+      calc: natural
+    hp:
+      value: 52
+      max: 52
+      formula: 8d8 + 16
+      temp: null
+      tempmax: null
+    movement:
+      walk: '10'
+      fly: '40'
+      units: ft
+      hover: true
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: 60
+        blindsight: null
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 3
+    type:
+      value: construct
+      subtype: ''
+      custom: ''
+    alignment: Lawful Neutral
+    biography:
+      value: '<p>KILLDRONE</p><p>Coordinated Killer Machines</p><p>Habitat: Urban; Treasure: None</p><p>Killdrones are autonomous machines built to eliminate  targets with coordinated and methodical precision.
+        They are  deployed to battlefields and important objectives, where they  mobilize in aerial formations with other units to dispatch  combatants without fear or hesitation. Their built-in plasma  weaponry
+        suite is designed to be equally effective in taking  opponents out in battle as it is at taking them down in the  drone’s explosive destruction.</p><p>Killdrone</p>'
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Cosmic Codex'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: med
+    dr:
+      value:
+      - lightning
+    di:
+      value:
+      - poison
+    ci:
+      value:
+      - exhaustion
+      - paralyzed
+      - petrified
+      - poisoned
+    languages:
+      value: []
+      custom: 'Common, SIGNAL; telepathy 120 ft. (with other '
+  skills:
+    acr:
+      value: 1
+      ability: ''
+    prc:
+      value: 1
+      ability: ''
+items:
+- _id: EUISI0RgEX8YbQze
+  name: Sparking End
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The killdrone explodes when it dies. Dexterity Saving Throw: DC 13, each creature in a 10-foot</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: sparking-end
+  _key: '!actors.items!62G6pA20t4uhPiDM.EUISI0RgEX8YbQze'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: mfPhGG9pdtRymX4b
+  name: Emanation originating from the killdrone
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Failure: 14 (4d6)</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: emanation-originating-from-the-killdrone
+  _key: '!actors.items!62G6pA20t4uhPiDM.mfPhGG9pdtRymX4b'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: Qt876oibVEWJdWx0
+  name: Lightning damage
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Success: Half damage</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: lightning-damage
+  _key: '!actors.items!62G6pA20t4uhPiDM.Qt876oibVEWJdWx0'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: OqwIQGVQuf5b7K8f
+  name: Plasma Spark
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee or Ranged Attack Roll: +5, reach 5 ft. or range 60 ft. Hit: 8 (1d10 + 3) Lightning damage, and the target has Disadvantage on attack rolls and ability checks until the start of the
+        killdrone’s next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      4VkxenxzVABqJkJ5:
+        _id: 4VkxenxzVABqJkJ5
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '5'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 10
+            bonus: '3'
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '60'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: plasma-spark
+  _key: '!actors.items!62G6pA20t4uhPiDM.OqwIQGVQuf5b7K8f'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 4ifvEEIHSJO0K09n
+  name: Overcharged Plasma
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The killdrone fires a high-power beam weapon. Dexterity Saving Throw: DC 13, each creature in a 60-foot-long, 10-foot-wide Line. Failure: 28 (8d6) Lightning damage. Success: Half damage.
+        44 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: recharge
+        formula: '6'
+        type: recoverAll
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      vEMJAi6hxuCPlSga:
+        _id: vEMJAi6hxuCPlSga
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - dex
+          dc:
+            calculation: ''
+            formula: '13'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: overcharged-plasma
+  _key: '!actors.items!62G6pA20t4uhPiDM.4ifvEEIHSJO0K09n'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Killdrone
+  texture:
+    src: icons/svg/mystery-man.svg
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!62G6pA20t4uhPiDM'

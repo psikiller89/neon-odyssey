@@ -1,0 +1,955 @@
+_id: Fe9kAiOKAa222A8Q
+name: Thanatarch
+type: npc
+img: icons/svg/mystery-man.svg
+folder: GY2nBRXLDJYO4G8A
+system:
+  abilities:
+    str:
+      value: 18
+      proficient: 1
+    dex:
+      value: 18
+      proficient: 1
+    con:
+      value: 18
+      proficient: 1
+    int:
+      value: 16
+      proficient: 0
+    wis:
+      value: 14
+      proficient: 0
+    cha:
+      value: 18
+      proficient: 1
+  attributes:
+    ac:
+      flat: 18
+      calc: natural
+    hp:
+      value: 204
+      max: 204
+      formula: 24d8 + 96
+      temp: null
+      tempmax: null
+    movement:
+      walk: '40'
+      units: ft
+      hover: false
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: 60
+        blindsight: null
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 12
+    type:
+      value: undead
+      subtype: ''
+      custom: ''
+    alignment: Chaotic Evil
+    biography:
+      value: "<p>THANATARCH</p><p>Eternal Master of Deathless Legions</p><p>Habitat: Any; Treasure: Armaments</p><p>Thanatarchs are deathless warlords who have given  themselves wholly to the Silent through\
+        \ mass sacrifice,  severing so many souls from the Harmony that they rise as  masters of eternal warfare. Their skeletal hands and heads  are fused to powerful undead bodies clad in imposing  armor,\
+        \ while centuries of battle have made them peerless  commanders and experts with nearly every weapon. A  thanatarch rarely fights alone, commanding lesser Silent  in disciplined hosts that march\
+        \ without voice or hesitation  toward whatever foe their master has chosen to conquer. \t For a thanatarch, the slaughter of war is simply the means  by which an eternal empire is built. Military\
+        \ campaigns may  unfold over decades or centuries as the army of the dead  grinds down one enemy after another, the fallen rising once  more as Silent to join the ranks of the ever-growing legions.</p><p>Mortality\
+        \ once placed limits on their ambition, but undeath  has given thanatarchs all the time they need to see those  ambitions of wide-spread conquest fulfilled.</p><p>THANATARCH LAIRS</p><p>THANATARCH\
+        \ LAIRS</p><p>Thanatarchs rule from vast fortresses of black metal and  bone reinforced with necromantic energy, raised atop  crumbled strongholds or carved into the treacherous terrain  of conquered\
+        \ regions. Their halls are filled with armories,  war trophy galleries, and crypt-barracks where ranks of Silent  soldiers await deployment. Enormous skull-faced towers  and deathly statues loom\
+        \ as monuments to the thanatarch’s  dominion, while the surrounding land turns frigid beneath  the oppressive chill of the grave. \t The region containing a thanatarch’s lair is changed by its \
+        \ presence, creating the following effects:</p><p>Grave Chill. The area within 1 mile of the lair is an area  of extreme cold. Any water in that area is frigid water. See  the D&D Beyond Basic Rules\
+        \ for rules on extreme cold and  frigid water.</p><p>Warp Gates. While within the lair, the thanatarch can cast</p><p>Dimension Door, requiring no spell components and using</p><p>Charisma as the\
+        \ spellcasting ability.</p><p>If the thanatarch dies or moves its lair elsewhere, these  effects end immediately.</p><p>Thanatarch</p>"
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Overdrive Expansion'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: med
+    dr:
+      value:
+      - cold
+      - fire
+      - lightning
+      - radiant
+    di:
+      value:
+      - poison
+      - thunder
+    ci:
+      value:
+      - charmed
+      - deafened
+      - exhaustion
+    languages:
+      value: []
+      custom: Common plus one other language
+  skills:
+    per:
+      value: 1
+      ability: ''
+    prc:
+      value: 1
+      ability: ''
+    ath:
+      value: 1
+      ability: ''
+    dec:
+      value: 1
+      ability: ''
+items:
+- _id: ZVTsofB6OTNbx70r
+  name: Legendary Resistance
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>If the thanatarch fails a saving throw, it can choose to succeed instead.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: legendary-resistance
+  _key: '!actors.items!Fe9kAiOKAa222A8Q.ZVTsofB6OTNbx70r'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: xaiiRrimKFqPVxGB
+  name: Marshall Undead
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>Undead creatures of the thanatarch’s choice (excluding itself) in a 60-foot Emanation originating from it have Advantage on attack rolls and saving throws. It can’t use this trait if it
+        has the Incapacitated condition.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: marshall-undead
+  _key: '!actors.items!Fe9kAiOKAa222A8Q.xaiiRrimKFqPVxGB'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: NiXYadfK40QbljaW
+  name: Silent Aura
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The thanatarch makes no noise unless it chooses to. Additionally, each of its enemies in a 60-foot Emanation originating from the thanatarch has the Deafened condition.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: silent-aura
+  _key: '!actors.items!Fe9kAiOKAa222A8Q.NiXYadfK40QbljaW'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: U7qJloyn3VZXK7kc
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The thanatarch makes two attacks, using Cryonic Blade and Plasma Blaster in any combination.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      xOhubHb8bpXTvAFS:
+        _id: xOhubHb8bpXTvAFS
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: multiattack
+  _key: '!actors.items!Fe9kAiOKAa222A8Q.U7qJloyn3VZXK7kc'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: O617rvjf8KoClw27
+  name: Cryonic Blade
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +8, reach 5 ft. Hit: 17 (2d12 + 4) Cold damage. If the target is a Medium or smaller creature, it has the Prone condition.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      jguWg4P1EfDITxSe:
+        _id: jguWg4P1EfDITxSe
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '8'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 12
+            bonus: '4'
+            types:
+            - cold
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '5'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: cryonic-blade
+  _key: '!actors.items!Fe9kAiOKAa222A8Q.O617rvjf8KoClw27'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: JJowR1umTMmpTSWH
+  name: Plasma Blaster
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +8, range 120 ft. Hit: 23 (3d12 + 4) Lightning damage, and the target’s Speed is reduced by 10 feet until the start of the thanatarch’s next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      wyXl5tUdC7YjbbJS:
+        _id: wyXl5tUdC7YjbbJS
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '8'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 12
+            bonus: '4'
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '120'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: plasma-blaster
+  _key: '!actors.items!Fe9kAiOKAa222A8Q.JJowR1umTMmpTSWH'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: ZIS9eD6HMYEDGoWj
+  name: Skeletal Cackle
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Constitution Saving Throw: DC 16, each enemy in a 30-foot Emanation originating from the thanatarch. Failure: 35 (10d6) Psychic damage, and the target has the Frightened condition until
+        the start of the thanatarch’s next turn. Success: Half damage only.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: recharge
+        formula: '5'
+        type: recoverAll
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      1vQPUiBZi5twEfxo:
+        _id: 1vQPUiBZi5twEfxo
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - con
+          dc:
+            calculation: ''
+            formula: '16'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: skeletal-cackle
+  _key: '!actors.items!Fe9kAiOKAa222A8Q.ZIS9eD6HMYEDGoWj'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: DV1kg97OHGeVtgYt
+  name: EMP Charge
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Constitution Saving Throw: DC 16, one creature the thanatarch can see within 120 feet. Failure: 14 (4d6) Lightning damage, and any Power Cells the target is carrying don’t function until
+        the end of the target’s next turn. Success:</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: legendary
+      value: null
+      condition: ''
+    activities:
+      Dy7sqgVB3nXKYuZF:
+        _id: Dy7sqgVB3nXKYuZF
+        type: save
+        name: ''
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - con
+          dc:
+            calculation: ''
+            formula: '16'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: emp-charge
+  _key: '!actors.items!Fe9kAiOKAa222A8Q.DV1kg97OHGeVtgYt'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: nAIGYPEeDQdUF6zB
+  name: Half damage only
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Failure or Success: The thanatarch can’t take this action again until the start of its next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: legendary
+      value: null
+      condition: ''
+    activities:
+      wR9Ymj8TuBU7xT1t:
+        _id: wR9Ymj8TuBU7xT1t
+        type: utility
+        name: ''
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: half-damage-only
+  _key: '!actors.items!Fe9kAiOKAa222A8Q.nAIGYPEeDQdUF6zB'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: aB51KnusxQCl4BdG
+  name: Hellfire Charge
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Constitution Saving Throw: DC 16, one creature or object that isn’t being worn or carried that the thanatarch can see within 120 feet. Failure: 14 (4d6) Fire damage. Success: Half damage.
+        Failure or Success: Objects and structures take double damage, and the thanatarch can’t take this action again until the start of its next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: legendary
+      value: null
+      condition: ''
+    activities:
+      iNRRamvLYKy5YH81:
+        _id: iNRRamvLYKy5YH81
+        type: save
+        name: ''
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - con
+          dc:
+            calculation: ''
+            formula: '16'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: hellfire-charge
+  _key: '!actors.items!Fe9kAiOKAa222A8Q.aB51KnusxQCl4BdG'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 8XFpCiRyKGRVFSkW
+  name: Reposition to Cover
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The thanatarch deploys a 5-foot-square synthetic wall in an unoccupied space within 30 feet. Then, the thanatarch moves up to its Speed. The wall has AC 17; HP 20; and Immunity to Poison
+        and Psychic damage. It lasts for 10 minutes or until the thanatarch takes this action again. 80 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: legendary
+      value: null
+      condition: ''
+    activities:
+      9iEUYStPI9KSV5hA:
+        _id: 9iEUYStPI9KSV5hA
+        type: utility
+        name: ''
+        activation:
+          type: legendary
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: reposition-to-cover
+  _key: '!actors.items!Fe9kAiOKAa222A8Q.8XFpCiRyKGRVFSkW'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Thanatarch
+  texture:
+    src: icons/svg/mystery-man.svg
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!Fe9kAiOKAa222A8Q'

@@ -91,8 +91,8 @@ items:
   sort: 0
   system:
     description:
-      value: <p>When an allied Aberration that is Small or larger leaves a space within 5 feet of the snapper, it can cling to the allied Aberration and move with it. This trait doesn’t function if the
-        snapper’s Speed is 0.</p>
+      value: <p>When an allied creature that is Small or larger leaves a space within 5 feet of the snapper, it can cling to the creature and move with it. This trait doesn’t function if the snapper’s Speed
+        is 0.</p>
       chat: ''
     type:
       value: monster
@@ -164,7 +164,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +4, reach 5 ft. Hit: 8 (1d12 + 2) Necrotic damage.</p>'
+      value: '<p>Melee Attack Roll: +4, reach 5 ft. Hit: 7 (1d10 + 2) Necrotic damage. 6 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
       chat: ''
     type:
       value: monster
@@ -208,7 +208,7 @@ items:
           includeBase: false
           parts:
           - number: 1
-            denomination: 12
+            denomination: 10
             bonus: '2'
             types:
             - necrotic

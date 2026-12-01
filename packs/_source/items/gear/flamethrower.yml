@@ -20,8 +20,9 @@ system:
   attuned: false
   description:
     value: <p>A Flamethrower is a pistol-like device with a pressure nozzle and an igniter beneath it. When you take the Attack action, you can replace one of your attacks with firing the Flamethrower.
-      Each creature in a 15-foot Cone must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d4 Fire damage. Flammable objects in the Cone that aren’t
-      being worn or carried start burning (see the <em>D&amp;D Beyond </em> <em>Basic Rules</em>). After three uses, you must reload the Flamethrower with a Fuel Oil flask as an action or a Bonus Action.</p>
+      Each creature in a 20-foot Cone must make a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) On a failed save, a target takes 2d4 Fire damage and starts burning. On
+      a successful save, it takes half as much damage only. Flammable objects in the Cone that aren’t being worn or carried start burning (see the <em>D&amp;D Beyond Basic Rules</em>). After three uses,
+      you must reload the Flamethrower with a Fuel Oil flask as an action or a Bonus Action.</p>
     chat: ''
   source:
     custom: ''

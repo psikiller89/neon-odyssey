@@ -1,14 +1,14 @@
-_id: vYa2aPo2JIkkviMe
-name: Pole Axe
+_id: b7XV14OuLCum3RcN
+name: Blast Pistol
 type: weapon
-img: modules/neon-odyssey/icons/neon/i-blade-pink.webp
+img: modules/neon-odyssey/icons/neon/i-gun-cyan.webp
 system:
   quantity: 1
   weight:
-    value: 6.0
+    value: 3.0
     units: lb
   price:
-    value: 1000
+    value: 2000
     denomination: gn
   rarity: ''
   attunement: ''
@@ -19,10 +19,7 @@ system:
   equipped: false
   attuned: false
   description:
-    value: '<p><em>1d10 Slashing; Heavy, Powered (1d12), Reach, Two-Handed; Mastery: Cleave</em></p><p><strong>Powered.</strong> You can activate a Powered weapon that has a charged Power Cell when you
-      make an attack with it. On a hit while activated, the weapon’s damage die changes to the value noted with the property. If a damage type is also noted, the weapon deals damage of that type when activated.
-      If the weapon also has the Versatile property, the Powered property has a second notation for the activated damage when wielded with two hands. A full Power Cell powers the weapon for 25 attacks.
-      You can exchange the cell as an action or a Bonus Action.</p>'
+    value: <p>A compact sidearm that fires bolts of searing radiant energy.</p>
     chat: ''
   source:
     custom: ''
@@ -32,15 +29,15 @@ system:
     rules: '2024'
     revision: 1
   type:
-    value: martialM
+    value: martialR
     baseItem: ''
   damage:
     base:
       number: 1
-      denomination: 10
+      denomination: 8
       bonus: ''
       types:
-      - slashing
+      - radiant
       custom:
         enabled: false
         formula: ''
@@ -61,16 +58,16 @@ system:
         number: null
         formula: ''
   range:
-    value: null
-    long: null
+    value: 60
+    long: 240
     units: ft
-    reach: 10
+    reach: null
   properties:
-  - hvy
-  - powered
-  - rch
-  - two
-  mastery: cleave
+  - amm
+  - reload
+  - closeQuarters
+  - lgt
+  mastery: nick
   uses:
     max: '25'
     spent: 0
@@ -86,61 +83,10 @@ system:
     conditions: ''
   ammunition: {}
   activities:
-    aqFhH9uvESafuFwT:
-      _id: aqFhH9uvESafuFwT
+    6Nn05jKw0KWbJOHc:
+      _id: 6Nn05jKw0KWbJOHc
       type: attack
       name: Attack
-      activation:
-        type: action
-        value: null
-        condition: ''
-        override: false
-      consumption:
-        targets: []
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: true
-      description:
-        chatFlavor: ''
-      duration:
-        units: inst
-        concentration: false
-        override: false
-      effects: []
-      range:
-        override: false
-      target:
-        override: false
-        prompt: true
-        template:
-          contiguous: false
-          units: ft
-        affects:
-          choice: false
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      sort: 0
-      attack:
-        ability: ''
-        bonus: ''
-        critical:
-          threshold: null
-        flat: false
-        type:
-          value: melee
-          classification: weapon
-      damage:
-        critical:
-          bonus: ''
-        includeBase: true
-        parts: []
-    7s44rNy3R8QFcK82:
-      _id: 7s44rNy3R8QFcK82
-      type: attack
-      name: Powered Attack
       activation:
         type: action
         value: null
@@ -185,29 +131,17 @@ system:
           threshold: null
         flat: false
         type:
-          value: melee
+          value: ranged
           classification: weapon
       damage:
         critical:
           bonus: ''
-        includeBase: false
-        parts:
-        - number: 1
-          denomination: 12
-          bonus: '@mod'
-          types:
-          - slashing
-          custom:
-            enabled: false
-            formula: ''
-          scaling:
-            mode: ''
-            number: null
-            formula: ''
-    7B9bEw1qbFawnKPi:
-      _id: 7B9bEw1qbFawnKPi
+        includeBase: true
+        parts: []
+    Ho0ZTPLgdlMKgt3E:
+      _id: Ho0ZTPLgdlMKgt3E
       type: utility
-      name: Replace Power Cell
+      name: Reload
       activation:
         type: bonus
         value: null
@@ -245,9 +179,9 @@ system:
         recovery: []
         max: ''
       sort: 0
-  identifier: pole-axe
+  identifier: blast-pistol
 effects: []
-folder: UaiS9pIhtLnC1uBY
+folder: GzA6lKBKXs3lxJUF
 sort: 0
 _stats:
   coreVersion: '14.360'
@@ -262,4 +196,4 @@ _stats:
 flags: {}
 ownership:
   default: 0
-_key: '!items!vYa2aPo2JIkkviMe'
+_key: '!items!b7XV14OuLCum3RcN'

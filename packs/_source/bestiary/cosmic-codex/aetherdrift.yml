@@ -1,0 +1,672 @@
+_id: JVtMa2N8ctjR7UD7
+name: Aetherdrift
+type: npc
+img: modules/neon-odyssey/icons/creatures/aetherdrift.webp
+folder: k5rTBECLPnuppoi3
+system:
+  abilities:
+    str:
+      value: 22
+      proficient: 0
+    dex:
+      value: 15
+      proficient: 1
+    con:
+      value: 23
+      proficient: 0
+    int:
+      value: 6
+      proficient: 0
+    wis:
+      value: 16
+      proficient: 0
+    cha:
+      value: 6
+      proficient: 1
+  attributes:
+    ac:
+      flat: 18
+      calc: natural
+    hp:
+      value: 297
+      max: 297
+      formula: 18d20 + 108
+      temp: null
+      tempmax: null
+    movement:
+      walk: '20'
+      fly: '120'
+      units: ft
+      hover: true
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: null
+        blindsight: 120
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 16
+    type:
+      value: elemental
+      subtype: ''
+      custom: ''
+    alignment: Neutral
+    biography:
+      value: '<p>AETHERDRIFT</p><p>Wistful Seeker of Space</p><p>Habitat: Outer Space; Treasure: None</p><p>Aetherdrifts are vast living clouds of aether, made from the  very essence of space and swirling
+        with all the colors of the</p><p>Stardust Rhapsody. Filled with an unending wistful yearning,  they wander the galaxy in pursuit of a destiny that’s always  just out of reach. When confronted by
+        those they believe  stand in the way of their search, they answer with aether  surges, warped gravity, and plasma-fused storms that tear  apart ships and crew alike.</p><p>Aetherdrift</p>'
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Cosmic Codex'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: grg
+    dr:
+      value:
+      - bludgeoning
+      - cold
+      - fire
+      - piercing
+      - slashing
+      - thunder
+    di:
+      value:
+      - lightning
+      - poison
+    ci:
+      value:
+      - exhaustion
+      - grappled
+      - paralyzed
+    languages:
+      value: []
+      custom: Clysmic
+  skills: {}
+items:
+- _id: nDSGFy5NsoBJdqjs
+  name: Aetheric Form
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The aetherdrift can occupy another creature or vehicle’s space and vice versa, and the aetherdrift can move through an opening large enough for a Medium creature. A target that starts its
+        turn in the aetherdrift’s space takes 11 (2d10) Force damage and must succeed on a DC 17 Constitution saving throw or gain 1 Exhaustion level.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: aetheric-form
+  _key: '!actors.items!JVtMa2N8ctjR7UD7.nDSGFy5NsoBJdqjs'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: QJ8DOMbLVBGR5YoQ
+  name: Sensor Masking
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The aetherdrift doesn’t appear on vehicle sensors until it attacks or deals damage, being indistinguishable from a cloud of aether dust. After 1 minute of doing neither, it vanishes from
+        sensors again.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: sensor-masking
+  _key: '!actors.items!JVtMa2N8ctjR7UD7.QJ8DOMbLVBGR5YoQ'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: ussLC9d9JzCQ8cLb
+  name: Ship’s Bane
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The aetherdrift has a Fly Speed of 8 hexes (800 mph) in space. It can damage starships as if it were a starship, and it deals double damage to other objects and structures. In addition,
+        if the aetherdrift would deal Exhaustion to a vehicle, the target gains Ion Exhaustion instead.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: ships-bane
+  _key: '!actors.items!JVtMa2N8ctjR7UD7.ussLC9d9JzCQ8cLb'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 3fKthua2usqoXoHE
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The aetherdrift makes three Aether Slam attacks. It can replace one attack with a use of Gravity Well or Shift Gravity.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      0fW34vhHOpa6DM4K:
+        _id: 0fW34vhHOpa6DM4K
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: multiattack
+  _key: '!actors.items!JVtMa2N8ctjR7UD7.3fKthua2usqoXoHE'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 9nzH9DJlYQiyHcdH
+  name: Aether Slam
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +11, reach 10 ft. or reach 1 hex (starship scale) Hit: 19 (2d12 + 6) Force damage. If the target is a Large or smaller creature, it has the Prone condition.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      c5WCqkLKG5NKVCdZ:
+        _id: c5WCqkLKG5NKVCdZ
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '11'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 12
+            bonus: '6'
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '10'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: aether-slam
+  _key: '!actors.items!JVtMa2N8ctjR7UD7.9nzH9DJlYQiyHcdH'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: Zqv5XlaEpQnwHnmX
+  name: Aetherstorm
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Constitution Saving Throw: DC 19, each creature in a 30-foot Emanation, or each starship in a 2-hex Emanation (starship scale), originating from the aetherdrift. Failure: 22 (4d10) Lightning
+        damage plus 22 (4d10) Force damage, and the target gains 1 Exhaustion level. Success: Half damage only.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: recharge
+        formula: '6'
+        type: recoverAll
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      YjNGY8pb5MS8rSLP:
+        _id: YjNGY8pb5MS8rSLP
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - con
+          dc:
+            calculation: ''
+            formula: '19'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: aetherstorm
+  _key: '!actors.items!JVtMa2N8ctjR7UD7.Zqv5XlaEpQnwHnmX'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: jhXhEWQCd4HobnaL
+  name: Gravity Well
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Strength Saving Throw: DC 19, each creature in a 120-foot Emanation originating from the aetherdrift and each vehicle in a 500-foot (or 1-hex in starship scale) Emanation originating from
+        the aetherdrift. Failure: A creature is pulled up to 30 feet, and a vehicle is pulled up to 100 feet (or 1 hex in starship scale), straight toward the aetherdrift.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      1IzANe9yV1rIg34R:
+        _id: 1IzANe9yV1rIg34R
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - str
+          dc:
+            calculation: ''
+            formula: '19'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: gravity-well
+  _key: '!actors.items!JVtMa2N8ctjR7UD7.jhXhEWQCd4HobnaL'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: bWxVYy8sXScUd0BP
+  name: Shift Gravity
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The aetherdrift casts the Reverse Gravity spell (spell save DC 16), requiring no spell components. The aetherdrift can position the area of the spell’s effect in any direction it chooses.
+        7 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      x5p6544aOOPEx7jd:
+        _id: x5p6544aOOPEx7jd
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: shift-gravity
+  _key: '!actors.items!JVtMa2N8ctjR7UD7.bWxVYy8sXScUd0BP'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Aetherdrift
+  texture:
+    src: modules/neon-odyssey/icons/creatures/aetherdrift-token.webp
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!JVtMa2N8ctjR7UD7'

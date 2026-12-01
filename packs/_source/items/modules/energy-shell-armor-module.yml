@@ -1,0 +1,54 @@
+_id: gjvix7IzWH7rMBEX
+name: Energy Shell (Armor Module)
+type: loot
+img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+system:
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 10000
+    denomination: gn
+  rarity: ''
+  attunement: ''
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  equipped: false
+  attuned: false
+  description:
+    value: '<p>This armor module provides protection against one damage type: Acid, Cold, Fire, Lightning, Necrotic, Radiant, or Thunder. It has a Power Cell loaded in it. When you take damage of the chosen
+      type while wearing the attached armor, you can take a Reaction to reduce the damage taken by 1d6 + 1. A Power Cell powers the module for 5 uses. You can exchange a new Power Cell as an action or a
+      Bonus Action.</p>'
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  type:
+    value: gear
+    subtype: ''
+  properties: []
+  identifier: energy-shell-armor-module
+effects: []
+folder: wwiINoc0nKMcIjvz
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!gjvix7IzWH7rMBEX'

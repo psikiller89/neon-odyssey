@@ -49,6 +49,7 @@ Hooks.once("init", () => {
     cfg.itemProperties[key] ??= { label };
     cfg.validProperties.weapon?.add(key);
   }
+  cfg.weaponMasteries.collateral ??= { label: "Collateral" };
 });
 
 /* Neon Odyssey languages. */

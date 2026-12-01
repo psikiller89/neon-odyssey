@@ -130,8 +130,8 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The bot is aware of what allied creatures that have this trait and are within 1 mile see, hear, and feel. This trait doesn’t function (to sense or send) while the battle bot has the Incapacitated
-        condition or is in an area of jamming.</p>
+      value: <p>The bot is aware of what allied creatures with Tactical Network see, hear, and feel, provided they are within 1 mile. This trait doesn’t function (to sense or send) while the battle bot
+        has the Incapacitated condition or is in an area of jamming.</p>
       chat: ''
     type:
       value: monster

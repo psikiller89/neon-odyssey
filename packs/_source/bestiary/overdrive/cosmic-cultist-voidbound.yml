@@ -1,0 +1,540 @@
+_id: RO69hrLRAFZTWnXL
+name: Cosmic Cultist Voidbound
+type: npc
+img: modules/neon-odyssey/icons/creatures/cosmic-cultist-voidbound.webp
+folder: GY2nBRXLDJYO4G8A
+system:
+  abilities:
+    str:
+      value: 10
+      proficient: 0
+    dex:
+      value: 14
+      proficient: 0
+    con:
+      value: 12
+      proficient: 0
+    int:
+      value: 16
+      proficient: 1
+    wis:
+      value: 15
+      proficient: 1
+    cha:
+      value: 18
+      proficient: 0
+  attributes:
+    ac:
+      flat: 16
+      calc: natural
+    hp:
+      value: 115
+      max: 115
+      formula: 21d8 + 21
+      temp: null
+      tempmax: null
+    movement:
+      walk: '30'
+      swim: '30'
+      units: ft
+      hover: false
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: 60
+        blindsight: null
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 8
+    type:
+      value: humanoid
+      subtype: ''
+      custom: ''
+    alignment: Neutral
+    biography:
+      value: <p>Cosmic Cultist Voidbound</p>
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Overdrive Expansion'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: med
+    dr:
+      value:
+      - cold
+      - psychic
+    di:
+      value: []
+    ci:
+      value:
+      - frightened
+    languages:
+      value: []
+      custom: Common, Hadalic
+  skills:
+    ins:
+      value: 1
+      ability: ''
+    arc:
+      value: 1
+      ability: ''
+items:
+- _id: Hhf6lo5ua2LuvP1N
+  name: Eldritch Mutation
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>At the end of its turn, the voidbound can take 10 Force damage to end any shape-shift that affects it.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: eldritch-mutation
+  _key: '!actors.items!RO69hrLRAFZTWnXL.Hhf6lo5ua2LuvP1N'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 0HWnts3THPiJb46e
+  name: Feast of the Void
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Fish-like holes in space dart throughout a 15-foot Emanation originating from the voidbound. While an enemy is in this Emanation, its Speed is halved. Wisdom Saving Throw: DC 15, each creature
+        that enters the Emanation for the first time on a turn or starts its turn there. Failure: 13 (3d8) Psychic damage.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: feast-of-the-void
+  _key: '!actors.items!RO69hrLRAFZTWnXL.0HWnts3THPiJb46e'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 2w8WbRcBkzFIEjoT
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The voidbound makes two Eldritch Claw attacks.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      f2cBV11iyhVgPPLl:
+        _id: f2cBV11iyhVgPPLl
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: multiattack
+  _key: '!actors.items!RO69hrLRAFZTWnXL.2w8WbRcBkzFIEjoT'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: PrdB4tmgkmJFWOcH
+  name: Eldritch Claw
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +7, reach 10 ft. Hit: 14 (3d6 + 4) Force damage. If the target isn’t an Aberration, it gains the Frightened condition until the start of the voidbound’s next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      YdNLUExFESbXl6nR:
+        _id: YdNLUExFESbXl6nR
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '7'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 6
+            bonus: '4'
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '10'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: eldritch-claw
+  _key: '!actors.items!RO69hrLRAFZTWnXL.PrdB4tmgkmJFWOcH'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: fmVZ45S0HdKySGlm
+  name: Hadalic Illusion
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Intelligence Saving Throw: DC 15, one or two creatures the voidbound can see within 90 feet. Failure: 18 (4d8) Psychic damage, and the target has the Prone condition. Success: Half damage
+        only.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      qoghYrS9gUOcf1OF:
+        _id: qoghYrS9gUOcf1OF
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - int
+          dc:
+            calculation: ''
+            formula: '15'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: hadalic-illusion
+  _key: '!actors.items!RO69hrLRAFZTWnXL.fmVZ45S0HdKySGlm'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: lktIPX1tCCuIlsoh
+  name: Spellcasting
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The voidbound casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 15): At Will: Create or Destroy Water, Water Breathing 2/Day: Black Tentacles
+        1/Day Each: Contact Other Plane, Gene Splicing* Cosmic Cultist Starblind Cosmic Cultist Starblind Cosmic cultist starblinds are enraptured augurs obsessed with the prophecies written in the stars.
+        Through well-guarded rites, they willingly sacrifice their mortal sight to perceive the celestial signs, omens, and fragments of futures hidden from ordinary senses. Starblinds interpret these revelations
+        with absolute conviction, wielding the radiant power of divine starlight and acting according to the destinies they believe were fixed in the heavens long before their birth. Cosmic Cultist Voidbound
+        Cosmic Cultist Voidbound Cosmic cultist voidbound are nihilistic fanatics who pledge themselves to the Abyssal Void and the unknowable horrors that dwell beyond the galaxy. They embrace the annihilation
+        promised by the Deep as an inevitable and desirable end, working to unravel the barriers that keep its eldritch influence at bay. Prolonged exposure to the Void wholly changes their bodies beyond
+        recognition, granting them the ability to tear open hungering rifts in space and hasten the oblivion they seek. 69 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      kPpV2IR6SXi5zjdC:
+        _id: kPpV2IR6SXi5zjdC
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: spellcasting
+  _key: '!actors.items!RO69hrLRAFZTWnXL.lktIPX1tCCuIlsoh'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Cosmic Cultist Voidbound
+  texture:
+    src: modules/neon-odyssey/icons/creatures/cosmic-cultist-voidbound-token.webp
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!RO69hrLRAFZTWnXL'

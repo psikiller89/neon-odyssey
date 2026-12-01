@@ -1,0 +1,315 @@
+_id: LWHWWzrEmUT8Hs1c
+name: Silent Husk
+type: npc
+img: modules/neon-odyssey/icons/creatures/silent-husk.webp
+folder: k5rTBECLPnuppoi3
+system:
+  abilities:
+    str:
+      value: 12
+      proficient: 0
+    dex:
+      value: 6
+      proficient: 0
+    con:
+      value: 16
+      proficient: 0
+    int:
+      value: 3
+      proficient: 0
+    wis:
+      value: 6
+      proficient: 1
+    cha:
+      value: 3
+      proficient: 0
+  attributes:
+    ac:
+      flat: 8
+      calc: natural
+    hp:
+      value: 15
+      max: 15
+      formula: 2d8 + 6
+      temp: null
+      tempmax: null
+    movement:
+      walk: '20'
+      units: ft
+      hover: false
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: 60
+        blindsight: null
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 0.25
+    type:
+      value: undead
+      subtype: ''
+      custom: ''
+    alignment: Neutral Evil
+    biography:
+      value: '<p>SILENT HUSK</p><p>Corpse Starving in Quiet</p><p>Habitat: Any; Treasure: None</p><p>Husks are the lowliest of the Silent, corpses left hollow where  life and the Harmony once dwelled. With
+        only the faintest  echoes of thought and emotion, they suffer in silence as  they shamble through the places where they first arose. They  instinctively consume the flesh and vitality of the living
+        as  though enough stolen life might somehow restore their lost  connection to the Harmony.</p><p>Silent Husk</p>'
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Cosmic Codex'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: med
+    dr:
+      value: []
+    di:
+      value:
+      - poison
+      - thunder
+    ci:
+      value:
+      - exhaustion
+      - poisoned
+    languages:
+      value: []
+      custom: 'Understands Common plus one other language but '
+  skills:
+    ste:
+      value: 1
+      ability: ''
+items:
+- _id: udvbBi8XpZQcJpN0
+  name: Silent Being
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The husk makes no sound unless it chooses to. It has Advantage on Dexterity (Stealth) checks, and Wisdom (Perception) checks made to detect it by sound alone fail automatically.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: silent-being
+  _key: '!actors.items!LWHWWzrEmUT8Hs1c.udvbBi8XpZQcJpN0'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: tVkyIvSTgqgIC9uM
+  name: Undead Fortitude
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>If damage reduces the husk to 0 Hit Points, it makes a Constitution saving throw (DC 5 plus the damage taken) unless the damage is Radiant or from a</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: undead-fortitude
+  _key: '!actors.items!LWHWWzrEmUT8Hs1c.tVkyIvSTgqgIC9uM'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 7pJCtaQtHZgw9aNi
+  name: Critical Hit
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>On a successful save, the husk drops to 1 Hit Point instead.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: critical-hit
+  _key: '!actors.items!LWHWWzrEmUT8Hs1c.7pJCtaQtHZgw9aNi'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: whZXoH8gvkEbVVZj
+  name: Ravenous Slam
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Bludgeoning damage, and the target can’t regain Hit Points until the start of the husk’s next turn. 59 Neon ODyssey Playtest 2 v0.2.0
+        avantris.com/neon-survey </p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      uUOCs8yKPbKbz5dG:
+        _id: uUOCs8yKPbKbz5dG
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '3'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 8
+            bonus: '1'
+            types:
+            - bludgeoning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '5'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: ravenous-slam
+  _key: '!actors.items!LWHWWzrEmUT8Hs1c.whZXoH8gvkEbVVZj'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Silent Husk
+  texture:
+    src: modules/neon-odyssey/icons/creatures/silent-husk-token.webp
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!LWHWWzrEmUT8Hs1c'

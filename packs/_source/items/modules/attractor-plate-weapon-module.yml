@@ -1,0 +1,53 @@
+_id: yCALB1bIoJt4vk5G
+name: Attractor Plate (Weapon Module)
+type: loot
+img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+system:
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 5000
+    denomination: gn
+  rarity: ''
+  attunement: ''
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  equipped: false
+  attuned: false
+  description:
+    value: <p>This weapon module adds a magneto-gravitic plate to a Melee weapon with the Powered property. While holding the attached weapon, you can use the weapon as a free hand to Grapple a creature.
+      When you hit a creature with the weapon, you can take a Bonus Action to expend 1 use from the weapon’s Power Cell to use the Grapple option of Unarmed Strike on the target.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  type:
+    value: gear
+    subtype: ''
+  properties: []
+  identifier: attractor-plate-weapon-module
+effects: []
+folder: wwiINoc0nKMcIjvz
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!yCALB1bIoJt4vk5G'

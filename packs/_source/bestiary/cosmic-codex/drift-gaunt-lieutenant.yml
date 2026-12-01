@@ -619,7 +619,7 @@ items:
   system:
     description:
       value: '<p>Constitution Saving Throw: DC 14, each non- Undead creature in a 10-foot Emanation originating from the drift gaunt. Failure: 16 (3d10) Necrotic damage, and the target has the Poisoned
-        condition until the start of the drift gaunt’s next turn.</p>'
+        condition until the start of the drift gaunt’s next turn. Success: Half damage only.</p>'
       chat: ''
     type:
       value: monster
@@ -653,7 +653,7 @@ items:
           scaling:
             allowed: false
             max: ''
-          spellSlot: false
+          spellSlot: true
         description:
           chatFlavor: ''
         duration:
@@ -669,17 +669,13 @@ items:
           template:
             contiguous: false
             units: ft
-            type: radius
-            size: '10'
-            width: ''
-            count: ''
-            stationary: false
+            type: ''
           affects:
-            choice: true
+            choice: false
             count: ''
-            type: creature
-          override: false
+            type: ''
           prompt: true
+          override: false
         uses:
           spent: 0
           recovery: []

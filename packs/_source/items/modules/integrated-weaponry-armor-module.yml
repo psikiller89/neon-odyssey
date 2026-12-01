@@ -1,0 +1,54 @@
+_id: izvZLrVKoLSHjmeH
+name: Integrated Weaponry (Armor Module)
+type: loot
+img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+system:
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gn
+  rarity: ''
+  attunement: ''
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  equipped: false
+  attuned: false
+  description:
+    value: <p>This armor module integrates a weapon that lacks the Heavy, Two-Handed, or Versatile properties into your armor. While this module is attached, your armor holds the weapon in a boot, forearm,
+      or gauntlet. The weapon doesn’t require a free hand, and you can deploy and stow it when you would draw or stow a weapon. A creature can locate the weapon while stowed as a Search action with a successful
+      DC 20 Wisdom (Perception) check.</p><p>An integrated Thrown weapon stores up to 10 Thrown weapons.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  type:
+    value: gear
+    subtype: ''
+  properties: []
+  identifier: integrated-weaponry-armor-module
+effects: []
+folder: wwiINoc0nKMcIjvz
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!izvZLrVKoLSHjmeH'

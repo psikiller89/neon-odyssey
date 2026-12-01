@@ -1,0 +1,417 @@
+_id: NoxqXExyLgdrnMt3
+name: Aetherbear
+type: npc
+img: modules/neon-odyssey/icons/creatures/aetherbear.webp
+folder: CQUu17swVoeIgl53
+system:
+  abilities:
+    str:
+      value: 12
+      proficient: 1
+    dex:
+      value: 10
+      proficient: 1
+    con:
+      value: 20
+      proficient: 1
+    int:
+      value: 6
+      proficient: 1
+    wis:
+      value: 12
+      proficient: 1
+    cha:
+      value: 20
+      proficient: 1
+  attributes:
+    ac:
+      flat: 11
+      calc: natural
+    hp:
+      value: 37
+      max: 37
+      formula: 5d4 + 25
+      temp: null
+      tempmax: null
+    movement:
+      walk: '20'
+      fly: '20'
+      climb: '20'
+      swim: '20'
+      units: ft
+      hover: false
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: null
+        blindsight: 10
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 1
+    type:
+      value: monstrosity
+      subtype: ''
+      custom: ''
+    alignment: Unaligned
+    biography:
+      value: '<p>BESTIARY</p><p>BESTIARY</p><p>This bestiary provides 8 monsters that live in the Stardust</p><p>Rhapsody. The D&D Beyond Basic Rules explains stat block  terminology and gives rules for
+        various monster traits.</p><p>Monsters are presented in alphabetical order.</p><p>AETHERBEAR</p><p>Durable Drifter of Deep Space</p><p>Habitat: Space; Treasure: None</p><p>Aetherbears are small,
+        plump, ugly-cute creatures that drift  through the vast expanse of space, sometimes floating  through the aether for months or years before crossing the  path of another lifeform. Soft, slow, and
+        seemingly helpless,  they are nevertheless exceptionally hard to kill, enduring  radiation, extreme temperature, and other hazards that would  kill most living things. Their gentle, affable nature
+        has made  them cherished companions among spacefarers, and some  spacers consider one staying aboard a ship for good luck.</p><p>Aetherbear</p>'
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Outrunner''s Handbook'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: tiny
+    dr:
+      value:
+      - acid
+      - cold
+      - fire
+      - lightning
+      - necrotic
+      - poison
+    di:
+      value: []
+    ci:
+      value:
+      - exhaustion
+      - poisoned
+      - stunned
+    languages:
+      value: []
+      custom: None
+  skills:
+    sur:
+      value: 1
+      ability: ''
+    prf:
+      value: 1
+      ability: ''
+items:
+- _id: tdTNsMjQBij3Qy86
+  name: Bioluminescence
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The aetherbear sheds Dim Light in a 20-foot radius. It has Disadvantage on Dexterity (Stealth) checks unless the light is covered.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: bioluminescence
+  _key: '!actors.items!NoxqXExyLgdrnMt3.tdTNsMjQBij3Qy86'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: JQQeNEvgu8aQnixX
+  name: Incredible Toughness
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>If damage reduces the aetherbear to 0 Hit Points, it makes a Constitution saving throw (DC equal to the damage taken) unless the damage is from a</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: incredible-toughness
+  _key: '!actors.items!NoxqXExyLgdrnMt3.JQQeNEvgu8aQnixX'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: Tby8vJzoERpQNGTV
+  name: Critical Hit
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>On a success, the aetherbear drops to 1 Hit Point instead.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: critical-hit
+  _key: '!actors.items!NoxqXExyLgdrnMt3.Tby8vJzoERpQNGTV'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: nzF6eLlzLi90NE7W
+  name: Nip
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +3, reach 5 ft. Hit: 1 Piercing damage and 10 (3d6) Acid damage.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      0htYnfBSa8ppAo29:
+        _id: 0htYnfBSa8ppAo29
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '3'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 6
+            bonus: ''
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '5'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: nip
+  _key: '!actors.items!NoxqXExyLgdrnMt3.nzF6eLlzLi90NE7W'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: GrcInV8ATxa06BFr
+  name: Companion Bond
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: An ally within 20 feet of the aetherbear takes Acid, Cold, Fire, Lightning, Necrotic, Poison, Radiant, or Thunder damage. Response: The target gains Resistance to the triggering
+        damage type (or types), including the triggering instance, until the end of the turn. 243 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '3'
+      spent: 0
+      recovery:
+      - period: day
+        type: recoverAll
+    activation:
+      type: reaction
+      value: null
+      condition: ''
+    activities:
+      0jyVtSBE1FFnfeJW:
+        _id: 0jyVtSBE1FFnfeJW
+        type: utility
+        name: ''
+        activation:
+          type: reaction
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: companion-bond
+  _key: '!actors.items!NoxqXExyLgdrnMt3.GrcInV8ATxa06BFr'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Aetherbear
+  texture:
+    src: modules/neon-odyssey/icons/creatures/aetherbear-token.webp
+  width: 0.5
+  height: 0.5
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!NoxqXExyLgdrnMt3'

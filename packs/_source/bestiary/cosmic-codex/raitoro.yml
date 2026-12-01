@@ -1,0 +1,624 @@
+_id: HTX8ou3IweZK62Yo
+name: Raitoro
+type: npc
+img: modules/neon-odyssey/icons/creatures/raitoro.webp
+folder: k5rTBECLPnuppoi3
+system:
+  abilities:
+    str:
+      value: 25
+      proficient: 0
+    dex:
+      value: 12
+      proficient: 1
+    con:
+      value: 18
+      proficient: 1
+    int:
+      value: 15
+      proficient: 0
+    wis:
+      value: 14
+      proficient: 0
+    cha:
+      value: 17
+      proficient: 1
+  attributes:
+    ac:
+      flat: 17
+      calc: natural
+    hp:
+      value: 168
+      max: 168
+      formula: 16d12 + 64
+      temp: null
+      tempmax: null
+    movement:
+      walk: '50'
+      fly: '50'
+      units: ft
+      hover: true
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: 60
+        blindsight: null
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 11
+    type:
+      value: giant
+      subtype: ''
+      custom: ''
+    alignment: Chaotic Neutral
+    biography:
+      value: '<p>RAITORO</p><p>Belly-Drumming Storm Callers</p><p>Habitat: Hill, Mountain; Treasure: Armaments</p><p>Raitoro are enormous ogre-like creatures whose lower bodies  are made of raging squalls,
+        first created when pulses of  the Harmony called down massive lightning strikes across  treacherous storming regions. Bearing the traits of both oxen  and tigers, they beat their prominent bellies
+        like massive  drums to call forth thunder and lightning. Raitoro eagerly  seek worthy challenges, meeting powerful foes with the fury  of the storm and their own overwhelming physical might.</p><p>The
+        raizo of Goro are said to be descended from these  ancient giants.</p><p>Raitoro</p>'
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Cosmic Codex'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: huge
+    dr:
+      value:
+      - cold
+    di:
+      value:
+      - lightning
+      - thunder
+    ci:
+      value: []
+    languages:
+      value: []
+      custom: Common, Lyric
+  skills:
+    prc:
+      value: 1
+      ability: ''
+    ath:
+      value: 1
+      ability: ''
+items:
+- _id: 9vaVAasgaoaFkS4h
+  name: Regeneration
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The raitoro regains 10 Hit Points at the start of each of its turns if it has at least 1 Hit Point.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: regeneration
+  _key: '!actors.items!HTX8ou3IweZK62Yo.9vaVAasgaoaFkS4h'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: E9NjAoE37rEEP5k0
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The raitoro makes two attacks, using Fist or Thunder Strike in any combination.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      qfMYJfpnzXwB9Z4y:
+        _id: qfMYJfpnzXwB9Z4y
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: multiattack
+  _key: '!actors.items!HTX8ou3IweZK62Yo.E9NjAoE37rEEP5k0'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: XOSo7kpzMvKCIvAu
+  name: Fist
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +11, reach 10 ft. Hit: 14 (2d6 + 7) Bludgeoning damage plus 9 (2d8) Lightning damage. If the target is a creature, it has the Prone condition.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      gU5oUCLdX5nSwOIe:
+        _id: gU5oUCLdX5nSwOIe
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '11'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '7'
+            types:
+            - bludgeoning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+          - number: 2
+            denomination: 8
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '10'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: fist
+  _key: '!actors.items!HTX8ou3IweZK62Yo.XOSo7kpzMvKCIvAu'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: uGhDPiCqt8PQVdly
+  name: Thunder Strike
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +11, range 120 ft. Hit: 28 (6d6 + 7) Thunder damage, and the target is pushed up to 10 feet straight away from the raitoro and has the Deafened condition until the start
+        of the raitoro’s next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      QefwUhcSlSVf4yih:
+        _id: QefwUhcSlSVf4yih
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '11'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 6
+            denomination: 6
+            bonus: '7'
+            types:
+            - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '120'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: thunder-strike
+  _key: '!actors.items!HTX8ou3IweZK62Yo.uGhDPiCqt8PQVdly'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 72Hn8TuzxOJR6HuO
+  name: Drumming Thunder
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Constitution Saving Throw: DC 19, each creature in a 30-foot Emanation originating from the raitoro. Failure: 40 (9d8) Thunder damage, and the target is pushed up to 20 feet straight away
+        from the raitoro. Failure by 5 or More: The target also has the Incapacitated condition until the end of the raitoro’s next turn. Success: Half damage only.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: recharge
+        formula: '5'
+        type: recoverAll
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      rweNxCIdDaFkmCGL:
+        _id: rweNxCIdDaFkmCGL
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - con
+          dc:
+            calculation: ''
+            formula: '19'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: drumming-thunder
+  _key: '!actors.items!HTX8ou3IweZK62Yo.72Hn8TuzxOJR6HuO'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: S2C6JyMGRWKjpbl6
+  name: Microburst
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>Rain fills a 15-foot Emanation originating from the raitoro, rendering that area Lightly Obscured. This effect lasts while the raitoro maintains Concentration on it, up to 10 minutes. Any
+        creature other than the raitoro that enters the area for the first time on a turn or starts its turn there takes 5 (1d10) Lightning damage and has its Speed reduced by 10 feet until the start of
+        its next turn. A creature takes this damage only once per turn. 54 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: day
+        type: recoverAll
+    activation:
+      type: bonus
+      value: null
+      condition: ''
+    activities:
+      iZ03j1n1WvL10wuA:
+        _id: iZ03j1n1WvL10wuA
+        type: utility
+        name: ''
+        activation:
+          type: bonus
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: microburst
+  _key: '!actors.items!HTX8ou3IweZK62Yo.S2C6JyMGRWKjpbl6'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Raitoro
+  texture:
+    src: modules/neon-odyssey/icons/creatures/raitoro-token.webp
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!HTX8ou3IweZK62Yo'

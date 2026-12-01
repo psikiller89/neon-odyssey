@@ -245,7 +245,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3)</p>'
+      value: '<p>Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3)</p>'
       chat: ''
     type:
       value: monster
@@ -288,8 +288,8 @@ items:
             bonus: ''
           includeBase: false
           parts:
-          - number: 2
-            denomination: 6
+          - number: 1
+            denomination: 8
             bonus: '3'
             types: []
             custom:

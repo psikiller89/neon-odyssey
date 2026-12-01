@@ -19,8 +19,9 @@ system:
   equipped: false
   attuned: false
   description:
-    value: <p>This weapon module enhances melee weapons with forceprojection circuitry and can only be applied to weapons with the Powered property. When you are hit by a ranged attack roll that deals Force,
-      Lightning, or Radiant damage, you can take a Reaction to expend a charge from its Power Cell and add 1d4 to your AC against that attack, possibly causing it to miss.</p>
+    value: <p>This weapon module enhances melee weapons with forceprojection circuitry and can only be applied to Melee weapons with the Powered property. When you are hit by a ranged attack roll that deals
+      Force, Lightning, or Radiant damage while you’re holding the weapon, you can take a Reaction to expend a use from its Power Cell to add 1d4 to your AC against that attack, potentially causing it to
+      miss.</p>
     chat: ''
   source:
     custom: ''

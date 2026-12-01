@@ -477,9 +477,11 @@ items:
       value: monster
       subtype: ''
     uses:
-      max: ''
+      max: '3'
       spent: 0
-      recovery: []
+      recovery:
+      - period: day
+        type: recoverAll
     activation:
       type: reaction
       value: null
@@ -495,7 +497,11 @@ items:
           condition: ''
           override: false
         consumption:
-          targets: []
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
           scaling:
             allowed: false
             max: ''

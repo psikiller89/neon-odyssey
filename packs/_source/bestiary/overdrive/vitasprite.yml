@@ -1,0 +1,430 @@
+_id: gtYztA48HGkm3QY9
+name: Vitasprite
+type: npc
+img: modules/neon-odyssey/icons/creatures/vitasprite.webp
+folder: GY2nBRXLDJYO4G8A
+system:
+  abilities:
+    str:
+      value: 2
+      proficient: 0
+    dex:
+      value: 18
+      proficient: 0
+    con:
+      value: 10
+      proficient: 0
+    int:
+      value: 11
+      proficient: 0
+    wis:
+      value: 15
+      proficient: 1
+    cha:
+      value: 16
+      proficient: 1
+  attributes:
+    ac:
+      flat: 14
+      calc: natural
+    hp:
+      value: 25
+      max: 25
+      formula: 10d4
+      temp: null
+      tempmax: null
+    movement:
+      walk: '10'
+      fly: '30'
+      units: ft
+      hover: false
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: null
+        blindsight: null
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 1
+    type:
+      value: fey
+      subtype: ''
+      custom: ''
+    alignment: Chaotic Good
+    biography:
+      value: '<p>VITASPRITE</p><p>Playful Pixelated Lifeline</p><p>Habitat: Planar (Arcadia); Treasure: None</p><p>Vitasprites are tiny manifestations of Arcadia, coalescing  from the realm’s whimsical
+        magic into simple bodies of  shifting pixels that appear as little more than colorful glowing  orbs with luminous wings. Though playful, enigmatic, and  impossible to fully understand, vitasprites
+        are drawn to  travelers caught up in dangerous or extraordinary quests.</p><p>They sometimes choose to aid such heroes who catch their  interest, restoring broken bodies with flashes of prismatic  light
+        or even willingly squeezing themselves into bottles to  await a moment of mortal peril and provide salvation when  all else is lost. Once their purpose is fulfilled, they scatter  into luminous
+        fragments and return to whatever dreamlike  reaches of Arcadia first gave them form.</p><p>Vitasprite</p>'
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Overdrive Expansion'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: tiny
+    dr:
+      value: []
+    di:
+      value: []
+    ci:
+      value: []
+    languages:
+      value: []
+      custom: Common, Pixlish
+  skills:
+    prc:
+      value: 1
+      ability: ''
+    ste:
+      value: 1
+      ability: ''
+    med:
+      value: 1
+      ability: ''
+items:
+- _id: yevKMTvNxVSuNyzF
+  name: Evasion
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>If the vitasprite is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the vitasprite instead takes no damage if it succeeds on the save and
+        only half damage if it fails. It can’t use this trait if it has the Incapacitated condition.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: evasion
+  _key: '!actors.items!gtYztA48HGkm3QY9.yevKMTvNxVSuNyzF'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: tQ607TOituZfSttc
+  name: Sparkle Blast
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee or Ranged Attack Roll: +6, reach 5 ft. or range 60 ft. Hit: 7 (1d6 + 4) Radiant damage, and the target has Disadvantage on attack rolls and ability checks until start of the vitasprite’s
+        next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      yyw0eDC2eUlgL0Rv:
+        _id: yyw0eDC2eUlgL0Rv
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '6'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 6
+            bonus: '4'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '60'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: sparkle-blast
+  _key: '!actors.items!gtYztA48HGkm3QY9.tQ607TOituZfSttc'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 4ZjQicQhBnnMWCwB
+  name: Bottled Lifeline
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The vitasprite vanishes into glittering particles and pours into a flask, bottle, or vial. It appears within the container as a glimmering light that occasionally flashes the pixelated form
+        of a glowing orb with colorful wings. While in the container, the vitasprite is unaware of the passage of time and only returns to its normal form when the container is opened, appearing in the
+        nearest unoccupied space to the container. When a creature carrying the bottle drops to 0 Hit Points, the bottle opens and light pours out. The vitasprite immediately uses Restorative Pixels on
+        the creature (even if it has no uses remaining) and restores double the normal number of Hit Points. The vitasprite then vanishes and reappears somewhere in Arcadia.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: day
+        type: recoverAll
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      Ms5v93Fx98RXgurh:
+        _id: Ms5v93Fx98RXgurh
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: bottled-lifeline
+  _key: '!actors.items!gtYztA48HGkm3QY9.4ZjQicQhBnnMWCwB'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 5D1fUfrmui2za8ce
+  name: Restorative Pixels
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The vitasprite targets another creature it can see within 5 feet. The target regains 12 (2d8 + 3) Hit Points. 81 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '2'
+      spent: 0
+      recovery:
+      - period: day
+        type: recoverAll
+    activation:
+      type: bonus
+      value: null
+      condition: ''
+    activities:
+      6aLIY7eoCtT5o3vI:
+        _id: 6aLIY7eoCtT5o3vI
+        type: utility
+        name: ''
+        activation:
+          type: bonus
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: restorative-pixels
+  _key: '!actors.items!gtYztA48HGkm3QY9.5D1fUfrmui2za8ce'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Vitasprite
+  texture:
+    src: modules/neon-odyssey/icons/creatures/vitasprite-token.webp
+  width: 0.5
+  height: 0.5
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!gtYztA48HGkm3QY9'

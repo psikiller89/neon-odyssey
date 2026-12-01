@@ -1,0 +1,288 @@
+_id: oV10xVdq2NNf7ZfJ
+name: Silent Echo
+type: npc
+img: icons/svg/mystery-man.svg
+folder: k5rTBECLPnuppoi3
+system:
+  abilities:
+    str:
+      value: 1
+      proficient: 0
+    dex:
+      value: 14
+      proficient: 0
+    con:
+      value: 10
+      proficient: 0
+    int:
+      value: 6
+      proficient: 0
+    wis:
+      value: 10
+      proficient: 0
+    cha:
+      value: 14
+      proficient: 0
+  attributes:
+    ac:
+      flat: 12
+      calc: natural
+    hp:
+      value: 18
+      max: 18
+      formula: 4d8
+      temp: null
+      tempmax: null
+    movement:
+      walk: '30'
+      fly: '50'
+      units: ft
+      hover: true
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: 60
+        blindsight: null
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 0.5
+    type:
+      value: undead
+      subtype: ''
+      custom: ''
+    alignment: Chaotic Evil
+    biography:
+      value: '<p>SILENT ECHO</p><p>Voice-Stealing Severed Soul</p><p>Habitat: Any; Treasure: None</p><p>Silent echoes are Undead spirits separated from the</p><p>Harmony’s cycle of life and death. They
+        stalk the Stardust</p><p>Rhapsody lamenting all they’ve lost, venting their bitterness  upon the living by squeezing the voice and life out of those  who cross their path. Little more than scattered
+        memories  and emotions from their life still linger. A familiar face,  setting, or sensation can suddenly stir these fragments to the  surface, briefly confusing the shade with a glimpse of the
+        life  it left behind.</p><p>Silent Echo</p>'
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Cosmic Codex'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: med
+    dr:
+      value:
+      - acid
+      - bludgeoning
+      - cold
+      - fire
+      - lightning
+      - piercing
+    di:
+      value:
+      - necrotic
+      - poison
+      - thunder
+    ci:
+      value:
+      - charmed
+      - exhaustion
+    languages:
+      value: []
+      custom: 'Understands Common plus one other language but '
+  skills:
+    ste:
+      value: 1
+      ability: ''
+items:
+- _id: uPFJosUwUtd6hhOD
+  name: Incorporeal Movement
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The echo can move through other creatures and objects as if they were Difficult Terrain. It takes 5 (1d10) Force damage if it ends it turn inside an object.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: incorporeal-movement
+  _key: '!actors.items!oV10xVdq2NNf7ZfJ.uPFJosUwUtd6hhOD'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: be4k3U12MCp0PXNm
+  name: Silent Being
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The echo makes no sound unless it chooses to speak. It has Advantage on Dexterity (Stealth) checks, and Wisdom (Perception) checks made to detect it by sound alone fail automatically.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: silent-being
+  _key: '!actors.items!oV10xVdq2NNf7ZfJ.be4k3U12MCp0PXNm'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: sZtgFpULbiZpweQw
+  name: Strangle
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Bludgeoning damage, and the target has the Grappled condition (escape DC 12) from one of two hands. While Grappled, the target can’t
+        breathe or speak. If the target hasn’t acted yet in combat, it can’t hold its breath and starts suffocating. 58 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      P2BEX29HrEEni0Ed:
+        _id: P2BEX29HrEEni0Ed
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '4'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 8
+            bonus: '2'
+            types:
+            - bludgeoning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '5'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: strangle
+  _key: '!actors.items!oV10xVdq2NNf7ZfJ.sZtgFpULbiZpweQw'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Silent Echo
+  texture:
+    src: icons/svg/mystery-man.svg
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!oV10xVdq2NNf7ZfJ'

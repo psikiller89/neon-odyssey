@@ -1,0 +1,917 @@
+_id: krg5QBKtEuvLsyHh
+name: Eldest
+type: npc
+img: modules/neon-odyssey/icons/creatures/eldest.webp
+folder: GY2nBRXLDJYO4G8A
+system:
+  abilities:
+    str:
+      value: 24
+      proficient: 0
+    dex:
+      value: 15
+      proficient: 1
+    con:
+      value: 22
+      proficient: 1
+    int:
+      value: 23
+      proficient: 0
+    wis:
+      value: 23
+      proficient: 1
+    cha:
+      value: 26
+      proficient: 1
+  attributes:
+    ac:
+      flat: 20
+      calc: natural
+    hp:
+      value: 310
+      max: 310
+      formula: 27d10 + 162
+      temp: null
+      tempmax: null
+    movement:
+      walk: '30'
+      fly: '60'
+      swim: '60'
+      units: ft
+      hover: true
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: null
+        blindsight: null
+        tremorsense: null
+        truesight: 120
+  details:
+    cr: 20
+    type:
+      value: aberration
+      subtype: ''
+      custom: ''
+    alignment: Neutral
+    biography:
+      value: "<p>ELDEST</p><p>First Singers of Creation</p><p>Habitat: Any; Treasure: Any</p><p>The eldest are the first ones. At the beginning of time, they  sang the Stardust Rhapsody into existence,\
+        \ along with the  fundamental forces and building blocks from which all else  would arise. They are even responsible for the genesis of the  cosmic forces of Agathos, the Harmony, and the Hypergrid,\
+        \  shaping the cosmos so that creation might endure in  perpetuity. Once the Song of Creation had taken hold and its  melody carried through existence, the eldest lingered for an  age before gradually\
+        \ disappearing, leaving little behind but  far-flung ruins in the galaxy’s most forgotten places. \t The vanishingly few eldest that remain have lost the true  power of creation they wielded in\
+        \ forgotten eons, but their  songs can still reshape or unmake matter. Their minds and  voices are utterly beyond mortal comprehension, yet each  seems to carry some lingering vision of what is\
+        \ still to come  for their kind. Though greatly diminished, some believe that if  enough eldest were to gather and sing in harmony, they might  once again create something from nothing.</p><p>Eldest</p>"
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Overdrive Expansion'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: lg
+    dr:
+      value: []
+    di:
+      value:
+      - cold
+      - necrotic
+      - psychic
+    ci:
+      value:
+      - charmed
+      - exhaustion
+    languages:
+      value: []
+      custom: Ryliath; telepathy 120 ft.
+  skills:
+    his:
+      value: 1
+      ability: ''
+    ins:
+      value: 1
+      ability: ''
+    arc:
+      value: 1
+      ability: ''
+    prf:
+      value: 1
+      ability: ''
+items:
+- _id: iZUg7pdc5fpAlb2d
+  name: Cosmic Telepathy
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The eldest’s telepathic communication is dangerous to other creatures. Wisdom Saving Throw: DC 20, any creature other than an eldest that receives a telepathic communication from the eldest.
+        Failure: The target takes 9 (2d8) Psychic damage and has the Charmed or Frightened condition (eldest’s choice) until the end of the target’s next turn. Success: The target is immune to the detrimental
+        effects of all eldests’ Cosmic Telepathy for 24 hours.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: cosmic-telepathy
+  _key: '!actors.items!krg5QBKtEuvLsyHh.iZUg7pdc5fpAlb2d'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: mLj8ikKmXNEeDpQc
+  name: Harmonize Technology
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The eldest can sing magic into a mundane weapon, shield, or set of armor, transforming it into a magic item. The process takes 1 minute. The transformed item gains one of the following
+        benefits (eldest’s choice): Eldest Arcanotech (Weapon with the Ammunition or Powered property). A weapon with the Ammunition property creates its own ammunition, which vanishes immediately after
+        it hits or misses. A weapon with the Powered property provides its own power. Eldest Infusion (Weapon; Shield; Light, Medium, or Heavy armor). A weapon becomes a Weapon +1; a Shield becomes a Shield
+        +1, and a suit of armor becomes Armor +1.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: day
+        type: recoverAll
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: harmonize-technology
+  _key: '!actors.items!krg5QBKtEuvLsyHh.mLj8ikKmXNEeDpQc'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: oQz2iO3lfVaMPyAq
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The eldest makes two Claw attacks.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      jPX1EpE82iZNziQ0:
+        _id: jPX1EpE82iZNziQ0
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: multiattack
+  _key: '!actors.items!krg5QBKtEuvLsyHh.oQz2iO3lfVaMPyAq'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: tnD42TRqTZwTYODa
+  name: Claw
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +13, reach 10 ft. Hit: 20 (3d8 + 7) Slashing damage plus 16 (3d10) Psychic damage. If the target is a Huge or smaller creature, it has the Grappled condition (escape
+        DC 17) from one of two claws, and it has the Restrained condition until the grapple ends.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      nCKlH30Uh0mLbzku:
+        _id: nCKlH30Uh0mLbzku
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '13'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 8
+            bonus: '7'
+            types:
+            - slashing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '10'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: claw
+  _key: '!actors.items!krg5QBKtEuvLsyHh.tnD42TRqTZwTYODa'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 0aUN0NB4HvaYwb2E
+  name: Psychic Screech
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Intelligence Saving Throw: DC 20, up to three creatures the eldest can see within 60 feet. Failure: 28 (5d8 + 6) Psychic damage, and the target has Disadvantage on attack rolls until the
+        start of the eldest’s next turn. Success: Half damage only.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      rPigLIDY7ZScuQ2H:
+        _id: rPigLIDY7ZScuQ2H
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - int
+          dc:
+            calculation: ''
+            formula: '20'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: psychic-screech
+  _key: '!actors.items!krg5QBKtEuvLsyHh.0aUN0NB4HvaYwb2E'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: VgUmLolKEjhK6Vi8
+  name: Choral Magic
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>Three eldest within 30 feet of each other can work together to cast Wish, requiring no spell components and without suffering the spell’s stress. The two other eldest in the chorus must
+        have their use of this feature available, and they expend it.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      wEDRizRn7Yr4IInT:
+        _id: wEDRizRn7Yr4IInT
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: choral-magic
+  _key: '!actors.items!krg5QBKtEuvLsyHh.VgUmLolKEjhK6Vi8'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: VBadilTDPxseLP8Z
+  name: Song of Destruction
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Constitution Saving Throw: DC 23, each creature in a 30-foot Emanation originating from the eldest. Failure: 58 (8d6 + 30) Force damage. If this damage reduces the target to 0 Hit Points,
+        it and everything nonmagical it is wearing and carrying are disintegrated into gray dust. The target can be revived only by a True</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: recharge
+        formula: '6'
+        type: recoverAll
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      1rbv76gaGdtKnMoI:
+        _id: 1rbv76gaGdtKnMoI
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - con
+          dc:
+            calculation: ''
+            formula: '23'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: song-of-destruction
+  _key: '!actors.items!krg5QBKtEuvLsyHh.VBadilTDPxseLP8Z'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: uIj23TE3cSbUolsl
+  name: Resurrection or a Wish spell
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Success: The target has the Deafened condition until the end of its next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      jWu7VuWSbrpwBAHX:
+        _id: jWu7VuWSbrpwBAHX
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: resurrection-or-a-wish-spell
+  _key: '!actors.items!krg5QBKtEuvLsyHh.uIj23TE3cSbUolsl'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: wm5TrWZULm1BtFEO
+  name: Rive
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Strength Saving Throw: DC 21, one creature grappled by the eldest’s claws. Failure: 33 (4d12 + 7) Slashing damage. Success: Half damage.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: bonus
+      value: null
+      condition: ''
+    activities:
+      Hfzqs9UZyy7qDH7k:
+        _id: Hfzqs9UZyy7qDH7k
+        type: save
+        name: ''
+        activation:
+          type: bonus
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - str
+          dc:
+            calculation: ''
+            formula: '21'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: rive
+  _key: '!actors.items!krg5QBKtEuvLsyHh.wm5TrWZULm1BtFEO'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: gdovO6imDkEXB7ar
+  name: Song of Foresight
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: The eldest is hit by an attack roll or fails a saving throw. Response: The eldest rolls 1d12 and adds the result to its AC (potentially causing the attack to miss) or its saving
+        throw (potentially turning the failure into a success). </p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: reaction
+      value: null
+      condition: ''
+    activities:
+      OeF49CbmcdPoGHri:
+        _id: OeF49CbmcdPoGHri
+        type: utility
+        name: ''
+        activation:
+          type: reaction
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: song-of-foresight
+  _key: '!actors.items!krg5QBKtEuvLsyHh.gdovO6imDkEXB7ar'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Eldest
+  texture:
+    src: modules/neon-odyssey/icons/creatures/eldest-token.webp
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!krg5QBKtEuvLsyHh'

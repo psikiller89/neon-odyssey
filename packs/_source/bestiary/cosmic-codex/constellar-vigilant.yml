@@ -1,0 +1,570 @@
+_id: n1q7a2XsXl04cHjS
+name: Constellar Vigilant
+type: npc
+img: modules/neon-odyssey/icons/creatures/constellar-vigilant.webp
+folder: k5rTBECLPnuppoi3
+system:
+  abilities:
+    str:
+      value: 16
+      proficient: 1
+    dex:
+      value: 12
+      proficient: 0
+    con:
+      value: 13
+      proficient: 0
+    int:
+      value: 10
+      proficient: 0
+    wis:
+      value: 12
+      proficient: 0
+    cha:
+      value: 14
+      proficient: 1
+  attributes:
+    ac:
+      flat: 16
+      calc: natural
+    hp:
+      value: 55
+      max: 55
+      formula: 10d8 + 10
+      temp: null
+      tempmax: null
+    movement:
+      walk: '30'
+      units: ft
+      hover: false
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: 60
+        blindsight: null
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 2
+    type:
+      value: celestial
+      subtype: ''
+      custom: ''
+    alignment: Lawful Neutral
+    biography:
+      value: '<p>CONSTELLARS</p><p>Star-Forged Servants of the Gods</p><p>Habitat: Any, Planar (Agathos); Treasure: Armaments, Relics</p><p>Constellars are the servants of Agathos, forged from starlight,  aether,
+        and living constellations to execute the will of the  gods throughout the Stardust Rhapsody and beyond. Most  are created in service to a particular deity and wholly embody  that god’s tenets and
+        divine purpose, with their temperament  often reflecting that of their creator. Though their forms and  duties can vary greatly, all constellars act with the conviction  of beings created for a
+        purpose greater than themselves.</p><p>CONSTELLAR VIGILANT</p><p>CONSTELLAR VIGILANT</p><p>Constellar vigilants serve as the soldiers and guardians of</p><p>Agathos, deployed to defend sacred places,
+        wage divine wars,  or enforce the will of the gods. Their weapons, armor, and  fighting styles often reflect the deity they serve, and they carry  out their duties with fierce loyalty and unwavering
+        resolve.</p><p>When viewed from afar, a legion of constellar vigilants can  appear as if the night sky has blanketed the battlefield.</p><p>CONSTELLAR ARCHER</p><p>CONSTELLAR ARCHER</p><p>Constellar
+        archers are the precision agents of Agathos,  called upon when subtlety, accuracy, or rapid intervention is  required. Unparalleled sharpshooters, they infiltrate hostile  territory and intervene
+        in mortal affairs when their gods  would rather their involvement remain unseen. With the  ability to temporarily manifest brilliant wings for short bursts  of flight, they are equally valuable
+        in open battle when their  accuracy and mobility allow them to send volleys of starlight  arrows into enemy ranks.</p><p>Constellar Vigilant</p>'
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Cosmic Codex'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: med
+    dr:
+      value:
+      - radiant
+    di:
+      value:
+      - poison
+    ci:
+      value:
+      - petrified
+      - poisoned
+    languages:
+      value: []
+      custom: Common, Sideric
+  skills:
+    prc:
+      value: 1
+      ability: ''
+    his:
+      value: 1
+      ability: ''
+    ath:
+      value: 1
+      ability: ''
+items:
+- _id: 9r6OvuMKOPI5nZVj
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The vigilant makes two Starlight Spear attacks. It can replace one attack with a use of Shield Burst if available.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      ceWFNFy6Jcc6QSrl:
+        _id: ceWFNFy6Jcc6QSrl
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: multiattack
+  _key: '!actors.items!n1q7a2XsXl04cHjS.9r6OvuMKOPI5nZVj'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: KNzhWp1BElX4wgzq
+  name: Starlight Spear
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee or Ranged Attack Roll: +5, reach 5 ft. or range 60 ft. Hit: 7 (1d8 + 3) Radiant damage. Hit or Miss: The spear magically returns to the vigilant’s hand immediately after a ranged
+        attack.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      ihBwOlLH69C9Aliw:
+        _id: ihBwOlLH69C9Aliw
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '5'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 8
+            bonus: '3'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '60'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: starlight-spear
+  _key: '!actors.items!n1q7a2XsXl04cHjS.KNzhWp1BElX4wgzq'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: kGE5M4Lm7rSn8LA6
+  name: Shield Burst
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Constitution Saving Throw: DC 12, one creature the vigilant can see within 5 feet. Failure: 7 (2d6) Radiant damage, and the target has the Blinded condition until the start of the vigilant’s
+        next turn. Success: Half damage only.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: recharge
+        formula: '5'
+        type: recoverAll
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      Q8U3o4OnBC97HtVv:
+        _id: Q8U3o4OnBC97HtVv
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - con
+          dc:
+            calculation: ''
+            formula: '12'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: shield-burst
+  _key: '!actors.items!n1q7a2XsXl04cHjS.kGE5M4Lm7rSn8LA6'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: ien0cBmDQUbrRFye
+  name: Flash
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The vigilant teleports up to 60 feet to an unoccupied space it can see.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '2'
+      spent: 0
+      recovery:
+      - period: day
+        type: recoverAll
+    activation:
+      type: bonus
+      value: null
+      condition: ''
+    activities:
+      cfjqo16oo4XDVDKF:
+        _id: cfjqo16oo4XDVDKF
+        type: utility
+        name: ''
+        activation:
+          type: bonus
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: flash
+  _key: '!actors.items!n1q7a2XsXl04cHjS.ien0cBmDQUbrRFye'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 2yY4Hdv6qGOI8RNi
+  name: Parry
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: The vigilant is hit by an attack roll while holding a melee weapon or Shield. Response: The vigilant adds 2 to its AC against that attack, possibly causing it to miss. 22 Neon
+        ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: reaction
+      value: null
+      condition: ''
+    activities:
+      efnmCoUtwvE9vVI9:
+        _id: efnmCoUtwvE9vVI9
+        type: utility
+        name: ''
+        activation:
+          type: reaction
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: parry
+  _key: '!actors.items!n1q7a2XsXl04cHjS.2yY4Hdv6qGOI8RNi'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Constellar Vigilant
+  texture:
+    src: modules/neon-odyssey/icons/creatures/constellar-vigilant-token.webp
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!n1q7a2XsXl04cHjS'

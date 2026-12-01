@@ -20,7 +20,11 @@ system:
   attuned: false
   description:
     value: <p>Rechargeable Power Cells are more advanced, and more expensive, reusable Power Cells. When depleted, you can recharge a Rechargeable Power Cell by connecting it to a power supply for 8 hours.
-      These cells are fully charged when purchased new and are empty when first crafted.</p>
+      These cells are empty when first crafted. The rules for weapons with the Reload property take a simplified approach and tell you how many shots you can fire with the weapon with a full Power Cell
+      before the cell needs to be replaced. If you want a more complex look at Power Cells, a cell has 50 charges when fully charged. Each shot with a weapon depletes a number of charges equal to 50 divided
+      by the number of shots in the weapon’s Reload property. For example, a Laser Rife (25 shots per Power Cell) expends 2 charges from its cell with every shot.</p><p>The same holds true for gear that
+      uses Power Cells to function. To determine the cost in charges to run the item, divide 50 by the operation time listed in the item’s description. For example, a Flashlight runs for 10 hours on a full
+      Power Cell, and so consumes 5 charges per hour.</p>
     chat: ''
   source:
     custom: ''

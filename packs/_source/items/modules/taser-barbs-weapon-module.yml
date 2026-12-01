@@ -1,0 +1,53 @@
+_id: Cgpzs7HxZGRoXhnu
+name: Taser Barbs (Weapon Module)
+type: loot
+img: modules/neon-odyssey/icons/neon/i-gear-teal.webp
+system:
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 1500
+    denomination: gn
+  rarity: ''
+  attunement: ''
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  equipped: false
+  attuned: false
+  description:
+    value: <p>This weapon module adds electrified barbs into a melee weapon with the Powered property. When you hit a creature with an attack roll using the weapon, you can expend a use from the weapon’s
+      Power Cell to fire the barbs at the target, dealing 1 Lightning damage. If the target takes this Lightning damage, it can’t take Reactions until the start of your next turn.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: 'Neon Odyssey: Outrunner’s Handbook'
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  type:
+    value: gear
+    subtype: ''
+  properties: []
+  identifier: taser-barbs-weapon-module
+effects: []
+folder: wwiINoc0nKMcIjvz
+sort: 0
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!items!Cgpzs7HxZGRoXhnu'

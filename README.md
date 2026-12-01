@@ -1,6 +1,6 @@
 # Neon Odyssey: Classes, Subclasses & Spells (Foundry VTT module)
 
-For Foundry VTT v14 with the dnd5e system 6.0.6 (2024 rules). Classes, subclasses, spells, species, backgrounds and origin feats follow *Neon Odyssey Outrunner's Handbook v0.2.0* and *Overdrive Expansion v0.2.0* (Playtest 2). Gear, monsters and starships still follow Playtest 1 until their updates are released.
+For Foundry VTT v14 with the dnd5e system 6.0.6 (2024 rules). Classes, subclasses, spells, species, backgrounds, origin feats, gear, rules and monsters follow *Neon Odyssey Outrunner's Handbook v0.2.0*, *Cosmic Codex v0.2.0* and *Overdrive Expansion v0.2.0* (Playtest 2). Starships still follow the Pre-Launch rules until their update is released.
 
 ## Contents
 - **Classes & Subclasses**: 13 classes and 52 subclasses (26 from the Handbook, 26 from Overdrive).

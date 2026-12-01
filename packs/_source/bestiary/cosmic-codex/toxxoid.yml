@@ -1,0 +1,734 @@
+_id: bYJvZIkEX86hJQWx
+name: Toxxoid
+type: npc
+img: modules/neon-odyssey/icons/creatures/toxxoid.webp
+folder: k5rTBECLPnuppoi3
+system:
+  abilities:
+    str:
+      value: 12
+      proficient: 1
+    dex:
+      value: 21
+      proficient: 1
+    con:
+      value: 16
+      proficient: 0
+    int:
+      value: 17
+      proficient: 0
+    wis:
+      value: 10
+      proficient: 1
+    cha:
+      value: 14
+      proficient: 0
+  attributes:
+    ac:
+      flat: 15
+      calc: natural
+    hp:
+      value: 142
+      max: 142
+      formula: 15d12 + 45
+      temp: null
+      tempmax: null
+    movement:
+      walk: '40'
+      fly: '40'
+      swim: '40'
+      burrow: '40'
+      units: ft
+      hover: true
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: null
+        blindsight: 120
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 10
+    type:
+      value: ooze
+      subtype: ''
+      custom: ''
+    alignment: Chaotic Evil
+    biography:
+      value: "<p>TOXXOID</p><p>Ecological Ruin Given Form</p><p>Habitat: Aquatic, Forest; Treasure: Any</p><p>Toxxoids are living incarnations of pollution and ecological  disaster, hateful masses of toxic\
+        \ filth given form, cunning,  and hunger. They arise when chemical waste, industrial ruin,  or other forms of contamination mingle catastrophically with  ancient primordial energies, birthing something\
+        \ far worse  than the sum of its parts. A toxxoid exists to spread that  blight further, befouling air and water, poisoning soil, and  dissolving living things into its toxic, viscous form. Many\
+        \ seek  out loci of elemental power, hoping to spread their corruption  deep enough to poison a planet’s worldsoul. \t A toxxoid’s form reflects the disaster that created it.</p><p>One may loom\
+        \ as a towering mass of oily smoke, while  another rises from glowing heaps of industrial runoff, tar, or  radioactive slime. Toxxoids are intelligent, patient predators  that prefer to foul an\
+        \ area before closing in, turning whole  stretches of land into choking death traps. When seriously  threatened, they often seep away through cracks, vents,  waterways, or drifting fumes, only to\
+        \ gather their strength and  begin poisoning somewhere new.</p><p>Toxxoid</p>"
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Cosmic Codex'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: huge
+    dr:
+      value:
+      - fire
+      - necrotic
+    di:
+      value:
+      - acid
+      - poison
+    ci:
+      value:
+      - charmed
+      - exhaustion
+      - frightened
+    languages:
+      value: []
+      custom: Common
+  skills:
+    prc:
+      value: 1
+      ability: ''
+    nat:
+      value: 1
+      ability: ''
+items:
+- _id: mnuMVD53csv556Y4
+  name: Amorphous
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The toxxoid can move through a space as narrow as 1 inch wide without squeezing.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: amorphous
+  _key: '!actors.items!bYJvZIkEX86hJQWx.mnuMVD53csv556Y4'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 7i5rT1gZYECMCUyi
+  name: Gaseous Escape
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>While the toxxoid is Bloodied, its Swim Speed and Fly Speed double, and its movement doesn’t provoke Opportunity Attacks.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: gaseous-escape
+  _key: '!actors.items!bYJvZIkEX86hJQWx.7i5rT1gZYECMCUyi'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: bj2Jv2HlewA0VuMe
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The toxxoid makes two Claw of Ruin attacks. It can replace any attack with a use of Noxious Blast.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      30RFckKA5PLt9PUn:
+        _id: 30RFckKA5PLt9PUn
+        type: utility
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: multiattack
+  _key: '!actors.items!bYJvZIkEX86hJQWx.bj2Jv2HlewA0VuMe'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: KrJ24adWGOdf8n2M
+  name: Claw of Ruin
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +9, reach 15 ft. Hit: 24 (3d12 + 5) Acid damage, and the target has Disadvantage on the next saving throw it makes before the end of the toxxoid’s next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      11ZrEmh0ToDkSTXy:
+        _id: 11ZrEmh0ToDkSTXy
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        attack:
+          ability: ''
+          bonus: '9'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 12
+            bonus: '5'
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          value: '15'
+          long: null
+          units: ft
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        effects: []
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          override: false
+        target:
+          override: false
+          prompt: true
+    properties: []
+    requirements: ''
+    identifier: claw-of-ruin
+  _key: '!actors.items!bYJvZIkEX86hJQWx.KrJ24adWGOdf8n2M'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: V88VSbfqbkPntgQU
+  name: Noxious Blast
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Constitution Saving Throw: DC 17, one creature the toxxoid can see within 90 feet. Failure: 18 (2d12 + 5) Poison damage, and the target has the Poisoned condition until the start of the
+        toxxoid’s next turn.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      BQMAhCqkfRHsyLML:
+        _id: BQMAhCqkfRHsyLML
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - con
+          dc:
+            calculation: ''
+            formula: '17'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: noxious-blast
+  _key: '!actors.items!bYJvZIkEX86hJQWx.V88VSbfqbkPntgQU'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: IgoVkqErSond5Wac
+  name: Filth Spray
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Constitution Saving Throw: DC 17, each non-Ooze creature in a 90-foot Cone. Failure: 18 (4d8) Poison damage, and the target has the Poisoned condition. While Poisoned in this way, it has
+        the Blinded condition. The target repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. Success: Half damage only.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: '1'
+      spent: 0
+      recovery:
+      - period: recharge
+        formula: '5'
+        type: recoverAll
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      sOiyknx0p0HxgFIP:
+        _id: sOiyknx0p0HxgFIP
+        type: save
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        save:
+          ability:
+          - con
+          dc:
+            calculation: ''
+            formula: '17'
+        damage:
+          onSave: none
+          parts: []
+    properties: []
+    requirements: ''
+    identifier: filth-spray
+  _key: '!actors.items!bYJvZIkEX86hJQWx.IgoVkqErSond5Wac'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: PnTEA7Qot7g3Fkcq
+  name: Pollute
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The toxxoid hurls part of itself to a point within 60 feet, creating a pool of corrosive sludge in a 5-foot square on the ground, or a 5-foot Cube in water, centered on that point. The area
+        is Difficult Terrain, and when a non-Ooze creature enters the sludge for the first time on a turn or starts its turn there, it takes 18 (4d8) Acid damage, and the toxxoid gains 10 Temporary Hit
+        Points.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: bonus
+      value: null
+      condition: ''
+    activities:
+      vZh0VtWMWctGPKiL:
+        _id: vZh0VtWMWctGPKiL
+        type: heal
+        name: ''
+        activation:
+          type: bonus
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        healing:
+          number: null
+          denomination: null
+          bonus: ''
+          types:
+          - temphp
+          custom:
+            enabled: true
+            formula: '10'
+          scaling:
+            mode: ''
+            number: null
+            formula: ''
+    properties: []
+    requirements: ''
+    identifier: pollute
+  _key: '!actors.items!bYJvZIkEX86hJQWx.PnTEA7Qot7g3Fkcq'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: ikX5Fl1DNGGBuePQ
+  name: Desolation
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: A creature with the Poisoned condition hits the toxxoid. Response: The toxxoid halves the damage it takes from the triggering attack, and the triggering creature takes 9 (2d8)
+        Poison damage. 65 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: reaction
+      value: null
+      condition: ''
+    activities:
+      fDqDq0aMf8LLcGwI:
+        _id: fDqDq0aMf8LLcGwI
+        type: utility
+        name: ''
+        activation:
+          type: reaction
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: ''
+          name: ''
+          prompt: false
+          visible: false
+    properties: []
+    requirements: ''
+    identifier: desolation
+  _key: '!actors.items!bYJvZIkEX86hJQWx.ikX5Fl1DNGGBuePQ'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+effects: []
+sort: 0
+prototypeToken:
+  name: Toxxoid
+  texture:
+    src: modules/neon-odyssey/icons/creatures/toxxoid-token.webp
+  width: 1
+  height: 1
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!bYJvZIkEX86hJQWx'
