@@ -313,17 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: tPqPL7D52g9hfjof
-  name: Radiant damage
+- _id: JZeXVb3zbuVKD5BF
+  name: Fine Targeting
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Flare Missile (Martial Weapon, Front; 2 Missiles). The interceptor launches a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it
-        makes the following attack. Ranged Attack Roll: +7. Hit: 16 (3d10) Fire damage, and the target has Disadvantage on attack rolls until the start of the interceptor’s next turn. Miss: The missile
-        continues to track the target but can’t make this attack again until the interceptor’s next turn.</p>'
+      value: <p>The interceptor’s Burst Cannon can target creatures that are Huge or larger and objects that are Medium or larger.</p>
       chat: ''
     type:
       value: vehicle
@@ -339,8 +337,8 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!MSYDGrsWMO6DaEeI.tPqPL7D52g9hfjof'
+    identifier: fine-targeting
+  _key: '!actors.items!MSYDGrsWMO6DaEeI.JZeXVb3zbuVKD5BF'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -351,15 +349,51 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: xi3kUpjzBBp7tN44
-  name: Trigger
+- _id: 5Mlv57KBJwqSty63
+  name: Controls (Requires 1 Crew)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>The interceptor is hit by an attack roll originating in its front fire arc. Response: The pilot adds +5 to the interceptor’s AC against that attack, possibly causing it to miss. avantris.com/neon-survey</p>'
+      value: <p>Pilot the interceptor and use one of the following actions:</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: controls-requires-1-crew
+  _key: '!actors.items!MSYDGrsWMO6DaEeI.5Mlv57KBJwqSty63'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: H6MIl5b718ddwbQ1
+  name: Burst Cannon
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +3 plus crew’s PB, range 5/20 hexes. Hit: 14 (2d10 + 3) Radiant damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -373,14 +407,229 @@ items:
       value: null
       condition: ''
     activities:
-      bPAR9SFIsvRd7clK:
-        _id: bPAR9SFIsvRd7clK
+      eY67PNpoJJPJ6ix9:
+        _id: eY67PNpoJJPJ6ix9
+        type: attack
+        name: Burst Cannon
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 3 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 10
+            bonus: '3'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: burst-cannon
+  _key: '!actors.items!MSYDGrsWMO6DaEeI.H6MIl5b718ddwbQ1'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: xo7mN2pWzb9im61x
+  name: Flare Missile
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The interceptor launches a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack. Ranged Attack Roll: +7.
+        Hit: 16 (3d10) Fire damage, and the target has Disadvantage on attack rolls until the start of the interceptor’s next turn. Miss: The missile continues to track the target but can’t make this attack
+        again until the interceptor’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      lDe3QqbzdyMcwprK:
+        _id: lDe3QqbzdyMcwprK
+        type: attack
+        name: Flare Missile
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: 'Missile: on entering the target''s space'
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '7'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: flare-missile
+  _key: '!actors.items!MSYDGrsWMO6DaEeI.xo7mN2pWzb9im61x'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: tAbAwaHBTlia5rH3
+  name: Jink
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger. The interceptor is hit by an attack roll originating in its front fire arc. Response: The pilot adds +5 to the interceptor’s AC against that attack, possibly causing it to miss.
+        avantris.com/neon-survey</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      Vx36AqoriLrVySyt:
+        _id: Vx36AqoriLrVySyt
         type: utility
-        name: Trigger
+        name: Jink
         activation:
           type: reaction
           value: null
-          condition: 'The interceptor is hit by an attack roll originating in its front fire arc. Response: The pilot adds +5 to the intercept'
+          condition: 'Trigger. The interceptor is hit by an attack roll originating in its front fire arc. Response: The pilot adds +5 to the '
           override: false
         consumption:
           targets: []
@@ -417,8 +666,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: trigger
-  _key: '!actors.items!MSYDGrsWMO6DaEeI.xi3kUpjzBBp7tN44'
+    identifier: jink
+  _key: '!actors.items!MSYDGrsWMO6DaEeI.tAbAwaHBTlia5rH3'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

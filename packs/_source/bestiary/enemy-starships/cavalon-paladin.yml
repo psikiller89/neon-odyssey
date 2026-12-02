@@ -313,6 +313,42 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
+- _id: EYidOYOUD2cOJHG9
+  name: Legendary Resistance (3/Day)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>If the paladin fails a saving throw, it can choose to succeed instead.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: legendary-resistance-3-day
+  _key: '!actors.items!b2Onv5g5abEiIeP7.EYidOYOUD2cOJHG9'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
 - _id: T1xVXrH5D9HxLEjc
   name: Pursuit Thrusters
   type: feat
@@ -448,6 +484,162 @@ items:
     requirements: ''
     identifier: shield-cycler
   _key: '!actors.items!b2Onv5g5abEiIeP7.WRH25mggMmfnS3Ar'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: ZuRTWnCtOmfm4x3g
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The paladin makes two Plasma Blade attacks.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      bxlDLK9joPW0QcSl:
+        _id: bxlDLK9joPW0QcSl
+        type: utility
+        name: Multiattack
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: multiattack
+  _key: '!actors.items!b2Onv5g5abEiIeP7.ZuRTWnCtOmfm4x3g'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: vTAsaKIIJU1PWrnn
+  name: Shield Parry
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: The paladin is hit by an attack roll. Response: The paladin adds 3 to its AC against that attack, potentially causing it to miss. If this causes a warhead to miss, it is destroyed.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      ilcijyfnJYoRrgwP:
+        _id: ilcijyfnJYoRrgwP
+        type: utility
+        name: Shield Parry
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: The paladin is hit by an attack roll. Response: The paladin adds 3 to its AC against that attack, potentially c'
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: shield-parry
+  _key: '!actors.items!b2Onv5g5abEiIeP7.vTAsaKIIJU1PWrnn'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

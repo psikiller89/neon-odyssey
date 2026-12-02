@@ -253,3 +253,64 @@ Hooks.on("dnd5e.preUseActivity", (activity, usage) => {
   actor.update({ "system.attributes.exhaustion": Math.min(6, (actor.system.attributes.exhaustion ?? 0) + 1) });
   ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<p><strong>${actor.name}</strong> is at Max Heat: it generates only one Power Die and gains 1 level of Ion Exhaustion.</p>` });
 });
+
+/* ---------- Starship Test Scene: hex scene with 2 player ships, 2 enemy ships and a checklist ---------- */
+const NEON_TEST_SHIPS = [["Interceptor", 3, 3, 90], ["Duelist", 6, 3, 90], ["Bloodfleet Cutter", 3, 12, 270], ["Cavalon Sword", 6, 12, 270]];
+const NEON_TEST_CHECKLIST = `<h2>Starship Test Checklist</h2>
+<p>Select a ship token, right-click it and click the ship-wheel <strong>Helm</strong> button. Hover any Helm button to see its rule.</p>
+<ol>
+<li><strong>Movement:</strong> on the Interceptor, click Forward 3 times, then Turn Left, Side Slip and Undo. Used and Left should change, and the token should move and turn.</li>
+<li><strong>Stunts:</strong> click Dash, then Wingover and Tight Turn. Each rolls a Dexterity check. After 2 stunts the stunt buttons should be greyed out.</li>
+<li><strong>Combat turns:</strong> select all 4 tokens, add them to combat and start it. On each ship's turn the Helm resets, Keep Course shows last turn's hexes and the GM gets a whisper.</li>
+<li><strong>Drift and Pivot:</strong> on a turn after moving 0 or 1 hex, Drift should be available. Pivot is only available before moving.</li>
+<li><strong>Ram:</strong> with the Bloodfleet Cutter targeted, Ram should be available on the Interceptor (Fly 4+ hexes).</li>
+<li><strong>Weapons:</strong> target an enemy and use the Interceptor's Burst Cannon and Flare Missile from its sheet. Each should roll an attack and damage.</li>
+<li><strong>Shields:</strong> apply damage to a ship. Shield Points (Temporary HP) go first. Try Focus Shields and Reset Shields.</li>
+<li><strong>Power Dice:</strong> on the Interceptor, use Boost Engines or Raise Shields. At its next turn in combat, the GM whisper shows the roll to regain a die.</li>
+<li><strong>Mech Heat:</strong> on the Duelist, use Power Dice options until it reaches Max Heat. The next use should post a Max Heat message and add 1 Exhaustion level.</li>
+<li><strong>Checks:</strong> open the Starship Maneuvers item and roll a few checks.</li>
+</ol>
+<p>Run the tool again to reset the scene and the ships.</p>`;
+
+async function neonStarshipTestScene() {
+  const ok = await foundry.applications.api.DialogV2.confirm({ window: { title: "Starship Test Scene" },
+    content: "<p>Create (or reset) the <strong>Neon Starship Test</strong> scene with 2 player ships, 2 enemy ships and a test checklist?</p>", rejectClose: false });
+  if ( !ok ) return;
+  const pack = game.packs.get(`${NEON_SHIP}.bestiary`);
+  const index = await pack.getIndex();
+  const folder = game.folders.find(f => (f.type === "Actor") && (f.name === "Neon Starship Test"))
+    ?? await Folder.implementation.create({ name: "Neon Starship Test", type: "Actor" });
+  await Actor.implementation.deleteDocuments(game.actors.filter(a => a.folder?.id === folder.id).map(a => a.id));
+  await Scene.implementation.deleteDocuments(game.scenes.filter(s => s.name === "Neon Starship Test").map(s => s.id));
+  const scene = await Scene.implementation.create({ name: "Neon Starship Test", width: 1800, height: 1000, padding: 0.1,
+    backgroundColor: "#0b0b1a", grid: { type: CONST.GRID_TYPES.HEXODDR, size: 100, distance: 500, units: "ft" } });
+  const d = scene.dimensions, grid = scene.grid;
+  const o = grid.getOffset({ x: d.sceneX + grid.sizeX, y: d.sceneY + grid.sizeY });
+  const tokens = [];
+  for ( const [name, i, j, rotation] of NEON_TEST_SHIPS ) {
+    const entry = index.find(e => e.name === name);
+    if ( !entry ) continue;
+    const actor = await game.actors.importFromCompendium(pack, entry._id, { folder: folder.id });
+    const { x, y } = grid.getTopLeftPoint({ i: o.i + i, j: o.j + j });
+    tokens.push((await actor.getTokenDocument({ x, y, rotation, width: 1, height: 1 })).toObject());
+  }
+  await scene.createEmbeddedDocuments("Token", tokens);
+  await scene.activate();
+  let journal = game.journal.getName("Neon Starship Test Checklist");
+  if ( journal ) await journal.pages.contents[0]?.update({ "text.content": NEON_TEST_CHECKLIST });
+  else journal = await JournalEntry.implementation.create({ name: "Neon Starship Test Checklist",
+    pages: [{ name: "Checklist", type: "text", text: { content: NEON_TEST_CHECKLIST } }] });
+  journal.sheet.render(true);
+}
+
+Hooks.on("getSceneControlButtons", controls => {
+  const tools = game.user.isGM && controls.tokens?.tools;
+  if ( !tools ) return;
+  tools.neonShipTest = { name: "neonShipTest", title: "Neon Starship Test Scene", icon: "fa-solid fa-rocket", order: 103,
+    button: true, visible: true, onChange: () => neonStarshipTestScene() };
+});
+
+Hooks.once("init", () => {
+  const mod = game.modules.get(NEON_SHIP);
+  mod.api = { ...(mod.api ?? {}), starshipTestScene: neonStarshipTestScene };
+});

@@ -313,6 +313,43 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
+- _id: m4a830ubWusycKI7
+  name: Custom Hold
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The freighter has one of the following options: ►Cargo Bay. The freighter’s Cargo Capacity is 600 tons. ►Hangar. The freighter can hold up to six Tiny starships in its hangar. ►Passenger
+        Berths. The freighter’s Cargo Capacity is 100 tons, and it can hold 100 passengers.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: custom-hold
+  _key: '!actors.items!9cOlwB9v3CeEiRHe.m4a830ubWusycKI7'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
 - _id: 2iNNxXmZBy2vwgO2
   name: Overcharged Capacitors
   type: feat
@@ -349,17 +386,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: R2PPiKeYuN9VjNNU
-  name: Radiant damage
+- _id: mGcYstWMXkoqe7tc
+  name: Controls (Requires 1 Crew; Startup 1 Round)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Pulse Torpedo (Front; 6 Torpedoes). The freighter fires a torpedo at a target on its sensors (Speed 7 hexes, 6 rounds). When the torpedo enters the target’s space, it makes the following
-        attack. Ranged Attack Roll: +6. Hit: 22 (4d10) Thunder damage, and the target has Disadvantage on D20 Tests until the start of the freighter’s next turn. Miss: The torpedo continues to track the
-        target but can’t make this attack again until the freighter’s next turn.</p>'
+      value: <p>Pilot the freighter and use one of the following actions:</p>
       chat: ''
     type:
       value: vehicle
@@ -375,8 +410,222 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!9cOlwB9v3CeEiRHe.R2PPiKeYuN9VjNNU'
+    identifier: controls-requires-1-crew-startup-1-round
+  _key: '!actors.items!9cOlwB9v3CeEiRHe.mGcYstWMXkoqe7tc'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: e3nVUSHs7nmn832D
+  name: Blast Cannons
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +5 plus crew’s PB, range 5/20 hexes. Hit: 21 (3d10 + 5) Radiant damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      HTcNxjEruiz7lQiZ:
+        _id: HTcNxjEruiz7lQiZ
+        type: attack
+        name: Blast Cannons
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 5 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '5'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: blast-cannons
+  _key: '!actors.items!9cOlwB9v3CeEiRHe.e3nVUSHs7nmn832D'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: fuszYq4v6L0eUzJP
+  name: Pulse Torpedo
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The freighter fires a torpedo at a target on its sensors (Speed 7 hexes, 6 rounds). When the torpedo enters the target’s space, it makes the following attack. Ranged Attack Roll: +6. Hit:
+        22 (4d10) Thunder damage, and the target has Disadvantage on D20 Tests until the start of the freighter’s next turn. Miss: The torpedo continues to track the target but can’t make this attack again
+        until the freighter’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      v8ISsIVDX8HYmh6p:
+        _id: v8ISsIVDX8HYmh6p
+        type: attack
+        name: Pulse Torpedo
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 4
+            denomination: 10
+            bonus: ''
+            types:
+            - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: pulse-torpedo
+  _key: '!actors.items!9cOlwB9v3CeEiRHe.fuszYq4v6L0eUzJP'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -426,15 +675,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: XuD8Ya1JM49BRWH8
-  name: Laser Cannons Turret (Requires 1 Crew, Martial Weapon, All)
+- _id: AkhuBWGDTVsQahYP
+  name: Laser Cannons Turret
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +5 plus crew’s PB, range 5/20 hexes. Hit: 21 (3d10 + 5)</p>'
+      value: '<p>Ranged Attack Roll: +5 plus crew’s PB, range 5/20 hexes. Hit: 21 (3d10 + 5) Radiant damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -447,11 +696,81 @@ items:
       type: ''
       value: null
       condition: ''
-    activities: {}
+    activities:
+      AFvuatSDXOEmJsix:
+        _id: AFvuatSDXOEmJsix
+        type: attack
+        name: Laser Cannons Turret
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 5 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '5'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: laser-cannons-turret-requires-1-crew-martial-weapon-all
-  _key: '!actors.items!9cOlwB9v3CeEiRHe.XuD8Ya1JM49BRWH8'
+    identifier: laser-cannons-turret
+  _key: '!actors.items!9cOlwB9v3CeEiRHe.AkhuBWGDTVsQahYP'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -462,15 +781,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: AyQCrrQm0FA4Q1ul
-  name: Radiant damage
+- _id: k8LHGNSHw5Y0cV4N
+  name: Operations (Requires 1 Crew)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Operations (Requires 1 Crew). Use the functions of one of the following systems: communication, engineering, sensors, or shields.</p>'
+      value: '<p>Use the functions of one of the following systems: communication, engineering, sensors, or shields.</p>'
       chat: ''
     type:
       value: vehicle
@@ -486,8 +805,8 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!9cOlwB9v3CeEiRHe.AyQCrrQm0FA4Q1ul'
+    identifier: operations-requires-1-crew
+  _key: '!actors.items!9cOlwB9v3CeEiRHe.k8LHGNSHw5Y0cV4N'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

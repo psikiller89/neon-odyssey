@@ -67,7 +67,8 @@ async function neonSyncEffects(item, fresh) {
 }
 
 async function neonGrantMissing(actor, item) {
-  const level = item.type === "class" ? item.system.levels : (item.class?.system.levels ?? 0);
+  const level = item.type === "class" ? item.system.levels
+    : item.type === "subclass" ? (item.class?.system.levels ?? 0) : (actor.system.details?.level ?? 0);
   const owned = new Set(actor.items.map(i => i._stats?.compendiumSource ?? i.flags?.dnd5e?.sourceId).filter(Boolean));
   const added = [];
   const advancement = item.toObject().system.advancement ?? {};
@@ -117,7 +118,7 @@ export async function neonUpdateActor(actor, { notify = true } = {}) {
     await neonSyncEffects(item, fresh);
     refreshed.push(item.name);
   }
-  for ( const item of actor.items.filter(i => ["class", "subclass"].includes(i.type)) ) added.push(...await neonGrantMissing(actor, item));
+  for ( const item of actor.items.filter(i => ["class", "subclass", "race", "background"].includes(i.type)) ) added.push(...await neonGrantMissing(actor, item));
   if ( notify ) ui.notifications.info(`Neon Odyssey: updated ${refreshed.length} item(s) on ${actor.name}${added.length ? `, added ${added.join(", ")}` : ""}${removed.length ? `, removed ${removed.join(", ")}` : ""}.`, { permanent: removed.length > 0 });
   return { refreshed, added, removed };
 }

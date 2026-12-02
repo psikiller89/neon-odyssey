@@ -313,15 +313,51 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: 9EVH1pjS5xKr3Yhz
-  name: The intruder makes two Autocannon attacks
+- _id: ekJS4KN0la36rvuB
+  name: Absorptive Shields
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Autocannon (Front). Ranged Attack Roll: +6, range 5/20 hexes. Hit: 12 (2d8 + 3)</p>'
+      value: <p>When the intruder takes Force or Lightning damage while it has Shield Points, reduce the damage taken by 5.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: absorptive-shields
+  _key: '!actors.items!THhQ3OWfLHw9GyPW.ekJS4KN0la36rvuB'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: OFcHRUh6ChkjqjUd
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The intruder makes two Autocannon attacks.</p>
       chat: ''
     type:
       value: vehicle
@@ -335,10 +371,10 @@ items:
       value: null
       condition: ''
     activities:
-      8o1Z00psQGqSnsXp:
-        _id: 8o1Z00psQGqSnsXp
+      H56Z3JpQesRxLkXT:
+        _id: H56Z3JpQesRxLkXT
         type: utility
-        name: The intruder makes two Autocannon attacks
+        name: Multiattack
         activation:
           type: action
           value: null
@@ -379,8 +415,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: the-intruder-makes-two-autocannon-attacks
-  _key: '!actors.items!THhQ3OWfLHw9GyPW.9EVH1pjS5xKr3Yhz'
+    identifier: multiattack
+  _key: '!actors.items!THhQ3OWfLHw9GyPW.OFcHRUh6ChkjqjUd'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -391,17 +427,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: JsulPe3g32s8HK1s
-  name: Piercing damage
+- _id: zhWwmTKS5kprVTHL
+  name: Autocannon
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Data-Insertion Torpedo (Front; 1/Day). The intruder fires a torpedo at a target on its sensors (Speed 7 hexes, 6 rounds). When the torpedo enters the target’s space, it makes the following
-        attack. Ranged Attack Roll: +6. Hit: 22 (4d10) Lightning damage, and the target’s sensors don’t function until the start of the intruder’s next turn. Miss: The torpedo continues to track the target
-        but can’t make this attack again until the intruder’s next turn.</p>'
+      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 12 (2d8 + 3) Piercing damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -415,10 +449,10 @@ items:
       value: null
       condition: ''
     activities:
-      46LRYoizw8VvxVGE:
-        _id: 46LRYoizw8VvxVGE
-        type: utility
-        name: Piercing damage
+      ikvQX3mXl5cLNpYN:
+        _id: ikvQX3mXl5cLNpYN
+        type: attack
+        name: Autocannon
         activation:
           type: action
           value: null
@@ -438,8 +472,118 @@ items:
           override: false
         effects: []
         range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
           override: false
-          units: self
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 8
+            bonus: '3'
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: autocannon
+  _key: '!actors.items!THhQ3OWfLHw9GyPW.zhWwmTKS5kprVTHL'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 8VGGFrpPtVMfjN39
+  name: Data-Insertion Torpedo
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The intruder fires a torpedo at a target on its sensors (Speed 7 hexes, 6 rounds). When the torpedo enters the target’s space, it makes the following attack. Ranged Attack Roll: +6. Hit:
+        22 (4d10) Lightning damage, and the target’s sensors don’t function until the start of the intruder’s next turn. Miss: The torpedo continues to track the target but can’t make this attack again
+        until the intruder’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      yslJAi15vy8CxDzC:
+        _id: yslJAi15vy8CxDzC
+        type: attack
+        name: Data-Insertion Torpedo
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
           special: ''
         target:
           template:
@@ -457,10 +601,36 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 4
+            denomination: 10
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!THhQ3OWfLHw9GyPW.JsulPe3g32s8HK1s'
+    identifier: data-insertion-torpedo
+  _key: '!actors.items!THhQ3OWfLHw9GyPW.8VGGFrpPtVMfjN39'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -471,16 +641,16 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: oDrYXIkHOxSAB61i
-  name: The pilot is ejected in the torpedo
+- _id: L1LdFT9PKpTPLkar
+  name: Escape Torpedo
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p>If the torpedo hits, the pilot takes 8 (1d12 + 2) Bludgeoning damage and is attached to the exterior of the target until the pilot drops to 0 Hit Points or spends 5 feet of movement to detach
-        itself.</p>
+      value: '<p>Trigger: The intruder drops to 0 Hit Points. Response: The intruder makes one Data-Insertion Torpedo attack, even if it has no uses remaining. The pilot is ejected in the torpedo. If the
+        torpedo hits, the pilot takes 8 (1d12 + 2) Bludgeoning damage and is attached to the exterior of the target until the pilot drops to 0 Hit Points or spends 5 feet of movement to detach itself.</p>'
       chat: ''
     type:
       value: vehicle
@@ -494,14 +664,14 @@ items:
       value: null
       condition: ''
     activities:
-      2eKvaybFDOkyYMJn:
-        _id: 2eKvaybFDOkyYMJn
+      Fy9SWq0yvZwQmF4s:
+        _id: Fy9SWq0yvZwQmF4s
         type: utility
-        name: The pilot is ejected in the torpedo
+        name: Escape Torpedo
         activation:
           type: reaction
           value: null
-          condition: If the torpedo hits, the pilot takes 8 (1d12 + 2) Bludgeoning damage and is attached to the exterior of the target until
+          condition: 'Trigger: The intruder drops to 0 Hit Points. Response: The intruder makes one Data-Insertion Torpedo attack, even if it '
           override: false
         consumption:
           targets: []
@@ -538,8 +708,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: the-pilot-is-ejected-in-the-torpedo
-  _key: '!actors.items!THhQ3OWfLHw9GyPW.oDrYXIkHOxSAB61i'
+    identifier: escape-torpedo
+  _key: '!actors.items!THhQ3OWfLHw9GyPW.L1LdFT9PKpTPLkar'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

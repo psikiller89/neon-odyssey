@@ -313,8 +313,150 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: z6AkYxoVKEqo1ddi
-  name: EMP Missile (Front, 1/Day)
+- _id: lUWSECRNgx4qLU8q
+  name: Jamming Speed
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>If the phantom moves 4 or more hexes, attack rolls against it have Disadvantage until the start of its next turn.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: jamming-speed
+  _key: '!actors.items!atRdEteMHxu6qIwK.lUWSECRNgx4qLU8q'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: rUdl0wavD3NN8YLQ
+  name: Pinpoint Laser
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 10 (2d6 + 3) Radiant damage, and the target has Disadvantage on the next ability check it makes before the end of the phantom’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      7yusQGZEVqa0dTGG:
+        _id: 7yusQGZEVqa0dTGG
+        type: attack
+        name: Pinpoint Laser
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '3'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: pinpoint-laser
+  _key: '!actors.items!atRdEteMHxu6qIwK.rUdl0wavD3NN8YLQ'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: hPY47g7PKHOzdmVz
+  name: EMP Missile
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
@@ -336,10 +478,10 @@ items:
       value: null
       condition: ''
     activities:
-      By1Wj1quDVXSOMpP:
-        _id: By1Wj1quDVXSOMpP
-        type: utility
-        name: EMP Missile (Front, 1/Day)
+      e5sDL9R5HOaely7v:
+        _id: e5sDL9R5HOaely7v
+        type: attack
+        name: EMP Missile
         activation:
           type: action
           value: null
@@ -359,9 +501,11 @@ items:
           override: false
         effects: []
         range:
-          override: false
-          units: self
-          special: ''
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: 'Missile: on entering the target''s space'
         target:
           template:
             contiguous: false
@@ -378,10 +522,36 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '7'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 8
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: emp-missile-front-1-day
-  _key: '!actors.items!atRdEteMHxu6qIwK.z6AkYxoVKEqo1ddi'
+    identifier: emp-missile
+  _key: '!actors.items!atRdEteMHxu6qIwK.hPY47g7PKHOzdmVz'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -462,6 +632,84 @@ items:
     requirements: ''
     identifier: signal-shroud-1-day
   _key: '!actors.items!atRdEteMHxu6qIwK.UIEsnaOjOFdu70Nd'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: cEqcBZFqUEPglfgT
+  name: Afterburn
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The phantom takes the Dash action.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      dPtzcAbMz1CQDgnq:
+        _id: dPtzcAbMz1CQDgnq
+        type: utility
+        name: Afterburn
+        activation:
+          type: bonus
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: afterburn
+  _key: '!actors.items!atRdEteMHxu6qIwK.cEqcBZFqUEPglfgT'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

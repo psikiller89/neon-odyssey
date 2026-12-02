@@ -313,15 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: bA0iX8wKUb2ZYdL5
-  name: The locust makes two Scythe Claws attacks
+- _id: 5rhyUbgSLYF8VSKL
+  name: Stoking Fury
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Scythe Claws (Front). Melee Attack Roll: +5, reach 1 hex. Hit: 13 (3d6 + 3) Slashing damage, and the target’s Speed is reduced by 1 hex until the start of the locust’s next turn.</p>'
+      value: <p>While the locust is Bloodied, it has Advantage on attack rolls and saving throws.</p>
       chat: ''
     type:
       value: vehicle
@@ -334,53 +334,11 @@ items:
       type: ''
       value: null
       condition: ''
-    activities:
-      YFrGqug5ql3vOH7k:
-        _id: YFrGqug5ql3vOH7k
-        type: utility
-        name: The locust makes two Scythe Claws attacks
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
+    activities: {}
     properties: []
     requirements: ''
-    identifier: the-locust-makes-two-scythe-claws-attacks
-  _key: '!actors.items!plONSagv4vfC5Pkv.bA0iX8wKUb2ZYdL5'
+    identifier: stoking-fury
+  _key: '!actors.items!plONSagv4vfC5Pkv.5rhyUbgSLYF8VSKL'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -391,15 +349,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: vyVE5vR0KFJTmPjf
-  name: Feeding Spines (Front)
+- _id: zAMnyZbNlL1tOf4C
+  name: Multiattack
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 25 (5d8 + 3)</p>'
+      value: <p>The locust makes two Scythe Claws attacks.</p>
       chat: ''
     type:
       value: vehicle
@@ -413,10 +371,10 @@ items:
       value: null
       condition: ''
     activities:
-      OPjT9DPPo9bTUeSW:
-        _id: OPjT9DPPo9bTUeSW
+      UVLTiMPDi2ZY8r70:
+        _id: UVLTiMPDi2ZY8r70
         type: utility
-        name: Feeding Spines (Front)
+        name: Multiattack
         activation:
           type: action
           value: null
@@ -457,8 +415,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: feeding-spines-front
-  _key: '!actors.items!plONSagv4vfC5Pkv.vyVE5vR0KFJTmPjf'
+    identifier: multiattack
+  _key: '!actors.items!plONSagv4vfC5Pkv.zAMnyZbNlL1tOf4C'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -469,15 +427,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: Cughj20QAvmmEgqI
-  name: Acid damage
+- _id: r93G4SDMQhgke8By
+  name: Scythe Claws
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Enzyme Expulsion (Front, Recharge 5–6). Dexterity Saving Throw: DC 13, each starship in a 5-hex-long, 1-hex-wide Line. Failure: 19 (3d12)</p>'
+      value: '<p>Melee Attack Roll: +5, reach 1 hex. Hit: 13 (3d6 + 3) Slashing damage, and the target’s Speed is reduced by 1 hex until the start of the locust’s next turn.</p>'
       chat: ''
     type:
       value: vehicle
@@ -491,10 +449,10 @@ items:
       value: null
       condition: ''
     activities:
-      eb7lkyUnebIjJNiD:
-        _id: eb7lkyUnebIjJNiD
-        type: utility
-        name: Acid damage
+      hfj0fzgEDWGGFYoW:
+        _id: hfj0fzgEDWGGFYoW
+        type: attack
+        name: Scythe Claws
         activation:
           type: action
           value: null
@@ -514,8 +472,10 @@ items:
           override: false
         effects: []
         range:
-          override: false
-          units: self
+          units: spec
+          value: null
+          long: null
+          override: true
           special: ''
         target:
           template:
@@ -533,10 +493,36 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 6
+            bonus: '3'
+            types:
+            - slashing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: acid-damage
-  _key: '!actors.items!plONSagv4vfC5Pkv.Cughj20QAvmmEgqI'
+    identifier: scythe-claws
+  _key: '!actors.items!plONSagv4vfC5Pkv.r93G4SDMQhgke8By'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -547,17 +533,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: uotoTxkyGx1Eix15
-  name: Acid damage
+- _id: TLuUU0ZNniDCI6mM
+  name: Feeding Spines
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Success: Half damage. avantris.com/neon-survey PROGRESS INTRUDER Advance Craft of Machine Invasion Intruders are common attack vessels for the Discordant forces of Progress, deployed in
-        great numbers to initiate planetary invasions, protect carrier ships, and establish lone Eradicator Models^ in vulnerable areas. Their data-insertion torpedoes drown enemy systems in static, leaving
-        ships vulnerable to termination. Absorptive shielding can feed incoming energy blasts into the craft’s power cells, allowing an intruder to remain on the warpath, battle after battle.</p>'
+      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 25 (5d8 + 3) Acid damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -571,10 +555,119 @@ items:
       value: null
       condition: ''
     activities:
-      eb7lkyUnebIjJNiD:
-        _id: eb7lkyUnebIjJNiD
+      j9QjXL1EDw4PbzXg:
+        _id: j9QjXL1EDw4PbzXg
+        type: attack
+        name: Feeding Spines
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 5
+            denomination: 8
+            bonus: '3'
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: feeding-spines
+  _key: '!actors.items!plONSagv4vfC5Pkv.TLuUU0ZNniDCI6mM'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: CyDweJV4Uzr34nQl
+  name: Enzyme Expulsion (Front, Recharge 5–6)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Dexterity Saving Throw: DC 13, each starship in a 5-hex-long, 1-hex-wide Line. Failure: 19 (3d12) Acid damage. Success: Half damage. avantris.com/neon-survey PROGRESS INTRUDER Advance Craft
+        of Machine Invasion Intruders are common attack vessels for the Discordant forces of Progress, deployed in great numbers to initiate planetary invasions, protect carrier ships, and establish lone
+        Eradicator Models^ in vulnerable areas. Their data-insertion torpedoes drown enemy systems in static, leaving ships vulnerable to termination. Absorptive shielding can feed incoming energy blasts
+        into the craft’s power cells, allowing an intruder to remain on the warpath, battle after battle.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      EVE2pngo82nvjqL3:
+        _id: EVE2pngo82nvjqL3
         type: utility
-        name: Acid damage
+        name: Enzyme Expulsion (Front, Recharge 5–6)
         activation:
           type: action
           value: null
@@ -615,8 +708,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: acid-damage
-  _key: '!actors.items!plONSagv4vfC5Pkv.uotoTxkyGx1Eix15'
+    identifier: enzyme-expulsion-front-recharge-5-6
+  _key: '!actors.items!plONSagv4vfC5Pkv.CyDweJV4Uzr34nQl'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

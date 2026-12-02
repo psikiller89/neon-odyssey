@@ -313,15 +313,51 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: Iy2SAi3YIivrLL75
-  name: Erosive Blasters (Front)
+- _id: zrmUNq3XmIzHfE20
+  name: Entropic Field
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 18 (4d6 + 4)</p>'
+      value: <p>While the gargoyle has established pursuit of a target, that target’s Fly Speed is reduced by 1 hex until the pursuit ends.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: entropic-field
+  _key: '!actors.items!kTmCpEk6JXoAtlQt.zrmUNq3XmIzHfE20'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: Z5z9JeJjLa3sgZEA
+  name: Multiattack
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The gargoyle makes two Erosive Blasters attacks.</p>
       chat: ''
     type:
       value: vehicle
@@ -335,10 +371,10 @@ items:
       value: null
       condition: ''
     activities:
-      jS6y2enUtTEZw95H:
-        _id: jS6y2enUtTEZw95H
+      VAHQNssBq8oDz7RI:
+        _id: VAHQNssBq8oDz7RI
         type: utility
-        name: Erosive Blasters (Front)
+        name: Multiattack
         activation:
           type: action
           value: null
@@ -379,8 +415,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: erosive-blasters-front
-  _key: '!actors.items!kTmCpEk6JXoAtlQt.Iy2SAi3YIivrLL75'
+    identifier: multiattack
+  _key: '!actors.items!kTmCpEk6JXoAtlQt.Z5z9JeJjLa3sgZEA'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -391,17 +427,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: VWtjzXiHY7jBaaaY
-  name: Necrotic damage
+- _id: TVJPC1kiYAIq5ypf
+  name: Erosive Blasters
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Blackout Torpedo (Front; 2/Day). The gargoyle fires a torpedo at a target on its sensors (Speed 7 hexes, 6 rounds). When the torpedo enters the target’s space, it makes the following attack.
-        Ranged Attack Roll: +7. Hit: 27 (6d8) Cold damage, and the target can’t use Power Dice until the start of the gargoyle’s next turn. Miss: The torpedo continues to track the target but can’t make
-        this attack again until the gargoyle’s next turn.</p>'
+      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 18 (4d6 + 4) Necrotic damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -415,10 +449,10 @@ items:
       value: null
       condition: ''
     activities:
-      RW0wcOt6AvuJCm54:
-        _id: RW0wcOt6AvuJCm54
-        type: utility
-        name: Necrotic damage
+      RX1nMNQVH3rDUpa2:
+        _id: RX1nMNQVH3rDUpa2
+        type: attack
+        name: Erosive Blasters
         activation:
           type: action
           value: null
@@ -438,8 +472,118 @@ items:
           override: false
         effects: []
         range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
           override: false
-          units: self
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 4
+            denomination: 6
+            bonus: '4'
+            types:
+            - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: erosive-blasters
+  _key: '!actors.items!kTmCpEk6JXoAtlQt.TVJPC1kiYAIq5ypf'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 37m9mw36wMGrgDpz
+  name: Blackout Torpedo
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The gargoyle fires a torpedo at a target on its sensors (Speed 7 hexes, 6 rounds). When the torpedo enters the target’s space, it makes the following attack. Ranged Attack Roll: +7. Hit:
+        27 (6d8) Cold damage, and the target can’t use Power Dice until the start of the gargoyle’s next turn. Miss: The torpedo continues to track the target but can’t make this attack again until the
+        gargoyle’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      wOuWAeIvZeo3S3mS:
+        _id: wOuWAeIvZeo3S3mS
+        type: attack
+        name: Blackout Torpedo
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
           special: ''
         target:
           template:
@@ -457,10 +601,36 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '7'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 6
+            denomination: 8
+            bonus: ''
+            types:
+            - cold
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: necrotic-damage
-  _key: '!actors.items!kTmCpEk6JXoAtlQt.VWtjzXiHY7jBaaaY'
+    identifier: blackout-torpedo
+  _key: '!actors.items!kTmCpEk6JXoAtlQt.37m9mw36wMGrgDpz'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -471,16 +641,16 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: Amku4Mmhf5XJEhyX
-  name: Shield Points
+- _id: DFMnLsPlgDNwcVXk
+  name: Siphon Shields (Recharge 5–6)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Success: The target loses half as many Shield Points. Failure or Success: The gargoyle regains Shield Points equal to the amount lost. This can increase the gargoyle’s total Shield Points
-        beyond its maximum.</p>'
+      value: '<p>Constitution Saving Throw: DC 14, one starship on the gargoyle’s sensors within 5 hexes. Failure: The target loses 10 (3d6) Shield Points. Success: The target loses half as many Shield
+        Points. Failure or Success: The gargoyle regains Shield Points equal to the amount lost. This can increase the gargoyle’s total Shield Points beyond its maximum.</p>'
       chat: ''
     type:
       value: vehicle
@@ -494,10 +664,10 @@ items:
       value: null
       condition: ''
     activities:
-      Ajxqc64wAzBt5Oth:
-        _id: Ajxqc64wAzBt5Oth
+      NQqwrDMLGzjD6aDX:
+        _id: NQqwrDMLGzjD6aDX
         type: utility
-        name: Shield Points
+        name: Siphon Shields (Recharge 5–6)
         activation:
           type: bonus
           value: null
@@ -538,8 +708,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: shield-points
-  _key: '!actors.items!kTmCpEk6JXoAtlQt.Amku4Mmhf5XJEhyX'
+    identifier: siphon-shields-recharge-5-6
+  _key: '!actors.items!kTmCpEk6JXoAtlQt.DFMnLsPlgDNwcVXk'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

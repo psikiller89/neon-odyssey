@@ -313,6 +313,42 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
+- _id: ZjCAQ4mZQ8lFP0kI
+  name: Agile
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The lurker has a +10 bonus to attempt stunts.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: agile
+  _key: '!actors.items!O1gVgcOwmnPJ2t2T.ZjCAQ4mZQ8lFP0kI'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
 - _id: ChWNIFe2wMp1OXHm
   name: Existential Interference
   type: feat
@@ -350,15 +386,17 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: qJ07aDBVuFlkJzwK
-  name: Enzyme Spit
+- _id: Nk3JA5QSbQumzaZ2
+  name: Disrupting Breach
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +7, range 5/20 hexes. Hit: 31 (5d10 + 4)</p>'
+      value: '<p>Melee Attack Roll: +7, reach 1 hex. Hit: The lurker attaches to the target. The target takes 20 Force damage that ignores Shield Points, and a circular breach 5 feet wide opens in its hull.
+        While attached, the lurker moves with the target. It can detach itself by spending 1 hex of movement. The target ship can detach the lurker by taking an action to shake it free. If the target has
+        internal spaces, the lurker expels 1d3 Abyssal Snappers^ into the interior. The snappers take their turn immediately after the maw to seek out and attack any creatures crewing the target.</p>'
       chat: ''
     type:
       value: vehicle
@@ -372,9 +410,87 @@ items:
       value: null
       condition: ''
     activities:
-      XGruIxhfs3wEBD8W:
-        _id: XGruIxhfs3wEBD8W
+      RmsSwFI2Il9qAr15:
+        _id: RmsSwFI2Il9qAr15
         type: utility
+        name: Disrupting Breach
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: disrupting-breach
+  _key: '!actors.items!O1gVgcOwmnPJ2t2T.Nk3JA5QSbQumzaZ2'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: qJ07aDBVuFlkJzwK
+  name: Enzyme Spit
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +7, range 5/20 hexes. Hit: 31 (5d10 + 4) Acid damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      rhA9pb1JUfvTcCon:
+        _id: rhA9pb1JUfvTcCon
+        type: attack
         name: Enzyme Spit
         activation:
           type: action
@@ -395,9 +511,11 @@ items:
           override: false
         effects: []
         range:
-          override: false
-          units: self
-          special: ''
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
         target:
           template:
             contiguous: false
@@ -414,6 +532,32 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '7'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 5
+            denomination: 10
+            bonus: '4'
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: enzyme-spit
@@ -428,19 +572,19 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: XMbfxTmBK1QkFyJh
-  name: Acid damage
+- _id: OllDGuUK252HBaeu
+  name: Thermic Expulsion (Front, Recharge 5–6)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Thermic Expulsion (Front, Recharge 5–6). Dexterity Saving Throw: DC 15, each starship in a 5-hex-long, 1-hex-wide Line. Failure: 22 (5d8) Fire damage, and the target gains 1 Ion Exhaustion
-        level. Success: Half damage only. avantris.com/neon-survey CHEMTEK VAPORJACK Toxic Rebel Menace Vaporjacks are cheap, volatile starfighters of the Chemtek Revolution, assembled from questionably
-        obtained parts and jury-rigged chemical systems pumped through exposed piping, all pushed far beyond their intended limits. Oversized engines belch brightly colored exhaust behind hulls covered
-        in graffiti and crass insults. In a scrap, vaporjacks tear through more disciplined enemy lines with shrapnel fire and trails of corrosive vapor. Even in defeat, they go out with a bang in one last
-        act of defiance, detonating in a prismatic chemical blast meant to take as many enemies with them as possible.</p>'
+      value: '<p>Dexterity Saving Throw: DC 15, each starship in a 5-hex-long, 1-hex-wide Line. Failure: 22 (5d8) Fire damage, and the target gains 1 Ion Exhaustion level. Success: Half damage only. avantris.com/neon-survey
+        CHEMTEK VAPORJACK Toxic Rebel Menace Vaporjacks are cheap, volatile starfighters of the Chemtek Revolution, assembled from questionably obtained parts and jury-rigged chemical systems pumped through
+        exposed piping, all pushed far beyond their intended limits. Oversized engines belch brightly colored exhaust behind hulls covered in graffiti and crass insults. In a scrap, vaporjacks tear through
+        more disciplined enemy lines with shrapnel fire and trails of corrosive vapor. Even in defeat, they go out with a bang in one last act of defiance, detonating in a prismatic chemical blast meant
+        to take as many enemies with them as possible.</p>'
       chat: ''
     type:
       value: vehicle
@@ -454,10 +598,10 @@ items:
       value: null
       condition: ''
     activities:
-      paaewMOGv5X36Zki:
-        _id: paaewMOGv5X36Zki
+      9E3Kbh9EJYJLoEHm:
+        _id: 9E3Kbh9EJYJLoEHm
         type: utility
-        name: Acid damage
+        name: Thermic Expulsion (Front, Recharge 5–6)
         activation:
           type: action
           value: null
@@ -498,8 +642,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: acid-damage
-  _key: '!actors.items!O1gVgcOwmnPJ2t2T.XMbfxTmBK1QkFyJh'
+    identifier: thermic-expulsion-front-recharge-5-6
+  _key: '!actors.items!O1gVgcOwmnPJ2t2T.OllDGuUK252HBaeu'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

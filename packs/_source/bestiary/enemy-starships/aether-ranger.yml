@@ -313,15 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: N10Qhg1aqnVgrFd8
-  name: Laser Cannons (Front)
+- _id: fggstAsNfGxEto0T
+  name: Radiation Shielding
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 19 (3d10 + 3)</p>'
+      value: <p>While the ranger has at least 1 Shield Point, it and its crew have Resistance to Necrotic damage.</p>
       chat: ''
     type:
       value: vehicle
@@ -334,53 +334,11 @@ items:
       type: ''
       value: null
       condition: ''
-    activities:
-      1fi73JYSLqPPu5IA:
-        _id: 1fi73JYSLqPPu5IA
-        type: utility
-        name: Laser Cannons (Front)
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
+    activities: {}
     properties: []
     requirements: ''
-    identifier: laser-cannons-front
-  _key: '!actors.items!Vh42lBFEAcXorZlv.N10Qhg1aqnVgrFd8'
+    identifier: radiation-shielding
+  _key: '!actors.items!Vh42lBFEAcXorZlv.fggstAsNfGxEto0T'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -391,15 +349,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: IsS3YXnvRGjlLya3
-  name: Radiant damage
+- _id: gGKpOKUSxjFggRzp
+  name: Multiattack (Requires 2 Crew)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Railgun (Front, Recharge 5–6). Ranged Attack Roll: +6, 25 hexes. Hit: If the target has at least 1 Shield Point, its Shield Points are reduced by 11 (2d10). It then takes 22 (4d10)</p>'
+      value: <p>The ranger makes one attack and uses Scan Pulse.</p>
       chat: ''
     type:
       value: vehicle
@@ -413,10 +371,10 @@ items:
       value: null
       condition: ''
     activities:
-      VLDEEz7pafzuQgKV:
-        _id: VLDEEz7pafzuQgKV
+      cEMmRUNzPvvZXzq7:
+        _id: cEMmRUNzPvvZXzq7
         type: utility
-        name: Radiant damage
+        name: Multiattack (Requires 2 Crew)
         activation:
           type: action
           value: null
@@ -457,8 +415,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!Vh42lBFEAcXorZlv.IsS3YXnvRGjlLya3'
+    identifier: multiattack-requires-2-crew
+  _key: '!actors.items!Vh42lBFEAcXorZlv.gGKpOKUSxjFggRzp'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -469,16 +427,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: DPDnRc3qg46z7BwX
-  name: Piercing damage
+- _id: D8QUBdd5CVFMWLaE
+  name: Laser Cannons
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Scan Pulse. The ranger gains Blindsight with a range of 5 hexes until the start of its next turn. Each Invisible starship within sensor range is subjected to the following effect. Charisma
-        Saving Throw: DC 13. Failure: The Invisible condition ends on the target.</p>'
+      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 19 (3d10 + 3) Radiant damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -492,10 +449,116 @@ items:
       value: null
       condition: ''
     activities:
-      aK1KtPScWOBtaq1I:
-        _id: aK1KtPScWOBtaq1I
+      gEJnfVT677rvZfJj:
+        _id: gEJnfVT677rvZfJj
+        type: attack
+        name: Laser Cannons
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '3'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: laser-cannons
+  _key: '!actors.items!Vh42lBFEAcXorZlv.D8QUBdd5CVFMWLaE'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: sBeRhYideQ1LgQ8l
+  name: Railgun (Front, Recharge 5–6)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +6, 25 hexes. Hit: If the target has at least 1 Shield Point, its Shield Points are reduced by 11 (2d10). It then takes 22 (4d10) Piercing damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      y3C0a8MsT6Cv0UIS:
+        _id: y3C0a8MsT6Cv0UIS
         type: utility
-        name: Piercing damage
+        name: Railgun (Front, Recharge 5–6)
         activation:
           type: action
           value: null
@@ -536,8 +599,167 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!Vh42lBFEAcXorZlv.DPDnRc3qg46z7BwX'
+    identifier: railgun-front-recharge-5-6
+  _key: '!actors.items!Vh42lBFEAcXorZlv.sBeRhYideQ1LgQ8l'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: CjyWoabhsw4u74GN
+  name: Scan Pulse
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The ranger gains Blindsight with a range of 5 hexes until the start of its next turn. Each Invisible starship within sensor range is subjected to the following effect. Charisma Saving Throw:
+        DC 13. Failure: The Invisible condition ends on the target.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      TyAIJmHhhAZyWx1r:
+        _id: TyAIJmHhhAZyWx1r
+        type: utility
+        name: Scan Pulse
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: scan-pulse
+  _key: '!actors.items!Vh42lBFEAcXorZlv.CjyWoabhsw4u74GN'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: JvmlgkAzchFoUZLV
+  name: Damage Control (Recharge 5–6)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: The ranger takes damage. Response: The triggering damage is reduced by 11 (2d10). BLAST BRUISER Barraging Bully Blast bruisers are heavy starfighters built to provide close fire
+        support and create zones where enemy ships hesitate to advance. Rather than relying on precision, they hammer hostile formations with chaingun fire and suppression mines, while sophisticated IFF
+        (identify friend or foe) systems let them unleash devastating barrages without endangering nearby allies.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      ueQK74cm7z54BH3i:
+        _id: ueQK74cm7z54BH3i
+        type: utility
+        name: Damage Control (Recharge 5–6)
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: The ranger takes damage. Response: The triggering damage is reduced by 11 (2d10). BLAST BRUISER Barraging Bully'
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: damage-control-recharge-5-6
+  _key: '!actors.items!Vh42lBFEAcXorZlv.JvmlgkAzchFoUZLV'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

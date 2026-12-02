@@ -313,15 +313,51 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: Nln2mxPL7GgEx0cW
-  name: Radiant damage
+- _id: tJ22PPkiYJBXik8Y
+  name: Lattice Weave
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p>The target takes a –1 penalty to AC until repaired as a Mishap (Str DC 15).</p>
+      value: <p>At the start of each of its turns, the highguard regains 5 Hit Points. If the highguard takes Necrotic damage, this trait doesn’t function at the start of its next turn.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: lattice-weave
+  _key: '!actors.items!Lj0z4WvNOvqb9UJL.tJ22PPkiYJBXik8Y'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: VDsK94CuMUoewquk
+  name: Focus Beam
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 26 (4d10 + 4) Radiant damage. The target takes a –1 penalty to AC until repaired as a Mishap (Str DC 15).</p>'
       chat: ''
     type:
       value: vehicle
@@ -335,10 +371,10 @@ items:
       value: null
       condition: ''
     activities:
-      8p42j6Xq3M7X3dKW:
-        _id: 8p42j6Xq3M7X3dKW
-        type: utility
-        name: Radiant damage
+      u2xAlVUSxz0gmnnp:
+        _id: u2xAlVUSxz0gmnnp
+        type: attack
+        name: Focus Beam
         activation:
           type: action
           value: null
@@ -358,9 +394,11 @@ items:
           override: false
         effects: []
         range:
-          override: false
-          units: self
-          special: ''
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
         target:
           template:
             contiguous: false
@@ -377,10 +415,36 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 4
+            denomination: 10
+            bonus: '4'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!Lj0z4WvNOvqb9UJL.Nln2mxPL7GgEx0cW'
+    identifier: focus-beam
+  _key: '!actors.items!Lj0z4WvNOvqb9UJL.VDsK94CuMUoewquk'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -391,8 +455,8 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: k7b6rUJC2sXw7Lth
-  name: Surge Missile (Front; 2/Day)
+- _id: NRyJvkrA2a183cDH
+  name: Surge Missile
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
@@ -415,14 +479,123 @@ items:
       value: null
       condition: ''
     activities:
-      MlfPIF0yiV2cERhR:
-        _id: MlfPIF0yiV2cERhR
-        type: utility
-        name: Surge Missile (Front; 2/Day)
+      u0TXVOA5F7lZwCHx:
+        _id: u0TXVOA5F7lZwCHx
+        type: attack
+        name: Surge Missile
         activation:
           type: action
           value: null
           condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: 'Missile: on entering the target''s space'
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: surge-missile
+  _key: '!actors.items!Lj0z4WvNOvqb9UJL.NRyJvkrA2a183cDH'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: sbrnv5Nta77NpOqn
+  name: Point Defense Refractor
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: A warhead enters the highguard’s space. Response: The highguard makes one Focus Beam attack against the warhead, regardless of fire arc or the warhead’s size. avantris.com/neon-survey
+        STAR WARDEN Security Cruiser of the Space Lanes Star wardens are designed to secure solar systems, trade lanes, and other wide stretches of space without the need of a capital ship. They boast powerful
+        sensor packages to watch for unauthorized traffic, while a respectable weapons complement lets them confront most threats directly. A bow-mounted pulse wave emitter sweeps for missiles, mines, torpedoes,
+        satellites, asteroids, and any other debris obstructing their patrol routes.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      uVng3jmNBAfrdlOq:
+        _id: uVng3jmNBAfrdlOq
+        type: utility
+        name: Point Defense Refractor
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: A warhead enters the highguard’s space. Response: The highguard makes one Focus Beam attack against the warhead'
           override: false
         consumption:
           targets: []
@@ -459,8 +632,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: surge-missile-front-2-day
-  _key: '!actors.items!Lj0z4WvNOvqb9UJL.k7b6rUJC2sXw7Lth'
+    identifier: point-defense-refractor
+  _key: '!actors.items!Lj0z4WvNOvqb9UJL.sbrnv5Nta77NpOqn'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

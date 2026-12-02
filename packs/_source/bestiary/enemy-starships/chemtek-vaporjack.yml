@@ -313,17 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: N3UiCWeBtWal7E8a
-  name: Piercing damage
+- _id: iuIKRkSBQJLXUZrl
+  name: Core Detonation
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Caustic Backwash (Recharge after a Short or Long Rest). The vaporjack moves up to its Fly Speed without provoking Opportunity Attacks. As it moves, it leaves a trail of corrosive gas in
-        the spaces it passes through. The gas remains until the start of the vaporjack’s next turn, and its area is Lightly Obscured. Constitution Saving Throw: DC 12, each creature or vehicle that enters
-        the gas for the first time on a turn or starts its turn there. Failure: 10 (3d6) Acid damage, and the target takes 3 (1d6)</p>'
+      value: <p>The vaporjack explodes when it dies, spreading corrosive gas in a 1-hex Emanation originating from the vaporjack for 1 minute. Constitution Saving Throw:</p>
       chat: ''
     type:
       value: vehicle
@@ -336,53 +334,11 @@ items:
       type: ''
       value: null
       condition: ''
-    activities:
-      PgQTOUZzb5N5pfQ2:
-        _id: PgQTOUZzb5N5pfQ2
-        type: utility
-        name: Piercing damage
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
+    activities: {}
     properties: []
     requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!lhS460PQGKh0fKUF.N3UiCWeBtWal7E8a'
+    identifier: core-detonation
+  _key: '!actors.items!lhS460PQGKh0fKUF.iuIKRkSBQJLXUZrl'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -393,18 +349,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: wYLyOMEY5ECiZSmB
-  name: Acid damage at the end of its next turn
+- _id: OjJYQl6kcvjfJsH4
+  name: Shrapnel Cannons
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Success: Half the initial damage only. avantris.com/neon-survey CHEMTEK SMOGRUNNER Alchemical Hauler of the Revolution Smogrunners are rugged Chemtek haulers built to carry chemicals, supplies,
-        and revolutionaries toward whatever target has been marked for demolition. Typically retrofitted from civilian transports and modified well beyond their original purpose, their hulls are covered
-        in bright paint, chemical reservoirs, and symbols of defiance. Pressurized cannons and caustic explosives can slow combatants and pursuers alike, while a crew desperate to escape can dump volatile
-        compounds straight into the engines for one last burst of speed before slipping away to fight another day.</p>'
+      value: '<p>Ranged Attack Roll: +4, range 4/16 hexes. Hit: 11 (2d8 + 2) Piercing damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -418,10 +371,121 @@ items:
       value: null
       condition: ''
     activities:
-      Tie4dKAw9u0TsuNv:
-        _id: Tie4dKAw9u0TsuNv
+      RouJkNf2NgY6sEDD:
+        _id: RouJkNf2NgY6sEDD
+        type: attack
+        name: Shrapnel Cannons
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2000'
+          long: '8000'
+          override: true
+          special: 4/16 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '4'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 8
+            bonus: '2'
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: shrapnel-cannons
+  _key: '!actors.items!lhS460PQGKh0fKUF.OjJYQl6kcvjfJsH4'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: YsxZSw295sjdJWDj
+  name: Caustic Backwash (Recharge after a Short or Long Rest)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The vaporjack moves up to its Fly Speed without provoking Opportunity Attacks. As it moves, it leaves a trail of corrosive gas in the spaces it passes through. The gas remains until the
+        start of the vaporjack’s next turn, and its area is Lightly Obscured. Constitution Saving Throw: DC 12, each creature or vehicle that enters the gas for the first time on a turn or starts its turn
+        there. Failure: 10 (3d6) Acid damage, and the target takes 3 (1d6) Acid damage at the end of its next turn. Success: Half the initial damage only. avantris.com/neon-survey CHEMTEK SMOGRUNNER Alchemical
+        Hauler of the Revolution Smogrunners are rugged Chemtek haulers built to carry chemicals, supplies, and revolutionaries toward whatever target has been marked for demolition. Typically retrofitted
+        from civilian transports and modified well beyond their original purpose, their hulls are covered in bright paint, chemical reservoirs, and symbols of defiance. Pressurized cannons and caustic explosives
+        can slow combatants and pursuers alike, while a crew desperate to escape can dump volatile compounds straight into the engines for one last burst of speed before slipping away to fight another day.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      qzWUiLxUJRnErnud:
+        _id: qzWUiLxUJRnErnud
         type: utility
-        name: Acid damage at the end of its next turn
+        name: Caustic Backwash (Recharge after a Short or Long Rest)
         activation:
           type: action
           value: null
@@ -462,8 +526,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: acid-damage-at-the-end-of-its-next-turn
-  _key: '!actors.items!lhS460PQGKh0fKUF.wYLyOMEY5ECiZSmB'
+    identifier: caustic-backwash-recharge-after-a-short-or-long-rest
+  _key: '!actors.items!lhS460PQGKh0fKUF.YsxZSw295sjdJWDj'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

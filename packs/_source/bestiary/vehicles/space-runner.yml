@@ -313,15 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: mgmpdh25D8TbmZQq
-  name: Radiant damage
+- _id: C2eugsa21grjJQpJ
+  name: Thrust Boost
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Dorsal Laser Cannons Turret (Requires 1 Crew, Martial Weapon, All). Ranged Attack Roll: +2 plus crew’s PB, range 5/20 hexes. Hit: 18 (3d10 + 2)</p>'
+      value: <p>When the transport takes the Dash action, it increases its Fly Speed to 10 hexes until the end of the turn.</p>
       chat: ''
     type:
       value: vehicle
@@ -337,8 +337,8 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!Q7qUM6fnCHenRNYq.mgmpdh25D8TbmZQq'
+    identifier: thrust-boost
+  _key: '!actors.items!Q7qUM6fnCHenRNYq.C2eugsa21grjJQpJ'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -349,15 +349,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: zMr2PYginVSRiK0e
-  name: Radiant damage
+- _id: l2yQKvh5KwAZXwSG
+  name: Controls (Requires 1 Crew; Startup 1 Round)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ventral Laser Cannons Turret (Requires 1 Crew, Martial Weapon, All). Ranged Attack Roll: +2 plus crew’s PB, range 5/20 hexes. Hit: 18 (3d10 + 2)</p>'
+      value: <p>Pilot the transport and use the following action:</p>
       chat: ''
     type:
       value: vehicle
@@ -373,8 +373,8 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!Q7qUM6fnCHenRNYq.zMr2PYginVSRiK0e'
+    identifier: controls-requires-1-crew-startup-1-round
+  _key: '!actors.items!Q7qUM6fnCHenRNYq.l2yQKvh5KwAZXwSG'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -385,15 +385,333 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: V2Fo83JMIKYy64o3
-  name: Radiant damage
+- _id: GF2ZvZwXhlyZ3fV5
+  name: Laser Cannons
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Operations (Requires 1 Crew). Use the functions of one of the following systems: communication, engineering, sensors, or shields.</p>'
+      value: '<p>Ranged Attack Roll: +2 plus crew’s PB, range 5/20 hexes. Hit: 18 (3d10 + 2) Radiant damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      sSmib8oCX0TZ0ozt:
+        _id: sSmib8oCX0TZ0ozt
+        type: attack
+        name: Laser Cannons
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 2 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '2'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: laser-cannons
+  _key: '!actors.items!Q7qUM6fnCHenRNYq.GF2ZvZwXhlyZ3fV5'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: aN549bThoVDTI4aN
+  name: Dorsal Laser Cannons Turret
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +2 plus crew’s PB, range 5/20 hexes. Hit: 18 (3d10 + 2) Radiant damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      p28EGSL70aji3pqI:
+        _id: p28EGSL70aji3pqI
+        type: attack
+        name: Dorsal Laser Cannons Turret
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 2 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '2'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: dorsal-laser-cannons-turret
+  _key: '!actors.items!Q7qUM6fnCHenRNYq.aN549bThoVDTI4aN'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: Del1bg4nK7WpCBGa
+  name: Ventral Laser Cannons Turret
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +2 plus crew’s PB, range 5/20 hexes. Hit: 18 (3d10 + 2) Radiant damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      xvEw1lgAHSANT40C:
+        _id: xvEw1lgAHSANT40C
+        type: attack
+        name: Ventral Laser Cannons Turret
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 2 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '2'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: ventral-laser-cannons-turret
+  _key: '!actors.items!Q7qUM6fnCHenRNYq.Del1bg4nK7WpCBGa'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: T2sVNBiKpLX5iuDK
+  name: Operations (Requires 1 Crew)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Use the functions of one of the following systems: communication, engineering, sensors, or shields.</p>'
       chat: ''
     type:
       value: vehicle
@@ -409,8 +727,8 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!Q7qUM6fnCHenRNYq.V2Fo83JMIKYy64o3'
+    identifier: operations-requires-1-crew
+  _key: '!actors.items!Q7qUM6fnCHenRNYq.T2sVNBiKpLX5iuDK'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

@@ -313,15 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: uiK0mVtXEpm5A1sY
-  name: Ballista Cannons (Front)
+- _id: Xki5aZEzMVfJAq0c
+  name: Shield Cycler
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 19 (3d10 + 3)</p>'
+      value: <p>The sword regains 10 Shield Points at the start of each of its turns.</p>
       chat: ''
     type:
       value: vehicle
@@ -334,53 +334,11 @@ items:
       type: ''
       value: null
       condition: ''
-    activities:
-      aQnx4TgKhmbNniJQ:
-        _id: aQnx4TgKhmbNniJQ
-        type: utility
-        name: Ballista Cannons (Front)
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
+    activities: {}
     properties: []
     requirements: ''
-    identifier: ballista-cannons-front
-  _key: '!actors.items!iWeOGTSWK0bVljrO.uiK0mVtXEpm5A1sY'
+    identifier: shield-cycler
+  _key: '!actors.items!iWeOGTSWK0bVljrO.Xki5aZEzMVfJAq0c'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -391,16 +349,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: SjWbXkOY2KAIvngD
-  name: Piercing damage
+- _id: wKtDOPSl6nu3MRwq
+  name: Multiattack (Requires 2 Crew)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Pilum Missile (Front; 1/Day). The sword fires a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack.
-        Ranged Attack Roll: +7. Hit: The target loses 11 (2d10) Shield Points, then takes 16 (3d10)</p>'
+      value: <p>The sword makes one attack and uses Focused Sweep.</p>
       chat: ''
     type:
       value: vehicle
@@ -414,10 +371,10 @@ items:
       value: null
       condition: ''
     activities:
-      J7cJAoyiC2vxgPf0:
-        _id: J7cJAoyiC2vxgPf0
+      J9oBpvoRXoDWU7As:
+        _id: J9oBpvoRXoDWU7As
         type: utility
-        name: Piercing damage
+        name: Multiattack (Requires 2 Crew)
         activation:
           type: action
           value: null
@@ -458,8 +415,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!iWeOGTSWK0bVljrO.SjWbXkOY2KAIvngD'
+    identifier: multiattack-requires-2-crew
+  _key: '!actors.items!iWeOGTSWK0bVljrO.wKtDOPSl6nu3MRwq'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -470,15 +427,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: tuPRzgpL8PCBM9fD
-  name: Force damage
+- _id: q7RfemtqUrqsASI2
+  name: Ballista Cannons
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Miss: The missile continues to track the target but can’t make this attack again until the sword’s next turn.</p>'
+      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 19 (3d10 + 3) Piercing damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -492,10 +449,117 @@ items:
       value: null
       condition: ''
     activities:
-      tqHZIjzeGluzqSoD:
-        _id: tqHZIjzeGluzqSoD
+      tczNhHaOK00Sue08:
+        _id: tczNhHaOK00Sue08
+        type: attack
+        name: Ballista Cannons
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '3'
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: ballista-cannons
+  _key: '!actors.items!iWeOGTSWK0bVljrO.q7RfemtqUrqsASI2'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: pZRrxf3eD9OmCbyF
+  name: Pilum Missile (Front; 1/Day)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The sword fires a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack. Ranged Attack Roll: +7. Hit: The
+        target loses 11 (2d10) Shield Points, then takes 16 (3d10) Force damage. Miss: The missile continues to track the target but can’t make this attack again until the sword’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      vkdllRd6esbju3rR:
+        _id: vkdllRd6esbju3rR
         type: utility
-        name: Force damage
+        name: Pilum Missile (Front; 1/Day)
         activation:
           type: action
           value: null
@@ -536,8 +600,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: force-damage
-  _key: '!actors.items!iWeOGTSWK0bVljrO.tuPRzgpL8PCBM9fD'
+    identifier: pilum-missile-front-1-day
+  _key: '!actors.items!iWeOGTSWK0bVljrO.pZRrxf3eD9OmCbyF'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -616,6 +680,87 @@ items:
     requirements: ''
     identifier: focused-sweep
   _key: '!actors.items!iWeOGTSWK0bVljrO.iRXarPoHZvvfDUG9'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: W4DpbqMOMXLvWEZI
+  name: Defensive Roll
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: The sword takes damage. Response: The triggering damage is reduced by 5 (1d10). avantris.com/neon-survey CAVALON LANCE Elite Imperial Spearhead The lance is the decorated elite
+        among Cavalon starfighters, entrusted to seasoned pilots expected to shatter enemy lines and hold critical positions against any foe. Built around a devastating particle beam that draws directly
+        from its defensive systems, the lance is reinforced with a heavily plated frame and sophisticated shield controls that let its pilot rapidly brace against incoming fire. Though deadly at range,
+        lance pilots have earned the reputation for charging headlong into the enemy, scattering pursuers and breaking formations before lining up the perfect shot.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      CFPikHQpDWapHfGW:
+        _id: CFPikHQpDWapHfGW
+        type: utility
+        name: Defensive Roll
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: The sword takes damage. Response: The triggering damage is reduced by 5 (1d10). avantris.com/neon-survey CAVALO'
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: defensive-roll
+  _key: '!actors.items!iWeOGTSWK0bVljrO.W4DpbqMOMXLvWEZI'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

@@ -313,19 +313,51 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: mf5n0TOXgVcCRKND
-  name: Acid damage
+- _id: Y1JtmcOU1lTAcfYR
+  name: Overcharged Shields
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Flak Missile (1/Day). The marauder launches a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack. Ranged
-        Attack Roll: +7. Hit: 16 (3d10) Piercing damage, and the target takes a –1 penalty to AC until repaired as a Mishap (Str DC 13). Miss: The missile continues to track the target but can’t make this
-        attack again until the marauder’s next turn. avantris.com/neon-survey BLOODFLEET WRECKER Storm-Forged Plunderer Wreckers are powerhouse attack craft of the Bloodfleet that are sturdy enough to plunge
-        straight through plasma storms and incoming fire in pursuit of their prey. Once their plasma- charged weapons reduce enemy vessels to drifting wrecks of ionized metal, the pirates close in to plunder
-        what remains. Wreckers are equally dangerous in atmosphere, where their heavy firepower can tear apart ground, sea, and air vehicles during brutal planetary raids.</p>'
+      value: <p>The marauder regains 5 Shield Points at the start of each of its turns. If the marauder takes Fire or Lightning damage, this trait doesn’t function at the start of its next turn.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: overcharged-shields
+  _key: '!actors.items!xhEuqaGmK49ygWWs.Y1JtmcOU1lTAcfYR'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: SI4oiAwOkCfj2ImG
+  name: Caustic Blaster
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 14 (2d10 + 3) Acid damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -339,10 +371,10 @@ items:
       value: null
       condition: ''
     activities:
-      bE6qfZeIiT6i3j5v:
-        _id: bE6qfZeIiT6i3j5v
-        type: utility
-        name: Acid damage
+      Vuj1EktXve3Wvzn5:
+        _id: Vuj1EktXve3Wvzn5
+        type: attack
+        name: Caustic Blaster
         activation:
           type: action
           value: null
@@ -362,9 +394,11 @@ items:
           override: false
         effects: []
         range:
-          override: false
-          units: self
-          special: ''
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
         target:
           template:
             contiguous: false
@@ -381,10 +415,146 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 10
+            bonus: '3'
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: acid-damage
-  _key: '!actors.items!xhEuqaGmK49ygWWs.mf5n0TOXgVcCRKND'
+    identifier: caustic-blaster
+  _key: '!actors.items!xhEuqaGmK49ygWWs.SI4oiAwOkCfj2ImG'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: i5n0cVkeCEACZuP5
+  name: Flak Missile
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The marauder launches a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack. Ranged Attack Roll: +7.
+        Hit: 16 (3d10) Piercing damage, and the target takes a –1 penalty to AC until repaired as a Mishap (Str DC 13). Miss: The missile continues to track the target but can’t make this attack again until
+        the marauder’s next turn. avantris.com/neon-survey BLOODFLEET WRECKER Storm-Forged Plunderer Wreckers are powerhouse attack craft of the Bloodfleet that are sturdy enough to plunge straight through
+        plasma storms and incoming fire in pursuit of their prey. Once their plasma- charged weapons reduce enemy vessels to drifting wrecks of ionized metal, the pirates close in to plunder what remains.
+        Wreckers are equally dangerous in atmosphere, where their heavy firepower can tear apart ground, sea, and air vehicles during brutal planetary raids.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      z5vRSWV9laAl4E2R:
+        _id: z5vRSWV9laAl4E2R
+        type: attack
+        name: Flak Missile
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: 'Missile: on entering the target''s space'
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '7'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: flak-missile
+  _key: '!actors.items!xhEuqaGmK49ygWWs.i5n0cVkeCEACZuP5'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

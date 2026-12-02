@@ -313,15 +313,52 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: VlGd1KnhiOYUh2Cw
-  name: Piercing damage
+- _id: NHuqjdL8y39gS4R0
+  name: Agile Maneuvering
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p>Until the start of the forerunner’s next turn, the target can’t benefit from the Invisible condition, and attack rolls against it have Advantage.</p>
+      value: <p>The forerunner has a +8 bonus to attempt stunts.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: agile-maneuvering
+  _key: '!actors.items!6jfuCND0Ra4VdQH3.NHuqjdL8y39gS4R0'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: N6mTFiFnO3m7DLIX
+  name: Sliver Cannon
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 22 (4d8 + 4) Piercing damage. Until the start of the forerunner’s next turn, the target can’t benefit from the Invisible condition, and attack
+        rolls against it have Advantage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -335,10 +372,10 @@ items:
       value: null
       condition: ''
     activities:
-      GzfKGJ1YF4mMzJRM:
-        _id: GzfKGJ1YF4mMzJRM
-        type: utility
-        name: Piercing damage
+      9oL4Ao0OU9J6ijeP:
+        _id: 9oL4Ao0OU9J6ijeP
+        type: attack
+        name: Sliver Cannon
         activation:
           type: action
           value: null
@@ -358,9 +395,11 @@ items:
           override: false
         effects: []
         range:
-          override: false
-          units: self
-          special: ''
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
         target:
           template:
             contiguous: false
@@ -377,10 +416,36 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 4
+            denomination: 8
+            bonus: '4'
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!6jfuCND0Ra4VdQH3.VlGd1KnhiOYUh2Cw'
+    identifier: sliver-cannon
+  _key: '!actors.items!6jfuCND0Ra4VdQH3.N6mTFiFnO3m7DLIX'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -461,6 +526,87 @@ items:
     requirements: ''
     identifier: crystal-mine-all-2-day
   _key: '!actors.items!6jfuCND0Ra4VdQH3.PW9uz27NfhycVTte'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: Wn9hBH5K7plkAP57
+  name: Photon Drive
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The forerunner takes the Dash action. avantris.com/neon-survey SAUROK HIGHGUARD Proud Shield of Dynastic Might Highguards comprise the steadfast backbone of the Saurok Dynasty’s navy, armored
+        in intricate gemtech lattices that refract hostile laser fire and make them formidable threats to the starfighters of most opposing forces. Their focused crystal beam weaponry can vaporize hull
+        armor, steadily wearing down anything that challenges their warhost. The pilots who fly highguards into battle are typically proud warriors who regard their duty with grave reverence and see their
+        vessels as worthy instruments of the Dynasty’s ancient supremacy.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      CE5Yna0HACSogd5m:
+        _id: CE5Yna0HACSogd5m
+        type: utility
+        name: Photon Drive
+        activation:
+          type: bonus
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: photon-drive
+  _key: '!actors.items!6jfuCND0Ra4VdQH3.Wn9hBH5K7plkAP57'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

@@ -313,6 +313,43 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
+- _id: k2QnnP5wRfyat6hX
+  name: Distress Signal
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The leviathan broadcasts a scrambled transmission that resembles a distress signal, with a range of 100 hexes. A creature can discern the signal’s true nature with a successful DC 20 Intelligence
+        (Investigation) check. The leviathan can suppress or resume this trait on its turn (no action required).</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: distress-signal
+  _key: '!actors.items!pzPRjr1deeSy96w5.k2QnnP5wRfyat6hX'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
 - _id: iSAFCpBHbbQ6ih56
   name: Reactive
   type: feat
@@ -349,15 +386,16 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: SPLf4fvf1ik1Wpfz
-  name: Steel-Crushing Bite (Front)
+- _id: QsE3Q5ewOfRMiJtF
+  name: Multiattack
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +9, reach 1 hex. Hit: 18 (2d12 + 5)</p>'
+      value: <p>The leviathan makes one Steel-Crushing Bite attack and one Ionic Blast attack. It can replace the Ionic Blast attack with a use of Lure Flare if available. If no targets are in its front
+        arc, it makes two Fin attacks that can’t attack the same target.</p>
       chat: ''
     type:
       value: vehicle
@@ -371,10 +409,10 @@ items:
       value: null
       condition: ''
     activities:
-      0UDour3y2s9SVCWT:
-        _id: 0UDour3y2s9SVCWT
+      0coUf4f0Roo5Dcv0:
+        _id: 0coUf4f0Roo5Dcv0
         type: utility
-        name: Steel-Crushing Bite (Front)
+        name: Multiattack
         activation:
           type: action
           value: null
@@ -415,8 +453,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: steel-crushing-bite-front
-  _key: '!actors.items!pzPRjr1deeSy96w5.SPLf4fvf1ik1Wpfz'
+    identifier: multiattack
+  _key: '!actors.items!pzPRjr1deeSy96w5.QsE3Q5ewOfRMiJtF'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -427,15 +465,16 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: D7nCW1XkficITdD9
-  name: Piercing damage
+- _id: 6eD4oq0Gsacn4IC9
+  name: Steel-Crushing Bite
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p>If the target is a Small or smaller starship, it has the Grappled condition (escape DC 15), and it has the Restrained condition until the grapple ends.</p>
+      value: '<p>Melee Attack Roll: +9, reach 1 hex. Hit: 18 (2d12 + 5) Piercing damage. If the target is a Small or smaller starship, it has the Grappled condition (escape DC 15), and it has the Restrained
+        condition until the grapple ends.</p>'
       chat: ''
     type:
       value: vehicle
@@ -449,10 +488,10 @@ items:
       value: null
       condition: ''
     activities:
-      1mTf92VaYSMn2FV0:
-        _id: 1mTf92VaYSMn2FV0
-        type: utility
-        name: Piercing damage
+      GQQe6oVje8i9FVwW:
+        _id: GQQe6oVje8i9FVwW
+        type: attack
+        name: Steel-Crushing Bite
         activation:
           type: action
           value: null
@@ -472,8 +511,10 @@ items:
           override: false
         effects: []
         range:
-          override: false
-          units: self
+          units: spec
+          value: null
+          long: null
+          override: true
           special: ''
         target:
           template:
@@ -491,10 +532,36 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '9'
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 12
+            bonus: '5'
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!pzPRjr1deeSy96w5.D7nCW1XkficITdD9'
+    identifier: steel-crushing-bite
+  _key: '!actors.items!pzPRjr1deeSy96w5.6eD4oq0Gsacn4IC9'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -505,8 +572,8 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: 2rXXQd5ja4DRZRvU
-  name: Fin (Left or Right)
+- _id: 6018If1SMPJJ4DRU
+  name: Fin
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
@@ -527,12 +594,122 @@ items:
       value: null
       condition: ''
     activities:
-      fgjl3U91LSAIHXWA:
-        _id: fgjl3U91LSAIHXWA
-        type: utility
-        name: Fin (Left or Right)
+      16FoM67TSiuEgAuC:
+        _id: 16FoM67TSiuEgAuC
+        type: attack
+        name: Fin
         activation:
           type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '9'
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 4
+            denomination: 10
+            bonus: '5'
+            types:
+            - slashing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: fin
+  _key: '!actors.items!pzPRjr1deeSy96w5.6018If1SMPJJ4DRU'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: qtEHAAQECtVxDNM2
+  name: Swallow
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Strength Saving Throw: DC 17, one Small or smaller starship Grappled by the leviathan (it can have up to three ships swallowed at a time). Failure: The target is swallowed by the leviathan,
+        and the Grappled condition ends. A swallowed vehicle has the Blinded and Restrained conditions, has Total Cover against attacks and other effects outside the leviathan, and takes 17 (5d6) Acid damage
+        at the start of each of the leviathan’s turns. If the leviathan takes 30 damage or more on a single turn from a vehicle inside it, the leviathan must succeed on a DC 18 Constitution saving throw
+        at the end of that turn or regurgitate all swallowed vehicles, each of which falls in a space within 1 hex of the leviathan. If the leviathan dies, any swallowed vehicle no longer has the Restrained
+        condition and can escape from the corpse using 5 hexes of movement.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      r42imhlJr2T4ip54:
+        _id: r42imhlJr2T4ip54
+        type: utility
+        name: Swallow
+        activation:
+          type: bonus
           value: null
           condition: ''
           override: false
@@ -571,8 +748,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: fin-left-or-right
-  _key: '!actors.items!pzPRjr1deeSy96w5.2rXXQd5ja4DRZRvU'
+    identifier: swallow
+  _key: '!actors.items!pzPRjr1deeSy96w5.qtEHAAQECtVxDNM2'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

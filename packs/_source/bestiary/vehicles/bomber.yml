@@ -313,6 +313,44 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
+- _id: umchv2qKE9X4BDlq
+  name: Electronic Countermeasures
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>Once on the bomber’s turn, the pilot can toggle this trait on or off (no action required). While active, warheads have Disadvantage on attack rolls against the bomber and other starships
+        within 5 hexes of it. When it turns on, the pilot can choose up to five starships of its choice on the bomber’s sensors. Warheads fired by the chosen starships ignore this trait. This trait doesn’t
+        function if the bomber’s sensors are disabled.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: electronic-countermeasures
+  _key: '!actors.items!iqKt07M2xh8SZX7L.umchv2qKE9X4BDlq'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
 - _id: SAm6xaJMmNXn2hKB
   name: Heavy Capacitors
   type: feat
@@ -349,17 +387,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: YrZcpurtNaQN8sMJ
-  name: Radiant damage
+- _id: sGzIi6QaTNXFamwA
+  name: Controls (Requires 1 Crew)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Breach Torpedo (Martial Weapon, Front; 8 Torpedoes). The bomber launches a torpedo at a target on its sensors (Speed 5 hexes, 6 rounds). When the torpedo enters the target’s space, it makes
-        the following attack. Ranged Attack Roll: +5 (with Advantage against a Large or larger starship). Hit: 27 (5d10) Force damage, and the target suffers a mishap in addition to any caused by the damage
-        taken. Miss: The torpedo continues to track the target but can’t make this attack again until the bomber’s next turn.</p>'
+      value: <p>Pilot the bomber or use one of the following actions:</p>
       chat: ''
     type:
       value: vehicle
@@ -375,8 +411,222 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!iqKt07M2xh8SZX7L.YrZcpurtNaQN8sMJ'
+    identifier: controls-requires-1-crew
+  _key: '!actors.items!iqKt07M2xh8SZX7L.sGzIi6QaTNXFamwA'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: IU1lfNpNNBLMqC9x
+  name: Laser Blaster
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +3 plus crew’s PB, range 5/20 hexes. Hit: 8 (1d10 + 3) Radiant damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      wizj5clxuzGCt6wD:
+        _id: wizj5clxuzGCt6wD
+        type: attack
+        name: Laser Blaster
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 3 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 10
+            bonus: '3'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: laser-blaster
+  _key: '!actors.items!iqKt07M2xh8SZX7L.IU1lfNpNNBLMqC9x'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: paR80wey1vdJIY9B
+  name: Breach Torpedo
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The bomber launches a torpedo at a target on its sensors (Speed 5 hexes, 6 rounds). When the torpedo enters the target’s space, it makes the following attack. Ranged Attack Roll: +5 (with
+        Advantage against a Large or larger starship). Hit: 27 (5d10) Force damage, and the target suffers a mishap in addition to any caused by the damage taken. Miss: The torpedo continues to track the
+        target but can’t make this attack again until the bomber’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      BkVXI5AccBZ2sqBz:
+        _id: BkVXI5AccBZ2sqBz
+        type: attack
+        name: Breach Torpedo
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 5
+            denomination: 10
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: breach-torpedo
+  _key: '!actors.items!iqKt07M2xh8SZX7L.paR80wey1vdJIY9B'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

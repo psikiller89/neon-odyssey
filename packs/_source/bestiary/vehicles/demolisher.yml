@@ -313,6 +313,42 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
+- _id: SBtll0Kh1LLIHRDb
+  name: Overcharged Capacitors
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The demolisher uses Strength instead of Dexterity for the attack rolls and damage rolls of ranged attacks.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: overcharged-capacitors
+  _key: '!actors.items!bPwmjXUMEM4x6Ex6.SBtll0Kh1LLIHRDb'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
 - _id: lSvXxmrTMsxwvOyX
   name: Quick Pivot
   type: feat
@@ -350,17 +386,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: ht9oSzBbHeNuZ4t1
-  name: Lightning damage
+- _id: nxXKisVvA7nA3nm1
+  name: Controls (Requires 1 Crew)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p>If the target is a Gargantuan object or creature, the demolisher attaches to it. While attached, when the target moves, the demolisher moves with it, and the demolisher can’t make Mag Thresher
-        attacks against another target. The demolisher can detach itself by spending 1 hex of movement. The target can detach the demolisher by taking an action and succeeding on a Strength saving throw
-        (DC 11 plus the demolisher pilot’s PB).</p>
+      value: <p>Pilot the demolisher and use one of the following actions:</p>
       chat: ''
     type:
       value: vehicle
@@ -376,8 +410,8 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: lightning-damage
-  _key: '!actors.items!bPwmjXUMEM4x6Ex6.ht9oSzBbHeNuZ4t1'
+    identifier: controls-requires-1-crew
+  _key: '!actors.items!bPwmjXUMEM4x6Ex6.nxXKisVvA7nA3nm1'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -388,15 +422,17 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: 2J7pOOiE2d7LifWe
-  name: Pulse Blaster (Martial Weapon, Front)
+- _id: r0R0biSDjoeXuoWV
+  name: Mag Thresher
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +3 plus crew’s PB, range 5/20 hexes (100/400 ft.). Hit: 19 (3d10 + 3)</p>'
+      value: '<p>Melee Attack Roll: +3 plus crew’s PB, reach 1 hexes (20 ft.). Hit: 19 (3d10 + 3) Lightning damage. If the target is a Gargantuan object or creature, the demolisher attaches to it. While
+        attached, when the target moves, the demolisher moves with it, and the demolisher can’t make Mag Thresher attacks against another target. The demolisher can detach itself by spending 1 hex of movement.
+        The target can detach the demolisher by taking an action and succeeding on a Strength saving throw (DC 11 plus the demolisher pilot’s PB).</p>'
       chat: ''
     type:
       value: vehicle
@@ -409,11 +445,81 @@ items:
       type: ''
       value: null
       condition: ''
-    activities: {}
+    activities:
+      ggpeZHFuu1ei4jbA:
+        _id: ggpeZHFuu1ei4jbA
+        type: attack
+        name: Mag Thresher
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 3 + @prof
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '3'
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: pulse-blaster-martial-weapon-front
-  _key: '!actors.items!bPwmjXUMEM4x6Ex6.2J7pOOiE2d7LifWe'
+    identifier: mag-thresher
+  _key: '!actors.items!bPwmjXUMEM4x6Ex6.r0R0biSDjoeXuoWV'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -424,17 +530,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: 9s9qQhixTwCRfmiA
-  name: Thunder damage
+- _id: bXgoTqp0uge0Wpgq
+  name: Pulse Blaster
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Flak Charge Launcher (Martial Weapon, Front; 6 Charges). The demolisher launches a charge at a hex within 20 hexes (400 ft.). The target’s space and a 1-hex Emanation (20-foot Emanation)
-        originating from it are filled with a flak cloud until the start of the demolisher’s next turn. The cloud is Difficult Terrain, and a starship that moves into or within the cloud at a Speed faster
-        than 1 hex is subjected to the following effect. Dexterity Saving Throw: DC 15. Failure: 22 (4d10)</p>'
+      value: '<p>Ranged Attack Roll: +3 plus crew’s PB, range 5/20 hexes (100/400 ft.). Hit: 19 (3d10 + 3) Thunder damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -447,11 +551,81 @@ items:
       type: ''
       value: null
       condition: ''
-    activities: {}
+    activities:
+      qeA3DU8UsOtgytGd:
+        _id: qeA3DU8UsOtgytGd
+        type: attack
+        name: Pulse Blaster
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 3 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '3'
+            types:
+            - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: thunder-damage
-  _key: '!actors.items!bPwmjXUMEM4x6Ex6.9s9qQhixTwCRfmiA'
+    identifier: pulse-blaster
+  _key: '!actors.items!bPwmjXUMEM4x6Ex6.bXgoTqp0uge0Wpgq'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -462,19 +636,21 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: KgZedQ5sBWXB6Vk3
-  name: Piercing damage
+- _id: svZqGqpJ1LoY10dB
+  name: Flak Charge Launcher (Martial Weapon, Front; 6 Charges)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Success: Half damage. avantris.com/neon-survey TRANSPORTS Stat blocks for transports are presented here. SPACE RUNNER SPACE RUNNER New: $500,000; Used: $125,000 Space runners make up the
-        bulk of spacefaring vessels, from cargo ships to small passenger transports, to general- purpose craft favored by outrunners, traders, spacers, smugglers, and pirates. STAR FREIGHTER STAR FREIGHTER
-        New: $750,000; Used: $187,500 Star freighters are among the largest vessels not classified as capital ships. They are commonly used to transport bulk cargo payloads or smaller starships and other
-        vehicles. A few are refitted with hangar facilities, allowing them to launch smaller ships into service and house them between missions. Other models trade hold space for greatly expanded passenger
-        capacity.</p>'
+      value: '<p>The demolisher launches a charge at a hex within 20 hexes (400 ft.). The target’s space and a 1-hex Emanation (20-foot Emanation) originating from it are filled with a flak cloud until
+        the start of the demolisher’s next turn. The cloud is Difficult Terrain, and a starship that moves into or within the cloud at a Speed faster than 1 hex is subjected to the following effect. Dexterity
+        Saving Throw: DC 15. Failure: 22 (4d10) Piercing damage. Success: Half damage. avantris.com/neon-survey TRANSPORTS Stat blocks for transports are presented here. SPACE RUNNER SPACE RUNNER New: $500,000;
+        Used: $125,000 Space runners make up the bulk of spacefaring vessels, from cargo ships to small passenger transports, to general- purpose craft favored by outrunners, traders, spacers, smugglers,
+        and pirates. STAR FREIGHTER STAR FREIGHTER New: $750,000; Used: $187,500 Star freighters are among the largest vessels not classified as capital ships. They are commonly used to transport bulk cargo
+        payloads or smaller starships and other vehicles. A few are refitted with hangar facilities, allowing them to launch smaller ships into service and house them between missions. Other models trade
+        hold space for greatly expanded passenger capacity.</p>'
       chat: ''
     type:
       value: vehicle
@@ -490,8 +666,8 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!bPwmjXUMEM4x6Ex6.KgZedQ5sBWXB6Vk3'
+    identifier: flak-charge-launcher-martial-weapon-front-6-charges
+  _key: '!actors.items!bPwmjXUMEM4x6Ex6.svZqGqpJ1LoY10dB'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

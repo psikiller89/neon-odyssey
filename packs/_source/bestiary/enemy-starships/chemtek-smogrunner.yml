@@ -313,15 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: Cwrg40cLhla6Bc3O
-  name: Plasma Turret (All)
+- _id: 189Ukfwm9GlEyZa7
+  name: Multiattack (Requires 3 Crew)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 10 (2d6 + 3)</p>'
+      value: <p>The smogrunner makes two Plasma Turret attacks and two Pressurized Siege Cannon attacks. It can replace two Plasma Turret attacks with a use of Caustic Missile.</p>
       chat: ''
     type:
       value: vehicle
@@ -335,10 +335,10 @@ items:
       value: null
       condition: ''
     activities:
-      xXWBTW2wnU1IiR2Z:
-        _id: xXWBTW2wnU1IiR2Z
+      tCWtoEdK88HMOrzV:
+        _id: tCWtoEdK88HMOrzV
         type: utility
-        name: Plasma Turret (All)
+        name: Multiattack (Requires 3 Crew)
         activation:
           type: action
           value: null
@@ -379,8 +379,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: plasma-turret-all
-  _key: '!actors.items!AnOJHKZjwVGtaHhJ.Cwrg40cLhla6Bc3O'
+    identifier: multiattack-requires-3-crew
+  _key: '!actors.items!AnOJHKZjwVGtaHhJ.189Ukfwm9GlEyZa7'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -391,15 +391,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: LmvOHifn6Q9b3iv5
-  name: Lightning damage
+- _id: ShOhcUTevWV39AnW
+  name: Plasma Turret
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Pressurized Siege Cannon (Front). Ranged Attack Roll: +6, range 5/20 hexes. Hit: 21 (4d8 + 3)</p>'
+      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 10 (2d6 + 3) Lightning damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -413,10 +413,10 @@ items:
       value: null
       condition: ''
     activities:
-      UcwA7OhhIw2NmGON:
-        _id: UcwA7OhhIw2NmGON
-        type: utility
-        name: Lightning damage
+      kdXvDxDKgH1j7w5k:
+        _id: kdXvDxDKgH1j7w5k
+        type: attack
+        name: Plasma Turret
         activation:
           type: action
           value: null
@@ -436,9 +436,11 @@ items:
           override: false
         effects: []
         range:
-          override: false
-          units: self
-          special: ''
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
         target:
           template:
             contiguous: false
@@ -455,10 +457,36 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '3'
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: lightning-damage
-  _key: '!actors.items!AnOJHKZjwVGtaHhJ.LmvOHifn6Q9b3iv5'
+    identifier: plasma-turret
+  _key: '!actors.items!AnOJHKZjwVGtaHhJ.ShOhcUTevWV39AnW'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -469,16 +497,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: njIaH78witx8ePMl
-  name: Acid damage
+- _id: woNt4VRx3BwyGe0b
+  name: Pressurized Siege Cannon
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Caustic Missile (Front; 4/Day). The smogrunner fires a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack.
-        Ranged Attack Roll: +7. Hit: 22 (4d10)</p>'
+      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 21 (4d8 + 3) Acid damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -492,10 +519,10 @@ items:
       value: null
       condition: ''
     activities:
-      3LTcQ2T1hHKvb6Yh:
-        _id: 3LTcQ2T1hHKvb6Yh
-        type: utility
-        name: Acid damage
+      n8kqBuhPgWXWkbxP:
+        _id: n8kqBuhPgWXWkbxP
+        type: attack
+        name: Pressurized Siege Cannon
         activation:
           type: action
           value: null
@@ -515,9 +542,11 @@ items:
           override: false
         effects: []
         range:
-          override: false
-          units: self
-          special: ''
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
         target:
           template:
             contiguous: false
@@ -534,10 +563,36 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 4
+            denomination: 8
+            bonus: '3'
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: acid-damage
-  _key: '!actors.items!AnOJHKZjwVGtaHhJ.njIaH78witx8ePMl'
+    identifier: pressurized-siege-cannon
+  _key: '!actors.items!AnOJHKZjwVGtaHhJ.woNt4VRx3BwyGe0b'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -548,16 +603,17 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: Jgbiev1uX8sTkkza
-  name: Acid damage
+- _id: DBTeTmGPYz4iHyyd
+  name: Caustic Missile
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>If the target is a vehicle, its Speed is reduced by 2 hexes . The target can make a DC 13 Constitution saving throw at the end of each of its turns, ending the effect on itself on a success.
-        After 1 minute, it succeeds automatically. Miss: The missile continues to track the target but can’t make this attack again until the smogrunner’s next turn.</p>'
+      value: '<p>The smogrunner fires a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack. Ranged Attack Roll: +7. Hit:
+        22 (4d10) Acid damage. If the target is a vehicle, its Speed is reduced by 2 hexes . The target can make a DC 13 Constitution saving throw at the end of each of its turns, ending the effect on itself
+        on a success. After 1 minute, it succeeds automatically. Miss: The missile continues to track the target but can’t make this attack again until the smogrunner’s next turn.</p>'
       chat: ''
     type:
       value: vehicle
@@ -571,12 +627,118 @@ items:
       value: null
       condition: ''
     activities:
-      3LTcQ2T1hHKvb6Yh:
-        _id: 3LTcQ2T1hHKvb6Yh
-        type: utility
-        name: Acid damage
+      DcczxP4gIJ3LSFpM:
+        _id: DcczxP4gIJ3LSFpM
+        type: attack
+        name: Caustic Missile
         activation:
           type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: 'Missile: on entering the target''s space'
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '7'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 4
+            denomination: 10
+            bonus: ''
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: caustic-missile
+  _key: '!actors.items!AnOJHKZjwVGtaHhJ.DBTeTmGPYz4iHyyd'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: I0dGY9gHfEJI4Z6m
+  name: Unstable Booster (Recharge after a Short or Long Rest)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The smogrunner’s Speed increases by 2 hexes for 1 minute. If it suffers a Mishap while Unstable Booster is active, roll 1d10 instead of 1d20 for it.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      bwytTsu7diiNcIA5:
+        _id: bwytTsu7diiNcIA5
+        type: utility
+        name: Unstable Booster (Recharge after a Short or Long Rest)
+        activation:
+          type: bonus
           value: null
           condition: ''
           override: false
@@ -615,8 +777,90 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: acid-damage
-  _key: '!actors.items!AnOJHKZjwVGtaHhJ.Jgbiev1uX8sTkkza'
+    identifier: unstable-booster-recharge-after-a-short-or-long-rest
+  _key: '!actors.items!AnOJHKZjwVGtaHhJ.I0dGY9gHfEJI4Z6m'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: uSiumfrrp3P9p2a1
+  name: Alchemical Chaff (All, Recharge 5–6)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: The smogrunner is hit by a ranged attack. Response: The smogrunner adds 3 to its AC against that attack, possibly causing it to miss. If this causes a warhead to miss, it is destroyed.
+        avantris.com/neon-survey DEEPLIGHT LEVIATHAN Abyssal Angler of Starships Deeplight leviathans are colossal fish-like horrors of the Deep, drifting through the Abyssal Void and the darkest regions
+        of the galaxy to sate an impossible hunger to consume all matter. Each possesses luminous organs that mimic distant stars or emergency beacons, drawing in investigating vessels or curious spacefaring
+        creatures close before devouring them in an enormous maw large enough to swallow starships whole. Entire crews have vanished after answering what seemed to be a desperate call for help, leaving
+        behind only scraps of wreckage gnawed upon by swarming schools of lesser Deep.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      a7kCyQBtWUL1CmYo:
+        _id: a7kCyQBtWUL1CmYo
+        type: utility
+        name: Alchemical Chaff (All, Recharge 5–6)
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: The smogrunner is hit by a ranged attack. Response: The smogrunner adds 3 to its AC against that attack, possib'
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: alchemical-chaff-all-recharge-5-6
+  _key: '!actors.items!AnOJHKZjwVGtaHhJ.uSiumfrrp3P9p2a1'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

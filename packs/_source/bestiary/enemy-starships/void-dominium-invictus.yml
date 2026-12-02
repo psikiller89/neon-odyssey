@@ -313,15 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: Z7hGB11hMj3TKqtN
-  name: Null Beam (Front)
+- _id: qSFlR4Jz4yjbyQn2
+  name: Void Shielding
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +8, range 10/40 hexes. Hit: 12 (2d6 + 5)</p>'
+      value: <p>Once per turn, when an attack roll misses the invictus, it regains 5 Shield Points.</p>
       chat: ''
     type:
       value: vehicle
@@ -334,53 +334,11 @@ items:
       type: ''
       value: null
       condition: ''
-    activities:
-      DoVZeMESsz9Gbjtd:
-        _id: DoVZeMESsz9Gbjtd
-        type: utility
-        name: Null Beam (Front)
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
+    activities: {}
     properties: []
     requirements: ''
-    identifier: null-beam-front
-  _key: '!actors.items!gw859bgZbafLvbn8.Z7hGB11hMj3TKqtN'
+    identifier: void-shielding
+  _key: '!actors.items!gw859bgZbafLvbn8.qSFlR4Jz4yjbyQn2'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -391,16 +349,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: ZtCS6HHz3q0SQmA1
-  name: Necrotic damage
+- _id: Z2BUlhFgYA21wHms
+  name: Multiattack
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Render Torpedo (2/Day). The invictus fires a torpedo at a target on its sensors (Speed 7 hexes, 6 rounds). When the torpedo enters the target’s space, it makes the following attack. Ranged
-        Attack Roll: +8. Hit: 52 (8d12)</p>'
+      value: <p>The invictus makes three Null Beam attacks.</p>
       chat: ''
     type:
       value: vehicle
@@ -414,10 +371,10 @@ items:
       value: null
       condition: ''
     activities:
-      SS8XBlWR8T99iXnW:
-        _id: SS8XBlWR8T99iXnW
+      V3UwqIQKuPYmiCq1:
+        _id: V3UwqIQKuPYmiCq1
         type: utility
-        name: Necrotic damage
+        name: Multiattack
         activation:
           type: action
           value: null
@@ -458,8 +415,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: necrotic-damage
-  _key: '!actors.items!gw859bgZbafLvbn8.ZtCS6HHz3q0SQmA1'
+    identifier: multiattack
+  _key: '!actors.items!gw859bgZbafLvbn8.Z2BUlhFgYA21wHms'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -470,15 +427,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: JG16iyKvs4ThKukF
-  name: Force damage
+- _id: QPmLw9LamUFgIIV9
+  name: Null Beam
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Miss: The torpedo continues to track the target but can’t make this attack again until the invictus’s next turn.</p>'
+      value: '<p>Ranged Attack Roll: +8, range 10/40 hexes. Hit: 12 (2d6 + 5) Necrotic damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -492,12 +449,225 @@ items:
       value: null
       condition: ''
     activities:
-      LwLuup14KIOrdoBJ:
-        _id: LwLuup14KIOrdoBJ
-        type: utility
-        name: Force damage
+      ePVpZJbOWDKIELkz:
+        _id: ePVpZJbOWDKIELkz
+        type: attack
+        name: Null Beam
         activation:
           type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '5000'
+          long: '20000'
+          override: true
+          special: 10/40 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '8'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '5'
+            types:
+            - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: null-beam
+  _key: '!actors.items!gw859bgZbafLvbn8.QPmLw9LamUFgIIV9'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 0oVyVpLVu772V0VG
+  name: Render Torpedo
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The invictus fires a torpedo at a target on its sensors (Speed 7 hexes, 6 rounds). When the torpedo enters the target’s space, it makes the following attack. Ranged Attack Roll: +8. Hit:
+        52 (8d12) Force damage. Miss: The torpedo continues to track the target but can’t make this attack again until the invictus’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      KGVB8IJsi65YKd7n:
+        _id: KGVB8IJsi65YKd7n
+        type: attack
+        name: Render Torpedo
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '8'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 8
+            denomination: 12
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: render-torpedo
+  _key: '!actors.items!gw859bgZbafLvbn8.0oVyVpLVu772V0VG'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: rq9NdqQDQ0RsuVe7
+  name: Void Sight (1/Day)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The invictus gains Blindsight with a range of 20 hexes for 1 minute.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      gFkumzoXiL9gwmUl:
+        _id: gFkumzoXiL9gwmUl
+        type: utility
+        name: Void Sight (1/Day)
+        activation:
+          type: bonus
           value: null
           condition: ''
           override: false
@@ -536,8 +706,86 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: force-damage
-  _key: '!actors.items!gw859bgZbafLvbn8.JG16iyKvs4ThKukF'
+    identifier: void-sight-1-day
+  _key: '!actors.items!gw859bgZbafLvbn8.rq9NdqQDQ0RsuVe7'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: qpPKUpLa44JsT3Hk
+  name: Annihilating Burst
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: The invictus loses any number of Hit Points. Response: Each starship of the invictus’s choice within a 2-hex Emanation originating from it takes 7 (2d6) Necrotic damage. avantris.com/neon-survey</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      GHBKBLPlIaKAKcaI:
+        _id: GHBKBLPlIaKAKcaI
+        type: utility
+        name: Annihilating Burst
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: The invictus loses any number of Hit Points. Response: Each starship of the invictus’s choice within a 2-hex Em'
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: annihilating-burst
+  _key: '!actors.items!gw859bgZbafLvbn8.qpPKUpLa44JsT3Hk'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

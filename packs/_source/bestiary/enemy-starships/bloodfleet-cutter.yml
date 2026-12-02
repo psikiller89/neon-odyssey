@@ -313,15 +313,53 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: JoxKkPxEF52wpzeL
-  name: Harpoon Launcher
+- _id: 40f5nbps1iIV2V84
+  name: Overcharged Shields
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 10 (2d6 + 3)</p>'
+      value: <p>The cutter regains 5 Shield Points at the start of each of its turns. If the cutter takes Fire or Lightning damage, this trait doesn’t function at the start of its next turn.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: overcharged-shields
+  _key: '!actors.items!Kln1rQz5jYx6Uv0J.40f5nbps1iIV2V84'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: daS4SKFWM6BmnRDR
+  name: Mag Clamp (Front)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee Attack Roll: +5, reach 1 hex. Hit: The cutter attaches to a Small or larger starship or station within. While attached, the cutter moves with the target, has Advantage on attack rolls
+        against the target, and doesn’t appear on sensors, and the target can’t fire weapons at the cutter. If the cutter takes damage, it must succeed on a DC 15 Strength saving throw or detach. Once detached
+        in this way, it drifts away 1 hex at the start of each of its turns until something stops it or it maneuvers.</p>'
       chat: ''
     type:
       value: vehicle
@@ -335,9 +373,87 @@ items:
       value: null
       condition: ''
     activities:
-      JFJ8TkAD0HEsT62U:
-        _id: JFJ8TkAD0HEsT62U
+      evGssXyYQawxZo8B:
+        _id: evGssXyYQawxZo8B
         type: utility
+        name: Mag Clamp (Front)
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: mag-clamp-front
+  _key: '!actors.items!Kln1rQz5jYx6Uv0J.daS4SKFWM6BmnRDR'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: JoxKkPxEF52wpzeL
+  name: Harpoon Launcher
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 10 (2d6 + 3) Piercing damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      cf005ayxxLUgmQnY:
+        _id: cf005ayxxLUgmQnY
+        type: attack
         name: Harpoon Launcher
         activation:
           type: action
@@ -358,9 +474,11 @@ items:
           override: false
         effects: []
         range:
-          override: false
-          units: self
-          special: ''
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
         target:
           template:
             contiguous: false
@@ -377,6 +495,32 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '3'
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: harpoon-launcher
@@ -391,17 +535,17 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: 3N1ZRrjGsqbi2uPN
-  name: Piercing damage
+- _id: 38YX8GPc5h2uaNMR
+  name: Fusion Breacher
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p>Fusion Breacher. The cutter breaches hull of a target it’s attached to. The target takes 10 Force damage that ignores Shield Points and creates a circular opening 5 feet wide. While the
-        cutter is attached to the target with its Mag Clamp, the opening is sealed against space, and the cutter can’t use Fusion Breacher again on the same location. Creatures can pass through the breach
-        between the cutter and the target.</p>
+      value: <p>The cutter breaches hull of a target it’s attached to. The target takes 10 Force damage that ignores Shield Points and creates a circular opening 5 feet wide. While the cutter is attached
+        to the target with its Mag Clamp, the opening is sealed against space, and the cutter can’t use Fusion Breacher again on the same location. Creatures can pass through the breach between the cutter
+        and the target.</p>
       chat: ''
     type:
       value: vehicle
@@ -415,10 +559,10 @@ items:
       value: null
       condition: ''
     activities:
-      xZBKgq3k0N20S9RK:
-        _id: xZBKgq3k0N20S9RK
+      ZFOCgCcVjTQaFfcY:
+        _id: ZFOCgCcVjTQaFfcY
         type: utility
-        name: Piercing damage
+        name: Fusion Breacher
         activation:
           type: action
           value: null
@@ -459,8 +603,88 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!Kln1rQz5jYx6Uv0J.3N1ZRrjGsqbi2uPN'
+    identifier: fusion-breacher
+  _key: '!actors.items!Kln1rQz5jYx6Uv0J.38YX8GPc5h2uaNMR'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: vLdGpq9gSNpRT1qW
+  name: Boost
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The cutter takes the Dash action. avantris.com/neon-survey BLOODFLEET MARAUDER Unstable Space Raider Marauders are the mainstay starfighters of the Bloodfleet, crudely cobbled together from
+        captured ships and stolen parts. Fast, cheap, and notoriously unstable, their overcharged shields can absorb punishing barrages but are prone to overheating or being overloaded. Their weapons are
+        just as viciously practical, spitting caustic fire and munitions designed to tear apart hull plating.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      v7oob5Dn8zKikZJn:
+        _id: v7oob5Dn8zKikZJn
+        type: utility
+        name: Boost
+        activation:
+          type: bonus
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: boost
+  _key: '!actors.items!Kln1rQz5jYx6Uv0J.vLdGpq9gSNpRT1qW'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

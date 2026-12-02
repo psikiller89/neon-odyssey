@@ -31,7 +31,9 @@ def act(aid, typ, name, activation='action', cond=''):
     a = base_activity(typ, f'pt2ship:{aid}:{name}:{typ}', activation, name); a['activation']['condition'] = cond; a['consumption']['spellSlot'] = False; return a
 def entries(body):
     out = []
-    for m in re.finditer(r'(?:^|(?<=[.)!]) )([A-Z][\w’\'\- ]{1,40}?(?: \([^)]*\))?)\. (?=[A-Z])', body):
+    body = body.strip()
+    for m in re.finditer(r'(?:^|(?<=[.)!:] ))([A-Z][\w’\'\- ]{1,40}?(?: \([^)]*\))?)\.(?= [A-Z])', body):
+        if re.search(r'(?:\bdamage\b|^(?:Trigger|Response|Hit|Miss|Failure|Success|The|A|An|DC|Half|Its?|This|Each|If|When|On|Shield Points)\b)', m.group(1)): continue
         out.append((m.start(1), m.group(1)))
     return [(n, body[s + len(n) + 2:(out[i + 1][0] if i + 1 < len(out) else len(body))].strip()) for i, (s, n) in enumerate(out)]
 log = []; SEEN = set()
@@ -62,13 +64,16 @@ for sh in SHIPS:
         kind, body = sec[i], re.sub(r'\s*\d+ Neon ODyssey Playtest 2.*$', '', sec[i + 1])
         for en, tx in entries(body):
             desc = f'<p>{tx}</p>'; acts = []
-            w = re.search(r'Ranged Attack Roll: \+(\d+)[^,]*, range (\d+)/(\d+) hexes\. Hit: \d+ \((\d+)d(\d+)(?: \+ (\d+))? (\w+)\)? ?(\w+)? damage', tx)
-            w = w or re.search(r'Ranged Attack Roll: \+(\d+)[^,]*, range (\d+)/(\d+) hexes\. Hit: \d+ \((\d+)d(\d+)(?: \+ (\d+))?\) (\w+) damage', tx)
+            wb = re.search(r'(Ranged|Melee) Attack Roll: \+(\d+)', tx)
+            wd = re.search(r'Hit: \d+ \((\d+)d(\d+)(?: ?\+ ?(\d+))?\) (\w+) damage', tx)
+            wr = re.search(r'range (\d+)/(\d+) hexes', tx)
+            w = wb and wd
             if w:
-                a = act(aid, 'attack', en.split(' (')[0]); a['attack'] = {'ability': 'none', 'bonus': w.group(1) + (' + @prof' if 'crew’s PB' in tx[:80] else ''), 'flat': True,
-                    'type': {'value': 'ranged', 'classification': 'weapon'}, 'critical': {'threshold': None}}
-                a['range'] = {'units': 'ft', 'value': str(int(w.group(2)) * 500), 'long': str(int(w.group(3)) * 500), 'override': True, 'special': f'{w.group(2)}/{w.group(3)} hexes'}
-                a['damage'] = {'critical': {'bonus': ''}, 'includeBase': False, 'parts': [P(int(w.group(4)), int(w.group(5)), [w.group(7).lower()], bonus=w.group(6) or '')]}
+                a = act(aid, 'attack', en.split(' (')[0]); a['attack'] = {'ability': 'none', 'bonus': wb.group(2) + (' + @prof' if 'crew’s PB' in tx[:80] else ''), 'flat': True,
+                    'type': {'value': wb.group(1).lower(), 'classification': 'weapon'}, 'critical': {'threshold': None}}
+                if wr: a['range'] = {'units': 'ft', 'value': str(int(wr.group(1)) * 500), 'long': str(int(wr.group(2)) * 500), 'override': True, 'special': f'{wr.group(1)}/{wr.group(2)} hexes'}
+                else: a['range'] = {'units': 'spec', 'value': None, 'long': None, 'override': True, 'special': 'Missile: on entering the target\'s space' if 'missile' in tx.lower() else ''}
+                a['damage'] = {'critical': {'bonus': ''}, 'includeBase': False, 'parts': [P(int(wd.group(1)), int(wd.group(2)), [wd.group(4).lower()], bonus=wd.group(3) or '')]}
                 acts.append(a)
             elif kind == 'Reactions': acts.append(act(aid, 'utility', en, 'reaction', tx[:120]))
             elif kind == 'Bonus Actions': acts.append(act(aid, 'utility', en, 'bonus'))

@@ -313,6 +313,42 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
+- _id: Dvxbxo7XroWwO3Np
+  name: Hangar
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The venture can hold up to two Tiny starships in its hangar.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: hangar
+  _key: '!actors.items!if9OJJdkuKEqQ1oX.Dvxbxo7XroWwO3Np'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
 - _id: FF5ykIRmCwn5uLl4
   name: Shield Cycler
   type: feat
@@ -349,15 +385,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: ffvkEvYcwbQ0Jc26
-  name: Starbeam Blaster (Front)
+- _id: sAytyKqYdxbbQQcF
+  name: Multiattack
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +4, range 5/20 hexes. Hit: 16 (3d8 + 3)</p>'
+      value: <p>The venture can make two Starbeam Blaster attacks.</p>
       chat: ''
     type:
       value: vehicle
@@ -371,10 +407,10 @@ items:
       value: null
       condition: ''
     activities:
-      d51Z2jIgE6sBrgYd:
-        _id: d51Z2jIgE6sBrgYd
+      RIKALc9jEqPEuEBt:
+        _id: RIKALc9jEqPEuEBt
         type: utility
-        name: Starbeam Blaster (Front)
+        name: Multiattack
         activation:
           type: action
           value: null
@@ -415,8 +451,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: starbeam-blaster-front
-  _key: '!actors.items!if9OJJdkuKEqQ1oX.ffvkEvYcwbQ0Jc26'
+    identifier: multiattack
+  _key: '!actors.items!if9OJJdkuKEqQ1oX.sAytyKqYdxbbQQcF'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -427,15 +463,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: SnVTBIHo3Bfp8CLA
-  name: Radiant damage
+- _id: Rk9juf3BXWsRxJEZ
+  name: Starbeam Blaster
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Nova Spray (Front). Dexterity Saving Throw: DC 13, each starship in a 6-hex-long, 1-hex-wide Line. Failure: 13 (3d8) Fire damage, and the target takes 4 (1d8)</p>'
+      value: '<p>Ranged Attack Roll: +4, range 5/20 hexes. Hit: 16 (3d8 + 3) Radiant damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -449,10 +485,10 @@ items:
       value: null
       condition: ''
     activities:
-      korqTo8shnZpLwW2:
-        _id: korqTo8shnZpLwW2
-        type: utility
-        name: Radiant damage
+      y5rTdm7V40NTCtsi:
+        _id: y5rTdm7V40NTCtsi
+        type: attack
+        name: Starbeam Blaster
         activation:
           type: action
           value: null
@@ -472,9 +508,11 @@ items:
           override: false
         effects: []
         range:
-          override: false
-          units: self
-          special: ''
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
         target:
           template:
             contiguous: false
@@ -491,10 +529,36 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '4'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 8
+            bonus: '3'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!if9OJJdkuKEqQ1oX.SnVTBIHo3Bfp8CLA'
+    identifier: starbeam-blaster
+  _key: '!actors.items!if9OJJdkuKEqQ1oX.Rk9juf3BXWsRxJEZ'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -505,15 +569,16 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: zUKHd0lkDDRTgP7l
-  name: Fire damage at the end of its next turn
+- _id: GV7QWFvH9dXF2cQ6
+  name: Nova Spray (Front)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Success: Half the initial damage only.</p>'
+      value: '<p>Dexterity Saving Throw: DC 13, each starship in a 6-hex-long, 1-hex-wide Line. Failure: 13 (3d8) Fire damage, and the target takes 4 (1d8) Fire damage at the end of its next turn. Success:
+        Half the initial damage only.</p>'
       chat: ''
     type:
       value: vehicle
@@ -527,10 +592,10 @@ items:
       value: null
       condition: ''
     activities:
-      5ktMoxfPhvzubzFD:
-        _id: 5ktMoxfPhvzubzFD
+      qRpbggFDFClU3dno:
+        _id: qRpbggFDFClU3dno
         type: utility
-        name: Fire damage at the end of its next turn
+        name: Nova Spray (Front)
         activation:
           type: action
           value: null
@@ -571,8 +636,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: fire-damage-at-the-end-of-its-next-turn
-  _key: '!actors.items!if9OJJdkuKEqQ1oX.zUKHd0lkDDRTgP7l'
+    identifier: nova-spray-front
+  _key: '!actors.items!if9OJJdkuKEqQ1oX.GV7QWFvH9dXF2cQ6'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -654,6 +719,85 @@ items:
     requirements: ''
     identifier: tractor-beam-front
   _key: '!actors.items!if9OJJdkuKEqQ1oX.Vo8iJaGhMQjKsWmY'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: Xmj6K1KQu3CgGkaH
+  name: Missile Repulsor
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: A warhead hits the venture with an attack roll while the venture isn’t holding a target in its tractor beam. Response: The venture adds 2 to its AC against the warhead, potentially
+        causing it to miss.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      UqNzdGrISCUpmxp8:
+        _id: UqNzdGrISCUpmxp8
+        type: utility
+        name: Missile Repulsor
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: A warhead hits the venture with an attack roll while the venture isn’t holding a target in its tractor beam. Re'
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: missile-repulsor
+  _key: '!actors.items!if9OJJdkuKEqQ1oX.Xmj6K1KQu3CgGkaH'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

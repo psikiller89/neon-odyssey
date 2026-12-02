@@ -313,6 +313,42 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
+- _id: 8B208JoeAP1z8TBk
+  name: Pursuit Thrusters
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The duelist’s Fly Speed increases by 2 hexes while it has established pursuit of a target.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: pursuit-thrusters
+  _key: '!actors.items!ccQi4lUKjInmOyNb.8B208JoeAP1z8TBk'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
 - _id: XzDntwTqiKJu8BOg
   name: Quick Pivot
   type: feat
@@ -350,15 +386,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: BHuEjl9tStTEu2Zd
-  name: Radiant damage
+- _id: Wko4mvQfAfeytmWl
+  name: Controls (Requires 1 Crew)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Burst Rifle (Martial Weapon, Front; Ranged Stance Only). Ranged Attack Roll: +3 plus crew’s PB, range 5/20 hexes (100/400 ft.). Hit: 14 (2d10 + 3) Radiant damage.</p>'
+      value: <p>Pilot the duelist and use one of the following actions:</p>
       chat: ''
     type:
       value: vehicle
@@ -374,8 +410,298 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!ccQi4lUKjInmOyNb.BHuEjl9tStTEu2Zd'
+    identifier: controls-requires-1-crew
+  _key: '!actors.items!ccQi4lUKjInmOyNb.Wko4mvQfAfeytmWl'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: sVfL3I6PM6t1ORoL
+  name: Energy Sword
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +3 plus crew’s PB, reach 1 hex (20 ft.). Hit: 19 (3d10 + 3) Radiant damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      Q20VJiSk0USFpEJW:
+        _id: Q20VJiSk0USFpEJW
+        type: attack
+        name: Energy Sword
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 3 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '3'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: energy-sword
+  _key: '!actors.items!ccQi4lUKjInmOyNb.sVfL3I6PM6t1ORoL'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: JYG85S35GPAIN4Yi
+  name: Burst Rifle
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +3 plus crew’s PB, range 5/20 hexes (100/400 ft.). Hit: 14 (2d10 + 3) Radiant damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      M2ZQcjRaPCt0GBEl:
+        _id: M2ZQcjRaPCt0GBEl
+        type: attack
+        name: Burst Rifle
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 3 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 10
+            bonus: '3'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: burst-rifle
+  _key: '!actors.items!ccQi4lUKjInmOyNb.JYG85S35GPAIN4Yi'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: FmIyB2wqMAWtpUo1
+  name: Stance Shift
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>The pilot shifts the duelist into Melee Stance or Ranged Stance. avantris.com/neon-survey</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      aJiyIhzod36SfWbt:
+        _id: aJiyIhzod36SfWbt
+        type: utility
+        name: Stance Shift
+        activation:
+          type: bonus
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: stance-shift
+  _key: '!actors.items!ccQi4lUKjInmOyNb.FmIyB2wqMAWtpUo1'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

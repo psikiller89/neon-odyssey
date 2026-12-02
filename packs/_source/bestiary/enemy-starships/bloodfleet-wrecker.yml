@@ -314,17 +314,51 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: axzWnOM6K6JBBoai
-  name: Lightning damage
+- _id: myVYsD7lkr6F5hB7
+  name: High-Voltage Shields
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Stormburst Torpedo (2/Day). The wrecker fires a missile at a target on its sensors (Speed 7 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack.
-        Ranged Attack Roll: +6. Hit: 27 (5d10) Lightning damage, and until the start of the wrecker’s next turn, the target’s sensors don’t function, the target has Disadvantage on attack rolls, and attack
-        rolls against the target have Advantage. Miss: The missile continues to track the target but can’t make this attack again until the wrecker’s next turn.</p>'
+      value: <p>The wrecker regains 10 Shield Points at the start of each of its turns. If the wrecker takes Fire damage, this trait doesn’t function at the start of its next turn.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: high-voltage-shields
+  _key: '!actors.items!t6TCYHC77vBZ3FNn.myVYsD7lkr6F5hB7'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: CtlFoIJeEdJOrCoP
+  name: Plasma Cannon
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 21 (4d8 + 3) Lightning damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -338,14 +372,231 @@ items:
       value: null
       condition: ''
     activities:
-      7NwqResoCNPsPSLl:
-        _id: 7NwqResoCNPsPSLl
-        type: utility
-        name: Lightning damage
+      fQzx7jUZLN7kJDf5:
+        _id: fQzx7jUZLN7kJDf5
+        type: attack
+        name: Plasma Cannon
         activation:
           type: action
           value: null
           condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 4
+            denomination: 8
+            bonus: '3'
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: plasma-cannon
+  _key: '!actors.items!t6TCYHC77vBZ3FNn.CtlFoIJeEdJOrCoP'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: d6slnPB0G8y7JrVe
+  name: Stormburst Torpedo
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The wrecker fires a missile at a target on its sensors (Speed 7 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack. Ranged Attack Roll: +6. Hit:
+        27 (5d10) Lightning damage, and until the start of the wrecker’s next turn, the target’s sensors don’t function, the target has Disadvantage on attack rolls, and attack rolls against the target
+        have Advantage. Miss: The missile continues to track the target but can’t make this attack again until the wrecker’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      49UYgath2MCw68O6:
+        _id: 49UYgath2MCw68O6
+        type: attack
+        name: Stormburst Torpedo
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: 'Missile: on entering the target''s space'
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 5
+            denomination: 10
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: stormburst-torpedo
+  _key: '!actors.items!t6TCYHC77vBZ3FNn.d6slnPB0G8y7JrVe'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: tII615vxa9hAYILA
+  name: Charged Chaff
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: A warhead makes an attack roll against the wrecker. Response: The triggering attack roll has Disadvantage, and the wrecker can target one starship within 5 hexes. The target takes
+        11 (2d10) Lightning damage. avantris.com/neon-survey CAVALON SWORD Sworn Blade of the Empire The sword is the loyal primary starfighter of the Cavalon Empire’s navy, flown by steadfast pilots charged
+        with defending the realm against all who would challenge imperial authority. Its trusted solid-munition cannons provide dependable firepower against the energy-resistant defenses of its Saurok nemeses,
+        while a rapid-recharge shield generator keeps the craft engaged in battle and preserves the lives of many brave pilots.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      TcquNXgOvX2Rg9uc:
+        _id: TcquNXgOvX2Rg9uc
+        type: utility
+        name: Charged Chaff
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: A warhead makes an attack roll against the wrecker. Response: The triggering attack roll has Disadvantage, and '
           override: false
         consumption:
           targets: []
@@ -382,8 +633,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: lightning-damage
-  _key: '!actors.items!t6TCYHC77vBZ3FNn.axzWnOM6K6JBBoai'
+    identifier: charged-chaff
+  _key: '!actors.items!t6TCYHC77vBZ3FNn.tII615vxa9hAYILA'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

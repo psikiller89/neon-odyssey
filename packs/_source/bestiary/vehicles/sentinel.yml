@@ -313,6 +313,43 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
+- _id: Z75Hpl9XkoNmduVj
+  name: Quick Pivot
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>While flying, once before moving on its turn, the sentinel can choose which direction it faces without spending movement to turn. A pilot pursuing the sentinel loses pursuit unless it succeeds
+        on a DC 15 vehicle Dexterity saving throw. This trait doesn’t function if the sentinel can’t maneuver.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: quick-pivot
+  _key: '!actors.items!WNw3mzPA4L7SToSw.Z75Hpl9XkoNmduVj'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
 - _id: 9WuEcE4i84ZQydH4
   name: Scan Lock
   type: feat
@@ -349,15 +386,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: Z96f3qVpzmONt7O7
-  name: Slashing damage
+- _id: 5ciV9NtYW5Gv6LE6
+  name: Controls (Requires 1 Crew)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Laser Cannon (Martial Weapon, Front). Ranged Attack Roll: +3 plus crew’s PB, range 5/20 hexes (100/400 ft.). Hit: 19 (3d10 + 3)</p>'
+      value: <p>Pilot the sentinel and use one of the following actions:</p>
       chat: ''
     type:
       value: vehicle
@@ -373,8 +410,8 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: slashing-damage
-  _key: '!actors.items!WNw3mzPA4L7SToSw.Z96f3qVpzmONt7O7'
+    identifier: controls-requires-1-crew
+  _key: '!actors.items!WNw3mzPA4L7SToSw.5ciV9NtYW5Gv6LE6'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -385,17 +422,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: h4UK8j6S12E7T5YE
-  name: Radiant damage
+- _id: wklOL5xQkcxVlnpL
+  name: Vibro Blade
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Concussion Missile (Martial Weapon, Front; 2 Missiles). The sentinel launches a missile at a target on its sensors (Speed 9 hexes [180 ft.], 6 rounds). When the missile enters the target’s
-        space, it makes the following attack. Ranged Attack Roll: +7. Hit: 16 (3d10) Force damage, and the target has Disadvantage on ability checks until the start of the sentinel’s next turn. Miss: The
-        missile continues to track the target but can’t make this attack again until the sentinel’s next turn.</p>'
+      value: '<p>Melee Attack Roll: +3 plus crew’s PB, reach 1 hex (20 ft.). Hit: 25 (4d10 + 3) Slashing damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -408,11 +443,295 @@ items:
       type: ''
       value: null
       condition: ''
-    activities: {}
+    activities:
+      lj9gf19rRhobz5Ve:
+        _id: lj9gf19rRhobz5Ve
+        type: attack
+        name: Vibro Blade
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 3 + @prof
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 4
+            denomination: 10
+            bonus: '3'
+            types:
+            - slashing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!WNw3mzPA4L7SToSw.h4UK8j6S12E7T5YE'
+    identifier: vibro-blade
+  _key: '!actors.items!WNw3mzPA4L7SToSw.wklOL5xQkcxVlnpL'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: qLqgZSZYa19onfDI
+  name: Laser Cannon
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +3 plus crew’s PB, range 5/20 hexes (100/400 ft.). Hit: 19 (3d10 + 3) Radiant damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      QOvuBqAjZViuOHMb:
+        _id: QOvuBqAjZViuOHMb
+        type: attack
+        name: Laser Cannon
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 3 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '3'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: laser-cannon
+  _key: '!actors.items!WNw3mzPA4L7SToSw.qLqgZSZYa19onfDI'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 11rpwBhFYn8nNva4
+  name: Concussion Missile
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The sentinel launches a missile at a target on its sensors (Speed 9 hexes [180 ft.], 6 rounds). When the missile enters the target’s space, it makes the following attack. Ranged Attack
+        Roll: +7. Hit: 16 (3d10) Force damage, and the target has Disadvantage on ability checks until the start of the sentinel’s next turn. Miss: The missile continues to track the target but can’t make
+        this attack again until the sentinel’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      drn85uTMH6P0UjuC:
+        _id: drn85uTMH6P0UjuC
+        type: attack
+        name: Concussion Missile
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: 'Missile: on entering the target''s space'
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '7'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: concussion-missile
+  _key: '!actors.items!WNw3mzPA4L7SToSw.11rpwBhFYn8nNva4'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

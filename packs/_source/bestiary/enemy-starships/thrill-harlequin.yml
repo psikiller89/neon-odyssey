@@ -313,15 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: u0OgWOTI4xJC5ulX
-  name: Deathfetti Blaster (Front)
+- _id: BVCtXzxz1cOfv2dD
+  name: Funhouse Signature
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +5, range 5/20 hexes. Hit: 14 (2d10 + 3)</p>'
+      value: <p>When a starship targets the harlequin using sensors to detect it, scan it, or launch a missile or torpedo at it, roll 1d4. On a 1, the sensor lock fails and the action is wasted.</p>
       chat: ''
     type:
       value: vehicle
@@ -334,53 +334,11 @@ items:
       type: ''
       value: null
       condition: ''
-    activities:
-      UNEthEUbbFEtcbZi:
-        _id: UNEthEUbbFEtcbZi
-        type: utility
-        name: Deathfetti Blaster (Front)
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
+    activities: {}
     properties: []
     requirements: ''
-    identifier: deathfetti-blaster-front
-  _key: '!actors.items!8xnO7jaS40AxscRa.u0OgWOTI4xJC5ulX'
+    identifier: funhouse-signature
+  _key: '!actors.items!8xnO7jaS40AxscRa.BVCtXzxz1cOfv2dD'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -391,16 +349,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: RbIjpF3fhReLRWbt
-  name: Necrotic damage
+- _id: NWOdGzFAWEh8WdLL
+  name: Multiattack
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Flaming Custard Missile (Front; 2/Day). The harlequin fires a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following
-        attack. Ranged Attack Roll: +7. Hit: 27 (5d10)</p>'
+      value: <p>The harlequin makes two Deathfetti Blaster attacks.</p>
       chat: ''
     type:
       value: vehicle
@@ -414,10 +371,10 @@ items:
       value: null
       condition: ''
     activities:
-      QPLivrY7TRjIUYP8:
-        _id: QPLivrY7TRjIUYP8
+      YS6ZQTcDJTj1kXeh:
+        _id: YS6ZQTcDJTj1kXeh
         type: utility
-        name: Necrotic damage
+        name: Multiattack
         activation:
           type: action
           value: null
@@ -458,8 +415,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: necrotic-damage
-  _key: '!actors.items!8xnO7jaS40AxscRa.RbIjpF3fhReLRWbt'
+    identifier: multiattack
+  _key: '!actors.items!8xnO7jaS40AxscRa.NWOdGzFAWEh8WdLL'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -470,16 +427,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: ruQoYS8iyurX4MCj
-  name: Fire damage
+- _id: jj0VeUfiOBGFVRQi
+  name: Deathfetti Blaster
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Crew and passengers in the target take 10 (3d6) Psychic damage and have the Poisoned condition until the start of the harlequin’s next turn. Miss: The missile continues to track the target
-        but can’t make this attack again until the harlequin’s next turn.</p>'
+      value: '<p>Melee Attack Roll: +5, range 5/20 hexes. Hit: 14 (2d10 + 3) Necrotic damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -493,14 +449,231 @@ items:
       value: null
       condition: ''
     activities:
-      lLTqgfdyQ6xDJTiU:
-        _id: lLTqgfdyQ6xDJTiU
-        type: utility
-        name: Fire damage
+      pph4y21tSuAlpHqH:
+        _id: pph4y21tSuAlpHqH
+        type: attack
+        name: Deathfetti Blaster
         activation:
           type: action
           value: null
           condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 10
+            bonus: '3'
+            types:
+            - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: deathfetti-blaster
+  _key: '!actors.items!8xnO7jaS40AxscRa.jj0VeUfiOBGFVRQi'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: ARVRPJaDgsJ5TKOM
+  name: Flaming Custard Missile
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The harlequin fires a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack. Ranged Attack Roll: +7. Hit:
+        27 (5d10) Fire damage. Crew and passengers in the target take 10 (3d6) Psychic damage and have the Poisoned condition until the start of the harlequin’s next turn. Miss: The missile continues to
+        track the target but can’t make this attack again until the harlequin’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      DKz8ix96eFWFpIhv:
+        _id: DKz8ix96eFWFpIhv
+        type: attack
+        name: Flaming Custard Missile
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: 'Missile: on entering the target''s space'
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '7'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 5
+            denomination: 10
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: flaming-custard-missile
+  _key: '!actors.items!8xnO7jaS40AxscRa.ARVRPJaDgsJ5TKOM'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 0ZE9YX0TSHzkBdDj
+  name: Madcap Jump (Recharge 4–6)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: The harlequin is hit by an attack roll. Response: The harlequin adds 2 to its AC against the triggering attack, possibly causing it to miss. It then teleports up to 5 hexes to
+        an unoccupied space it can see. avantris.com/neon-survey VOID DOMINIUM INVICTUS Void-Forged Assault Craft The invictus is the dreaded attack ship of the Void Dominium, appearing without warning
+        to deliver devastating strikes with strange and closely guarded technology brought forth from the Wyrmways. Its void-powered systems bend space around the craft and unleash obliterating energies
+        capable of unmaking enemy vessels piece by piece. Few starfighters defending against the Dominium’s conquest can withstand an attack by an invictus squadron as the invasion begins.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      0tDxMmK41nARr3Rk:
+        _id: 0tDxMmK41nARr3Rk
+        type: utility
+        name: Madcap Jump (Recharge 4–6)
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: The harlequin is hit by an attack roll. Response: The harlequin adds 2 to its AC against the triggering attack,'
           override: false
         consumption:
           targets: []
@@ -537,8 +710,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: fire-damage
-  _key: '!actors.items!8xnO7jaS40AxscRa.ruQoYS8iyurX4MCj'
+    identifier: madcap-jump-recharge-4-6
+  _key: '!actors.items!8xnO7jaS40AxscRa.0ZE9YX0TSHzkBdDj'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

@@ -313,17 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: quwB3NgydxOrrQla
-  name: Radiant damage
+- _id: JX3N7HdcRvmKMhCV
+  name: Controls (Requires 1 Crew)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Pulse Torpedo (Martial Weapon, Front; 2 Torpedoes). The striker launches a torpedo at a target on its sensors (Speed 7 hexes, 6 rounds). When the torpedo enters the target’s space, it makes
-        the following attack. Ranged Attack Roll: +6. Hit: 22 (4d10) Thunder damage, and the target has Disadvantage on D20 Tests until the start of the striker’s next turn. Miss: The torpedo continues
-        to track the target but can’t make this attack again until the striker’s next turn.</p>'
+      value: <p>Pilot the striker and use one of the following actions:</p>
       chat: ''
     type:
       value: vehicle
@@ -339,8 +337,222 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!vizvRjFoYnBYutDw.quwB3NgydxOrrQla'
+    identifier: controls-requires-1-crew
+  _key: '!actors.items!vizvRjFoYnBYutDw.JX3N7HdcRvmKMhCV'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: ld8UDPwIWx5ASfxA
+  name: Laser Cannons
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +3 plus crew’s PB, range 5/20 hexes. Hit: 19 (3d10 + 3) Radiant damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      H3QyDvgPHKqZ1t7c:
+        _id: H3QyDvgPHKqZ1t7c
+        type: attack
+        name: Laser Cannons
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: 3 + @prof
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: '3'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: laser-cannons
+  _key: '!actors.items!vizvRjFoYnBYutDw.ld8UDPwIWx5ASfxA'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: oIShbGObkau6C9lT
+  name: Pulse Torpedo
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The striker launches a torpedo at a target on its sensors (Speed 7 hexes, 6 rounds). When the torpedo enters the target’s space, it makes the following attack. Ranged Attack Roll: +6. Hit:
+        22 (4d10) Thunder damage, and the target has Disadvantage on D20 Tests until the start of the striker’s next turn. Miss: The torpedo continues to track the target but can’t make this attack again
+        until the striker’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      mGHNUsC8P40Gd7Ak:
+        _id: mGHNUsC8P40Gd7Ak
+        type: attack
+        name: Pulse Torpedo
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 4
+            denomination: 10
+            bonus: ''
+            types:
+            - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: pulse-torpedo
+  _key: '!actors.items!vizvRjFoYnBYutDw.oIShbGObkau6C9lT'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -359,8 +571,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Operate the striker’s sensors and use the Focused Sweep action: Focused Sweep. Set the striker’s sensors to Sweep mode, and it gains Blindsight with a range of 5 hexes in the chosen fire
-        arc until the start of its next turn.</p>'
+      value: <p>Operate the striker’s sensors and use the Focused Sweep action:</p>
       chat: ''
     type:
       value: vehicle
@@ -378,6 +589,42 @@ items:
     requirements: ''
     identifier: sensors-requires-1-crew
   _key: '!actors.items!vizvRjFoYnBYutDw.1x1qs1npHc48F206'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: I03CFYydeLFIjlyI
+  name: Focused Sweep
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>Set the striker’s sensors to Sweep mode, and it gains Blindsight with a range of 5 hexes in the chosen fire arc until the start of its next turn.</p>
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: focused-sweep
+  _key: '!actors.items!vizvRjFoYnBYutDw.I03CFYydeLFIjlyI'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

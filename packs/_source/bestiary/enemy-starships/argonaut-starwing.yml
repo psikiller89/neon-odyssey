@@ -313,16 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: WXqcxJ4ga2a4syO3
-  name: Radiant damage
+- _id: 8cHONiOuSZjHa45Y
+  name: Shield Cycler
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Nova Missile (1/Day). The starwing fires a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack. Ranged
-        Attack Roll: +5. Hit: 17 (5d6)</p>'
+      value: <p>The starwing regains 10 Shield Points at the start of each of its turns.</p>
       chat: ''
     type:
       value: vehicle
@@ -335,53 +334,11 @@ items:
       type: ''
       value: null
       condition: ''
-    activities:
-      jDbQsCTAym2Vzca3:
-        _id: jDbQsCTAym2Vzca3
-        type: utility
-        name: Radiant damage
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
+    activities: {}
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!dtlBKvQe0pZTdyAn.WXqcxJ4ga2a4syO3'
+    identifier: shield-cycler
+  _key: '!actors.items!dtlBKvQe0pZTdyAn.8cHONiOuSZjHa45Y'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -392,16 +349,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: kGsH942HF2iqc810
-  name: Fire damage
+- _id: I9SwRLDfspIdNSbs
+  name: Starbeam Blaster
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Each other starship within 1 hex of the target must succeed on a DC 13 Dexterity saving throw or take half as much damage. Miss: The missile continues to track the target but can’t make
-        this attack again until the starwing’s next turn.</p>'
+      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 16 (3d8 + 3) Radiant damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -415,14 +371,231 @@ items:
       value: null
       condition: ''
     activities:
-      dwW7q8V4f3LzNqVk:
-        _id: dwW7q8V4f3LzNqVk
-        type: utility
-        name: Fire damage
+      WrO8zJXdWo4psIL9:
+        _id: WrO8zJXdWo4psIL9
+        type: attack
+        name: Starbeam Blaster
         activation:
           type: action
           value: null
           condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 8
+            bonus: '3'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: starbeam-blaster
+  _key: '!actors.items!dtlBKvQe0pZTdyAn.I9SwRLDfspIdNSbs'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: HcJkPEEqIH6aQqmx
+  name: Nova Missile
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>The starwing fires a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack. Ranged Attack Roll: +5. Hit:
+        17 (5d6) Fire damage. Each other starship within 1 hex of the target must succeed on a DC 13 Dexterity saving throw or take half as much damage. Miss: The missile continues to track the target but
+        can’t make this attack again until the starwing’s next turn.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      Sx6VKaVmu83Pwz3C:
+        _id: Sx6VKaVmu83Pwz3C
+        type: attack
+        name: Nova Missile
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: spec
+          value: null
+          long: null
+          override: true
+          special: 'Missile: on entering the target''s space'
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 5
+            denomination: 6
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: nova-missile
+  _key: '!actors.items!dtlBKvQe0pZTdyAn.HcJkPEEqIH6aQqmx'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: bHbEekMIryVHPnGy
+  name: Hotshot Piloting
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: An attack misses the starwing. Response: The starwing can move up to half its Speed, and until the start of its next turn, attack rolls against it have Disadvantage. avantris.com/neon-survey
+        ARGONAUT VENTURE Adventure Craft of the Forever Mission The venture is the long-range expedition craft of the Argonauts, carrying crews, supplies, and smaller ships deep into distant regions where
+        reliable support may be weeks away. Built around rugged rocket engineering and powerful tractor systems, it’s equally suited to explore the unknown, mount daring rescue missions, or blast its way
+        out of an unexpected dogfight.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      3WcC4noWVUAmCfVx:
+        _id: 3WcC4noWVUAmCfVx
+        type: utility
+        name: Hotshot Piloting
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: An attack misses the starwing. Response: The starwing can move up to half its Speed, and until the start of its'
           override: false
         consumption:
           targets: []
@@ -459,8 +632,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: fire-damage
-  _key: '!actors.items!dtlBKvQe0pZTdyAn.kGsH942HF2iqc810'
+    identifier: hotshot-piloting
+  _key: '!actors.items!dtlBKvQe0pZTdyAn.bHbEekMIryVHPnGy'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

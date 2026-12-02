@@ -313,15 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: PFL5GjnUyCHAwHLg
-  name: The lance makes two Flak Cannon attacks
+- _id: upj0mKbp3SO5V3ch
+  name: Break Formation
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Flak Cannon (Front). Ranged Attack Roll: +5, range 5/20 hexes. Hit: 13 (3d6 + 3)</p>'
+      value: <p>The first time the lance moves through a pursued ally’s space, each pursuer must succeed on a DC 14 Dexterity saving throw or its pursuit ends.</p>
       chat: ''
     type:
       value: vehicle
@@ -334,53 +334,11 @@ items:
       type: ''
       value: null
       condition: ''
-    activities:
-      RdBF5K1SqWiMzhlB:
-        _id: RdBF5K1SqWiMzhlB
-        type: utility
-        name: The lance makes two Flak Cannon attacks
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
+    activities: {}
     properties: []
     requirements: ''
-    identifier: the-lance-makes-two-flak-cannon-attacks
-  _key: '!actors.items!7huWRlZ2EcFGW65A.PFL5GjnUyCHAwHLg'
+    identifier: break-formation
+  _key: '!actors.items!7huWRlZ2EcFGW65A.upj0mKbp3SO5V3ch'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -391,15 +349,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: rO69PdvA8nYkKx4k
-  name: Piercing damage
+- _id: KS1TZp9yPetk6cQT
+  name: Multiattack
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Particle Beam (Front, Recharge 5–6). Dexterity Saving Throw: DC 14, each creature in a 9-hex-long, 1-hex-wide Line. Failure: 27 (5d10)</p>'
+      value: <p>The lance makes two Flak Cannon attacks.</p>
       chat: ''
     type:
       value: vehicle
@@ -413,10 +371,10 @@ items:
       value: null
       condition: ''
     activities:
-      N9UK0vceaqaBaWXU:
-        _id: N9UK0vceaqaBaWXU
+      8O4zNc1LHnRm9kTm:
+        _id: 8O4zNc1LHnRm9kTm
         type: utility
-        name: Piercing damage
+        name: Multiattack
         activation:
           type: action
           value: null
@@ -457,8 +415,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!7huWRlZ2EcFGW65A.rO69PdvA8nYkKx4k'
+    identifier: multiattack
+  _key: '!actors.items!7huWRlZ2EcFGW65A.KS1TZp9yPetk6cQT'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -469,15 +427,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: VJ6okwvz1WEw4jy9
-  name: Force damage
+- _id: dwhay0z6JVzLVlkU
+  name: Flak Cannon
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Success: Half damage.</p>'
+      value: '<p>Ranged Attack Roll: +5, range 5/20 hexes. Hit: 13 (3d6 + 3) Piercing damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -491,10 +449,116 @@ items:
       value: null
       condition: ''
     activities:
-      WLZCleynwXj6Zqoe:
-        _id: WLZCleynwXj6Zqoe
+      vzIoqZLl2AhBuU8Y:
+        _id: vzIoqZLl2AhBuU8Y
+        type: attack
+        name: Flak Cannon
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '5'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 6
+            bonus: '3'
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: flak-cannon
+  _key: '!actors.items!7huWRlZ2EcFGW65A.dwhay0z6JVzLVlkU'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: Ge0mfiiWe8u3dWg8
+  name: Particle Beam (Front, Recharge 5–6)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Dexterity Saving Throw: DC 14, each creature in a 9-hex-long, 1-hex-wide Line. Failure: 27 (5d10) Force damage. Success: Half damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      ancjvbhATz8jGjD5:
+        _id: ancjvbhATz8jGjD5
         type: utility
-        name: Force damage
+        name: Particle Beam (Front, Recharge 5–6)
         activation:
           type: action
           value: null
@@ -535,8 +599,90 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: force-damage
-  _key: '!actors.items!7huWRlZ2EcFGW65A.VJ6okwvz1WEw4jy9'
+    identifier: particle-beam-front-recharge-5-6
+  _key: '!actors.items!7huWRlZ2EcFGW65A.Ge0mfiiWe8u3dWg8'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: xug8n2eZCiO3NlBy
+  name: Divert Shields
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: The lance is hit by an attack roll while it has at least 1 Shield Point. Response: The lance gains Resistance to all damage in the fire arc that was hit until the start of its
+        next turn. avantris.com/neon-survey CAVALON PALADIN Questing Champion of Chivalry Paladins are the proud war-mechs of Cavalon’s knightly orders, piloted by questing knights, knights errant, and
+        celebrated dragonslayers into the wild frontiers of the empire. They defend border worlds, hunt monstrous threats, and hold battle lines where starfighters would falter. Clad in heavy armor and
+        equipped with pursuit thrusters and debilitating close-combat weaponry, a paladin can turn even a chaotic dogfight into something resembling a knightly melee. Only the most decorated pilots earn
+        the right to carry Cavalon’s banners and ideals into battle behind the controls of one of these storied machines.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      WxhwPOhjYl2eJCJF:
+        _id: WxhwPOhjYl2eJCJF
+        type: utility
+        name: Divert Shields
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: The lance is hit by an attack roll while it has at least 1 Shield Point. Response: The lance gains Resistance t'
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: divert-shields
+  _key: '!actors.items!7huWRlZ2EcFGW65A.xug8n2eZCiO3NlBy'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

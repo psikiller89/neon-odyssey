@@ -313,15 +313,15 @@ prototypeToken:
   movementAction: null
   depth: 2
 items:
-- _id: 83RvM5FFbkbvoMbO
-  name: Autocannon Turret (All)
+- _id: d7bKA0aD5j6JWdkR
+  name: Sensor Mask
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 17 (3d8 + 4)</p>'
+      value: <p>The DC of Wisdom checks made to use sensors against the runner is increased by 2.</p>
       chat: ''
     type:
       value: vehicle
@@ -334,53 +334,11 @@ items:
       type: ''
       value: null
       condition: ''
-    activities:
-      faOa1Z84uphG8rnF:
-        _id: faOa1Z84uphG8rnF
-        type: utility
-        name: Autocannon Turret (All)
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: false
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
+    activities: {}
     properties: []
     requirements: ''
-    identifier: autocannon-turret-all
-  _key: '!actors.items!wOIg4H9WFbTqMnSR.83RvM5FFbkbvoMbO'
+    identifier: sensor-mask
+  _key: '!actors.items!wOIg4H9WFbTqMnSR.d7bKA0aD5j6JWdkR'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -391,15 +349,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: 1KKGfjySqsZpXi5U
-  name: Piercing damage
+- _id: cAJeWug23m1uiLPi
+  name: Multiattack (Requires 3 Crew)
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Blaster Turret (All). Ranged Attack Roll: +6, range 5/20 hexes. Hit: 17 (3d8 + 4)</p>'
+      value: <p>The runner makes one Autocannon Turret attack and one Blaster Turret attack. It can replace one attack with a use of Flechette Burst.</p>
       chat: ''
     type:
       value: vehicle
@@ -413,10 +371,10 @@ items:
       value: null
       condition: ''
     activities:
-      NIP4OQ7EW0ihx3NY:
-        _id: NIP4OQ7EW0ihx3NY
+      2id0mQBKDiASrNaB:
+        _id: 2id0mQBKDiASrNaB
         type: utility
-        name: Piercing damage
+        name: Multiattack (Requires 3 Crew)
         activation:
           type: action
           value: null
@@ -457,8 +415,8 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!wOIg4H9WFbTqMnSR.1KKGfjySqsZpXi5U'
+    identifier: multiattack-requires-3-crew
+  _key: '!actors.items!wOIg4H9WFbTqMnSR.cAJeWug23m1uiLPi'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -469,16 +427,15 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: 8HYlGhcPjljNOGxZ
-  name: Radiant damage
+- _id: fGFAcJ0VGb2IX8pv
+  name: Autocannon Turret
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: '<p>Flechette Burst (Rear). Dexterity Saving Throw: DC 14, each starship and warhead in a 3-hex Cone (warheads automatically fail the save). Failure: 13 (2d12) Piercing damage, and the target’s
-        Speed is reduced by 2 hexes until the start of the runner’s next turn. Success: Half damage only.</p>'
+      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 17 (3d8 + 4) Piercing damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -492,10 +449,223 @@ items:
       value: null
       condition: ''
     activities:
-      lzlocuKG80bbVwGe:
-        _id: lzlocuKG80bbVwGe
+      qVO8RHP0ijHYJewG:
+        _id: qVO8RHP0ijHYJewG
+        type: attack
+        name: Autocannon Turret
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 8
+            bonus: '4'
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: autocannon-turret
+  _key: '!actors.items!wOIg4H9WFbTqMnSR.fGFAcJ0VGb2IX8pv'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: UC5zht3k8Crw1TZo
+  name: Blaster Turret
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Ranged Attack Roll: +6, range 5/20 hexes. Hit: 17 (3d8 + 4) Radiant damage.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      kZkggksodXZtodTv:
+        _id: kZkggksodXZtodTv
+        type: attack
+        name: Blaster Turret
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          units: ft
+          value: '2500'
+          long: '10000'
+          override: true
+          special: 5/20 hexes
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: none
+          bonus: '6'
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+          critical:
+            threshold: null
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 8
+            bonus: '4'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+    properties: []
+    requirements: ''
+    identifier: blaster-turret
+  _key: '!actors.items!wOIg4H9WFbTqMnSR.UC5zht3k8Crw1TZo'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: WujBqentXwuuxj9Y
+  name: Flechette Burst (Rear)
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Dexterity Saving Throw: DC 14, each starship and warhead in a 3-hex Cone (warheads automatically fail the save). Failure: 13 (2d12) Piercing damage, and the target’s Speed is reduced by
+        2 hexes until the start of the runner’s next turn. Success: Half damage only.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      Suoxdm9VZTEDqOhf:
+        _id: Suoxdm9VZTEDqOhf
         type: utility
-        name: Radiant damage
+        name: Flechette Burst (Rear)
         activation:
           type: action
           value: null
@@ -536,8 +706,89 @@ items:
         sort: 0
     properties: []
     requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!wOIg4H9WFbTqMnSR.8HYlGhcPjljNOGxZ'
+    identifier: flechette-burst-rear
+  _key: '!actors.items!wOIg4H9WFbTqMnSR.WujBqentXwuuxj9Y'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 9FhIEarSgYoe2R02
+  name: Return Lock
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: The runner is damaged by a starship on its sensors. Response: The runner has Advantage on attack rolls against the starship until the end of the runner’s next turn. avantris.com/neon-survey
+        SAUROK FORERUNNER Gemtech Herald of Fleets Forerunners are agile attack craft of the Saurok Dynasty, built around resonant gemtech cores and designed to strike ahead of the main battle line. The
+        sliver cannons of these starfighters drive crystal shards deep into enemy hulls to eliminate cloaking, while harmonyte mines teleport to opponents attempting evasive maneuvers. Swift, precise, and
+        elegant, forerunners often herald the arrival of a Saurok warhost long before the rest of the fleet appears.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      twBZ8oVdh31hqrnR:
+        _id: twBZ8oVdh31hqrnR
+        type: utility
+        name: Return Lock
+        activation:
+          type: reaction
+          value: null
+          condition: 'Trigger: The runner is damaged by a starship on its sensors. Response: The runner has Advantage on attack rolls against '
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+    properties: []
+    requirements: ''
+    identifier: return-lock
+  _key: '!actors.items!wOIg4H9WFbTqMnSR.9FhIEarSgYoe2R02'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

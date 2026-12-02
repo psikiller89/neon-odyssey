@@ -36,6 +36,8 @@ In the Neon Odyssey DM app, use **Export campaign** to save a `.json` file. In F
 ## Starship combat
 Select a starship token and click the ship-wheel **Helm** button on its token HUD. The 8 Playtest 2 player ships (Interceptor, Striker, Bomber, Duelist, Sentinel, Demolisher, Space Runner, Star Freighter) are in the Vehicles folder and the 24 enemy ships are in the Enemy Starships folder. Use a hex grid: Fly Speed is in hexes, 1 hex = 500 ft in atmosphere or 1,500 ft in space. The Helm has Forward, Keep Course, Turn, Side Slip, Pivot, Drift, Loop and Dash, plus the stunts (Tight Turn, Wingover, Hard Loop, Pursuit, Ram, Skimming, Risky Docking; one per move, two with Dash). Ships with Power Dice get a **Power Dice** item with the 6 Power Die options; at the start of the ship's turn in combat it rolls to regain a die (mechs roll to vent Heat). The Superiority Fighter is from the older Pre-Launch rules.
 
+**Testing ships:** the GM can click the rocket **Neon Starship Test Scene** button on the left toolbar (Token controls). It makes a hex scene with the Interceptor, Duelist, Bloodfleet Cutter and Cavalon Sword, and opens a checklist of Helm moves, stunts, combat turns, weapons, shields, Power Dice and mech Heat to try. Click it again to reset.
+
 ## Character creator
 Click **Neon Character Creator** in the Actors tab. It walks through name and ability scores (Standard Array, Point Buy or manual), species, background (with its Homeworld origin feat), class and starting level, then creates the character and opens dnd5e's advancement windows for the species, background and each class level, including the subclass at level 3. Tick **Include dnd5e 2024 content** to also offer the 2024 species, backgrounds and classes. Scripts: `api.characterCreator()`.
 
