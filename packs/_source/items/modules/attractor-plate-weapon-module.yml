@@ -121,7 +121,13 @@ system:
         condition: After a hit, expend 1 Power Cell use to Grapple the target
         override: false
       consumption:
-        targets: []
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
         scaling:
           allowed: false
           max: ''

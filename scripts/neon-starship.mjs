@@ -231,7 +231,7 @@ Hooks.on("combatTurnChange", async (combat, prior, current) => {
     if ( auto || r.total >= 5 ) await pd.update({ "system.uses.spent": pd.system.uses.spent - 1 });
     ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ token: t }), whisper: ChatMessage.getWhisperRecipients("GM").map(u => u.id), content: `<p><strong>${t.name}</strong> Power Dice: ${auto || r.total >= 5 ? "regains 1 die" : "no die regained"}${r ? ` (d6: ${r.total})` : ""}.</p>` });
   } else if ( heat && pd?.system.uses?.spent > 0 ) {
-    const r = await new Roll("1d6").evaluate();
+    const auto = !s.pdSpent, r = auto ? { total: 6 } : await new Roll("1d6").evaluate();
     if ( r.total >= 5 ) await pd.update({ "system.uses.spent": pd.system.uses.spent - 1 });
     ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ token: t }), whisper: ChatMessage.getWhisperRecipients("GM").map(u => u.id), content: `<p><strong>${t.name}</strong> Heat: ${r.total >= 5 ? "vents 1 Heat" : "no Heat vented"} (d6: ${r.total}).</p>` });
   }
@@ -243,15 +243,36 @@ Hooks.once("init", () => {
   mod.api = { ...(mod.api ?? {}), openHelm: neonOpenHelm, Helm: NeonHelm, focusShields: neonFocusShields, resetShields: neonResetShields };
 });
 
-/* Mechs: Power Dice track Heat; at Max Heat an option still works but adds 1 Ion Exhaustion level. */
+/* Mechs: Power Dice track Heat. At Max Heat an option still works (one die only) and adds 1 Ion Exhaustion level at the end of the turn. */
 Hooks.on("dnd5e.preUseActivity", (activity, usage) => {
   const item = activity.item, actor = item?.actor;
   if ( (item?.name !== "Power Dice") || !actor?.getFlag(NEON_SHIP, "maxHeat") ) return;
   const u = item.system.uses;
   if ( (u.spent ?? 0) < (u.max ?? 0) ) return;
   usage.consume = { ...(typeof usage.consume === "object" ? usage.consume : {}), resources: false };
-  actor.update({ "system.attributes.exhaustion": Math.min(6, (actor.system.attributes.exhaustion ?? 0) + 1) });
-  ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<p><strong>${actor.name}</strong> is at Max Heat: it generates only one Power Die and gains 1 level of Ion Exhaustion.</p>` });
+  usage.scaling = 0;
+  const inCombat = game.combat?.started && game.combat.combatants.some(c => c.actor === actor);
+  if ( inCombat ) actor.setFlag(NEON_SHIP, "heatPending", (Number(actor.getFlag(NEON_SHIP, "heatPending")) || 0) + 1);
+  else actor.update({ "system.attributes.exhaustion": Math.min(6, (actor.system.attributes.exhaustion ?? 0) + 1) });
+  ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<p><strong>${actor.name}</strong> is at Max Heat: it generates only one Power Die and gains 1 level of Ion Exhaustion${inCombat ? " at the end of this turn" : ""}.</p>` });
+});
+
+/* Power Dice used: remember it so the start-of-turn regain/vent roll isn't automatic. */
+Hooks.on("dnd5e.postUseActivity", activity => {
+  const actor = activity?.actor;
+  if ( (activity?.item?.name !== "Power Dice") || !actor?.isOwner ) return;
+  for ( const t of actor.getActiveTokens(false, true) ) t.update({ [`flags.${NEON_SHIP}.helm.pdSpent`]: true });
+});
+
+/* End of a turn: apply Ion Exhaustion from overheating. */
+Hooks.on("combatTurnChange", async combat => {
+  if ( !game.users.activeGM?.isSelf ) return;
+  for ( const c of combat.combatants ) {
+    const a = c.actor, n = Number(a?.getFlag(NEON_SHIP, "heatPending")) || 0;
+    if ( !n ) continue;
+    await a.update({ "system.attributes.exhaustion": Math.min(6, (a.system.attributes.exhaustion ?? 0) + n), ...unsetFlag("heatPending") });
+    ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor: a }), content: `<p><strong>${a.name}</strong> overheated: +${n} Ion Exhaustion level${n > 1 ? "s" : ""}.</p>` });
+  }
 });
 
 /* ---------- Starship Test Scene: hex scene with 2 player ships, 2 enemy ships and a checklist ---------- */
@@ -267,7 +288,7 @@ const NEON_TEST_CHECKLIST = `<h2>Starship Test Checklist</h2>
 <li><strong>Weapons:</strong> target an enemy and use the Interceptor's Burst Cannon and Flare Missile from its sheet. Each should roll an attack and damage.</li>
 <li><strong>Shields:</strong> apply damage to a ship. Shield Points (Temporary HP) go first. Try Focus Shields and Reset Shields.</li>
 <li><strong>Power Dice:</strong> on the Interceptor, use Boost Engines or Raise Shields. At its next turn in combat, the GM whisper shows the roll to regain a die.</li>
-<li><strong>Mech Heat:</strong> on the Duelist, use Power Dice options until it reaches Max Heat. The next use should post a Max Heat message and add 1 Exhaustion level.</li>
+<li><strong>Mech Heat:</strong> in combat, on the Duelist, use Power Dice options until it reaches Max Heat. The next use should post a Max Heat message, and 1 Exhaustion level is added when the turn ends.</li>
 <li><strong>Checks:</strong> open the Starship Maneuvers item and roll a few checks.</li>
 </ol>
 <p>Run the tool again to reset the scene and the ships.</p>`;

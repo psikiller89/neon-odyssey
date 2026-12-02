@@ -122,7 +122,13 @@ system:
         condition: Hit by a ranged attack dealing Force, Lightning or Radiant damage; expend 1 Power Cell use
         override: false
       consumption:
-        targets: []
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
         scaling:
           allowed: false
           max: ''

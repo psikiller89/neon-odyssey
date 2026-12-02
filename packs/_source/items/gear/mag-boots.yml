@@ -19,8 +19,8 @@ system:
   equipped: false
   attuned: false
   description:
-    value: <p>Mag Boots are a pair of sturdy boots with magnetic traction systems in the soles. While wearing both boots, you can walk on metal surfaces in zero gravity as if you had gravity. The boots
-      can interface and seal with an Enviro Suit.</p>
+    value: '<p>Mag Boots are a pair of sturdy boots with magnetic traction systems in the soles. While wearing both boots, you can walk on metal surfaces in zero gravity as if you had gravity. The boots
+      can interface and seal with an Enviro Suit.</p><p><em>Foundry:</em> use <strong>Mag Boots: Anchor / Release</strong> to remove or restore the Floating (Zero-G) condition while you walk on metal.</p>'
     chat: ''
   source:
     custom: ''
@@ -34,6 +34,49 @@ system:
     subtype: ''
   properties: []
   identifier: mag-boots
+  activities:
+    0pKkYRbdyoPyCJv5:
+      _id: 0pKkYRbdyoPyCJv5
+      type: utility
+      name: 'Mag Boots: Anchor / Release'
+      activation:
+        type: special
+        value: null
+        condition: 'Toggles the Floating (Zero-G) condition: anchored to a metal surface or floating'
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          count: ''
+          type: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
 effects: []
 folder: dlbjf0QdqIT50lW2
 sort: 0

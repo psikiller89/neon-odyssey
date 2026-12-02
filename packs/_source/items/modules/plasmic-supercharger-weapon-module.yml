@@ -121,7 +121,13 @@ system:
         condition: On a miss, expend 1 Power Cell use
         override: false
       consumption:
-        targets: []
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
         scaling:
           allowed: false
           max: ''

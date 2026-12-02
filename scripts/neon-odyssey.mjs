@@ -821,7 +821,7 @@ Hooks.on("dnd5e.rollDamageV2", (rolls, data) => {
   if ( !actor || !/drain energy/i.test(item.name) ) return;
   if ( !actor.items.some(i => i.system.identifier === "siphoned-vitality") ) return;
   const half = Math.floor(rolls.reduce((t, r) => t + (r.total ?? 0), 0) / 2);
-  const btn = `<button type="button" data-neon-siphon="${half}"><i class="fa-solid fa-heart"></i> Give ${half} Temp HP to targeted creature</button>`;
+  const btn = `<button type="button" data-neon-siphon="${half}" data-neon-siphon-src="${actor.uuid}"><i class="fa-solid fa-heart"></i> Give ${half} Temp HP to targeted creature</button>`;
   ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor }),
     content: `<p><strong>Siphoned Vitality:</strong> if Drain Energy damaged a creature, one creature of your choice within 30 feet gains ${half} Temporary Hit Points.</p>${btn}` });
 });
@@ -830,6 +830,42 @@ Hooks.on("renderChatMessageHTML", (msg, html) => {
     const amt = Number(ev.currentTarget.dataset.neonSiphon);
     const targets = [...game.user.targets].map(t => t.actor).filter(Boolean);
     if ( !targets.length ) return ui.notifications.warn("Target the creature that gains the Temporary Hit Points first.");
+    const src = fromUuidSync(ev.currentTarget.dataset.neonSiphonSrc)?.getActiveTokens?.()[0];
+    const far = src ? [...game.user.targets].filter(t => canvas.grid.measurePath([src.center, t.center]).distance > 30) : [];
+    if ( far.length ) return ui.notifications.warn(`Siphoned Vitality: ${far.map(t => t.name).join(", ")} is more than 30 feet away.`);
     for ( const a of targets ) if ( (a.system.attributes.hp.temp ?? 0) < amt ) await a.update({ "system.attributes.hp.temp": amt });
   });
+});
+
+/* Monomol Edge: on a hit, reroll the weapon's low damage dice once and use the new roll. */
+Hooks.on("dnd5e.preRollDamageV2", config => {
+  const item = config.subject?.item;
+  if ( (item?.type !== "weapon") || !item.effects.some(e => !e.disabled && /monomol edge/i.test(e.name)) ) return;
+  const roll = config.rolls?.[0];
+  if ( roll?.parts?.length ) roll.parts[0] = String(roll.parts[0]).replace(/(\d*)d(\d+)(?![\dr])/, (m, n, d) => `${n}d${d}r<=${Math.floor(Number(d) / 2)}`);
+});
+
+/* Zero Gravity: Floating condition (Disadvantage on weapon attacks), Mag Boots toggle it. */
+const NEON_FLOATING = "zero-g-floating";
+Hooks.once("setup", () => {
+  if ( CONFIG.statusEffects.some(e => e.id === NEON_FLOATING) ) return;
+  CONFIG.statusEffects.push({ id: NEON_FLOATING, name: "Floating (Zero-G)", img: `modules/${MODULE_ID}/icons/neon/s-wind-teal.webp`, _id: "neonzerogfloat00",
+    description: "<p>Floating in zero gravity. Melee weapon attacks have Disadvantage unless you have a Swim or Fly Speed. Ranged weapon attacks have Disadvantage and automatically miss beyond normal range.</p>" });
+});
+Hooks.on("dnd5e.preRollAttackV2", config => {
+  const activity = config.subject, actor = activity?.actor;
+  if ( !actor?.statuses?.has(NEON_FLOATING) || (activity.item?.type !== "weapon") ) return;
+  const m = actor.system.attributes.movement ?? {};
+  const ranged = activity.attack?.type?.value === "ranged";
+  if ( !ranged && ((Number(m.speeds?.fly ?? m.fly) || 0) || (Number(m.speeds?.swim ?? m.swim) || 0)) ) return;
+  config.disadvantage = true;
+  if ( ranged ) ui.notifications.info("Floating (Zero-G): Disadvantage, and the attack automatically misses beyond the weapon's normal range.");
+});
+Hooks.on("dnd5e.postUseActivity", activity => {
+  const actor = activity?.actor;
+  if ( (activity?.item?.system.identifier !== "mag-boots") || !actor?.isOwner ) return;
+  const anchoring = actor.statuses.has(NEON_FLOATING);
+  actor.toggleStatusEffect(NEON_FLOATING, { active: !anchoring });
+  ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor }),
+    content: `<p><strong>Mag Boots:</strong> ${actor.name} ${anchoring ? "anchors to the metal surface and walks as if in gravity" : "releases and is Floating (Zero-G)"}.</p>` });
 });

@@ -38,6 +38,8 @@ Select a starship token and click the ship-wheel **Helm** button on its token HU
 
 **Testing ships:** the GM can click the rocket **Neon Starship Test Scene** button on the left toolbar (Token controls). It makes a hex scene with the Interceptor, Duelist, Bloodfleet Cutter and Cavalon Sword, and opens a checklist of Helm moves, stunts, combat turns, weapons, shields, Power Dice and mech Heat to try. Click it again to reset.
 
+**Zero gravity:** give a creature the **Floating (Zero-G)** condition from the token HUD. Its weapon attacks get Disadvantage (melee only if it has no Swim or Fly Speed). **Mag Boots** have an Anchor / Release button that removes or restores Floating.
+
 ## Character creator
 Click **Neon Character Creator** in the Actors tab. It walks through name and ability scores (Standard Array, Point Buy or manual), species, background (with its Homeworld origin feat), class and starting level, then creates the character and opens dnd5e's advancement windows for the species, background and each class level, including the subclass at level 3. Tick **Include dnd5e 2024 content** to also offer the 2024 species, backgrounds and classes. Scripts: `api.characterCreator()`.
 

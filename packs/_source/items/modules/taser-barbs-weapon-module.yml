@@ -121,7 +121,13 @@ system:
         condition: On a hit, expend 1 Power Cell use; the target can't take Reactions until the start of your next turn
         override: false
       consumption:
-        targets: []
+        targets:
+        - type: itemUses
+          value: '1'
+          target: ''
+          scaling:
+            mode: ''
+            formula: ''
         scaling:
           allowed: false
           max: ''
