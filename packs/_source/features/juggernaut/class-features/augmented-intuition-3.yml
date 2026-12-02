@@ -6,7 +6,8 @@ system:
   description:
     value: '<p>You can focus the power coursing through you, honing your agility, bearing, and senses. You gain proficiency in another skill of your choice from the skill list available to Juggernauts at
       level 1.</p><p>In addition, while your Surge is active, you can channel inner power when you attempt certain tasks; whenever you make an ability check using one of the following skills, you can make
-      it as a Strength check even if it normally uses a different ability: Acrobatics, Intimidation, Medicine, Perception, Stealth, or Survival.</p>'
+      it as a Strength check even if it normally uses a different ability: Acrobatics, Intimidation, Medicine, Perception, Stealth, or Survival.</p><p><em>Foundry:</em> while Surge is active, these skill
+      checks roll with Strength automatically when your Strength modifier is higher. You can still pick another ability in the roll window.</p>'
     chat: ''
   source:
     custom: ''
@@ -55,86 +56,7 @@ system:
       flags: {}
       name: Primal Knowledge
   crewed: false
-effects:
-- name: Primal Knowledge
-  img: icons/creatures/birds/raptor-owl-flying-moon.webp
-  _id: ufbJRsGGW3REMmJm
-  type: base
-  system:
-    changes:
-    - key: system.skills.acr.roll.bonus
-      value: max(0, @abilities.str.mod - @mod)
-      priority: null
-      type: add
-      phase: initial
-      _id: 6lRF6fjrziyY9FC8
-      conditions: '{}'
-      replacement: ''
-    - key: system.skills.itm.roll.bonus
-      value: max(0, @abilities.str.mod - @mod)
-      priority: null
-      type: add
-      phase: initial
-      _id: 6axbAhDGHvndBwiD
-      conditions: '{}'
-      replacement: ''
-    - key: system.skills.prc.roll.bonus
-      value: max(0, @abilities.str.mod - @mod)
-      priority: null
-      type: add
-      phase: initial
-      _id: 9rrYaEKT9UBhNIsP
-      conditions: '{}'
-      replacement: ''
-    - key: system.skills.ste.roll.bonus
-      value: max(0, @abilities.str.mod - @mod)
-      priority: null
-      type: add
-      phase: initial
-      _id: Fo7CXzG7LjJ89Grc
-      conditions: '{}'
-      replacement: ''
-    - key: system.skills.sur.roll.bonus
-      value: max(0, @abilities.str.mod - @mod)
-      priority: null
-      type: add
-      phase: initial
-      _id: Uz8OSIQyj1Z8zzcd
-      conditions: '{}'
-      replacement: ''
-    origin:
-      actor: null
-      behavior: null
-      effect: null
-      item: null
-      message: null
-    conditions: '{}'
-    magical: false
-    rider:
-      statuses: []
-  disabled: false
-  duration:
-    value: null
-    units: seconds
-    expiry: null
-    expired: false
-  description: ''
-  origin: Compendium.neon-odyssey.features.Item.dN7EJ9GCI34uPIMi
-  tint: '#ffffff'
-  transfer: false
-  statuses: []
-  sort: 0
-  flags: {}
-  start:
-    combat: null
-    round: null
-    time: 0
-    turn: null
-    combatant: null
-    initiative: null
-  showIcon: 1
-  folder: null
-  _key: '!items.effects!dN7EJ9GCI34uPIMi.ufbJRsGGW3REMmJm'
+effects: []
 flags:
   neon-odyssey:
     srcIdentifier: primal-knowledge

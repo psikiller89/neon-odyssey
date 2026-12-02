@@ -869,3 +869,24 @@ Hooks.on("dnd5e.postUseActivity", activity => {
   ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor }),
     content: `<p><strong>Mag Boots:</strong> ${actor.name} ${anchoring ? "anchors to the metal surface and walks as if in gravity" : "releases and is Floating (Zero-G)"}.</p>` });
 });
+
+/* Juggernaut Augmented Intuition: while Surge is active, these skills roll with Strength when it's better (Heroic Alter-Ego adds Deception and Persuasion). */
+const NEON_INTUITION_SKILLS = ["acr", "itm", "med", "prc", "ste", "sur"];
+function neonIntuitionAbility(actor, config) {
+  const skill = config?.skill;
+  if ( !skill || config.ability || !actor?.items?.some(i => i.system.identifier === "augmented-intuition") ) return null;
+  const surge = actor.effects.filter(e => !e.disabled && e.getFlag(MODULE_ID, "surge"));
+  if ( !surge.some(e => e.name === "Surge") ) return null;
+  const skills = surge.some(e => e.name === "Heroic Alter-Ego") ? [...NEON_INTUITION_SKILLS, "dec", "per"] : NEON_INTUITION_SKILLS;
+  if ( !skills.includes(skill) ) return null;
+  const base = actor.system.skills?.[skill]?.ability ?? CONFIG.DND5E.skills[skill]?.ability;
+  const mod = a => actor.system.abilities?.[a]?.mod ?? -99;
+  return (base !== "str") && (mod("str") > mod(base)) ? "str" : null;
+}
+Hooks.once("init", () => {
+  const proto = CONFIG.Actor.documentClass.prototype, rollSkill = proto.rollSkill;
+  proto.rollSkill = function(config = {}, ...args) {
+    const ability = neonIntuitionAbility(this, config);
+    return rollSkill.call(this, ability ? { ...config, ability } : config, ...args);
+  };
+});
