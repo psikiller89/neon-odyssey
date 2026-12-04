@@ -491,7 +491,7 @@ items:
         sort: 0
         attack:
           ability: none
-          bonus: 3 + @prof
+          bonus: 3 + @flags.neon-odyssey.crewPB
           flat: true
           type:
             value: ranged
@@ -1736,6 +1736,7 @@ flags:
     hexSpeed: 8
     powerDice: 5d4
     maxHeat: null
+    crewPB: 0
 _stats:
   coreVersion: '14.360'
   systemId: dnd5e

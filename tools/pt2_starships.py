@@ -58,7 +58,7 @@ for sh in SHIPS:
     sec = re.split(r'\b(Traits|Crew Stations|Actions|Bonus Actions|Reactions|Legendary Actions)\b(?= [A-Z])', c.split(' Crew ')[0] if False else c)
     stat = sec[0]; bio = ''
     s['details']['biography'] = {'value': f'<p><strong>{hdr.group(0)}</strong></p><p>{stat}</p>', 'public': ''}
-    A.setdefault('flags', {})['neon-odyssey'] = {'vehicleClass': ident(hdr.group(2) or 'starship'), 'shieldMax': sp, 'hexSpeed': fly, 'powerDice': pdice, 'maxHeat': heat}
+    A.setdefault('flags', {})['neon-odyssey'] = {'vehicleClass': ident(hdr.group(2) or 'starship'), 'shieldMax': sp, 'hexSpeed': fly, 'powerDice': pdice, 'maxHeat': heat, 'crewPB': 0}
     items = []
     for i in range(1, len(sec) - 1, 2):
         kind, body = sec[i], re.sub(r'\s*\d+ Neon ODyssey Playtest 2.*$', '', sec[i + 1])
@@ -69,7 +69,7 @@ for sh in SHIPS:
             wr = re.search(r'range (\d+)/(\d+) hexes', tx)
             w = wb and wd
             if w:
-                a = act(aid, 'attack', en.split(' (')[0]); a['attack'] = {'ability': 'none', 'bonus': wb.group(2) + (' + @prof' if 'crew’s PB' in tx[:80] else ''), 'flat': True,
+                a = act(aid, 'attack', en.split(' (')[0]); a['attack'] = {'ability': 'none', 'bonus': wb.group(2) + (' + @flags.neon-odyssey.crewPB' if 'crew’s PB' in tx[:80] else ''), 'flat': True,
                     'type': {'value': wb.group(1).lower(), 'classification': 'weapon'}, 'critical': {'threshold': None}}
                 if wr: a['range'] = {'units': 'ft', 'value': str(int(wr.group(1)) * 500), 'long': str(int(wr.group(2)) * 500), 'override': True, 'special': f'{wr.group(1)}/{wr.group(2)} hexes'}
                 else: a['range'] = {'units': 'spec', 'value': None, 'long': None, 'override': True, 'special': 'Missile: on entering the target\'s space' if 'missile' in tx.lower() else ''}

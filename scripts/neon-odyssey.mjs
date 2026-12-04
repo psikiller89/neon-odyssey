@@ -605,6 +605,7 @@ Hooks.on("updateActor", (actor, changes, options, userId) => {
   if ( (userId === game.user.id) && (actor.type === "vehicle") && foundry.utils.hasProperty(changes, "system.crew") ) neonVehicleCrew(actor);
 });
 Hooks.once("ready", () => { if ( game.user.isGM ) for ( const a of game.actors.filter(a => a.type === "vehicle") ) neonVehicleCrew(a); });
+Hooks.on("createActor", (actor, options, userId) => { if ( (userId === game.user.id) && (actor.type === "vehicle") ) neonVehicleCrew(actor); });
 
 /* Damage Threshold, Shield Points (= Temp HP, with their own threshold) and Mishaps. */
 const NEON_MISHAPS = [

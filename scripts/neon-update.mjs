@@ -123,7 +123,35 @@ export async function neonUpdateActor(actor, { notify = true } = {}) {
   return { refreshed, added, removed };
 }
 
+/* Vehicles: replace the ship's items and stats with the compendium version, keeping HP, crew, cargo and token art. */
+export async function neonUpdateVehicle(actor, { notify = true } = {}) {
+  const src = actor._stats?.compendiumSource ?? actor.flags?.core?.sourceId;
+  let fresh = src?.startsWith(`Compendium.${NEON_ID}.`) ? await fromUuid(src) : null;
+  if ( !fresh ) {
+    const pack = game.packs.get(`${NEON_ID}.bestiary`);
+    const entry = (await pack?.getIndex())?.find(e => (e.type === "vehicle") && (e.name === actor.name));
+    fresh = entry ? await pack.getDocument(entry._id) : null;
+  }
+  if ( !fresh ) return ui.notifications.warn(`Neon Odyssey: no compendium vehicle named ${actor.name}.`);
+  const data = fresh.toObject();
+  const keep = ["attributes.hp.value", "attributes.hp.temp", "attributes.exhaustion", "crew", "passengers", "cargo", "currency"];
+  for ( const k of keep ) {
+    const v = foundry.utils.getProperty(actor.system._source, k);
+    if ( v !== undefined ) foundry.utils.setProperty(data.system, k, v);
+  }
+  const flags = foundry.utils.mergeObject(data.flags ?? {}, { [NEON_ID]: { crewPB: actor.getFlag(NEON_ID, "crewPB") ?? 0 } }, { inplace: false });
+  await actor.deleteEmbeddedDocuments("Item", actor.items.map(i => i.id));
+  await actor.update({ system: data.system, flags }, { diff: false, recursive: false });
+  await actor.createEmbeddedDocuments("Item", data.items, { keepId: true });
+  if ( notify ) ui.notifications.info(`Neon Odyssey: ${actor.name} updated with ${data.items.length} items from the compendium.`);
+}
+
 async function neonConfirmUpdate(actor) {
+  if ( actor.type === "vehicle" ) {
+    const ok = await foundry.applications.api.DialogV2.confirm({ window: { title: "Update from Compendium" },
+      content: `<p>Replace <strong>${foundry.utils.escapeHTML(actor.name)}</strong>'s weapons, features and stats with the latest module version? HP, crew, passengers and cargo are kept. Edits you made to its items are replaced.</p>`, rejectClose: false });
+    return ok ? neonUpdateVehicle(actor) : null;
+  }
   const ok = await foundry.applications.api.DialogV2.confirm({
     window: { title: "Update from Compendium" },
     content: `<p>Refresh <strong>${foundry.utils.escapeHTML(actor.name)}</strong>'s Neon Odyssey classes, subclasses, features, species, spells and gear from the latest module version?</p>
@@ -135,12 +163,12 @@ async function neonConfirmUpdate(actor) {
 
 Hooks.on("getHeaderControlsActorSheetV2", (app, controls) => {
   const actor = app.document;
-  if ( !["character", "npc"].includes(actor?.type) || !actor.isOwner ) return;
+  if ( !["character", "npc", "vehicle"].includes(actor?.type) || !actor.isOwner ) return;
   if ( controls.some(c => c.action === "neonUpdateFromCompendium") ) return;
   controls.push({ action: "neonUpdateFromCompendium", icon: "fa-solid fa-arrows-rotate", label: "Update from Compendium", ownership: "OWNER", onClick: () => neonConfirmUpdate(actor) });
 });
 
 Hooks.once("init", () => {
   const mod = game.modules.get(NEON_ID);
-  mod.api = { ...(mod.api ?? {}), updateActor: neonUpdateActor };
+  mod.api = { ...(mod.api ?? {}), updateActor: neonUpdateActor, updateVehicle: neonUpdateVehicle };
 });
