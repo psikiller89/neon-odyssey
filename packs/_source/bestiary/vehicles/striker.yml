@@ -1693,6 +1693,21 @@ flags:
     powerDice: 4d4
     maxHeat: null
     crewPB: 0
+    core: 1
+    coreType: Starfighter
+    stations:
+    - name: Controls
+      kind: controls
+      items:
+      - JX3N7HdcRvmKMhCV
+      - ld8UDPwIWx5ASfxA
+      - oIShbGObkau6C9lT
+      - BTB7jgexqzFe4zuQ
+    - name: Sensors
+      kind: sensors
+      items:
+      - 1x1qs1npHc48F206
+      - I03CFYydeLFIjlyI
 _stats:
   coreVersion: '14.360'
   systemId: dnd5e

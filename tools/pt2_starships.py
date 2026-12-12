@@ -37,6 +37,22 @@ def entries(body):
         out.append((m.start(1), m.group(1)))
     return [(n, body[s + len(n) + 2:(out[i + 1][0] if i + 1 < len(out) else len(body))].strip()) for i, (s, n) in enumerate(out)]
 log = []; SEEN = set()
+def ship_class(c):
+    m = re.search(r'(?:Tiny|Small|Medium|Large|Huge|Gargantuan) Starship(?: \(([^)]*)\))?', c)
+    return (m.group(1) or '') if m else ''
+COMP = {}
+for sh0 in SHIPS:
+    if sh0['book'] != 'handbook': continue
+    c0 = clean(sh0['text']); cls0 = ship_class(c0).split(',')[-1].strip()
+    COMP[cls0] = (sh0['name'], (re.search(r'Power Dice (\d+d\d+)', c0) or [None, None])[1], (lambda m: int(m.group(1)) if m else None)(re.search(r'Max Heat (\d+)', c0)))
+STATION_KIND = {'Controls': 'controls', 'Operations': 'operations', 'Weapon': 'weapon', 'Sensors': 'sensors', 'Shields': 'shields', 'Communications': 'communication', 'Communication': 'communication', 'Engineering': 'engineering'}
+# The PDF text puts each enemy ship's Crew Stations line in the previous ship's text, so match lines to ships by item names.
+SEGS = []
+for sh0 in SHIPS:
+    c0 = clean(sh0['text'])
+    for m0 in re.finditer(r'Crew Stations\. ', c0):
+        seg0 = re.split(r' \d+ Neon ODyssey', c0[m0.end():m0.end() + 300])[0]
+        SEGS.append(re.findall(r'(Controls|Weapon|Sensors|Shields|Communications?|Engineering|Operations)(?: \(([^)]*)\))?', seg0))
 for sh in SHIPS:
     t = sh['text']; c = clean(t); name = sh['name']; aid = mkid('vehicle:' + name)
     if name == 'Interceptor': aid = T['_id']
@@ -46,6 +62,10 @@ for sh in SHIPS:
     mt, fly = g(r'Mishap Threshold (\d+)', 0), g(r'Fly (\d+) hexes', 0)
     pdice = g(r'Power Dice (\d+d\d+)', None, str); heat = g(r'Max Heat (\d+)', None)
     cruise = g(r'Cruise ([\d,]+) mph', 0)
+    cls = ship_class(c).split(',')[-1].strip(); comp = None
+    if sh['book'] != 'handbook' and not pdice and not heat and cls in COMP:
+        comp = COMP[cls][0]; pdice, heat = COMP[cls][1], COMP[cls][2]
+    th = re.search(r'Threat ([\w/]+) \(([\d,]+)', c)
     ab = {k.lower(): int(v) for k, v in re.findall(r'\b(STR|DEX|CON|INT|WIS|CHA)\s+(\d+)', t.replace('\t', ' '))}
     A = copy.deepcopy(T); A.update(_id=aid, _key=f'!actors!{aid}', name=name); s = A['system']
     s['identifier'] = ident(name); s['traits']['size'] = SZ[hdr.group(1)]
@@ -59,10 +79,15 @@ for sh in SHIPS:
     stat = sec[0]; bio = ''
     s['details']['biography'] = {'value': f'<p><strong>{hdr.group(0)}</strong></p><p>{stat}</p>', 'public': ''}
     A.setdefault('flags', {})['neon-odyssey'] = {'vehicleClass': ident(hdr.group(2) or 'starship'), 'shieldMax': sp, 'hexSpeed': fly, 'powerDice': pdice, 'maxHeat': heat, 'crewPB': 0}
-    items = []
+    nf = A['flags']['neon-odyssey']
+    if th: nf.update(threat=th.group(1), points=int(th.group(2).replace(',', '')))
+    if sh['book'] == 'handbook': nf.update(core=g(r'Core (\d+)', 1), coreType='Transport' if 'Transport' in cls else 'Starfighter')
+    items = []; ST = {}; cur = None
     for i in range(1, len(sec) - 1, 2):
         kind, body = sec[i], re.sub(r'\s*\d+ Neon ODyssey Playtest 2.*$', '', sec[i + 1])
         for en, tx in entries(body):
+            if kind == 'Crew Stations' and (re.match(r'(?:Controls|Operations)\b', en) or 'Requires' in en): cur = en.split(' (')[0]
+            st = cur if kind == 'Crew Stations' else None
             desc = f'<p>{tx}</p>'; acts = []
             wb = re.search(r'(Ranged|Melee) Attack Roll: \+(\d+)', tx)
             wd = re.search(r'Hit: \d+ \((\d+)d(\d+)(?: ?\+ ?(\d+))?\) (\w+) damage', tx)
@@ -79,11 +104,12 @@ for sh in SHIPS:
             elif kind == 'Bonus Actions': acts.append(act(aid, 'utility', en, 'bonus'))
             elif kind in ('Actions', 'Legendary Actions'): acts.append(act(aid, 'utility', en, 'legendary' if kind.startswith('Leg') else 'action'))
             items.append(item(aid, en.split(' (')[0] if w else en, desc, acts))
+            if st: ST.setdefault(st, []).append(items[-1]['_id'])
     sh_desc = f'<p>Shield Points ({sp}) are tracked as Temporary Hit Points and absorb damage first.</p>'
     if not any(i['name'] == 'Shields' for i in items): items.append(item(aid, 'Shields', sh_desc))
     if pdice or heat:
         n, die = (pdice.split('d') if pdice else (str(heat), '6'))
-        pd = item(aid, 'Power Dice', f'<p>{"Power Dice " + pdice if pdice else f"Mech: generates a Power Die (d{die}) per option use and gains 1 Heat each (Max Heat {heat})"}. '
+        pd = item(aid, 'Power Dice', (f'<p><em>GM option (Cosmic Codex): Power Dice for player characters crewing this ship, from the comparable {comp}.</em></p>' if comp else '') + f'<p>{"Power Dice " + pdice if pdice else f"Mech: generates a Power Die (d{die}) per option use and gains 1 Heat each (Max Heat {heat})"}. '
                   'At the start of the ship\'s turn roll 1d6: on a 5 or 6 regain one expended die (automatic if none were spent since its last turn).</p>' + ''.join(f'<p><strong>{o}.</strong> {d}</p>' for o, _, d in OPTS),
                   uses={'max': n, 'spent': 0, 'recovery': []})
         for o, at, d in OPTS:
@@ -93,6 +119,33 @@ for sh in SHIPS:
         items.append(pd)
     m = copy.deepcopy(MAN); m['_id'] = mkid(f'pt2ship:{aid}:maneuvers'); m['_key'] = f'!actors.items!{aid}.{m["_id"]}'; items.append(m)
     A['items'] = items; A['prototypeToken']['name'] = name
+    byname = lambda nm: next((it for it in items if it['name'].lower().startswith(nm.lower().strip())), None)
+    stations = []
+    if ST:
+        for nm, ids in ST.items():
+            stations.append({'name': nm, 'kind': next((v for k, v in STATION_KIND.items() if nm.startswith(k)), 'weapon'), 'items': ids})
+    else:
+        names = lambda sg: [n.strip() for k, lst in sg for n in re.sub(r'^\d+; ', '', lst).split(',') if lst and lst != 'all']
+        seg = next((sg for sg in SEGS if names(sg) and all(byname(n) for n in names(sg))), [])
+        rest = None
+        for k, lst in seg:
+            n = re.match(r'(\d+); ', lst); lst = re.sub(r'^\d+; ', '', lst)
+            ids = [it['_id'] for it in map(byname, lst.split(',')) if it] if lst and lst != 'all' else []
+            nm = f'Weapon: {byname(lst.split(",")[0])["name"].split(" (")[0]}' if k == 'Weapon' else k
+            for x in range(int(n.group(1)) if n else 1):
+                stations.append({'name': nm + (f' {x + 1}' if n else ''), 'kind': STATION_KIND[k], 'items': list(ids)})
+            if k == 'Controls': rest = stations[-1]
+        if not any(x['kind'] == 'controls' for x in stations): rest = {'name': 'Controls', 'kind': 'controls', 'items': []}; stations.insert(0, rest)
+        if rest is None: rest = next(x for x in stations if x['kind'] == 'controls')
+        if True:
+            used = {i for x in stations for i in x['items']}
+            rest['items'] = rest['items'] + [it['_id'] for it in items if it['system']['activities'] and it['_id'] not in used and it['name'] not in ('Power Dice', 'Starship Maneuvers', 'Crew Stations')]
+    ctl = next((x for x in stations if x['kind'] == 'controls'), None)
+    if ctl is not None: ctl['items'].append(m['_id'])
+    shi = next((it for it in items if it['name'] == 'Shields'), None)
+    ops = next((x for x in stations if x['kind'] in ('operations', 'shields')), None)
+    if shi and ops is not None and shi['_id'] not in ops['items']: ops['items'].append(shi['_id'])
+    A['flags']['neon-odyssey']['stations'] = stations
     if sh['book'] != 'handbook': A['folder'] = mkid('folder:bestiary:enemy-starships'); A['prototypeToken']['disposition'] = -1
     img = f'modules/neon-odyssey/icons/vehicles/{ident(name)}.webp'
     if not os.path.exists(os.path.expanduser('~/work/neon-odyssey/icons/vehicles/' + ident(name) + '.webp')):

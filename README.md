@@ -38,6 +38,10 @@ Select a starship token and click the ship-wheel **Helm** button on its token HU
 
 **Testing ships:** the GM can click the rocket **Neon Starship Test Scene** button on the left toolbar (Token controls). It makes a hex scene with the Interceptor, Duelist, Bloodfleet Cutter and Cavalon Sword, and opens a checklist of Helm moves, stunts, combat turns, weapons, shields, Power Dice and mech Heat to try. Click it again to reset.
 
+**Crew Stations:** click the **Crew Stations** button (people icon) on a vehicle's token HUD or in its sheet's ⋮ menu. Each station (Controls, weapon stations, Sensors, Operations…) has a drop-down to assign a character, and buttons for its weapons and systems (Helm, Hailing, Jam Comms, Malware Strike, Repair, Sensor Mode, Search, Scan, Focus/Reset Shields). The crew member at Controls is the pilot. A weapon fired from a station adds the PB of the crew member at that station. A used station is marked until the start of that crew member's next turn.
+
+**Random Space Encounter:** the GM can click the meteor **Neon Random Space Encounter** button on the left toolbar. It uses the Cosmic Codex point budget (Threat points per enemy ship, budget per player starfighter or transport and difficulty), picks enemy ships at random (optionally from one group, such as Bloodfleet or Cavalon), and places them with the party's ships on a new space scene or the current one, ready for combat. Enemy ships comparable to a player ship class also get an optional Power Dice item (GM option in the Cosmic Codex).
+
 **Zero gravity:** give a creature the **Floating (Zero-G)** condition from the token HUD. Its weapon attacks get Disadvantage (melee only if it has no Swim or Fly Speed). **Mag Boots** have an Anchor / Release button that removes or restores Floating.
 
 ## Character creator

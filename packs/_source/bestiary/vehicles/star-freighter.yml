@@ -1875,6 +1875,26 @@ flags:
     powerDice: 7d8
     maxHeat: null
     crewPB: 0
+    core: 1
+    coreType: Transport
+    stations:
+    - name: Controls
+      kind: controls
+      items:
+      - mGcYstWMXkoqe7tc
+      - e3nVUSHs7nmn832D
+      - fuszYq4v6L0eUzJP
+      - R0cR5zrv8VHxanyb
+      - ut1enM3UMlgAZrEM
+    - name: Laser Cannons Turret
+      kind: weapon
+      items:
+      - AkhuBWGDTVsQahYP
+    - name: Operations
+      kind: operations
+      items:
+      - k8LHGNSHw5Y0cV4N
+      - gquh6XtIS8qMqULV
 _stats:
   coreVersion: '14.360'
   systemId: dnd5e

@@ -844,6 +844,365 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
+- _id: 5rJpvKH2CqRpjp6y
+  name: Power Dice
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p><em>GM option (Cosmic Codex): Power Dice for player characters crewing this ship, from the comparable Space Runner.</em></p><p>Power Dice 6d6. At the start of the ship''s turn roll 1d6:
+        on a 5 or 6 regain one expended die (automatic if none were spent since its last turn).</p><p><strong>Boost Engines.</strong> When the ship moves: +1 hex of Speed per die (up to 3) until the end
+        of the turn.</p><p><strong>Dampen Inertia.</strong> The pilot fails a vehicle Dexterity check or saving throw: add the die to the total.</p><p><strong>Isolate Signal.</strong> The ship or an ally
+        on sensors fails an Int/Wis/Cha vehicle check or save: add the die.</p><p><strong>Jam Targeting.</strong> The ship or an ally on sensors is hit by an attack roll: subtract the die from the roll.</p><p><strong>Raise
+        Shields.</strong> Roll any number of dice, adding the Constitution modifier to each: regain that many Shield Points.</p><p><strong>Target Lock.</strong> One of the ship''s weapons misses: add the
+        die to the attack roll.</p>'
+      chat: ''
+    type:
+      value: vehicle
+      subtype: ''
+    uses:
+      max: '6'
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities:
+      1W5Q5zXjN8VDrxjw:
+        _id: 1W5Q5zXjN8VDrxjw
+        type: utility
+        name: Boost Engines
+        activation:
+          type: special
+          value: null
+          condition: 'When the ship moves: +1 hex of Speed per die (up to 3) until the end of the turn.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: amount
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d6
+          name: Boost Engines
+          prompt: false
+          visible: true
+      TUyzMnb9CN1iad8B:
+        _id: TUyzMnb9CN1iad8B
+        type: utility
+        name: Dampen Inertia
+        activation:
+          type: reaction
+          value: null
+          condition: 'The pilot fails a vehicle Dexterity check or saving throw: add the die to the total.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: ''
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d6
+          name: Dampen Inertia
+          prompt: false
+          visible: true
+      023wBHcObL47KFaT:
+        _id: 023wBHcObL47KFaT
+        type: utility
+        name: Isolate Signal
+        activation:
+          type: reaction
+          value: null
+          condition: 'The ship or an ally on sensors fails an Int/Wis/Cha vehicle check or save: add the die.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: ''
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d6
+          name: Isolate Signal
+          prompt: false
+          visible: true
+      rTuR3QEgyNiJahGs:
+        _id: rTuR3QEgyNiJahGs
+        type: utility
+        name: Jam Targeting
+        activation:
+          type: reaction
+          value: null
+          condition: 'The ship or an ally on sensors is hit by an attack roll: subtract the die from the roll.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: ''
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d6
+          name: Jam Targeting
+          prompt: false
+          visible: true
+      MTUd6dvWhJBrqIAZ:
+        _id: MTUd6dvWhJBrqIAZ
+        type: utility
+        name: Raise Shields
+        activation:
+          type: bonus
+          value: null
+          condition: 'Roll any number of dice, adding the Constitution modifier to each: regain that many Shield Points.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: amount
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d6 + @abilities.con.mod
+          name: Raise Shields
+          prompt: false
+          visible: true
+      yaxilob2k441f3N5:
+        _id: yaxilob2k441f3N5
+        type: utility
+        name: Target Lock
+        activation:
+          type: reaction
+          value: null
+          condition: 'One of the ship''s weapons misses: add the die to the attack roll.'
+          override: false
+        consumption:
+          targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling:
+              mode: ''
+              formula: ''
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: false
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        range:
+          override: false
+          units: self
+          special: ''
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: ''
+            type: ''
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        roll:
+          formula: 1d6
+          name: Target Lock
+          prompt: false
+          visible: true
+    properties: []
+    requirements: ''
+    identifier: power-dice
+  _key: '!actors.items!if9OJJdkuKEqQ1oX.5rJpvKH2CqRpjp6y'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
 - _id: 0p3KMLOJxOtMhpGP
   name: Starship Maneuvers
   type: feat
@@ -1505,9 +1864,24 @@ flags:
     vehicleClass: light-transport
     shieldMax: 62
     hexSpeed: 8
-    powerDice: null
+    powerDice: 6d6
     maxHeat: null
     crewPB: 0
+    threat: '2'
+    points: 170
+    stations:
+    - name: Controls
+      kind: controls
+      items:
+      - sAytyKqYdxbbQQcF
+      - Rk9juf3BXWsRxJEZ
+      - GV7QWFvH9dXF2cQ6
+      - Xmj6K1KQu3CgGkaH
+      - 0p3KMLOJxOtMhpGP
+    - name: 'Weapon: Tractor Beam'
+      kind: weapon
+      items:
+      - Vo8iJaGhMQjKsWmY
 _stats:
   coreVersion: '14.360'
   systemId: dnd5e

@@ -1737,6 +1737,20 @@ flags:
     powerDice: 5d4
     maxHeat: null
     crewPB: 0
+    core: 1
+    coreType: Starfighter
+    stations:
+    - name: Controls
+      kind: controls
+      items:
+      - sGzIi6QaTNXFamwA
+      - IU1lfNpNNBLMqC9x
+      - paR80wey1vdJIY9B
+      - 0hEJdJrtPELTYgaH
+    - name: Ion Blaster Turret
+      kind: weapon
+      items:
+      - 43Hfpve1FtYMbkj7
 _stats:
   coreVersion: '14.360'
   systemId: dnd5e

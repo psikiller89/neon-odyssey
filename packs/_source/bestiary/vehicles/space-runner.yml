@@ -1797,6 +1797,28 @@ flags:
     powerDice: 6d6
     maxHeat: null
     crewPB: 0
+    core: 1
+    coreType: Transport
+    stations:
+    - name: Controls
+      kind: controls
+      items:
+      - l2yQKvh5KwAZXwSG
+      - GF2ZvZwXhlyZ3fV5
+      - U5O1BPtK1IB9QaH4
+    - name: Dorsal Laser Cannons Turret
+      kind: weapon
+      items:
+      - aN549bThoVDTI4aN
+    - name: Ventral Laser Cannons Turret
+      kind: weapon
+      items:
+      - Del1bg4nK7WpCBGa
+    - name: Operations
+      kind: operations
+      items:
+      - T2sVNBiKpLX5iuDK
+      - w6CU5Q3P0vb3sWaB
 _stats:
   coreVersion: '14.360'
   systemId: dnd5e

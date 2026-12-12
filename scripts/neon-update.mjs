@@ -139,7 +139,7 @@ export async function neonUpdateVehicle(actor, { notify = true } = {}) {
     const v = foundry.utils.getProperty(actor.system._source, k);
     if ( v !== undefined ) foundry.utils.setProperty(data.system, k, v);
   }
-  const flags = foundry.utils.mergeObject(data.flags ?? {}, { [NEON_ID]: { crewPB: actor.getFlag(NEON_ID, "crewPB") ?? 0 } }, { inplace: false });
+  const flags = foundry.utils.mergeObject(data.flags ?? {}, { [NEON_ID]: { crewPB: actor.getFlag(NEON_ID, "crewPB") ?? 0, crewAssign: actor.getFlag(NEON_ID, "crewAssign") ?? {} } }, { inplace: false });
   await actor.deleteEmbeddedDocuments("Item", actor.items.map(i => i.id));
   await actor.update({ system: data.system, flags }, { diff: false, recursive: false });
   await actor.createEmbeddedDocuments("Item", data.items, { keepId: true });
