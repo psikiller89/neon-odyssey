@@ -42,11 +42,39 @@ system:
         choices:
         - count: 2
           pool:
-          - weapon:*
+          - weapon:mar:breachrifle
+          - weapon:mar:breakeraxe
+          - weapon:mar:breakersword
+          - weapon:mar:combataxe
+          - weapon:mar:combathammer
+          - weapon:mar:combatsword
+          - weapon:mar:concussionmaul
+          - weapon:mar:duelingblade
+          - weapon:mar:filamentwhip
+          - weapon:mar:handcannon
+          - weapon:mar:magflail
+          - weapon:mar:nanoedgespear
+          - weapon:mar:powerfist
+          - weapon:mar:powerglaive
+          - weapon:mar:pulsecannon
+          - weapon:mar:quickblade
+          - weapon:mar:saber
+          - weapon:mar:shocklance
+          - weapon:mar:vibropike
+          - weapon:sim:combatbaton
+          - weapon:sim:combatknife
+          - weapon:sim:combatstaff
+          - weapon:sim:hatchet
+          - weapon:sim:hookblade
+          - weapon:sim:shockknuckles
+          - weapon:sim:shocksap
+          - weapon:sim:throwinghammer
+          - weapon:sim:vibroclaw
+          - weapon:sim:vibrospear
       value:
         chosen: []
       level: 1
-      hint: <p>Your training with weapons allows you to use the mastery properties of two kinds of Simple or Martial Melee weapons of your choice.</p>
+      hint: <p>Your training with weapons allows you to use the mastery properties of two kinds of Simple or Martial Melee weapons or Ranged weapons with the Braced property of your choice.</p>
       flags: {}
       name: Weapon Mastery
     WYkWGiSyjLN4WC4x:
@@ -59,7 +87,35 @@ system:
         choices:
         - count: 1
           pool:
-          - weapon:*
+          - weapon:mar:breachrifle
+          - weapon:mar:breakeraxe
+          - weapon:mar:breakersword
+          - weapon:mar:combataxe
+          - weapon:mar:combathammer
+          - weapon:mar:combatsword
+          - weapon:mar:concussionmaul
+          - weapon:mar:duelingblade
+          - weapon:mar:filamentwhip
+          - weapon:mar:handcannon
+          - weapon:mar:magflail
+          - weapon:mar:nanoedgespear
+          - weapon:mar:powerfist
+          - weapon:mar:powerglaive
+          - weapon:mar:pulsecannon
+          - weapon:mar:quickblade
+          - weapon:mar:saber
+          - weapon:mar:shocklance
+          - weapon:mar:vibropike
+          - weapon:sim:combatbaton
+          - weapon:sim:combatknife
+          - weapon:sim:combatstaff
+          - weapon:sim:hatchet
+          - weapon:sim:hookblade
+          - weapon:sim:shockknuckles
+          - weapon:sim:shocksap
+          - weapon:sim:throwinghammer
+          - weapon:sim:vibroclaw
+          - weapon:sim:vibrospear
       value:
         chosen: []
       level: 4
@@ -76,7 +132,35 @@ system:
         choices:
         - count: 1
           pool:
-          - weapon:*
+          - weapon:mar:breachrifle
+          - weapon:mar:breakeraxe
+          - weapon:mar:breakersword
+          - weapon:mar:combataxe
+          - weapon:mar:combathammer
+          - weapon:mar:combatsword
+          - weapon:mar:concussionmaul
+          - weapon:mar:duelingblade
+          - weapon:mar:filamentwhip
+          - weapon:mar:handcannon
+          - weapon:mar:magflail
+          - weapon:mar:nanoedgespear
+          - weapon:mar:powerfist
+          - weapon:mar:powerglaive
+          - weapon:mar:pulsecannon
+          - weapon:mar:quickblade
+          - weapon:mar:saber
+          - weapon:mar:shocklance
+          - weapon:mar:vibropike
+          - weapon:sim:combatbaton
+          - weapon:sim:combatknife
+          - weapon:sim:combatstaff
+          - weapon:sim:hatchet
+          - weapon:sim:hookblade
+          - weapon:sim:shockknuckles
+          - weapon:sim:shocksap
+          - weapon:sim:throwinghammer
+          - weapon:sim:vibroclaw
+          - weapon:sim:vibrospear
       value:
         chosen: []
       level: 10

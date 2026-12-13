@@ -4,7 +4,9 @@ type: background
 img: icons/sundries/documents/document-sealed-signatures-red.webp
 system:
   description:
-    value: <p>Neon Odyssey recommends creating your own background with the following:</p><ul><li><p>2 Skill Proficiencies</p></li><li><p>1 Tool Proficiency</p></li><li><p>Proficiency in your choice of the Computers or Technology skill</p></li><li><p>2 Vehicle Proficiencies (Light Planetary recommended)</p></li><li><p>Common and 2 other languages</p></li><li><p>$2,500 to spend on equipment</p></li><li><p>+2 to one ability score and +1 to another, or +1 to three ability scores</p></li><li><p>An Origin feat of your choice</p></li></ul><p>Alternatively, use any background from the basic rules.</p>
+    value: <p>Neon Odyssey recommends creating your own background with the following:</p><ul><li><p>2 Skill Proficiencies</p></li><li><p>1 Tool Proficiency</p></li><li><p>Proficiency in your choice of
+      the Computers or Technology skill</p></li><li><p>2 Vehicle Proficiencies (Light Planetary recommended)</p></li><li><p>Common and 2 other languages</p></li><li><p>$2,500 to spend on equipment</p></li><li><p>+2
+      to one ability score and +1 to another, or +1 to three ability scores</p></li><li><p>An Origin feat of your choice</p></li></ul><p>Alternatively, use any background from the basic rules.</p>
     chat: ''
   source:
     custom: ''
@@ -102,6 +104,22 @@ system:
       level: 0
       title: Tool Proficiency
       hint: ''
+    UlHdP72Z7Ejyca4g:
+      _id: UlHdP72Z7Ejyca4g
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+        - count: 2
+          pool:
+          - tool:vehicle:*
+      value:
+        chosen: []
+      level: 0
+      title: Vehicle Proficiencies
+      hint: Light Planetary recommended.
     rfYZ0AB7QsPUCuRy:
       _id: rfYZ0AB7QsPUCuRy
       type: Trait
@@ -185,7 +203,7 @@ system:
       level: 0
       title: Origin Feat
       hint: Choose an Origin feat (feats with a homeworld prerequisite require a matching homeworld).
-  wealth: '50'
+  wealth: '2500'
 effects: []
 folder: vkSQrFbmbz5dpB2I
 sort: 0

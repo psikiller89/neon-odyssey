@@ -11,7 +11,7 @@ const STATION_ICON = { controls: "fa-dharmachakra", weapon: "fa-crosshairs", sen
   communication: "fa-tower-broadcast", engineering: "fa-screwdriver-wrench", operations: "fa-sliders" };
 const SYSTEM_ACTIONS = {
   communication: [["hail", "Hailing"], ["jam", "Jam Comms"], ["malware", "Malware Strike"]],
-  engineering: [["repair", "Repair"]],
+  engineering: [["repair", "Repair"], ["ion", "Remove Ion Exhaustion"]],
   sensors: [["sweep", "Sensor Mode"], ["search", "Search"], ["scan", "Scan"]],
   shields: [["focus", "Focus Shields"], ["reset", "Reset Shields"]]
 };
@@ -35,6 +35,11 @@ export function neonShipStations(actor) {
 }
 
 const crewPBPending = new Map();
+function neonTokenLevel(scene) {
+  const level = (scene === canvas.scene ? canvas.level?.id : null) ?? scene.initialLevel?.id;
+  return level ? { level } : {};
+}
+
 function neonRestoreCrewPB(actor) {
   const p = crewPBPending.get(actor?.uuid);
   if ( !p ) return;
@@ -177,6 +182,20 @@ class NeonCrewPanel extends foundry.applications.api.ApplicationV2 {
         if ( !(actor.system.abilities?.int?.value > 0) ) { ui.notifications.warn(`${actor.name} has no Intelligence score: Malware Strike needs one.`); return false; }
         return check("int", "Malware Strike (vehicle Intelligence (Computers) check). The target makes a vehicle Intelligence save against the total or has Disadvantage on vehicle checks, attacks or saves (your choice); it repeats the save at the end of each of its turns.");
       case "repair": return check("int", "Repair (vehicle Intelligence check): Mishaps that need an Intelligence check, or Ion Exhaustion");
+      case "ion": {
+        const ion = Number(actor.getFlag(NC, "ionExhaustion")) || 0;
+        if ( !ion ) { ui.notifications.info(`${actor.name} has no Ion Exhaustion.`); return false; }
+        const flavor = `${actor.name}${by}: Remove Ion Exhaustion (DC 15 Intelligence (Technology))`;
+        const rolls = crew?.system.skills?.tec
+          ? await crew.rollSkill({ skill: "tec", target: 15 }, {}, { data: { flavor } })
+          : await check("int", "Remove Ion Exhaustion (DC 15 Intelligence (Technology))", { target: 15 });
+        const total = rolls?.[0]?.total;
+        if ( total == null ) return false;
+        if ( total < 15 ) { await say(`<strong>${esc(actor.name)}</strong>: the repair fails, no Ion Exhaustion removed.`); return; }
+        const n = Math.min(ion, 1 + Math.floor((total - 15) / 5));
+        await ncApi().addShipExhaustion?.(actor, -n, { ion: true });
+        return say(`<strong>${esc(actor.name)}</strong>: ${n} Ion Exhaustion level${n > 1 ? "s" : ""} removed.`);
+      }
       case "search": return check("wis", `Search with sensors (vehicle Wisdom (Computers) check)${actor.getFlag(NC, "sensorMode") && actor.getFlag(NC, "sensorMode") !== "Passive" ? `, Advantage in the ${actor.getFlag(NC, "sensorMode")} arc` : ""}`);
       case "scan": return check("wis", "Scan (DC 10 vehicle Wisdom (Computers) check with Advantage): one piece of information per success and per 5 over the DC", { target: 10, advantage: true });
       case "sweep": {
@@ -299,7 +318,7 @@ export async function neonPlaceSpaceEncounter(list, { newScene = true, party = [
   for ( const actor of party ) {
     if ( scene.tokens.some(t => t.actorId === actor.id) ) continue;
     const { x, y } = spot(k++, 0);
-    docs.push((await actor.getTokenDocument({ x, y, rotation: 90 })).toObject());
+    docs.push((await actor.getTokenDocument({ x, y, rotation: 90, ...neonTokenLevel(scene) })).toObject());
   }
   k = 0;
   for ( const row of list ) {
@@ -307,7 +326,7 @@ export async function neonPlaceSpaceEncounter(list, { newScene = true, party = [
     actor ??= await game.actors.importFromCompendium(pack, row.id, { folder: folder.id });
     for ( let n = 0; n < row.count; n++ ) {
       const { x, y } = spot(k++, 1);
-      docs.push((await actor.getTokenDocument({ x, y, rotation: 270, hidden })).toObject());
+      docs.push((await actor.getTokenDocument({ x, y, rotation: 270, hidden, ...neonTokenLevel(scene) })).toObject());
     }
   }
   const tokens = await scene.createEmbeddedDocuments("Token", docs);
@@ -327,12 +346,12 @@ class NeonSpaceEncounter extends foundry.applications.api.ApplicationV2 {
     super(options);
     const party = neonPartyShips();
     const tr = party.filter(a => a.getFlag(NC, "coreType") === "Transport").length;
-    this.state = { starfighters: party.length ? party.length - tr : 4, transports: tr, difficulty: 1, group: "", newScene: true, includeParty: true,
+    this.enc = { starfighters: party.length ? party.length - tr : 4, transports: tr, difficulty: 1, group: "", newScene: true, includeParty: true,
       combat: true, hidden: false, party: party.map(a => a.id), result: null };
   }
   async _prepareContext() { this.pool ??= await neonEnemyShipIndex(); return {}; }
   async _renderHTML() {
-    const s = this.state, pool = this.pool ?? [];
+    const s = this.enc, pool = this.pool ?? [];
     const groups = [...new Set(pool.map(p => p.group))].sort();
     const party = neonPartyShips();
     const budget = (s.starfighters * SPACE_BUDGET.Starfighter[s.difficulty]) + (s.transports * SPACE_BUDGET.Transport[s.difficulty]);
@@ -366,14 +385,14 @@ class NeonSpaceEncounter extends foundry.applications.api.ApplicationV2 {
     }));
   }
   _read(form) {
-    const f = new foundry.applications.ux.FormDataExtended(form).object, s = this.state;
+    const f = new foundry.applications.ux.FormDataExtended(form).object, s = this.enc;
     s.starfighters = Math.max(0, Number(f.starfighters) || 0); s.transports = Math.max(0, Number(f.transports) || 0);
     s.difficulty = Number(f.difficulty) || 0; s.group = f.group || "";
     for ( const k of ["newScene", "combat", "hidden"] ) if ( k in f ) s[k] = !!f[k];
     s.party = neonPartyShips().filter(a => f[`party-${a.id}`]).map(a => a.id);
   }
   async _onAct(act, i) {
-    const s = this.state;
+    const s = this.enc;
     if ( act === "generate" ) {
       const pool = (this.pool ?? []).filter(p => !s.group || (p.group === s.group));
       if ( !pool.length ) return ui.notifications.warn("No enemy starships found in the Neon Odyssey bestiary.");

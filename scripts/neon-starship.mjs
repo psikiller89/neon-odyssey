@@ -10,6 +10,11 @@ const unsetFlag = k => foundry.data.operators?.ForcedDeletion
   ? { [`flags.${NEON_SHIP}.${k}`]: new foundry.data.operators.ForcedDeletion() } : { [`flags.${NEON_SHIP}.-=${k}`]: null };
 
 /* ---------- Shields station: Focus Shields / Reset Shields ---------- */
+function neonTokenLevel(scene) {
+  const level = (scene === canvas.scene ? canvas.level?.id : null) ?? scene.initialLevel?.id;
+  return level ? { level } : {};
+}
+
 async function neonFocusShields(actor) {
   const max = Number(actor.getFlag(NEON_SHIP, "shieldMax")) || 0;
   if ( !max ) return ui.notifications.warn(`${actor.name} has no shields.`);
@@ -53,7 +58,28 @@ function neonHelmDirs(tokenDoc) {
   dirs.forEach((d, i) => { if ( degDiff(d.ang, facing) < degDiff(dirs[idx].ang, facing) ) idx = i; });
   return { dirs, idx, at: k => dirs[((idx + k) % dirs.length + dirs.length) % dirs.length] };
 }
-const neonHelmState = t => foundry.utils.mergeObject({ moved: 0, last: 0, forward: 0, slipReady: true, dash: false, stunt: false, freeTurns: 0, pivot: false, reverse: false, log: [] }, t.getFlag(NEON_SHIP, "helm") ?? {}, { inplace: false });
+const neonHelmState = t => foundry.utils.mergeObject({ moved: 0, last: 0, forward: 0, slipReady: true, dash: false, stunt: false, freeTurns: 0, pivot: false, reverse: false, stunts: 0, pdSpent: false, log: [] }, t.getFlag(NEON_SHIP, "helm") ?? {}, { inplace: false });
+
+const neonShipExhaustion = a => Number(a?.getFlag(NEON_SHIP, "exhaustion")) || 0;
+
+/* Vehicle Exhaustion (Handbook p. 227): stored in flags, shown as an effect with the d20 penalty on vehicle checks and saves. */
+async function neonShipAddExhaustion(actor, n, { ion = true } = {}) {
+  const total = Math.clamp(neonShipExhaustion(actor) + n, 0, 6);
+  const ionLv = Math.clamp((Number(actor.getFlag(NEON_SHIP, "ionExhaustion")) || 0) + (ion ? n : 0), 0, total);
+  await actor.update({ [`flags.${NEON_SHIP}.exhaustion`]: total, [`flags.${NEON_SHIP}.ionExhaustion`]: ionLv });
+  const existing = actor.effects.find(e => e.getFlag(NEON_SHIP, "shipExhaustion"));
+  if ( !total ) { await existing?.delete(); return total; }
+  const changes = Object.keys(CONFIG.DND5E.abilities).flatMap(ab => ["check", "save"].map(k => (
+    { key: `system.abilities.${ab}.bonuses.${k}`, type: "add", value: `${-2 * total}`, phase: "initial" })));
+  const data = { name: `Vehicle Exhaustion ${total}${ionLv ? ` (Ion ${ionLv})` : ""}`, img: `systems/dnd5e/icons/svg/statuses/exhaustion-${total}.svg`,
+    statuses: ["neonShipExhaustion"], changes, flags: { [NEON_SHIP]: { shipExhaustion: true } },
+    description: `<p>−${2 * total} to D20 Tests made using the vehicle's stations or ability scores. Ion levels: ${ionLv}.</p>` };
+  if ( existing ) await existing.update(data);
+  else await actor.createEmbeddedDocuments("ActiveEffect", [data]);
+  if ( total >= 6 ) ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<p><strong>${actor.name}</strong> reaches 6 Exhaustion levels and ${ionLv ? "shuts down until at least one level is removed" : "breaks down (0 Hit Points)"}.</p>` });
+  if ( (total >= 6) && !ionLv ) await actor.update({ "system.attributes.hp.value": 0 });
+  return total;
+}
 
 class NeonHelm extends foundry.applications.api.ApplicationV2 {
   constructor(tokenDoc, options = {}) {
@@ -64,16 +90,16 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
   static DEFAULT_OPTIONS = { classes: ["neon-gm-tool", "neon-helm"], window: { title: "Helm", icon: "fa-solid fa-dharmachakra" }, position: { width: 380, height: "auto" } };
   get title() { return `Helm: ${this.token.name}`; }
   get actor() { return this.token.actor; }
-  get state() { return neonHelmState(this.token); }
+  get helm() { return neonHelmState(this.token); }
   get speed() {
-    const ex = this.actor.system.attributes.exhaustion ?? 0;
-    return Math.max(0, neonShipHexes(this.actor) - ex) * (this.state.dash ? 2 : 1);
+    const ex = neonShipExhaustion(this.actor);
+    return Math.max(0, neonShipHexes(this.actor) - ex) * (this.helm.dash ? 2 : 1);
   }
   async _close(options) { Hooks.off("updateToken", this._hook); return super._close?.(options); }
   async close(options) { Hooks.off("updateToken", this._hook); return super.close(options); }
 
   async _renderHTML() {
-    const s = this.state, speed = this.speed, left = speed - s.moved;
+    const s = this.helm, speed = this.speed, left = speed - s.moved;
     const { at } = neonHelmDirs(this.token);
     const facing = ["E", "SE", "S", "SW", "W", "NW", "N", "NE"][Math.round(normDeg(at(0).ang) / 45) % 8];
     const shield = this.actor.getFlag(NEON_SHIP, "shieldFocus");
@@ -114,7 +140,7 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
   }
 
   async _save(s, update = {}, entry = null) {
-    if ( entry ) s.log = [...s.log.slice(-19), { x: this.token.x, y: this.token.y, rotation: this.token.rotation, prev: foundry.utils.deepClone({ ...s, log: [] }) }];
+    if ( entry ) s.log = [...s.log.slice(-19), { x: this.token.x, y: this.token.y, rotation: this.token.rotation, prev: foundry.utils.deepClone({ ...entry, log: [] }) }];
     await this.token.update({ ...update, [`flags.${NEON_SHIP}.helm`]: s });
   }
   async _move(s, dir, { cost = 1, face = null, forward = false } = {}) {
@@ -130,20 +156,20 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
     return rolls?.[0]?.total ?? null;
   }
   async _act(act) {
-    const s = this.state, h = neonHelmDirs(this.token), snap = () => foundry.utils.deepClone(s);
+    const s = this.helm, h = neonHelmDirs(this.token), snap = () => foundry.utils.deepClone(s);
     switch ( act ) {
       case "fwd": return this._move(s, h.at(0), { forward: true, face: h.at(0) });
       case "momentum": {
         const n = Math.min(s.last, this.speed - s.moved); if ( n < 1 ) return;
         const d = h.at(0);
         await this._move(s, { dx: d.dx * n, dy: d.dy * n }, { cost: n, face: d, forward: true });
-        const t = this.state; t.forward = s.forward - 1 + n; return this._save(t);
+        const t = this.helm; t.forward = s.forward - 1 + n; return this._save(t);
       }
       case "slipL": case "slipR": {
         const k = act === "slipL" ? -1 : 1;
         const n = h.dirs.length === 6 ? k : k;
         await this._move(s, h.at(n), { cost: 2 });
-        const t = this.state; t.slipReady = false; t.forward = 0; return this._save(t);
+        const t = this.helm; t.slipReady = false; t.forward = 0; return this._save(t);
       }
       case "turnL": case "turnR": {
         const step = h.dirs.length === 8 ? 2 : 1;
@@ -157,7 +183,7 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
       case "pivot": { const old = snap(); s.pivot = true; s.moved = this.speed; return this._save(s, {}, old); }
       case "loop": { const back = h.at(h.dirs.length / 2); return this._move(s, back, { cost: 12 }); }
       case "dash": { const old = snap(); s.dash = true; return this._save(s, {}, old); }
-      case "newTurn": return this._save({ ...neonHelmState({ getFlag: () => null }), last: s.moved });
+      case "newTurn": return this._save({ ...neonHelmState({ getFlag: () => null }), last: s.moved, pdSpent: s.pdSpent });
       case "undo": {
         const e = s.log.at(-1); if ( !e ) return;
         return this.token.update({ x: e.x, y: e.y, rotation: e.rotation, [`flags.${NEON_SHIP}.helm`]: { ...e.prev, log: s.log.slice(0, -1) } });
@@ -240,7 +266,7 @@ Hooks.on("combatTurnChange", async (combat, prior, current) => {
 
 Hooks.once("init", () => {
   const mod = game.modules.get(NEON_SHIP);
-  mod.api = { ...(mod.api ?? {}), openHelm: neonOpenHelm, Helm: NeonHelm, focusShields: neonFocusShields, resetShields: neonResetShields };
+  mod.api = { ...(mod.api ?? {}), openHelm: neonOpenHelm, Helm: NeonHelm, focusShields: neonFocusShields, resetShields: neonResetShields, shipExhaustion: neonShipExhaustion, addShipExhaustion: neonShipAddExhaustion };
 });
 
 /* Mechs: Power Dice track Heat. At Max Heat an option still works (one die only) and adds 1 Ion Exhaustion level at the end of the turn. */
@@ -253,7 +279,7 @@ Hooks.on("dnd5e.preUseActivity", (activity, usage) => {
   usage.scaling = 0;
   const inCombat = game.combat?.started && game.combat.combatants.some(c => c.actor === actor);
   if ( inCombat ) actor.setFlag(NEON_SHIP, "heatPending", (Number(actor.getFlag(NEON_SHIP, "heatPending")) || 0) + 1);
-  else actor.update({ "system.attributes.exhaustion": Math.min(6, (actor.system.attributes.exhaustion ?? 0) + 1) });
+  else neonShipAddExhaustion(actor, 1);
   ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<p><strong>${actor.name}</strong> is at Max Heat: it generates only one Power Die and gains 1 level of Ion Exhaustion${inCombat ? " at the end of this turn" : ""}.</p>` });
 });
 
@@ -270,7 +296,8 @@ Hooks.on("combatTurnChange", async combat => {
   for ( const c of combat.combatants ) {
     const a = c.actor, n = Number(a?.getFlag(NEON_SHIP, "heatPending")) || 0;
     if ( !n ) continue;
-    await a.update({ "system.attributes.exhaustion": Math.min(6, (a.system.attributes.exhaustion ?? 0) + n), ...unsetFlag("heatPending") });
+    await a.update(unsetFlag("heatPending"));
+    await neonShipAddExhaustion(a, n);
     ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor: a }), content: `<p><strong>${a.name}</strong> overheated: +${n} Ion Exhaustion level${n > 1 ? "s" : ""}.</p>` });
   }
 });
@@ -313,7 +340,7 @@ async function neonStarshipTestScene() {
     if ( !entry ) continue;
     const actor = await game.actors.importFromCompendium(pack, entry._id, { folder: folder.id });
     const { x, y } = grid.getTopLeftPoint({ i: o.i + i, j: o.j + j });
-    tokens.push((await actor.getTokenDocument({ x, y, rotation, width: 1, height: 1 })).toObject());
+    tokens.push((await actor.getTokenDocument({ x, y, rotation, width: 1, height: 1, ...neonTokenLevel(scene) })).toObject());
   }
   await scene.createEmbeddedDocuments("Token", tokens);
   await scene.activate();

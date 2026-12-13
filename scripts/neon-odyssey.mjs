@@ -8,7 +8,10 @@ Hooks.once("init", () => {
   const cfg = CONFIG.DND5E;
   cfg.skills.cmp ??= { label: "Computers", ability: "int", fullKey: "computers", icon: "modules/neon-odyssey/icons/neon/i-laptop-code-cyan.webp" };
   cfg.skills.tec ??= { label: "Technology", ability: "int", fullKey: "technology", icon: "modules/neon-odyssey/icons/neon/i-microchip-cyan.webp" };
-  CONFIG.DND5E.weaponIds.sniperrifle ??= "Compendium.neon-odyssey.items.Item.WQfmBiZHCdLyIH40";
+  /* Neon weapons replace the D&D base weapons, so proficiency and Weapon Mastery choices list the book weapons. */
+  const NEON_WEAPONS = { assaultrifle: "S2woClmSl0ddigAd", blastpistol: "b7XV14OuLCum3RcN", breachrifle: "0qjUeR99Upfd5XxS", breakeraxe: "SCKysecQaNXRVEDo", breakersword: "D3KxwO265LaqvvXX", combataxe: "YSAFROk9gSgqwVLV", combatbaton: "EsPLEJqlzQpKjYPc", combathammer: "hV3MMYLDjVQR2Tsb", combatknife: "X5ZXb9kXpoXrQoSL", combatstaff: "h6DsW5a6NAl70hgS", combatsword: "Yc5QzdGvGPDA5Ln7", concussionmaul: "mP2P2YVvdU5wR4Kv", duelingblade: "iW4rqnIdlTcye9gW", filamentwhip: "5xJ2aEj2zdNLU91i", handcannon: "cBfDJQNbmxsLuMZn", hatchet: "65mMydlIMkT5AeZr", heavylaserpistol: "37FcIBrVmMZ7kKJZ", heavylaserrifle: "cO5YVdDZiO7AS42L", heavypistol: "2rlXk2lIwDSvTahg", hookblade: "YVw4kUhv4J6niFFj", lasercarbine: "HdR5RWBYJDdhcF5Z", laserrifle: "T6pxNlAzbw6cY80F", lightlaserpistol: "xFvEJzE9dVlaWAX4", lightmachinegun: "5dn22xxbMQeuPHAR", lightpistol: "3ywBa1QwDkNzC4xS", magflail: "kZpSkF1JlLtouNpt", nanoedgespear: "qn5NQ6HUqXqVBITC", plasmapistol: "t7AEGsh61W9VsNYc", plasmarifle: "VgYovzlUKssAjOsh", powerfist: "paxFOI16H1TOrkeU", powerglaive: "os7eo8yBQhoXH1nl", pulsecannon: "0D3fqysXxfCTrB94", quickblade: "A8daMaB6ejVVgyIZ", repeatinglaser: "RL33Ft5YTWBhOOlX", saber: "wUoh9qUDDP9ssnMf", scatterblast: "pum1HDE5VeeueSHG", shockknuckles: "UoSL6ueSI3Z3n58d", shocklance: "pKPYDE1NUBfmqVCb", shocksap: "XRmWN87LAj7ecc9J", shotgun: "CEgtCwJrW1cRyWPI", sniperrifle: "WQfmBiZHCdLyIH40", submachinegun: "S8wJgGsBhNUDn0z0", throwingblade: "KkdtqEOc0tByEcUR", throwinghammer: "UqZrR1PmspnBJi1y", vibroclaw: "M5V7mxWUhukoGUyk", vibropike: "O08lJ0gjo19eeFEJ", vibrospear: "xreIL3W8ak9fz1j7" };
+  for ( const key of Object.keys(cfg.weaponIds) ) delete cfg.weaponIds[key];
+  for ( const [key, id] of Object.entries(NEON_WEAPONS) ) cfg.weaponIds[key] = `Compendium.neon-odyssey.items.Item.${id}`;
   const subtypes = cfg.featureTypes?.class?.subtypes;
   if ( subtypes ) Object.assign(subtypes, {
     esotericSecret: "Esoteric Secret",
@@ -67,6 +70,11 @@ const FLEX_CASTERS = new Set(["cryptist", "esper"]);
 Hooks.on("createItem", async (item, options, userId) => {
   if ( (userId !== game.user.id) || (item.type !== "class") || !FLEX_CASTERS.has(item.system.identifier) ) return;
   if ( (item.parent?.type !== "character") || item.getFlag("neon-odyssey", "abilityChosen") ) return;
+  const choice = neonChooseCastingAbility(item);
+  game.modules.get(MODULE_ID).abilityChoice = choice;
+  await choice;
+});
+async function neonChooseCastingAbility(item) {
   const ability = await foundry.applications.api.DialogV2.wait({
     window: { title: `${item.name}: Spellcasting Ability` },
     content: `<p>Choose your ${item.name} spellcasting ability.</p>`,
@@ -77,7 +85,7 @@ Hooks.on("createItem", async (item, options, userId) => {
     rejectClose: false
   }) ?? "cha";
   await item.update({ "system.spellcasting.ability": ability, "flags.neon-odyssey.abilityChosen": true });
-});
+}
 
 /* Primeval Cryptist: Shield of the Elements (10 + Con + spellcasting ability, no armor). */
 Hooks.once("init", () => {

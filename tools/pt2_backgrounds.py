@@ -120,7 +120,7 @@ for b in bgs:
     desc = b['body'].html().replace('</p>', '</p>', 1); i = desc.find('</p>') + 4 if desc.count('</p>') else 0
     ul = f'<ul><li><p><strong>Ability Scores:</strong> +2 to one and +1 to another, or +1 to three</p></li>{ul}<li><p><strong>Also:</strong> Computers or Technology, 2 Vehicle Proficiencies, Common and 2 other languages</p></li></ul>'
     write('origins', f'backgrounds/{ident(b["name"])}.yml', {'_id': mkid(seed), 'name': b['name'], 'type': 'background', 'img': 'icons/sundries/documents/document-sealed-signatures-red.webp',
-      'system': {'description': {'value': desc[:i] + ul + desc[i:], 'chat': ''}, 'source': dict(SRC_HB), 'startingEquipment': eq, 'identifier': ident(b['name']), 'advancement': adv, 'wealth': '50'},
+      'system': {'description': {'value': desc[:i] + ul + desc[i:], 'chat': ''}, 'source': dict(SRC_HB), 'startingEquipment': eq, 'identifier': ident(b['name']), 'advancement': adv, 'wealth': '2500'},
       'effects': [], 'folder': FB, 'sort': 0})
 ob = yaml.safe_load(open(O + 'backgrounds/outrunner.yml'))
 for a in ob['system']['advancement'].values():

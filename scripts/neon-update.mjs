@@ -137,11 +137,14 @@ export async function neonUpdateVehicle(actor, { notify = true } = {}) {
   const keep = ["attributes.hp.value", "attributes.hp.temp", "attributes.exhaustion", "crew", "passengers", "cargo", "currency"];
   for ( const k of keep ) {
     const v = foundry.utils.getProperty(actor.system._source, k);
-    if ( v !== undefined ) foundry.utils.setProperty(data.system, k, v);
+    if ( v !== undefined ) foundry.utils.setProperty(data.system, k, JSON.parse(JSON.stringify(v)));
   }
-  const flags = foundry.utils.mergeObject(data.flags ?? {}, { [NEON_ID]: { crewPB: actor.getFlag(NEON_ID, "crewPB") ?? 0, crewAssign: actor.getFlag(NEON_ID, "crewAssign") ?? {} } }, { inplace: false });
+  const keepFlags = ["crewPB", "driverPB", "driver", "crewAssign", "exhaustion", "ionExhaustion"];
+  const own = JSON.parse(JSON.stringify(actor.flags?.[NEON_ID] ?? {}));
+  const flags = foundry.utils.mergeObject(data.flags ?? {}, { [NEON_ID]: Object.fromEntries(keepFlags.filter(k => k in own).map(k => [k, own[k]])) }, { inplace: false });
+  const system = JSON.parse(JSON.stringify(data.system));
+  await actor.update({ system, flags });
   await actor.deleteEmbeddedDocuments("Item", actor.items.map(i => i.id));
-  await actor.update({ system: data.system, flags }, { diff: false, recursive: false });
   await actor.createEmbeddedDocuments("Item", data.items, { keepId: true });
   if ( notify ) ui.notifications.info(`Neon Odyssey: ${actor.name} updated with ${data.items.length} items from the compendium.`);
 }

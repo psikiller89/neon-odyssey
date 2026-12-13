@@ -15,6 +15,11 @@ const crLabel = cr => ({ 0.125: "1/8", 0.25: "1/4", 0.5: "1/2" })[cr] ?? String(
 const gn = n => `${Number(n).toLocaleString()} GN`;
 const pick = arr => arr[Math.floor(Math.random() * arr.length)];
 
+function neonTokenLevel(scene) {
+  const level = (scene === canvas.scene ? canvas.level?.id : null) ?? scene.initialLevel?.id;
+  return level ? { level } : {};
+}
+
 function neonParty() {
   let chars = game.users.filter(u => !u.isGM && u.character).map(u => u.character);
   if ( !chars.length ) chars = game.actors.filter(a => a.type === "character" && a.hasPlayerOwner);
@@ -86,7 +91,7 @@ async function neonPlaceEncounter(list, { hidden = true, combat = true } = {}) {
     for ( let n = 0; n < row.count; n++, i++ ) {
       const w = actor.prototypeToken.width || 1;
       const col = i % 4, line = Math.floor(i / 4);
-      const td = await actor.getTokenDocument({ x: cx + (col - 2) * grid * Math.max(w, 1.5), y: cy + line * grid * Math.max(w, 1.5), hidden });
+      const td = await actor.getTokenDocument({ x: cx + (col - 2) * grid * Math.max(w, 1.5), y: cy + line * grid * Math.max(w, 1.5), hidden, ...neonTokenLevel(canvas.scene) });
       docs.push(td.toObject());
     }
   }
@@ -101,17 +106,17 @@ async function neonPlaceEncounter(list, { hidden = true, combat = true } = {}) {
 
 class NeonEncounterBuilder extends foundry.applications.api.ApplicationV2 {
   static DEFAULT_OPTIONS = { id: "neon-encounter-builder", classes: ["neon-gm-tool"], window: { title: "Neon Encounter Builder", icon: "fa-solid fa-skull", resizable: true }, position: { width: 620, height: 720 } };
-  state = { ...neonParty(), difficulty: 1, maxCount: 6, ctype: "", packs: neonMonsterPacks(), list: [], budget: 0, pool: null, hidden: true, combat: true };
+  ns = { ...neonParty(), difficulty: 1, maxCount: 6, ctype: "", packs: neonMonsterPacks(), list: [], budget: 0, pool: null, hidden: true, combat: true };
 
   async _prepPool() {
-    this.state.pool = await neonMonsterIndex(this.state.packs.filter(p => p.on).map(p => p.id));
+    this.ns.pool = await neonMonsterIndex(this.ns.packs.filter(p => p.on).map(p => p.id));
   }
-  get pool() { return (this.state.pool ?? []).filter(m => !this.state.ctype || m.ctype === this.state.ctype); }
-  _budget() { const s = this.state; return s.size * (XP_BUDGET[Math.clamp(s.level, 1, 20)]?.[s.difficulty] ?? 0); }
+  get pool() { return (this.ns.pool ?? []).filter(m => !this.ns.ctype || m.ctype === this.ns.ctype); }
+  _budget() { const s = this.ns; return s.size * (XP_BUDGET[Math.clamp(s.level, 1, 20)]?.[s.difficulty] ?? 0); }
 
   async _renderHTML() {
-    if ( !this.state.pool ) await this._prepPool();
-    const s = this.state, budget = this._budget();
+    if ( !this.ns.pool ) await this._prepPool();
+    const s = this.ns, budget = this._budget();
     const total = s.list.reduce((t, r) => t + r.xp * r.count, 0);
     const color = total > budget * 1.1 ? "#f87171" : total >= budget * 0.75 ? "#4ade80" : "#facc15";
     const types = Object.entries(CONFIG.DND5E.creatureTypes).map(([k, v]) => `<option value="${k}" ${s.ctype === k ? "selected" : ""}>${esc(v.label ?? v)}</option>`).join("");
@@ -144,10 +149,10 @@ class NeonEncounterBuilder extends foundry.applications.api.ApplicationV2 {
     const form = content.querySelector("form");
     form.addEventListener("change", async ev => {
       const t = ev.target;
-      if ( t.dataset.pack !== undefined ) { this.state.packs[t.dataset.pack].on = t.checked; this.state.pool = null; return this.render(); }
+      if ( t.dataset.pack !== undefined ) { this.ns.packs[t.dataset.pack].on = t.checked; this.ns.pool = null; return this.render(); }
       if ( t.name === "addName" ) return;
-      if ( ["hidden", "combat"].includes(t.name) ) { this.state[t.name] = t.checked; return; }
-      if ( t.name ) this.state[t.name] = t.type === "number" || t.name === "difficulty" ? Number(t.value) : t.value;
+      if ( ["hidden", "combat"].includes(t.name) ) { this.ns[t.name] = t.checked; return; }
+      if ( t.name ) this.ns[t.name] = t.type === "number" || t.name === "difficulty" ? Number(t.value) : t.value;
       this.render();
     });
     form.addEventListener("click", async ev => {
@@ -155,7 +160,7 @@ class NeonEncounterBuilder extends foundry.applications.api.ApplicationV2 {
       if ( open ) return (await fromUuid(open.dataset.uuid))?.sheet.render(true);
       const b = ev.target.closest("button[data-act]");
       if ( !b ) return;
-      const s = this.state, i = Number(b.dataset.i);
+      const s = this.ns, i = Number(b.dataset.i);
       switch ( b.dataset.act ) {
         case "gen": Object.assign(s, neonGenerateEncounter(this.pool, s)); break;
         case "inc": s.list[i].count++; break;

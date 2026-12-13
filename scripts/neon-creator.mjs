@@ -41,13 +41,72 @@ async function neonRunAdvancement(actor, itemData) {
   });
 }
 
+const neonCur = () => (CONFIG.DND5E.currencies.gn ? "gn" : CONFIG.DND5E.defaultCurrency);
+
+async function neonEquipmentEntries(entry) {
+  const out = { items: [], currency: {}, manual: [] };
+  const add = r => { out.items.push(...r.items); out.manual.push(...r.manual); for ( const [k, v] of Object.entries(r.currency) ) out.currency[k] = (out.currency[k] ?? 0) + v; };
+  if ( entry.type === "AND" ) for ( const c of entry.children ?? [] ) add(await neonEquipmentEntries(c));
+  else if ( entry.type === "OR" ) { const c = entry.children?.[0]; if ( c ) add(await neonEquipmentEntries(c)); }
+  else if ( entry.type === "currency" ) out.currency[entry.key || neonCur()] = Number(entry.count) || 0;
+  else if ( entry.type === "linked" ) {
+    const doc = await fromUuid(entry.key).catch(() => null);
+    if ( !doc ) out.manual.push(entry.generateLabel?.() ?? entry.key);
+    else {
+      const data = game.items.fromCompendium(doc);
+      if ( entry.count && ("quantity" in (data.system ?? {})) ) data.system.quantity = Number(entry.count) || 1;
+      out.items.push(data);
+    }
+  } else out.manual.push(entry.generateLabel?.() ?? entry.type);
+  return out;
+}
+
+async function neonStartingEquipment(actor, item) {
+  const sys = item?.system;
+  const top = (sys?.startingEquipment ?? []).filter(e => !e.group);
+  if ( !top.length && !sys?.wealth ) return;
+  const options = (top.length === 1) && (top[0].type === "OR") ? [...top[0].children]
+    : top.length ? [{ type: "AND", children: top, generateLabel: () => top.map(e => e.generateLabel({ modernStyle: true })).join(", ") }] : [];
+  if ( sys.wealth ) options.push({ type: "wealth", formula: sys.wealth });
+  const cur = CONFIG.DND5E.currencies[neonCur()]?.abbreviation ?? neonCur();
+  const label = o => o.type === "wealth" ? `${esc(o.formula)} ${esc(cur)}` : esc(new DOMParser().parseFromString(o.generateLabel?.({ modernStyle: true }) ?? "", "text/html").body.textContent.replace(/\s+/g, " ").trim());
+  const choice = await foundry.applications.api.DialogV2.wait({
+    window: { title: `Starting Equipment: ${item.name}` },
+    content: `<p>Choose the starting equipment from <b>${esc(item.name)}</b>.</p>${options.map((o, i) => `<label style="display:flex;gap:6px;margin:4px 0"><input type="radio" name="opt" value="${i}" ${i ? "" : "checked"}><span><b>(${String.fromCharCode(65 + i)})</b> ${label(o)}</span></label>`).join("")}`,
+    buttons: [
+      { action: "ok", label: "Take", icon: "fa-solid fa-check", default: true, callback: (ev, btn) => Number(btn.form.elements.opt.value) },
+      { action: "skip", label: "Skip", icon: "fa-solid fa-xmark", callback: () => null }
+    ],
+    rejectClose: false
+  });
+  const o = options[choice];
+  if ( !o ) return;
+  let res = { items: [], currency: {}, manual: [] };
+  if ( o.type === "wealth" ) res.currency[neonCur()] = (await new Roll(String(o.formula)).evaluate()).total;
+  else {
+    res = await neonEquipmentEntries(o);
+    if ( (item.type === "background") && /same as above/i.test(strip(sys.description?.value)) ) {
+      const bg = actor.items.find(i => i.type === "background");
+      const trait = bg?.advancement?.byType?.Trait?.find(a => a.title === "Tool Proficiency");
+      const key = Array.from(trait?.value?.chosen ?? []).find(k => k.startsWith("tool:"));
+      const uuid = key && CONFIG.DND5E.tools[key.split(":").pop()]?.id;
+      const tool = uuid && await fromUuid(uuid).catch(() => null);
+      if ( tool ) res.items.push(game.items.fromCompendium(tool));
+    }
+  }
+  if ( res.items.length ) await actor.createEmbeddedDocuments("Item", res.items);
+  const upd = Object.fromEntries(Object.entries(res.currency).map(([k, v]) => [`system.currency.${k}`, (Number(actor.system.currency?.[k]) || 0) + v]));
+  if ( Object.keys(upd).length ) await actor.update(upd);
+  if ( res.manual.length ) ui.notifications.warn(`${item.name}: add by hand: ${res.manual.join(", ")}`);
+}
+
 class NeonCharacterCreator extends foundry.applications.api.ApplicationV2 {
   static DEFAULT_OPTIONS = { id: "neon-character-creator", classes: ["neon-gm-tool", "neon-creator"], window: { title: "Neon Odyssey Character Creator", icon: "fa-solid fa-user-astronaut", resizable: true }, position: { width: 640, height: 760 } };
-  state = { step: 0, name: "", method: "standard", scores: { str: 15, dex: 14, con: 13, int: 12, wis: 10, cha: 8 }, species: null, background: null, cls: null, level: 1, dnd: false, opts: null };
+  ns = { step: 0, name: "", method: "standard", scores: { str: 15, dex: 14, con: 13, int: 12, wis: 10, cha: 8 }, species: null, background: null, cls: null, level: 1, dnd: false, opts: null };
   static STEPS = ["Name & Abilities", "Species", "Background & Homeworld", "Class", "Review"];
 
   async _renderHTML() {
-    const s = this.state;
+    const s = this.ns;
     s.opts ??= await neonCreatorOptions(s.dnd);
     const steps = NeonCharacterCreator.STEPS.map((n, i) => `<span style="padding:2px 6px;border-radius:4px;${i === s.step ? "background:#c026d3;color:#fff" : "opacity:.7"}">${i + 1}. ${n}</span>`).join(" ");
     const body = [() => this._abilities(), () => this._pick("species", s.opts.species, "Your species gives your size, speed and species traits."),
@@ -67,13 +126,13 @@ class NeonCharacterCreator extends foundry.applications.api.ApplicationV2 {
   }
 
   _valid() {
-    const v = ABILS.map(a => this.state.scores[a]);
-    if ( this.state.method === "standard" ) return [...v].sort((a, b) => b - a).join() === STD_ARRAY.join();
-    if ( this.state.method === "pointbuy" ) return v.every(x => x in PB_COST) && v.reduce((t, x) => t + PB_COST[x], 0) <= 27;
+    const v = ABILS.map(a => this.ns.scores[a]);
+    if ( this.ns.method === "standard" ) return [...v].sort((a, b) => b - a).join() === STD_ARRAY.join();
+    if ( this.ns.method === "pointbuy" ) return v.every(x => x in PB_COST) && v.reduce((t, x) => t + PB_COST[x], 0) <= 27;
     return v.every(x => (x >= 3) && (x <= 20));
   }
   _abilities() {
-    const s = this.state;
+    const s = this.ns;
     const cfg = CONFIG.DND5E.abilities;
     const field = a => {
       const v = s.scores[a];
@@ -91,22 +150,22 @@ class NeonCharacterCreator extends foundry.applications.api.ApplicationV2 {
       <p class="hint" style="color:${this._valid() ? "inherit" : "#f87171"}">${note} Your background adds its ability increases in the next steps.</p>`;
   }
   _pick(key, list, hint) {
-    const cur = this.state[key];
+    const cur = this.ns[key];
     return `${hint ? `<p class="hint">${hint}</p>` : ""}<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:6px">
       ${list.map(o => `<a class="neon-cc-opt" data-key="${key}" data-uuid="${esc(o.uuid)}" title="${esc(o.desc)}" style="display:flex;flex-direction:column;align-items:center;padding:4px;border-radius:6px;border:2px solid ${cur?.uuid === o.uuid ? "#c026d3" : "transparent"};background:rgba(0,0,0,.15)">
         <img src="${esc(o.img)}" style="width:64px;height:64px;object-fit:contain;border:none"><span style="text-align:center">${esc(o.name)}</span>${o.source.startsWith("Neon") ? "" : `<small>${esc(o.source)}</small>`}</a>`).join("")}</div>
       ${cur ? `<div style="margin-top:8px;padding:6px;border-left:3px solid #c026d3"><b>${esc(cur.name)}</b><p>${esc(cur.desc)}${cur.desc.length >= 420 ? "…" : ""}</p></div>` : ""}`;
   }
   _review() {
-    const s = this.state;
+    const s = this.ns;
     return `<h3>${esc(s.name)}</h3><p>${ABILS.map(a => `${a.toUpperCase()} ${s.scores[a]}`).join(" · ")}</p>
       <p><b>Species:</b> ${esc(s.species?.name)}<br><b>Background:</b> ${esc(s.background?.name)}<br><b>Class:</b> ${esc(s.cls?.name)}, level ${s.level}</p>
-      <p class="hint">Click Create Character. The dnd5e advancement windows then open in order (species, background, class). Make your choices in each one, including your Homeworld origin feat, skills and, from level 3, your subclass.</p>`;
+      <p class="hint">Click Create Character. The dnd5e advancement windows then open in order (species, background, class). Make your choices in each one, including your Homeworld origin feat, skills and, from level 3, your subclass. After the background and the class, pick their starting equipment or money.</p>`;
   }
 
   _replaceHTML(result, content) {
     content.innerHTML = result;
-    const form = content.querySelector("form"), s = this.state;
+    const form = content.querySelector("form"), s = this.ns;
     form.addEventListener("change", ev => {
       const t = ev.target;
       if ( t.name === "dnd" ) { s.dnd = t.checked; s.opts = null; return this.render(); }
@@ -139,7 +198,7 @@ class NeonCharacterCreator extends foundry.applications.api.ApplicationV2 {
   }
 
   async _create() {
-    const s = this.state;
+    const s = this.ns;
     const species = await fromUuid(s.species.uuid);
     const data = { name: s.name.trim(), type: "character", img: species?.img,
       system: { abilities: Object.fromEntries(ABILS.map(a => [a, { value: s.scores[a] }])) },
@@ -156,6 +215,8 @@ class NeonCharacterCreator extends foundry.applications.api.ApplicationV2 {
       const itemData = game.items.fromCompendium(doc);
       if ( levels ) itemData.system.levels = levels;
       await neonRunAdvancement(actor, itemData);
+      await game.modules.get(NEON_CC).abilityChoice;
+      if ( doc.type !== "race" ) await neonStartingEquipment(actor, doc);
     }
     if ( !game.user.isGM && !game.user.character ) await game.user.update({ character: actor.id });
     actor.sheet.render(true);
