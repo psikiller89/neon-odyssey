@@ -122,6 +122,7 @@ system:
       transform:
         customize: false
         identifier: primalist
+        mode: ''
         preset: wildshape
       name: Primal Form
       img: ''
@@ -199,7 +200,6 @@ system:
           formula: ''
     k5yvXa4WBFdSdaKV:
       _id: k5yvXa4WBFdSdaKV
-      type: cast
       name: Call Wildling
       img: ''
       sort: 0
@@ -219,7 +219,7 @@ system:
           target: ''
           scaling: {}
       description:
-        chatFlavor: Elemental or Monstrosity; disappears when you finish a Long Rest.
+        chatFlavor: 'Casts Autonomous Assistant without a spell slot: Elemental or Monstrosity (your choice); disappears when you finish a Long Rest.'
       duration:
         units: inst
         concentration: false
@@ -255,17 +255,35 @@ system:
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
-      behaviors: []
-      spell:
-        uuid: Compendium.neon-odyssey.spells.Item.PTGbnlcUXBRMfbeO
-        challenge:
-          override: false
-        properties:
-        - vocal
-        - somatic
-        spellbook: false
+      type: summon
+      bonuses:
+        ac: ''
+        hd: ''
+        hp: ''
+        attackDamage: ''
+        saveDamage: ''
+        healing: ''
+      match:
+        attacks: true
+        proficiency: true
+        saves: true
         ability: ''
-        level: 2
+      profiles:
+      - _id: sINDvnHWFDH9UfRZ
+        count: '1'
+        cr: ''
+        level:
+          min: null
+          max: null
+        name: ''
+        uuid: Compendium.neon-odyssey.bestiary.Actor.xXOntmAfRyXg0XPF
+      summon:
+        mode: ''
+        prompt: true
+      creatureSizes: []
+      creatureTypes:
+      - elemental
+      - monstrosity
   enchant: {}
   identifier: primal-channel
 effects: []

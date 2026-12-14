@@ -46,14 +46,16 @@ Hooks.on("dnd5e.postUseActivity", activity => {
 /* ---------- Helm ---------- */
 function neonHelmDirs(tokenDoc) {
   const grid = canvas.grid;
-  const center = tokenDoc.object?.center ?? { x: tokenDoc.x + (tokenDoc.width * grid.sizeX) / 2, y: tokenDoc.y + (tokenDoc.height * grid.sizeY) / 2 };
+  // Foundry 14 updates derived token data after the update hooks; _source holds the final values.
+  const src = tokenDoc._source ?? tokenDoc;
+  const center = { x: src.x + (src.width * grid.sizeX) / 2, y: src.y + (src.height * grid.sizeY) / 2 };
   const off = grid.getOffset(center);
   const c = grid.getCenterPoint(off);
   const dirs = grid.getAdjacentOffsets(off).map(o => {
     const p = grid.getCenterPoint(o);
     return { dx: p.x - c.x, dy: p.y - c.y, ang: normDeg(Math.toDegrees(Math.atan2(p.y - c.y, p.x - c.x))) };
   }).sort((a, b) => a.ang - b.ang);
-  const facing = normDeg((tokenDoc.rotation ?? 0) - 90);
+  const facing = normDeg((src.rotation ?? 0) - 90);
   let idx = 0;
   dirs.forEach((d, i) => { if ( degDiff(d.ang, facing) < degDiff(dirs[idx].ang, facing) ) idx = i; });
   return { dirs, idx, at: k => dirs[((idx + k) % dirs.length + dirs.length) % dirs.length] };
@@ -81,11 +83,25 @@ async function neonShipAddExhaustion(actor, n, { ion = true } = {}) {
   return total;
 }
 
+/* The active GM runs turn automation; with no GM online, the first active owner of the document does. */
+const neonRunsFor = doc => {
+  const gm = game.users.activeGM;
+  if ( gm ) return gm.isSelf;
+  const owner = game.users.filter(u => u.active && doc?.testUserPermission?.(u, "OWNER")).sort((a, b) => a.id.localeCompare(b.id))[0];
+  return !!owner?.isSelf;
+};
+
 class NeonHelm extends foundry.applications.api.ApplicationV2 {
   constructor(tokenDoc, options = {}) {
     super({ id: `neon-helm-${tokenDoc.id}`, ...options });
     this.token = tokenDoc;
-    this._hook = Hooks.on("updateToken", doc => { if ( doc === this.token ) this.render(); });
+    const refresh = foundry.utils.debounce(() => this.rendered && this.render(), 150);
+    this._hook = Hooks.on("updateToken", doc => {
+      if ( doc.uuid !== this.token.uuid ) return;
+      this.token = doc;
+      refresh();
+    });
+    this._refreshHook = Hooks.on("refreshToken", t => { if ( t.document?.uuid === this.token.uuid ) refresh(); });
   }
   static DEFAULT_OPTIONS = { classes: ["neon-gm-tool", "neon-helm"], window: { title: "Helm", icon: "fa-solid fa-dharmachakra" }, position: { width: 380, height: "auto" } };
   get title() { return `Helm: ${this.token.name}`; }
@@ -95,8 +111,8 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
     const ex = neonShipExhaustion(this.actor);
     return Math.max(0, neonShipHexes(this.actor) - ex) * (this.helm.dash ? 2 : 1);
   }
-  async _close(options) { Hooks.off("updateToken", this._hook); return super._close?.(options); }
-  async close(options) { Hooks.off("updateToken", this._hook); return super.close(options); }
+  async _close(options) { Hooks.off("updateToken", this._hook); Hooks.off("refreshToken", this._refreshHook); return super._close?.(options); }
+  async close(options) { Hooks.off("updateToken", this._hook); Hooks.off("refreshToken", this._refreshHook); return super.close(options); }
 
   async _renderHTML() {
     const s = this.helm, speed = this.speed, left = speed - s.moved;
@@ -140,11 +156,11 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
   }
 
   async _save(s, update = {}, entry = null) {
-    if ( entry ) s.log = [...s.log.slice(-19), { x: this.token.x, y: this.token.y, rotation: this.token.rotation, prev: foundry.utils.deepClone({ ...entry, log: [] }) }];
+    if ( entry ) s.log = [...s.log.slice(-19), { x: this.token._source.x, y: this.token._source.y, rotation: this.token._source.rotation, prev: foundry.utils.deepClone({ ...entry, log: [] }) }];
     await this.token.update({ ...update, [`flags.${NEON_SHIP}.helm`]: s });
   }
   async _move(s, dir, { cost = 1, face = null, forward = false } = {}) {
-    const upd = { x: this.token.x + Math.round(dir.dx), y: this.token.y + Math.round(dir.dy) };
+    const upd = { x: this.token._source.x + Math.round(dir.dx), y: this.token._source.y + Math.round(dir.dy) };
     if ( face ) upd.rotation = normDeg(face.ang + 90);
     const snap = foundry.utils.deepClone(s);
     s.moved += cost;
@@ -179,14 +195,16 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
         return this._save(s, { rotation: normDeg(face.ang + 90) }, old);
       }
       case "drift": { const old = snap(); s.pivot = true; s.moved = this.speed; await this._chat(`${this.token.name} drifts: move it 1 hex in any direction and turn it to face any direction.`); return this._save(s, {}, old); }
-      case "reverse": { const old = snap(); s.reverse = true; s.moved = this.speed; return this._save(s, { x: this.token.x - Math.round(h.at(0).dx), y: this.token.y - Math.round(h.at(0).dy) }, old); }
+      case "reverse": { const old = snap(); s.reverse = true; s.moved = this.speed; return this._save(s, { x: this.token._source.x - Math.round(h.at(0).dx), y: this.token._source.y - Math.round(h.at(0).dy) }, old); }
       case "pivot": { const old = snap(); s.pivot = true; s.moved = this.speed; return this._save(s, {}, old); }
       case "loop": { const back = h.at(h.dirs.length / 2); return this._move(s, back, { cost: 12 }); }
       case "dash": { const old = snap(); s.dash = true; return this._save(s, {}, old); }
       case "newTurn": return this._save({ ...neonHelmState({ getFlag: () => null }), last: s.moved, pdSpent: s.pdSpent });
       case "undo": {
         const e = s.log.at(-1); if ( !e ) return;
-        return this.token.update({ x: e.x, y: e.y, rotation: e.rotation, [`flags.${NEON_SHIP}.helm`]: { ...e.prev, log: s.log.slice(0, -1) } });
+        await this.token.update({ x: e.x, y: e.y, rotation: e.rotation, [`flags.${NEON_SHIP}.helm`]: { ...e.prev, log: s.log.slice(0, -1) } });
+        await this.token.object?.movementAnimationPromise;
+        return this.render();
       }
       case "tightTurn": {
         const tot = await this._check(null, "Tight Turn"); if ( tot === null ) return;
@@ -201,7 +219,7 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
         const old = snap(); s.stunts = (s.stunts ?? 0) + 1;
         if ( tot < dc ) { await this._save(s, {}, old); return this._chat(`${act === "wingover" ? "Wingover" : "Hard Loop"} failed (${tot}).`); }
         const back = h.at(h.dirs.length / 2);
-        const upd = { x: this.token.x + Math.round(back.dx), y: this.token.y + Math.round(back.dy) };
+        const upd = { x: this.token._source.x + Math.round(back.dx), y: this.token._source.y + Math.round(back.dy) };
         if ( act === "wingover" ) upd.rotation = normDeg(back.ang + 90);
         return this._save(s, upd, old);
       }
@@ -246,9 +264,8 @@ Hooks.on("renderTokenHUD", (hud, html) => {
 
 /* New turn in combat: momentum is the hexes moved last turn. */
 Hooks.on("combatTurnChange", async (combat, prior, current) => {
-  if ( !game.users.activeGM?.isSelf ) return;
   const t = combat.combatants.get(current?.combatantId)?.token;
-  if ( !t || !neonIsShip(t.actor) ) return;
+  if ( !t || !neonIsShip(t.actor) || !neonRunsFor(t.actor) ) return;
   const s = neonHelmState(t);
   await t.update({ [`flags.${NEON_SHIP}.helm`]: { ...neonHelmState({ getFlag: () => null }), last: s.moved } });
   const pd = t.actor.items.find(i => i.name === "Power Dice"), heat = t.actor.getFlag(NEON_SHIP, "maxHeat");
@@ -259,7 +276,7 @@ Hooks.on("combatTurnChange", async (combat, prior, current) => {
   } else if ( heat && pd?.system.uses?.spent > 0 ) {
     const auto = !s.pdSpent, r = auto ? { total: 6 } : await new Roll("1d6").evaluate();
     if ( r.total >= 5 ) await pd.update({ "system.uses.spent": pd.system.uses.spent - 1 });
-    ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ token: t }), whisper: ChatMessage.getWhisperRecipients("GM").map(u => u.id), content: `<p><strong>${t.name}</strong> Heat: ${r.total >= 5 ? "vents 1 Heat" : "no Heat vented"} (d6: ${r.total}).</p>` });
+    ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ token: t }), whisper: ChatMessage.getWhisperRecipients("GM").map(u => u.id), content: `<p><strong>${t.name}</strong> Heat: ${r.total >= 5 ? "vents 1 Heat" : "no Heat vented"}${auto ? "" : ` (d6: ${r.total})`}.</p>` });
   }
   if ( s.moved && !s.reverse && !s.pivot ) ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ token: t }), whisper: ChatMessage.getWhisperRecipients("GM").map(u => u.id), content: `<p><strong>${t.name}</strong> keeps moving ${s.moved} hexes forward unless its pilot changes course (Helm → Keep Course).</p>` });
 });
@@ -292,10 +309,9 @@ Hooks.on("dnd5e.postUseActivity", activity => {
 
 /* End of a turn: apply Ion Exhaustion from overheating. */
 Hooks.on("combatTurnChange", async combat => {
-  if ( !game.users.activeGM?.isSelf ) return;
   for ( const c of combat.combatants ) {
     const a = c.actor, n = Number(a?.getFlag(NEON_SHIP, "heatPending")) || 0;
-    if ( !n ) continue;
+    if ( !n || !neonRunsFor(a) ) continue;
     await a.update(unsetFlag("heatPending"));
     await neonShipAddExhaustion(a, n);
     ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor: a }), content: `<p><strong>${a.name}</strong> overheated: +${n} Ion Exhaustion level${n > 1 ? "s" : ""}.</p>` });
@@ -331,7 +347,8 @@ async function neonStarshipTestScene() {
   await Actor.implementation.deleteDocuments(game.actors.filter(a => a.folder?.id === folder.id).map(a => a.id));
   await Scene.implementation.deleteDocuments(game.scenes.filter(s => s.name === "Neon Starship Test").map(s => s.id));
   const scene = await Scene.implementation.create({ name: "Neon Starship Test", width: 1800, height: 1000, padding: 0.1,
-    backgroundColor: "#0b0b1a", grid: { type: CONST.GRID_TYPES.HEXODDR, size: 100, distance: 500, units: "ft" } });
+    backgroundColor: "#0b0b1a", grid: { type: CONST.GRID_TYPES.HEXODDR, size: 100, distance: 500, units: "ft" },
+    tokenVision: false, fog: { exploration: false } });
   const d = scene.dimensions, grid = scene.grid;
   const o = grid.getOffset({ x: d.sceneX + grid.sizeX, y: d.sceneY + grid.sizeY });
   const tokens = [];

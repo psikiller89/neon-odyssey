@@ -242,15 +242,22 @@ Hooks.on("getHeaderControlsActorSheetV2", (app, controls) => {
   controls.push({ action: "neonCrewStations", icon: "fa-solid fa-users", label: "Crew Stations", ownership: "OWNER", onClick: () => neonOpenCrewPanel(actor) });
 });
 
+/* The active GM runs turn automation; with no GM online, the first active owner of the document does. */
+const neonRunsFor = doc => {
+  const gm = game.users.activeGM;
+  if ( gm ) return gm.isSelf;
+  const owner = game.users.filter(u => u.active && doc?.testUserPermission?.(u, "OWNER")).sort((a, b) => a.id.localeCompare(b.id))[0];
+  return !!owner?.isSelf;
+};
+
 /* Start of a creature's turn: the stations it used become free again. */
 Hooks.on("combatTurnChange", async (combat, prior, current) => {
-  if ( !game.users.activeGM?.isSelf ) return;
   const who = combat.combatants.get(current?.combatantId)?.actor;
   if ( !who ) return;
   const ships = new Set([...combat.combatants.map(c => c.actor), ...game.actors.filter(a => a.type === "vehicle")]);
   for ( const ship of ships ) {
     const used = ship?.getFlag(NC, "crewUsed");
-    if ( !used ) continue;
+    if ( !used || !neonRunsFor(ship) ) continue;
     const keep = Object.fromEntries(Object.entries(used).filter(([, u]) => (u !== who.uuid) && (u !== who.baseActor?.uuid)));
     if ( Object.keys(keep).length === Object.keys(used).length ) continue;
     await ship.update(unset("crewUsed"));
@@ -300,7 +307,8 @@ export async function neonPlaceSpaceEncounter(list, { newScene = true, party = [
   let scene = newScene ? null : canvas.scene;
   if ( !scene ) {
     scene = await Scene.implementation.create({ name: "Neon Space Encounter", width: 2400, height: 1400, padding: 0.1,
-      backgroundColor: "#0b0b1a", grid: { type: CONST.GRID_TYPES.HEXODDR, size: 100, distance: 500, units: "ft" } });
+      backgroundColor: "#0b0b1a", grid: { type: CONST.GRID_TYPES.HEXODDR, size: 100, distance: 500, units: "ft" },
+      tokenVision: false, fog: { exploration: false } });
   }
   const pack = game.packs.get(`${NC}.bestiary`);
   const folder = game.folders.find(f => (f.type === "Actor") && (f.name === "Neon Encounters"))

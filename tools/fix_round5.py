@@ -107,7 +107,7 @@ p=CF+'primal-channel-2.yml'; d=L(p); d['effects']=[]
 FORMS={'Ambush Form':'0coZyTudCtYtklqg','Battle Form':'Q6V1SUYogllCcBSQ','Swift Form':'0EGRvzqVxNKjLZQ1'}
 tr=next(a for a in d['system']['activities'].values() if a['type']=='transform'); tr['name']='Primal Form'
 tr['profiles']=[{'cr':'','name':n,'_id':mkid('r5pf'+n),'uuid':'Compendium.neon-odyssey.bestiary.Actor.'+u,'sizes':[],'types':[],'movement':[],'level':{'min':None,'max':None}} for n,u in FORMS.items()]
-tr['transform']={'customize':False,'identifier':'primalist','preset':'wildshape'}; tr['consumption']['spellSlot']=False; tr['img']=''
+tr['transform']={'customize':False,'identifier':'primalist','mode':'','preset':'wildshape'}; tr['consumption']['spellSlot']=False; tr['img']=''
 tr['description']={'chatFlavor':'Lasts hours equal to half your Primalist level. Use "Primal Form: Temporary HP" after shifting.'}
 th,ta=act(d,'thp','heal','Primal Form: Temporary HP','special','When you assume a Primal Form (Hardy: twice your level)'); ta['healing']=heal(PL,'temphp')
 cw,ca=cast(d,'wild','Call Wildling',PNO+'PTGbnlcUXBRMfbeO',2,'action','',uses(1)); ca['spell']['properties']=['vocal','somatic']; ca['description']['chatFlavor']='Elemental or Monstrosity; disappears when you finish a Long Rest.'
