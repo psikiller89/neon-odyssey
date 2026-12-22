@@ -464,15 +464,17 @@ def to_glyph(path):
     pen = TTGlyphPen(None); path.draw(Cu2QuPen(pen, 1.0, reverse_direction=True)); return pen.glyph()
 
 
-def build(key):
+def build(key, bump=()):
     fam, disp, gen, _ = LANGS[key]
     rng = random.Random("neon-odyssey:" + key)
     glyphs, seen = {}, set()
     for ch in CHARS:
+        if ch in bump: gen(rng, G())
         for _ in range(200):
-            g = G(); sig = repr(gen(rng, g))
-            if sig not in seen: break
-        seen.add(sig); glyphs[ch] = g.path()
+            g = G(); sig = repr(gen(rng, g)); p = g.path()
+            shape = repr([(v, [(round(x / 60), round(y / 60)) for x, y in pts]) for v, pts in p])
+            if sig not in seen and shape not in seen: break
+        seen.update((sig, shape)); glyphs[ch] = p
     order = [".notdef", "space"] + [f"g_{c}" for c in CHARS] + list(PUNCT)
     gl, met, cmap = {}, {}, {32: "space", 0xA0: "space"}
     nd = G(w=40); nd.line([(80, 0), (480, 0), (480, 700), (80, 700)], closed=True)
@@ -502,5 +504,22 @@ def build(key):
     os.makedirs(OUT, exist_ok=True); fb.save(os.path.join(OUT, fam + ".ttf"))
 
 
+def look_alikes(path, limit=.1):
+    """Pairs of letters whose rendered glyphs differ in less than `limit` of their pixels."""
+    from PIL import Image, ImageDraw, ImageFont
+    import numpy as np
+    font, bm = ImageFont.truetype(path, 64), {}
+    for c in CHARS:
+        im = Image.new("L", (140, 110)); ImageDraw.Draw(im).text((10, 5), c, font=font, fill=255); bm[c] = np.array(im) > 128
+    return [(a, b) for i, a in enumerate(CHARS) for b in CHARS[i + 1:]
+            if (bm[a] | bm[b]).sum() and (bm[a] ^ bm[b]).sum() / (bm[a] | bm[b]).sum() < limit]
+
+
 if __name__ == "__main__":
-    for k in (sys.argv[1:] or LANGS): build(k); print("built", LANGS[k][0])
+    for k in (sys.argv[1:] or LANGS):
+        bump = set()
+        for _ in range(20):
+            build(k, bump); pairs = look_alikes(os.path.join(OUT, LANGS[k][0] + ".ttf"), .1 if k == "sign" else .2)
+            if not pairs: break
+            bump |= {b for a, b in pairs}
+        print("built", LANGS[k][0], "look-alikes:", pairs or "none")
