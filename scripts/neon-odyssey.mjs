@@ -58,9 +58,8 @@ Hooks.once("init", () => {
 /* Neon Odyssey languages. */
 Hooks.once("init", () => {
   const names = ["Smuggler’s Slang", "Hadalic", "Sideric", "Pixlish", "Dissonant", "Ryliath", "Lyric", "SIGNAL", "Clysmic",
-    "Solari", "Promean", "Astronian", "Yaungu", "Boru", "Magmari", "Typhan", "Selash", "Zoic", "Marsoom", "Zeticulan",
-    "Oculok", "Navili", "Chroma", "Phytoss", "Shensi", "Sleemese", "Nimboo", "Khora", "Ossik", "Volcar", "Goro", "Yoggoth",
-    "Morlith", "Noxilus", "Rosidian", "Kharabis"];
+    "Promean", "Astronian", "Boru", "Magmari", "Typhan", "Selash", "Zoic", "Rosidian", "Morlith", "Chroma", "Phytoss",
+    "Shensi", "Sleemese", "Nimboo", "Khora", "Ossik"];
   const children = Object.fromEntries(names.map(n => [n.toLowerCase().replace(/[^a-z0-9]+/g, ""), n]));
   CONFIG.DND5E.languages.neonOdyssey ??= { label: "Neon Odyssey", selectable: false, children };
 });

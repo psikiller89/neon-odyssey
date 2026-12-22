@@ -46,6 +46,13 @@ Select a starship token and click the ship-wheel **Helm** button on its token HU
 
 **Zero gravity:** give a creature the **Floating (Zero-G)** condition from the token HUD. Its weapon attacks get Disadvantage (melee only if it has no Swim or Fly Speed). **Mag Boots** have an Anchor / Release button that removes or restores Floating.
 
+## Languages and invented scripts
+The module has the 27 languages from the Outrunner's Handbook (p. 17), and each one has its own invented script, made as a normal font file in `fonts/` (for example **Neon Hadalic** uses wave and tentacle shapes, **Neon Pixlish** pixel blocks, **Neon SIGNAL** circuit traces). Each font maps the letters a–z (upper and lower case) and 0–9 to that script, so any text typed in the font shows in the language's script.
+
+**In Foundry, with [Polyglot](https://foundryvtt.com/packages/polyglot):** install and enable Polyglot. The module sets every Neon language to its own script. Pick the language in the drop-down under the chat box before sending: characters who know it read the text, everyone else sees it in that language's script, and the GM sees both. In a journal, select text and pick the language under **Format → Polyglot** in the editor. The scripts are also in the journal editor's **Font** list, to write a whole passage in a script.
+
+**Outside Foundry (LibreOffice, Word…):** download `neon-odyssey-language-fonts.zip` from the release, install the `.ttf` files (Windows: right-click → **Install for all users**; macOS: double-click → **Install Font**; Linux: copy to `~/.local/share/fonts`), restart LibreOffice, then choose a font such as **Neon Hadalic** and type. `Neon-Odyssey-Alphabets.pdf` in the zip shows every letter of every script. The fonts are rebuilt with `python3 tools/gen_fonts.py` (needs `fonttools` and `skia-pathops`).
+
 ## Character creator
 Click **Neon Character Creator** in the Actors tab. It walks through name and ability scores (Standard Array, Point Buy or manual), species, background (with its Homeworld origin feat), class and starting level, then creates the character and opens dnd5e's advancement windows for the species, background and each class level, including the subclass at level 3. Tick **Include dnd5e 2024 content** to also offer the 2024 species, backgrounds and classes. Scripts: `api.characterCreator()`.
 

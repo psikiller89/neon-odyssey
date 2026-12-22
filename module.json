@@ -1,8 +1,8 @@
 {
   "id": "neon-odyssey",
-  "title": "Neon Odyssey: Outrunner\u2019s Handbook & Overdrive",
+  "title": "Neon Odyssey: Outrunner’s Handbook & Overdrive",
   "description": "Neon Odyssey (Playtest v0.1.1) classes, subclasses, features, species, backgrounds, origin feats, spells and equipment for dnd5e 6.x with level-up Advancements and Activities.",
-  "version": "0.8.8",
+  "version": "0.8.9",
   "authors": [
     {
       "name": "laurent"
@@ -28,11 +28,17 @@
         "id": "tidy5e-sheet",
         "type": "module",
         "reason": "Neon Odyssey (Tidy 5e) character and NPC sheets"
+      },
+      {
+        "id": "polyglot",
+        "type": "module",
+        "reason": "Write in the Neon Odyssey languages: speakers read the text, others see the language's script"
       }
     ]
   },
   "esmodules": [
     "scripts/neon-odyssey.mjs",
+    "scripts/neon-languages.mjs",
     "scripts/neon-sheet.mjs",
     "scripts/neon-tidy.mjs",
     "scripts/neon-update.mjs",
@@ -186,7 +192,7 @@
   },
   "url": "https://github.com/psikiller89/neon-odyssey",
   "manifest": "https://github.com/psikiller89/neon-odyssey/releases/latest/download/module.json",
-  "download": "https://github.com/psikiller89/neon-odyssey/releases/download/v0.8.8/neon-odyssey.zip",
+  "download": "https://github.com/psikiller89/neon-odyssey/releases/download/v0.8.9/neon-odyssey.zip",
   "bugs": "https://github.com/psikiller89/neon-odyssey/issues",
   "styles": [
     "styles/neon-sheet.css",
