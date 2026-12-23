@@ -435,8 +435,20 @@ items:
             calculation: ''
             formula: '20'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 8
+            denomination: 8
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: area-overload
@@ -631,7 +643,9 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Intelligence Saving Throw: DC 20, one creature within 120 feet. Constructs and creatures in the</p>'
+      value: '<p>Intelligence Saving Throw: DC 20, one creature within 120 feet. Constructs and creatures in the Hypergrid have Disadvantage on this save. Failure: 10 (3d6) Psychic damage, and the target
+        has the Stunned condition until the end of the mainframe’s next turn. The target can choose not to be Stunned, in which case it takes 21 Force damage that bypasses Resistance or Immunity. Success:
+        Half damage only. Failure or Success: The mainframe can’t take this action again until the start of its next turn.</p>'
       chat: ''
     type:
       value: monster
@@ -694,96 +708,24 @@ items:
             calculation: ''
             formula: '20'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 3
+            denomination: 6
+            bonus: ''
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: firmware-hack
   _key: '!actors.items!8pecu16pXwOf3xPX.9NZQduXuIysBlFBI'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: sEr1hkHhPM8AFe4K
-  name: Hypergrid have Disadvantage on this save
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure: 10 (3d6) Psychic damage, and the target has the Stunned condition until the end of the mainframe’s next turn. The target can choose not to be Stunned, in which case it takes 21
-        Force damage that bypasses Resistance or Immunity. Success: Half damage only. Failure or Success: The mainframe can’t take this action again until the start of its next turn.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: legendary
-      value: null
-      condition: ''
-    activities:
-      T6E99zseRhZ8VDPc:
-        _id: T6E99zseRhZ8VDPc
-        type: utility
-        name: ''
-        activation:
-          type: legendary
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: hypergrid-have-disadvantage-on-this-save
-  _key: '!actors.items!8pecu16pXwOf3xPX.sEr1hkHhPM8AFe4K'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -802,7 +744,7 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The mainframe makes one Spark Laser attack. 48 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+      value: <p>The mainframe makes one Spark Laser attack.</p>
       chat: ''
     type:
       value: monster

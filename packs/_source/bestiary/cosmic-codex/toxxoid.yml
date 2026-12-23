@@ -421,7 +421,19 @@ items:
             formula: '17'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 2
+            denomination: 12
+            bonus: '5'
+            types:
+            - poison
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: noxious-blast
@@ -515,8 +527,20 @@ items:
             calculation: ''
             formula: '17'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 4
+            denomination: 8
+            bonus: ''
+            types:
+            - poison
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: filth-spray
@@ -633,7 +657,7 @@ items:
   system:
     description:
       value: '<p>Trigger: A creature with the Poisoned condition hits the toxxoid. Response: The toxxoid halves the damage it takes from the triggering attack, and the triggering creature takes 9 (2d8)
-        Poison damage. 65 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+        Poison damage.</p>'
       chat: ''
     type:
       value: monster

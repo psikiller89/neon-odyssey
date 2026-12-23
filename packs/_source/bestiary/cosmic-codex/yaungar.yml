@@ -491,7 +491,7 @@ items:
   system:
     description:
       value: '<p>Constitution Saving Throw: DC 19, each creature in a 60-foot Emanation originating on the yaungar. Failure: 39 (6d12) Cold damage. In addition, the area is covered in ice and becomes Difficult
-        Terrain for 1 minute. 71 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+        Terrain for 1 minute.</p>'
       chat: ''
     type:
       value: monster
@@ -562,7 +562,19 @@ items:
             formula: '19'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 6
+            denomination: 12
+            bonus: ''
+            types:
+            - cold
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: summon-blizzard

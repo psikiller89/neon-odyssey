@@ -355,8 +355,20 @@ items:
             calculation: ''
             formula: '12'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: shield-burst
@@ -468,8 +480,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Trigger: The vigilant is hit by an attack roll while holding a melee weapon or Shield. Response: The vigilant adds 2 to its AC against that attack, possibly causing it to miss. 22 Neon
-        ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+      value: '<p>Trigger: The vigilant is hit by an attack roll while holding a melee weapon or Shield. Response: The vigilant adds 2 to its AC against that attack, possibly causing it to miss.</p>'
       chat: ''
     type:
       value: monster

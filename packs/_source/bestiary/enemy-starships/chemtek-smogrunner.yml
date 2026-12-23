@@ -168,7 +168,7 @@ system:
     biography:
       value: <p><strong>Small Starship (Light Transport)</strong></p><p>Chemtek Smogrunner Chemtek Smogrunner Small Starship (Light Transport) AC 15 Initiative +6 (16) SP 62 HP 90 (Mishap Threshold 16)
         Speed 0 ft., Fly 8 hexes (Cruise 800 mph) MOD SAVE MOD SAVE MOD SAVE STR 16 +3 +6 DEX 16 +3 +6 CON 16 +3 +6 INT 14 +2 +5 WIS 14 +2 +5 CHA 14 +2 +5 Resistances Acid Immunities Poison, Psychic Cargo
-        Capacity 200 tons Passengers 10 Sensors 50 hexes; Passive Perception 15 Crew 1–5 (5 Hotshot Pilots^; PB +3) Threat 4 (350 points) 85 Neon ODyssey Playtest 2 v0.2.0 </p>
+        Capacity 200 tons Passengers 10 Sensors 50 hexes; Passive Perception 15 Crew 1–5 (5 Hotshot Pilots^; PB +3) Threat 4 (350 points) </p>
       public: ''
     type: space
     source:
@@ -797,11 +797,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Trigger: The smogrunner is hit by a ranged attack. Response: The smogrunner adds 3 to its AC against that attack, possibly causing it to miss. If this causes a warhead to miss, it is destroyed.
-        avantris.com/neon-survey DEEPLIGHT LEVIATHAN Abyssal Angler of Starships Deeplight leviathans are colossal fish-like horrors of the Deep, drifting through the Abyssal Void and the darkest regions
-        of the galaxy to sate an impossible hunger to consume all matter. Each possesses luminous organs that mimic distant stars or emergency beacons, drawing in investigating vessels or curious spacefaring
-        creatures close before devouring them in an enormous maw large enough to swallow starships whole. Entire crews have vanished after answering what seemed to be a desperate call for help, leaving
-        behind only scraps of wreckage gnawed upon by swarming schools of lesser Deep.</p>'
+      value: '<p>Trigger: The smogrunner is hit by a ranged attack. Response: The smogrunner adds 3 to its AC against that attack, possibly causing it to miss. If this causes a warhead to miss, it is destroyed.</p>'
       chat: ''
     type:
       value: vehicle
@@ -1277,7 +1273,7 @@ items:
       value: '<p>Starships move on a hex grid (1 hex = 500 ft in atmosphere, 1,500 ft in space) and facing matters. Open the <strong>Helm</strong> from the token HUD (ship wheel icon) to move the ship.</p><p><strong>Simple
         Maneuvers.</strong> <em>Forward</em>: up to Speed; on later turns the ship keeps going the same number of hexes unless the pilot changes course. <em>Reverse</em>: 1 hex backward for all of its Speed.
         <em>Turn</em>: 1 hex of movement to turn 60°, after moving at least 1 hex forward; or all movement to pivot to any facing. <em>Side Slip</em>: diagonally forward 1 hex for 2 hexes of movement, needing
-        1 hex forward before the next slip. <em>Loop</em>: 12 hexes, ending 1 hex behind its start, same facing. <em>Landing and Docking</em>: at a Speed of 1 hex or less.</p><p><strong>Stunts</strong>
+        1 hex forward before the next slip. <em>Loop</em>: 12 hexes, ending 2 hexes behind its start, same facing. <em>Landing and Docking</em>: at a Speed of 1 hex or less.</p><p><strong>Stunts</strong>
         (one per move, vehicle Dexterity check): <em>Tight Turn</em> turns in place for free (DC 10 for 60°, 15 for 120°, 20 for 180°). <em>Hard Loop</em> (DC 25) ends 1 hex behind, same facing, for free.
         <em>Wingover</em> (DC 20) ends 1 hex behind facing the opposite way, for free. <em>Pursuit</em>: move into the enemy''s space from its left, right or rear arc; it makes a vehicle Dexterity save
         against your check or you shadow it, moving with it and firing one front weapon as a Reaction; two pursuers have Advantage on attacks against it. <em>Skimming Run</em> (DC 10 Gargantuan, 20 Huge,

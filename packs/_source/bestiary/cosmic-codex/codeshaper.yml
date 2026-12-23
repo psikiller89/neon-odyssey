@@ -364,7 +364,19 @@ items:
             formula: '14'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 3
+            denomination: 8
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: grid-feedback

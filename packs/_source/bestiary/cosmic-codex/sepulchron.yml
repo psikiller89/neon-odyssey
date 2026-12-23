@@ -836,8 +836,20 @@ items:
             calculation: ''
             formula: '21'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 6
+            denomination: 8
+            bonus: ''
+            types:
+            - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: silence-the-harmony
@@ -861,8 +873,7 @@ items:
   system:
     description:
       value: <p>The sepulchron has the Invisible condition until the start of its next turn and teleports up to 60 feet to an unoccupied space it can see. The condition ends early immediately after the
-        sepulchron deals damage or uses a different Legendary Action. The sepulchron can’t take this action again until the start of its next turn. 57 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey
-        </p>
+        sepulchron deals damage or uses a different Legendary Action. The sepulchron can’t take this action again until the start of its next turn.</p>
       chat: ''
     type:
       value: monster

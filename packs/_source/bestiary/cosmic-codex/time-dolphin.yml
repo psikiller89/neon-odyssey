@@ -395,8 +395,20 @@ items:
             calculation: ''
             formula: '14'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 4
+            denomination: 6
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: echolocation-burst

@@ -35,8 +35,8 @@ system:
       contiguous: false
       count: ''
   range:
-    value: '30'
-    units: ft
+    value: ''
+    units: self
     special: ''
   uses:
     max: ''
@@ -76,6 +76,8 @@ system:
       effects: []
       range:
         override: false
+        units: self
+        special: ''
       target:
         override: false
         prompt: true

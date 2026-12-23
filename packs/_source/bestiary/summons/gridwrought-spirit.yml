@@ -222,7 +222,7 @@ items:
     activities:
       xhQ88gD6PkwnGihr:
         _id: xhQ88gD6PkwnGihr
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -242,10 +242,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -253,8 +249,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -262,11 +258,38 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '4'
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: hypertech-strike
@@ -306,7 +329,7 @@ items:
     activities:
       482O8ARybSxnP7HS:
         _id: 482O8ARybSxnP7HS
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -326,10 +349,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -337,8 +356,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -346,11 +365,38 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 8
+            bonus: '4'
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: infohazard-injection

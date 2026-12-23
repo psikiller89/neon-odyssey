@@ -558,8 +558,8 @@ items:
     activities:
       vkdllRd6esbju3rR:
         _id: vkdllRd6esbju3rR
-        type: utility
-        name: Pilum Missile (Front; 1/Day)
+        type: attack
+        name: ''
         activation:
           type: action
           value: null
@@ -570,7 +570,7 @@ items:
           scaling:
             allowed: false
             max: ''
-          spellSlot: false
+          spellSlot: true
         description:
           chatFlavor: ''
         duration:
@@ -578,10 +578,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -589,8 +585,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -598,6 +594,38 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '7'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: spec
+          value: ''
+          long: null
+          special: Target on its sensors
     properties: []
     requirements: ''
     identifier: pilum-missile-front-1-day
@@ -698,10 +726,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Trigger: The sword takes damage. Response: The triggering damage is reduced by 5 (1d10). avantris.com/neon-survey CAVALON LANCE Elite Imperial Spearhead The lance is the decorated elite
-        among Cavalon starfighters, entrusted to seasoned pilots expected to shatter enemy lines and hold critical positions against any foe. Built around a devastating particle beam that draws directly
-        from its defensive systems, the lance is reinforced with a heavily plated frame and sophisticated shield controls that let its pilot rapidly brace against incoming fire. Though deadly at range,
-        lance pilots have earned the reputation for charging headlong into the enemy, scattering pursuers and breaking formations before lining up the perfect shot.</p>'
+      value: '<p>Trigger: The sword takes damage. Response: The triggering damage is reduced by 5 (1d10).</p>'
       chat: ''
     type:
       value: vehicle
@@ -722,7 +747,7 @@ items:
         activation:
           type: reaction
           value: null
-          condition: 'Trigger: The sword takes damage. Response: The triggering damage is reduced by 5 (1d10). avantris.com/neon-survey CAVALO'
+          condition: 'Trigger: The sword takes damage. Response: The triggering damage is reduced by 5 (1d10).'
           override: false
         consumption:
           targets: []
@@ -1255,7 +1280,7 @@ items:
       value: '<p>Starships move on a hex grid (1 hex = 500 ft in atmosphere, 1,500 ft in space) and facing matters. Open the <strong>Helm</strong> from the token HUD (ship wheel icon) to move the ship.</p><p><strong>Simple
         Maneuvers.</strong> <em>Forward</em>: up to Speed; on later turns the ship keeps going the same number of hexes unless the pilot changes course. <em>Reverse</em>: 1 hex backward for all of its Speed.
         <em>Turn</em>: 1 hex of movement to turn 60°, after moving at least 1 hex forward; or all movement to pivot to any facing. <em>Side Slip</em>: diagonally forward 1 hex for 2 hexes of movement, needing
-        1 hex forward before the next slip. <em>Loop</em>: 12 hexes, ending 1 hex behind its start, same facing. <em>Landing and Docking</em>: at a Speed of 1 hex or less.</p><p><strong>Stunts</strong>
+        1 hex forward before the next slip. <em>Loop</em>: 12 hexes, ending 2 hexes behind its start, same facing. <em>Landing and Docking</em>: at a Speed of 1 hex or less.</p><p><strong>Stunts</strong>
         (one per move, vehicle Dexterity check): <em>Tight Turn</em> turns in place for free (DC 10 for 60°, 15 for 120°, 20 for 180°). <em>Hard Loop</em> (DC 25) ends 1 hex behind, same facing, for free.
         <em>Wingover</em> (DC 20) ends 1 hex behind facing the opposite way, for free. <em>Pursuit</em>: move into the enemy''s space from its left, right or rear arc; it makes a vehicle Dexterity save
         against your check or you shadow it, moving with it and firing one front weapon as a Reaction; two pursuers have Advantage on attacks against it. <em>Skimming Run</em> (DC 10 Gargantuan, 20 Huge,

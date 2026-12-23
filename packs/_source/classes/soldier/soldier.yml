@@ -8,18 +8,20 @@ system:
       Die</p></th><td><p>D10 per Soldier level</p></td></tr><tr><th scope="row"><p>Saving Throw Proficiencies</p></th><td><p>Strength and Constitution</p></td></tr><tr><th scope="row"><p>Skill Proficiencies</p></th><td><p>Choose
       2: Acrobatics, Athletics, History, Insight, Intimidation, Medicine, Persuasion, Perception, Stealth, or Survival</p></td></tr><tr><th scope="row"><p>Weapon Proficiencies</p></th><td><p>Simple and
       Martial weapons</p></td></tr><tr><th scope="row"><p>Armor Training</p></th><td><p>Light, Medium, and Heavy armor and Shields</p></td></tr><tr><th scope="row"><p>Starting Equipment</p></th><td><p>Choose
-      A, B, or C: (A) Heavy Armor, Mag Flail, Breach Rifle, Heavy Laser Pistol, 2 Power Cells, 40 Shells, 2 Magazines, Outrunner’s Pack, and $150; (B) Light Armor (Composite Weave), Quickblade, Saber, Plasma
-      Pistol, Repeating Laser, 4 Power Cells, Outrunner’s Pack, and $120; or (C) $11,000</p></td></tr></tbody></table><p><strong>Primary Ability</strong> Strength or Dexterity <strong>Hit Point Die</strong>
-      D10 per Soldier level <strong>Saving Throw  Proficiencies</strong> Strength and Constitution <strong>Skill Proficiencies</strong> <em>Choose 2:</em> Acrobatics, Athletics, History, Insight, Intimidation,
-      Medicine, Persuasion, Perception, Stealth, or Survival <strong>Weapon  Proficiencies</strong> Simple and Martial weapons <strong>Armor Training</strong> Light, Medium, and Heavy armor and Shields
-      <strong>Starting  Equipment</strong> <em>Choose A, B, or C:</em> (A) Heavy Armor, Mag Flail, Breach Rifle, Heavy Laser Pistol, 2 Power Cells, 40 Shells, 2 Magazines, Outrunner’s Pack, and $150; (B)
-      Light Armor (Composite Weave), Quickblade, Saber, Plasma Pistol, Repeating Laser, 4 Power Cells, Outrunner’s Pack, and $120; or (C) $11,000 Soldiers are combat experts with the skill and discipline
-      to fight and survive in a galaxy at war. Their training and experience have earned them mastery of the weapons, armor, and equipment needed to claim victory on battlefields of any scale. They have
-      a deep understanding of the strategy and tactics that define every stage of a conflict, from planning to execution and aftermath.</p><p>For most Soldiers, there is strength in numbers, and they share
-      the belief that the best way to endure the innumerable dangers of the Stardust Rhapsody is to stand together. Even if they have long since left a formal military, they often seek out a new group of
-      comrades that they can call their unit. Solitary Soldiers will wander the stars and lend their combat prowess and leadership to various minor conflicts before moving on once more.</p><p>Soldiers can
-      be found on every battlefield across the galaxy. Whether career military, conscripted fighters, veteran mercenaries, bodyguards, or even bounty hunters, the art of battle is their shared language,
-      and they drill relentlessly to master it. Whatever their origin, Soldiers know the cost of victory and will make the hard choices to achieve it, protecting those they call comrades.</p>'
+      A, B, C, or D: (A) Heavy Armor, Mag Flail, Breach Rifle, Heavy Laser Pistol, 2 Power Cells, 40 Shells, 2 Magazines, Outrunner’s Pack, and $190; (B) Heavy Armor, Breaker Sword, Mag Flail, Hand Cannon,
+      2 Power Cells, 20 Shells, 2 Magazines, Outrunner’s Pack, and $640; (C) Light Armor (Composite Weave), Quickblade, Saber, Plasma Pistol, Repeating Laser, 4 Power Cells, Outrunner’s Pack, and $160;
+      or (D) $11,000</p></td></tr></tbody></table><p><strong>Primary Ability</strong> Strength or Dexterity <strong>Hit Point Die</strong> D10 per Soldier level <strong>Saving Throw  Proficiencies</strong>
+      Strength and Constitution <strong>Skill Proficiencies</strong> <em>Choose 2:</em> Acrobatics, Athletics, History, Insight, Intimidation, Medicine, Persuasion, Perception, Stealth, or Survival <strong>Weapon  Proficiencies</strong>
+      Simple and Martial weapons <strong>Armor Training</strong> Light, Medium, and Heavy armor and Shields <strong>Starting  Equipment</strong> <em>Choose A, B, C, or D:</em> (A) Heavy Armor, Mag Flail,
+      Breach Rifle, Heavy Laser Pistol, 2 Power Cells, 40 Shells, 2 Magazines, Outrunner’s Pack, and $190; (B) Heavy Armor, Breaker Sword, Mag Flail, Hand Cannon, 2 Power Cells, 20 Shells, 2 Magazines,
+      Outrunner’s Pack, and $640; (C) Light Armor (Composite Weave), Quickblade, Saber, Plasma Pistol, Repeating Laser, 4 Power Cells, Outrunner’s Pack, and $160; or (D) $11,000 Soldiers are combat experts
+      with the skill and discipline to fight and survive in a galaxy at war. Their training and experience have earned them mastery of the weapons, armor, and equipment needed to claim victory on battlefields
+      of any scale. They have a deep understanding of the strategy and tactics that define every stage of a conflict, from planning to execution and aftermath.</p><p>For most Soldiers, there is strength
+      in numbers, and they share the belief that the best way to endure the innumerable dangers of the Stardust Rhapsody is to stand together. Even if they have long since left a formal military, they often
+      seek out a new group of comrades that they can call their unit. Solitary Soldiers will wander the stars and lend their combat prowess and leadership to various minor conflicts before moving on once
+      more.</p><p>Soldiers can be found on every battlefield across the galaxy. Whether career military, conscripted fighters, veteran mercenaries, bodyguards, or even bounty hunters, the art of battle
+      is their shared language, and they drill relentlessly to master it. Whatever their origin, Soldiers know the cost of victory and will make the hard choices to achieve it, protecting those they call
+      comrades.</p>'
     chat: ''
   source:
     custom: ''
@@ -98,10 +100,78 @@ system:
   - _id: FNBVxqOuZvKVjC4e
     type: currency
     key: gn
-    count: 150
+    count: 190
     group: BrO67L1pCuw22INt
     requiresProficiency: false
     sort: 1100000
+  - _id: 2F3U8JUpmnqRS4zc
+    type: AND
+    group: hUqrJ0qeYh2p4TIR
+    requiresProficiency: false
+    sort: 1101000
+  - _id: 7ZbfUCpqKJmURrdF
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.1WkfdQsWuMpndXNN
+    count: null
+    group: 2F3U8JUpmnqRS4zc
+    requiresProficiency: false
+    sort: 1102000
+  - _id: 4TYkhyWOueDuBCDG
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.D3KxwO265LaqvvXX
+    count: null
+    group: 2F3U8JUpmnqRS4zc
+    requiresProficiency: false
+    sort: 1103000
+  - _id: juxVapxjMAHYUZT3
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.kZpSkF1JlLtouNpt
+    count: null
+    group: 2F3U8JUpmnqRS4zc
+    requiresProficiency: false
+    sort: 1104000
+  - _id: g2HKJ0BjXRUvLDEE
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.cBfDJQNbmxsLuMZn
+    count: null
+    group: 2F3U8JUpmnqRS4zc
+    requiresProficiency: false
+    sort: 1105000
+  - _id: jco6GlBtyiU4PrZj
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.IJ8CIaubiNze928U
+    count: 2
+    group: 2F3U8JUpmnqRS4zc
+    requiresProficiency: false
+    sort: 1106000
+  - _id: yu53ws3fkg4Pzjq9
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.RIcLjliNizqL39oE
+    count: 20
+    group: 2F3U8JUpmnqRS4zc
+    requiresProficiency: false
+    sort: 1107000
+  - _id: ZaUYoDVDzXPszaM5
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.mLKj3oXtb6ljMqyz
+    count: 2
+    group: 2F3U8JUpmnqRS4zc
+    requiresProficiency: false
+    sort: 1108000
+  - _id: 3ZDKqjFvnltpUAL8
+    type: linked
+    key: Compendium.neon-odyssey.items.Item.3XAIc6y4pYahQGLN
+    count: null
+    group: 2F3U8JUpmnqRS4zc
+    requiresProficiency: false
+    sort: 1109000
+  - _id: 6c4lPYM7IlpMWTyn
+    type: currency
+    key: gn
+    count: 640
+    group: 2F3U8JUpmnqRS4zc
+    requiresProficiency: false
+    sort: 1110000
   - _id: SR7ik1PIXwTD33ex
     type: AND
     group: hUqrJ0qeYh2p4TIR
@@ -159,7 +229,7 @@ system:
   - _id: gHMYxcwA5dpYVKT4
     type: currency
     key: gn
-    count: 120
+    count: 160
     group: SR7ik1PIXwTD33ex
     requiresProficiency: false
     sort: 2000000

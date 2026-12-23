@@ -723,8 +723,7 @@ items:
   system:
     description:
       value: '<p>Dexterity Saving Throw: DC 15, each creature in a 30-foot Cone. Failure: 27 (6d8) Fire damage, and the target starts burning. Success: Half damage only. Failure or Success: Objects in the
-        area that aren’t being worn or carried start burning. Targets burning because of this action take 5 (1d10) Fire damage instead of the normal burning damage. 72 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey
-        </p>'
+        area that aren’t being worn or carried start burning. Targets burning because of this action take 5 (1d10) Fire damage instead of the normal burning damage.</p>'
       chat: ''
     type:
       value: monster
@@ -794,8 +793,20 @@ items:
             calculation: ''
             formula: '15'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 6
+            denomination: 8
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: incinerate

@@ -30,7 +30,7 @@ system:
     hp:
       value: 20
       max: 20
-      formula: Entropy and Progress only
+      formula: ''
       temp: null
       tempmax: null
     movement:
@@ -480,7 +480,7 @@ items:
     activities:
       9JfDLe3JKVL2zHcH:
         _id: 9JfDLe3JKVL2zHcH
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -500,10 +500,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -511,8 +507,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -520,11 +516,38 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '2'
+            types:
+            - cold
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: chilling-bite
@@ -563,7 +586,7 @@ items:
     activities:
       1ezjempVwCFAMD4h:
         _id: 1ezjempVwCFAMD4h
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -583,10 +606,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -594,8 +613,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -603,11 +622,38 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 8
+            bonus: '2'
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: corrosive-spit
@@ -647,7 +693,7 @@ items:
     activities:
       B5T35huYzpmI6QNF:
         _id: B5T35huYzpmI6QNF
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -667,10 +713,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -678,8 +720,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -687,11 +729,38 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '2'
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: tractor-beam

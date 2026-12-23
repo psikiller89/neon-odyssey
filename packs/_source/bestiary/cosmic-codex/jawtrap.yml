@@ -330,7 +330,19 @@ items:
             formula: '13'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 1
+            denomination: 8
+            bonus: ''
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: barbed-seed
@@ -593,7 +605,19 @@ items:
             formula: '13'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 1
+            denomination: 10
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: incendiary-resin

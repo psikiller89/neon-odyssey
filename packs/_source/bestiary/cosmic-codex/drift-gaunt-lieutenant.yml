@@ -95,7 +95,7 @@ items:
     description:
       value: '<p>The drift gaunt wears a damaged jetpack on its back. While wearing it, the drift gaunt has a Fly Speed of 40 ft., can hover, and can use the Rocket Jets Bonus Action. The jetpack has AC
         13; HP 25; and Immunity to Necrotic, Poison, and Psychic damage. If the jetpack is reduced to 0 Hit Points, it explodes. Dexterity Saving Throw: DC 14, each creature in a 20-foot Emanation originating
-        from the jetpack.</p>'
+        from the jetpack. The drift gaunt automatically fails this save. Failure: 21 (6d6) Fire damage. Success: Half damage.</p>'
       chat: ''
     type:
       value: monster
@@ -163,83 +163,23 @@ items:
             formula: '14'
         damage:
           onSave: half
-          parts: []
+          parts:
+          - number: 6
+            denomination: 6
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: jetpack
   _key: '!actors.items!KNB7rqulAFBEKajv.XT0QtZpzHRNpCMND'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: hA3k3D9D0dxLyPwt
-  name: The drift gaunt automatically fails this save
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure: 21 (6d6)</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: ''
-      value: null
-      condition: ''
-    activities: {}
-    properties: []
-    requirements: ''
-    identifier: the-drift-gaunt-automatically-fails-this-save
-  _key: '!actors.items!KNB7rqulAFBEKajv.hA3k3D9D0dxLyPwt'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: Yxj4VwArEwkLGlxy
-  name: Fire damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Success: Half damage.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: ''
-      value: null
-      condition: ''
-    activities: {}
-    properties: []
-    requirements: ''
-    identifier: fire-damage
-  _key: '!actors.items!KNB7rqulAFBEKajv.Yxj4VwArEwkLGlxy'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -688,8 +628,20 @@ items:
             calculation: ''
             formula: '14'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: unmask

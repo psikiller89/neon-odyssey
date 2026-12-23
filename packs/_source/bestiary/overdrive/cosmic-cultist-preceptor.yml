@@ -139,7 +139,10 @@ items:
           - number: 2
             denomination: 8
             bonus: '2'
-            types: []
+            types:
+            - necrotic
+            - psychic
+            - radiant
             custom:
               enabled: false
               formula: ''

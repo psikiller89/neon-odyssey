@@ -376,7 +376,31 @@ items:
             formula: '14'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 3
+            denomination: 6
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+          - number: 3
+            denomination: 6
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: overload

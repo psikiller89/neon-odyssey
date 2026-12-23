@@ -25,8 +25,8 @@ pages:
       also be used to identify and operate hypertech.</p><h4>Repairs</h4><p>Repairing damage to vehicles or ending mishaps on them or a Spiking Deck uses a character’s proficiency in the Technology skill.</p><h4>Technical
       Knowledge</h4><p>A character’s proficiency in the Technology skill can be used to understand the purpose and functions of a machine or component of a larger physical system.</p><h3>Backgrounds</h3><p>For
       your character&#x27;s Background, follow these steps:</p><p>•Choose a Background from the new Backgrounds section -OR- use any Background in the D&amp;D Beyond Basic Rules</p><p>•Gain proficiency
-      in your choice of the Computers or Technology Skill</p><p>•Gain 2 Vehicle Proficiencies (see the Vehicles and Starships section, Light Planetary Recommended)</p><p>•Learn Common and 2 other languages</p><p>•Increase
-      one ability score by 2 and another ability score by 1 -OR- increase three ability scores by 1 each (even if you choose a Background from the Basic Rules)</p><h4>v0.2.0</h4><h3>Languages</h3><p>When
+      in the Computers or Technology skill</p><p>•Gain proficiency with 2 vehicle classes (see the Vehicles and Starships section, Light Planetary Recommended)</p><p>•Learn Common and 2 other languages</p><p>•Increase
+      one ability score by 2 and another ability score by 1 -OR- increase three ability scores by 1 each (replacing the ability scores granted by a Background from the Basic Rules if you used one)</p><h3>Languages</h3><p>When
       selecting your additional languages, choose from the tables below. <strong>Galactic &amp; Realm Languages</strong> <strong>Location / Realm</strong> <strong>Languages</strong> Galaxy Common, Common
       Sign Language Criminal Underworld Smuggler’s Slang Abyssal Void Hadalic Agathos Sideric Arcadia Pixlish Cacophony/Fiends Dissonant Eldest Ryliath Harmony/Giants Lyric Hypergrid/Programs/Bots SIGNAL
       World Souls/Elementals Clysmic <strong>World Languages</strong> <strong>World</strong> <strong>Homeworld Species</strong> <strong>Languages</strong> Adonia Solari Promean Astrovega Laika Astronian
@@ -75,14 +75,14 @@ pages:
       System</h3><p>Computer systems with some kind of restriction on who can use it are considered secure. The most typical restriction is an access code, password, or similar credential that unlocks the
       system for use. A user can’t perform any operations on a secure system without first having the correct credential or spiking the security. Using a Spiking Deck, users with proficiency in the Computers
       skill or with Spiking Decks can access secure systems—such as computers, security systems, or bots—without authorization.</p><p>The Security Quality table shows how long it takes to spike a security
-      system based on its sophistication, and the DC of the ability check to gain access. After working on the computer or a connected Spiking Deck for the listed time,</p><h4>v0.2.0</h4><p>the user makes
-      an Intelligence (Computers) check using a Spiking Deck against the listed DC. On a success, the user breaks the security and can access the system.</p><p>Security of Daunting complexity requires multiple
-      successful checks (minimum of 3) to spike. Computer systems can have hardened security—extra measures beyond their standard complexity level—to increase the DC by 5. These extra measures are expensive
-      and complex to maintain, so are only employed on particularly sensitive systems, or by stunningly wealthy organizations.</p><p>Failing any of these checks by 5 or more alerts system administrators
-      to the intrusion attempt and triggers a mishap (see “Spiking Mishaps”). <strong>Security Quality</strong> <strong>Complexity</strong> <strong>Time</strong> <strong>DC</strong> Standard Utilize action
-      15 Superior 1 minute 20 Daunting 1 day, 3+ successful checks needed 25 Hardened Security +5</p><h4>Operate Component</h4><p>As a Utilize action, a creature with access to a computer system can operate
-      any devices or sub-systems governed by the main system. Unless the user has full authorization to use the system (such as with the use of an access code), it must succeed on an Intelligence (Computers)
-      check using a Spiking Deck to operate the system’s components. The DC is shown on the System Components table. Failing any of these checks by 5 or more alerts the system administrators to the intrusion.
+      system based on its sophistication, and the DC of the ability check to gain access. After working on the computer or a connected Spiking Deck for the listed time,</p><p>the user makes an Intelligence
+      (Computers) check using a Spiking Deck against the listed DC. On a success, the user breaks the security and can access the system.</p><p>Security of Daunting complexity requires multiple successful
+      checks (minimum of 3) to spike. Computer systems can have hardened security—extra measures beyond their standard complexity level—to increase the DC by 5. These extra measures are expensive and complex
+      to maintain, so are only employed on particularly sensitive systems, or by stunningly wealthy organizations.</p><p>Failing any of these checks by 5 or more alerts system administrators to the intrusion
+      attempt and triggers a mishap (see “Spiking Mishaps”). <strong>Security Quality</strong> <strong>Complexity</strong> <strong>Time</strong> <strong>DC</strong> Standard Utilize action 15 Superior 1
+      minute 20 Daunting 1 day, 3+ successful checks needed 25 Hardened Security +5</p><h4>Operate Component</h4><p>As a Utilize action, a creature with access to a computer system can operate any devices
+      or sub-systems governed by the main system. Unless the user has full authorization to use the system (such as with the use of an access code), it must succeed on an Intelligence (Computers) check
+      using a Spiking Deck to operate the system’s components. The DC is shown on the System Components table. Failing any of these checks by 5 or more alerts the system administrators to the intrusion.
       <strong>System Components</strong> <strong>Task</strong> <strong>DC</strong> Operate Passive Component 15 Operate Active Component 20 Reset Parameters 25</p><p><strong>Operate Passive Component.</strong>
       The user can activate or deactivate one passive system, such as door locks, cameras, or other sensors controlled by the system.</p><p><strong>Operate Active Component.</strong> The user can activate
       or deactivate one active system, such as alarms, sentry guns, or security bots controlled by the system.</p><p><strong>Reset Parameters.</strong> The user can add, delete, or change one operational
@@ -103,16 +103,16 @@ pages:
       it by 5. The computer system requires hardware upgrades that double the computer’s cost, and it requires a successful DC 20 Intelligence (Computers) check once per week to maintain the increased DC.
       On a failure, the extra security fails and the DC returns to normal. After 1 week, a user can make the check again to restore the hardening.</p><h4>Spiking Mishaps</h4><p>When a spiker intrudes on
       a secured system, there’s always a risk of running afoul of intrusion countermeasures or alerting system admins to the unauthorized access. When a user attempting to access, manipulate, or operate
-      a secure system without full authorization fails an Intelligence (Computers) check by 5 or more, roll on the Spiking Mishaps table.</p><h4>v0.2.0</h4><p>If a mishap has a repair DC and the affected
-      Spiking Deck is within reach, a creature can spend 10 minutes repairing the mishap. At the end of that time the creature makes an Intelligence (Technology) check using Electronics Tools, ending the
-      mishap on a success. <strong>Spiking Mishaps</strong></p><h4>1d20</h4><p><strong>Mishap</strong> <strong>Repair </strong> <strong>DC</strong> 1 <strong>Destructive Feedback.</strong> The user takes
-      2d10 Lightning damage from a Hypergrid surge. — 2–4 <strong>Memory Corruption.</strong> The Spiking Deck is corrupted with junk code and imposes a −2 penalty on ability checks using it until it’s
-      repaired. If this mishap reoccurs, the penalty worsens by 2. If the penalty exceeds −10, the deck is destroyed. 15 5–7 <strong>Firewall.</strong> The next ability check made to interact with the system
-      has Disadvantage. — 8–10 <strong>Transmitter Burnout.</strong> The Spiking Deck can’t form a stable connection to the Hypergrid until repaired. Unless the deck is connected to a system with a Link
-      Cable, the user subtracts 1d10 from ability checks using the deck. 20 11–13 <strong>Hypercounter Protocol.</strong> The user must succeed on a DC 14 Wisdom saving throw or have the Stunned condition
-      until the end of its next turn. — 14–16 <strong>Lag Spike</strong>. The Spiking Deck suffers slowdown. Until it’s repaired, a user must take a Bonus Action to stabilize the deck’s software to take
-      the Utilize action with it that turn. 20 17–19 <strong>Location Fix.</strong> The system or its administrator learns the location of the spiker’s access point. — 20 <strong>Lockout.</strong> The spiker’s
-      connection to the system is terminated, and the spiker must find a different access point to spike that system again. —</p>'
+      a secure system without full authorization fails an Intelligence (Computers) check by 5 or more, roll on the Spiking Mishaps table.</p><p>If a mishap has a repair DC and the affected Spiking Deck
+      is within reach, a creature can spend 10 minutes repairing the mishap. At the end of that time the creature makes an Intelligence (Technology) check using Electronics Tools, ending the mishap on a
+      success. <strong>Spiking Mishaps</strong></p><h4>1d20</h4><p><strong>Mishap</strong> <strong>Repair </strong> <strong>DC</strong> 1 <strong>Destructive Feedback.</strong> The user takes 2d10 Lightning
+      damage from a Hypergrid surge. — 2–4 <strong>Memory Corruption.</strong> The Spiking Deck is corrupted with junk code and imposes a −2 penalty on ability checks using it until it’s repaired. If this
+      mishap reoccurs, the penalty worsens by 2. If the penalty exceeds −10, the deck is destroyed. 15 5–7 <strong>Firewall.</strong> The next ability check made to interact with the system has Disadvantage.
+      — 8–10 <strong>Transmitter Burnout.</strong> The Spiking Deck can’t form a stable connection to the Hypergrid until repaired. Unless the deck is connected to a system with a Link Cable, the user subtracts
+      1d10 from ability checks using the deck. 20 11–13 <strong>Hypercounter Protocol.</strong> The user must succeed on a DC 14 Wisdom saving throw or have the Stunned condition until the end of its next
+      turn. — 14–16 <strong>Lag Spike</strong>. The Spiking Deck suffers slowdown. Until it’s repaired, a user must take a Bonus Action to stabilize the deck’s software to take the Utilize action with it
+      that turn. 20 17–19 <strong>Location Fix.</strong> The system or its administrator learns the location of the spiker’s access point. — 20 <strong>Lockout.</strong> The spiker’s connection to the system
+      is terminated, and the spiker must find a different access point to spike that system again. —</p>'
   image: {}
   video:
     controls: true
@@ -150,7 +150,7 @@ pages:
       something stops you, such as running into a wall or a creature.</p><h4>FLOATING</h4><p>When not flying using a Fly Speed or anchored in some way, such as by clinging to a stable hand hold or using
       some means to stand or walk, you are considered floating while in zero-g.</p><h4>IMPEDED WEAPONS</h4><p>When making a melee attack roll with a weapon while floating in zero-g, a creature that lacks
       a Swim Speed or Fly Speed has Disadvantage on the attack roll.</p><p>A ranged attack roll with a weapon while floating in zero-g automatically misses a target beyond the weapon&#x27;s normal range,
-      and the attack roll has Disadvantage against a target within normal range.</p><h4>v0.2.0</h4>'
+      and the attack roll has Disadvantage against a target within normal range.</p>'
   image: {}
   video:
     controls: true
@@ -203,91 +203,90 @@ pages:
       two hands. A full Power Cell powers the weapon for 25 attacks. You can exchange the cell as an action or a Bonus Action.</p><h4>Pummel</h4><p>Attacks with a Pummel weapon count as making Unarmed Strikes
       in addition to using a weapon.</p><h4>Reload</h4><p>A Reload weapon’s ammunition is held in a magazine or a Power Cell. After the number of shots noted in the property, you must reload the weapon
       as an action or a Bonus Action.</p><h4>Scatter</h4><p>As an action, you can expend 2 shots from the weapon to fire it in a Cone with the specified area. Each creature in that area must succeed on
-      a DC 15 Dexterity saving throw or take damage. Roll the weapon’s damage once, and apply it to each creature that failed the save.</p><h4>v0.2.0</h4><p><strong>Martial Weapons</strong> <strong>Name</strong>
-      <strong>Damage</strong> <strong>Properties</strong> <strong>Mastery</strong> <strong>Weight</strong> <strong>Cost</strong> •<strong>Martial Melee Weapons</strong> Breaker Axe 1d12 Slashing Heavy,
-      Powered (2d8), Two-Handed Cleave 7 lb. $1,500 Breaker Sword 2d6 Slashing Heavy, Powered (2d8), Two-Handed Graze 6 lb. $2,500 Combat Axe 1d8 Slashing Powered (1d10; 1d12), Versatile (1d10) Topple 4
-      lb. $750 Combat Sword 1d8 Slashing Powered (1d10; 1d12), Versatile (1d10) Sap 3 lb. $750 Combat Hammer 1d8 Bludgeoning Powered (1d10; 1d12), Versatile (1d10) Push 5 lb. $750 Concussion Maul 2d6 Bludgeoning
-      Heavy, Powered (2d8 Thunder), Two-Handed Topple 10 lb. $2,500 Dueling Blade 1d8 Piercing Finesse, Powered (1d10) Vex 2 lb. $1,250 Filament Whip 1d4 Slashing Finesse, Powered (1d6 Fire), Reach Slow
-      2 lb. $500 Mag Flail 1d8 Bludgeoning Powered (1d10) Sap 2 lb. $500 Nano-Edge Spear 1d8 Piercing Powered (1d10; 1d12), Thrown (Range 20/60), Versatile (1d10) Sap 4 lb. $250 Power Fist 1d8 Bludgeoning
-      Heavy, Powered (1d10), Pummel Topple 4 lb. $1,250 Power Glaive 1d10 Slashing Heavy, Powered (1d12), Reach, Two-Handed Cleave 6 lb. $1,000 Quickblade 1d6 Piercing Finesse, Light, Powered (1d8) Vex
-      2 lb. $500 Saber 1d6 Slashing Finesse, Light, Powered (1d8) Nick 3 lb. $1,250 Vibro Pike 1d10 Piercing Heavy, Powered (1d12), Reach, Two-Handed Push 18 lb. $1,000 Shock Lance 1d10 Piercing Heavy,
-      Powered (1d12 Lightning), Reach, Two-Handed (unless mounted) Topple 6 lb. $1,000 •<strong>Martial ranged Weapons</strong> Assault Rifle 1d8 Piercing Ammunition (Range 200/800; Bullets), Burst, Heavy,
-      Reload (25 shots), Two-Handed Push 8 lb. $2,500 Blast Pistol 1d8 Radiant Ammunition (Range 60/240; Power Cell), Close Quarters, Light, Reload (25 shots) Nick 3 lb. $2,000 Breach Rifle 2d6 Piercing
-      Ammunition (Range 80/320; Shells), Braced, Burst, Heavy, Reload (20 shots), Two-Handed Collateral 10 lb. $4,000 Hand Cannon 1d12 Piercing Ammunition (Range 20/80; Shells), Braced, Heavy, Reload (5
-      shots) Topple 5 lb. $2,500 Heavy Laser Rifle 2d6 Radiant Ammunition (Range 300/1,200; Power Cell), Heavy, Loading, Reload (5 shots), Two-Handed Sap 25 lb. $7,500 Laser Rifle 1d8 Radiant Ammunition
-      (Range 200/800; Power Cell), Burst, Heavy, Reload (25 shots), Two-Handed Slow 7 lb. $2,500 Light Machine Gun 1d10 Piercing Ammunition (Range 200/800; Bullets), Burst, Finesse, Heavy, Reload (20 shots),
-      Two-Handed Collateral 15 lb. $3,750 Plasma Pistol 1d8 Lightning Ammunition (Range 80/320; Power Cell), Close Quarters, Light, Reload (25 shots) Sap 4 lb. $2,000 Plasma Rifle 1d10 Lightning Ammunition
-      (Range 200/800; Power Cell), Heavy, Reload (15 shots), Two-Handed Vex 8 lb. $3,750 Pulse Cannon 1d12 Thunder Ammunition (Range 20/80; Power Cell), Braced, Heavy, Reload (5 shots) Push 4 lb. $2,500
-      Repeating Laser 1d10 Radiant Ammunition (Range 200/800; Power Cell), Burst, Finesse, Heavy, Reload (20 shots), Two-Handed Graze 12 lb. $3,750 Scatterblast 1d10 Fire Ammunition (Range 60/240; Power
-      Cell), Close Quarters, Finesse, Reload (10 shots), Scatter (15 ft.) Push 4 lb. $2,500 Shotgun 1d10 Piercing Ammunition (Range 60/240; Shells), Close Quarters, Finesse, Reload (10 shots), Scatter (15
-      ft.) Vex 5 lb. $2,500 Sniper Rifle 2d6 Piercing Ammunition (Range 300/1,200; Bullets), Heavy, Loading, Two-Handed Graze 30 lb. $7,500 <strong>Simple Weapons</strong> <strong>Name</strong> <strong>Damage</strong>
-      <strong>Properties</strong> <strong>Mastery</strong> <strong>Weight</strong> <strong>Cost</strong> •<strong>Simple Melee Weapons</strong> Combat Baton 1d4 Bludgeoning Light, Powered (1d6) Slow 2 lb.
-      $100 Combat Knife 1d4 Piercing Finesse, Light, Powered (1d6), Thrown (Range 20/60) Nick 1 lb. $100 Combat Staff 1d6 Bludgeoning Powered (1d8; 1d10), Versatile (1d8) Topple 4 lb. $250 Hatchet 1d6 Slashing
-      Light, Powered (1d8), Thrown (Range 20/60) Vex 2 lb. $250 Hook Blade 1d4 Slashing Light, Powered (1d6) Nick 2 lb. $50 Shock Knuckles 1d6 Bludgeoning Light, Powered (1d8 Lightning), Pummel Nick 1 lb.
-      $100 Shock Sap 1d6 Bludgeoning Powered (1d8; 1d10 Lightning), Versatile (1d8) Sap 4 lb. $500 Vibro Claw 1d4 Slashing Finesse, Light, Powered (1d6), Pummel Nick 1 lb. $250 Vibro Spear 1d6 Piercing
-      Powered (1d8; 1d10), Thrown (Range 20/60), Versatile (1d8) Sap 3 lb. $50 •<strong>Simple Ranged Weapons</strong> Laser Carbine 1d6 Radiant Ammunition (Range 150/600; Power Cell), Burst, Reload (25
-      shots), Versatile (1d8) Slow 5 lb. $1,250 Light Laser Pistol 1d6 Radiant Ammunition (Range 80/320; Power Cell), Close Quarters, Light, Reload (50 shots) Nick 1 lb. $750 Light Pistol 1d6 Piercing Ammunition
-      (Range 80/320; Bullets), Close Quarters, Light, Reload (15 shots) Vex 1 lb. $750 Heavy Laser Pistol 1d8 Radiant Ammunition (Range 50/200; Power Cell), Close Quarters, Reload (25 shots) Push 3 lb.
-      $1,250 Heavy Pistol 1d8 Piercing Ammunition (Range 50/200; Bullets), Close Quarters, Reload (10 shots) Sap 4 lb. $1,250 Submachine Gun 1d6 Piercing Ammunition (Range 150/600; Bullets), Burst, Reload
-      (25 shots), Versatile (1d8) Push 5 lb. $1,250 Throwing Blade 1d4 Piercing Finesse, Thrown (Range 20/60) Vex ¼ lb. $10 <strong>Armor</strong> <strong>Armor</strong> <strong>Armor Class (AC)</strong>
-      <strong>Strength</strong> <strong>Stealth</strong> <strong>Weight</strong> <strong>Cost</strong> •<strong>Light Armor (1 Minute to Don or Doff)</strong> Light Armor 11 + Dex modifier — — 10 lb. $500
-      •<strong>Medium Armor (5 Minutes to Don and 1 Minute to Doff)</strong> Medium Armor Vest 13 + Dex modifier (max 2) — — 20 lb. $2,500 Medium Armor Suit 14 + Dex modifier (max 2) — Disadvantage 45 lb.
-      $2,500 •<strong>Heavy Armor (10 Minutes to Don and 5 Minutes to Doff)</strong> Heavy Armor 16 Str 13 Disadvantage 55 lb. $3,750 •<strong>Shield (Utilize action to Don or Doff)</strong> Shield +2 —
-      — 6 lb. $500</p><h3>New Mastery Property</h3><p>A new mastery property is presented here.</p><h4>Collateral</h4><p>If you hit a creature with a ranged attack roll using this weapon and the target
-      is within the weapon’s normal range, you can make a ranged attack roll with the weapon against a second creature within 10 feet of the first that is also within the weapon’s normal range. On a hit,
-      the second creature takes damage of the weapon’s type equal to your ability modifier for the weapon (minimum of 0). You can make this extra attack only once per turn.</p><h3>Non-Lethal Ranged Attacks</h3><p>When
-      you reduce a creature that isn’t a player character to 0 Hit Points using a ranged attack roll, you can choose not to kill the creature outright. The creature is dying and makes Death Saving Throws,
-      even if it would normally die immediately upon reaching 0 Hit Points.</p><h2>Armor</h2><p>Armor in Neon Odyssey is created in a near-endless variety of materials, styles, and intentions. It would
-      be impossible to do justice to a galaxy of variations in such limited space, so the rules present armor as basic shells which can then be upgraded and customized with armor modules. The Armor table
-      presents the base varieties of Light, Medium, and Heavy armor, and Shields.</p><p>Consider your character’s origin world and culture when deciding what their armor looks like and what purpose it was
-      designed for.</p><p>The Armor table lists the game statistics, cost, and weight of each type of armor.</p><h2>Weapon And Armor Modules</h2><p>The arms industry has found many creative ways to improve
-      weapons and armor using cutting-edge technology.</p><p><strong>Mod Slots.</strong> This technology is widespread enough in the galaxy that Simple and Martial weapons, and suites of Light, Medium,
-      and Heavy armor are constructed with two mod slots, and more expensive and advanced pieces have as many as six. Additional mod slots increase the cost of the gear as shown in the Mod Slot Costs table.</p><p><strong>Installing
-      Modules in Mod Slots.</strong> You can set or remove a module in a mod slot with 1 minute of work.</p><p><strong>One of a Kind.</strong> The effects of multiple modules of the same type don’t stack
-      unless otherwise noted in the module. <strong>Mod Slot Costs</strong> <strong>Additional Mod Slots</strong> <strong>Cost</strong> 1 +$2,500 2 +$20,000 3 +$180,000 4 +$1,500,000</p><h3>Weapon Modules</h3><p>Weapons
-      modules are presented here in alphabetical order.</p><h4>Attractor Plate ($5,000)</h4><p>This weapon module adds a magneto-gravitic plate to a Melee weapon with the Powered property. While holding
-      the attached weapon, you can use the weapon as a free hand to Grapple a creature. When you hit a creature with the weapon, you can take a Bonus Action to expend 1 use from the weapon’s Power Cell
-      to use the Grapple option of Unarmed Strike on the target.</p><h4>Bayonet ($1,000 Plus Weapon Cost)</h4><p>This weapon module incorporates a Combat Knife, Vibro Spear, Dueling Blade, or Nano-Edge
-      Spear blade beneath the barrel of a Ranged weapon with the Two-Handed property. You can make attacks with the bayonet while holding the attached weapon.</p><h4>Blade Gun ($1,000 Plus Weapon Cost)</h4><p>This
-      weapon module incorporates a Ranged weapon with the that lacks the Thrown, Two-Handed and Versatile properties into a Melee weapon that lacks the Light property. You can make attacks with the integrated
-      gun while holding the attached weapon.</p><h4>Bipod ($2,000)</h4><p>This weapon module adds two sturdy, shock-absorbing legs to the barrel of a Ranged weapon with the Two-Handed property. Having the
-      Prone condition doesn’t impose Disadvantage on your ranged attack rolls using the weapon.</p><h4>Deflection Circuitry ($2,000)</h4><p>This weapon module enhances melee weapons with forceprojection
-      circuitry and can only be applied to Melee weapons with the Powered property. When you are hit by a ranged attack roll that deals Force, Lightning, or Radiant damage while you’re holding the weapon,
-      you can take a Reaction to expend a use from its Power Cell to add 1d4 to your AC against that attack, potentially causing it to miss.</p><h4>Extended Magazine ($3,500)</h4><p>This weapon module doubles
-      the ammo capacity of Ranged weapons with the Ammunition property that use Bullets or Shells.</p><h4>Extra Battery ($3,500)</h4><p>This weapon module allows Melee weapons with the Powered property
-      and Ranged weapons with the Ammunition property that use Power Cells to hold two Power Cells.</p><h4>Filament-Tether Grapnel ($2,500)</h4><p>This weapon module adds an Ascension Gun (included in the
-      price) to a weapon that lacks the Light Property. You can use the Ascension Gun while holding the attached weapon.</p><h4>Grenade Chamber ($5,000)</h4><p>This weapon module adds a short-range grenade
-      launcher to a weapon with the Two-Handed property. You can load a Grenade into this weapon module as a Bonus Action and fire it in place of an attack when you take the Attack action. The grenade’s
-      range is half the weapon’s long range.</p><h4>Monomol Edge ($8,000)</h4><p>This weapon module hones the edge of a melee weapon that deals Piercing or Slashing damage to a devastating</p><h4>v0.2.0</h4><p>monomolecular
-      edge. When you hit with an attack roll using the weapon, you can reroll any of the weapon’s damage dice and use the new roll. When the weapon deals damage to an object, it ignores the object’s Damage
-      Threshold, and its Resistance to Piercing and Slashing damage.</p><h4>Neural Interlink ($6,000)</h4><p>This weapon module is a direct interface between your nervous system and a weapon with the Powered
-      or Ammunition property. Choose Intelligence, Wisdom, or Charisma. You can use the chosen ability modifier in place of your Strength or Dexterity modifier for attack and damage rolls with the weapon.
-      You must be holding the weapon to use the module.</p><h4>Plasmic Supercharger ($8,500)</h4><p>This weapon module incorporates a plasma coil into the striking surface or barrel of a weapon with the
-      Powered property or the Ammunition property that uses Power Cells. When you miss with an attack roll using the weapon, you can expend 1 use from its Power Cell to deal 1d6 Lightning damage to the
-      target from a plasma discharge.</p><h4>Power Converter ($1,500)</h4><p>This weapon module adds an energy converter to a Melee weapon with the Powered property. The module is created with a damage
-      type: Acid, Fire, Cold, Lightning, Thunder, or Radiant. When you make a powered attack with the weapon, you can change the weapon’s damage type to the module’s damage type.</p><h4>Taser Barbs ($1,500)</h4><p>This
-      weapon module adds electrified barbs into a melee weapon with the Powered property. When you hit a creature with an attack roll using the weapon, you can expend a use from the weapon’s Power Cell
-      to fire the barbs at the target, dealing 1 Lightning damage. If the target takes this Lightning damage, it can’t take Reactions until the start of your next turn.</p><h4>Toxin Reservoir ($1,500)</h4><p>This
-      weapon module adds a chem reservoir and auto dispenser to a Ranged weapon that uses Bullets or Shells, or a melee weapon. The reservoir holds up to 3 doses of poison. A new dose can be loaded as a
-      Bonus Action. When you hit a creature with an attack roll using the weapon, you can administer a dose of poison.</p><h3>Armor Modules</h3><p>Armor modules are presented here in alphabetical order.</p><h4>Bombard
-      Array ($7,500)</h4><p>This armor module is mounted on the shoulder of a suit of Medium or Heavy armor. You can load the array with up to five grenades. As a Utilize action, you can fire one of the
-      grenades at a point within 120 feet. You can load a new grenade into the array as a Bonus Action.</p><h4>Composite Weave ($1,750)</h4><p>You have a +1 bonus to AC while wearing a suit of armor with
-      this armor module. While attached to Heavy Armor, the armor’s Strength requirement increases to 14.</p><p>This armor module can’t be used in conjunction with Dynasteel Plating.</p><h4>Concealed Compartment
-      ($3,000)</h4><p>This armor module is typically placed on the forearm or thigh. It can hold one Tiny object, and you can take an object out of the compartment, or stow one, as a Bonus Action. A creature
-      can locate the compartment as a Search action with a successful DC 20 Wisdom (Perception) check.</p><h4>Contact Threat Deterrence ($3,000)</h4><p>This armor module conceals barbed spikes that extend
-      up to 6 inches when the wearer is constricted or grappled. When you start your turn with the Grappled or Restrained condition, creatures in contact with you take 1d8 Piercing damage.</p><h4>Dampener
-      Padding ($4,000)</h4><p>This armor module, favored by syndicate and governmental wetwork teams, eliminates Disadvantage on Dexterity (Stealth) checks imposed by the armor. This module can’t be used
-      in conjunction with Dynasteel Plating.</p><h4>Dive Suit ($5,000)</h4><p>This armor module includes tanks of breathable air and propulsors to improve your underwater movement. While you wear armor
-      with this module you can breathe safely underwater and you gain a Swim Speed equal to your Speed plus 20 feet. The module carries 48 hours of breathable air and regains all expended breathable air
-      with 1 hour in an environment you can breathe.</p><h4>Dynasteel Plating ($6,250)</h4><p>You have a +2 bonus to AC while wearing a suit of Heavy Armor with this armor module, and the armor’s Strength
-      requirement increases to 15.</p><p>This armor module can’t be used in conjunction with Composite Weave.</p><h4>Energy Shell ($10,000)</h4><p>This armor module provides protection against one damage
-      type: Acid, Cold, Fire, Lightning, Necrotic, Radiant, or Thunder. It has a Power Cell loaded in it. When you take damage of the chosen type while wearing the attached armor, you can take a Reaction
-      to reduce the damage taken by 1d6 + 1. A Power Cell powers the module for 5 uses. You can exchange a new Power Cell as an action or a Bonus Action.</p><h4>Environment Seals ($4,500)</h4><p>This armor
-      module gives a suit of armor the air, pressure, radiation, and temperature protection needed to survive for up to 24 hours in space, underwater, or in other hostile environments. The armor module
-      replenishes its protective capability with 1 hour of access to pressurized, breathable air.</p><h4>Free-Climb Grips ($2,000)</h4><p>This armor module includes a set of Climbing Gear (included in the
-      price). While wearing the attached armor, you have a Climb Speed equal to your Speed, and you can anchor yourself with the Climbing Gear as a Bonus Action.</p><h4>Integrated Tool ($2,500 Plus Tool
-      Cost)</h4><p>This armor module integrates a tool and necessary controls for it into your armor. Bypass tools, Electronics Tools, Engineer’s Tools, Spiking Deck, and Mechanic’s Tools are by far the
-      most common tools to integrate this way. The tool</p><h4>v0.2.0</h4>'
+      a DC 15 Dexterity saving throw or take damage. Roll the weapon’s damage once, and apply it to each creature that failed the save.</p><p><strong>Martial Weapons</strong> <strong>Name</strong> <strong>Damage</strong>
+      <strong>Properties</strong> <strong>Mastery</strong> <strong>Weight</strong> <strong>Cost</strong> •<strong>Martial Melee Weapons</strong> Breaker Axe 1d12 Slashing Heavy, Powered (2d8), Two-Handed
+      Cleave 7 lb. $1,500 Breaker Sword 2d6 Slashing Heavy, Powered (2d8), Two-Handed Graze 6 lb. $2,500 Combat Axe 1d8 Slashing Powered (1d10; 1d12), Versatile (1d10) Topple 4 lb. $750 Combat Sword 1d8
+      Slashing Powered (1d10; 1d12), Versatile (1d10) Sap 3 lb. $750 Combat Hammer 1d8 Bludgeoning Powered (1d10; 1d12), Versatile (1d10) Push 5 lb. $750 Concussion Maul 2d6 Bludgeoning Heavy, Powered (2d8
+      Thunder), Two-Handed Topple 10 lb. $2,500 Dueling Blade 1d8 Piercing Finesse, Powered (1d10) Vex 2 lb. $1,250 Filament Whip 1d4 Slashing Finesse, Powered (1d6 Fire), Reach Slow 2 lb. $500 Mag Flail
+      1d8 Bludgeoning Powered (1d10) Sap 2 lb. $500 Nano-Edge Spear 1d8 Piercing Powered (1d10; 1d12), Thrown (Range 20/60), Versatile (1d10) Sap 4 lb. $250 Power Fist 1d8 Bludgeoning Heavy, Powered (1d10),
+      Pummel Topple 4 lb. $1,250 Power Glaive 1d10 Slashing Heavy, Powered (1d12), Reach, Two-Handed Cleave 6 lb. $1,000 Quickblade 1d6 Piercing Finesse, Light, Powered (1d8) Vex 2 lb. $500 Saber 1d6 Slashing
+      Finesse, Light, Powered (1d8) Nick 3 lb. $1,250 Vibro Pike 1d10 Piercing Heavy, Powered (1d12), Reach, Two-Handed Push 18 lb. $1,000 Shock Lance 1d10 Piercing Heavy, Powered (1d12 Lightning), Reach,
+      Two-Handed (unless mounted) Topple 6 lb. $1,000 •<strong>Martial ranged Weapons</strong> Assault Rifle 1d8 Piercing Ammunition (Range 200/800; Bullets), Burst, Heavy, Reload (25 shots), Two-Handed
+      Push 8 lb. $2,500 Blast Pistol 1d8 Radiant Ammunition (Range 60/240; Power Cell), Close Quarters, Light, Reload (25 shots) Nick 3 lb. $2,000 Breach Rifle 2d6 Piercing Ammunition (Range 80/320; Shells),
+      Braced, Burst, Heavy, Reload (20 shots), Two-Handed Collateral 10 lb. $4,000 Hand Cannon 1d12 Piercing Ammunition (Range 20/80; Shells), Braced, Heavy, Reload (5 shots) Topple 5 lb. $2,500 Heavy Laser
+      Rifle 2d6 Radiant Ammunition (Range 300/1,200; Power Cell), Heavy, Loading, Reload (5 shots), Two-Handed Sap 25 lb. $7,500 Laser Rifle 1d8 Radiant Ammunition (Range 200/800; Power Cell), Burst, Heavy,
+      Reload (25 shots), Two-Handed Slow 7 lb. $2,500 Light Machine Gun 1d10 Piercing Ammunition (Range 200/800; Bullets), Burst, Finesse, Heavy, Reload (20 shots), Two-Handed Collateral 15 lb. $3,750 Plasma
+      Pistol 1d8 Lightning Ammunition (Range 80/320; Power Cell), Close Quarters, Light, Reload (25 shots) Sap 4 lb. $2,000 Plasma Rifle 1d10 Lightning Ammunition (Range 200/800; Power Cell), Heavy, Reload
+      (15 shots), Two-Handed Vex 8 lb. $3,750 Pulse Cannon 1d12 Thunder Ammunition (Range 20/80; Power Cell), Braced, Heavy, Reload (5 shots) Push 4 lb. $2,500 Repeating Laser 1d10 Radiant Ammunition (Range
+      200/800; Power Cell), Burst, Finesse, Heavy, Reload (20 shots), Two-Handed Graze 12 lb. $3,750 Scatterblast 1d10 Fire Ammunition (Range 60/240; Power Cell), Close Quarters, Finesse, Reload (10 shots),
+      Scatter (15 ft.) Push 4 lb. $2,500 Shotgun 1d10 Piercing Ammunition (Range 60/240; Shells), Close Quarters, Finesse, Reload (10 shots), Scatter (15 ft.) Vex 5 lb. $2,500 Sniper Rifle 2d6 Piercing
+      Ammunition (Range 300/1,200; Bullets), Heavy, Loading, Two-Handed Graze 30 lb. $7,500 <strong>Simple Weapons</strong> <strong>Name</strong> <strong>Damage</strong> <strong>Properties</strong> <strong>Mastery</strong>
+      <strong>Weight</strong> <strong>Cost</strong> •<strong>Simple Melee Weapons</strong> Combat Baton 1d4 Bludgeoning Light, Powered (1d6) Slow 2 lb. $100 Combat Knife 1d4 Piercing Finesse, Light, Powered
+      (1d6), Thrown (Range 20/60) Nick 1 lb. $100 Combat Staff 1d6 Bludgeoning Powered (1d8; 1d10), Versatile (1d8) Topple 4 lb. $250 Hatchet 1d6 Slashing Light, Powered (1d8), Thrown (Range 20/60) Vex
+      2 lb. $250 Hook Blade 1d4 Slashing Light, Powered (1d6) Nick 2 lb. $50 Shock Knuckles 1d6 Bludgeoning Light, Powered (1d8 Lightning), Pummel Nick 1 lb. $100 Shock Sap 1d6 Bludgeoning Powered (1d8;
+      1d10 Lightning), Versatile (1d8) Sap 4 lb. $500 Vibro Claw 1d4 Slashing Finesse, Light, Powered (1d6), Pummel Nick 1 lb. $250 Vibro Spear 1d6 Piercing Powered (1d8; 1d10), Thrown (Range 20/60), Versatile
+      (1d8) Sap 3 lb. $50 •<strong>Simple Ranged Weapons</strong> Laser Carbine 1d6 Radiant Ammunition (Range 150/600; Power Cell), Burst, Reload (25 shots), Versatile (1d8) Slow 5 lb. $1,250 Light Laser
+      Pistol 1d6 Radiant Ammunition (Range 80/320; Power Cell), Close Quarters, Light, Reload (50 shots) Nick 1 lb. $750 Light Pistol 1d6 Piercing Ammunition (Range 80/320; Bullets), Close Quarters, Light,
+      Reload (15 shots) Vex 1 lb. $750 Heavy Laser Pistol 1d8 Radiant Ammunition (Range 50/200; Power Cell), Close Quarters, Reload (25 shots) Push 3 lb. $1,250 Heavy Pistol 1d8 Piercing Ammunition (Range
+      50/200; Bullets), Close Quarters, Reload (10 shots) Sap 4 lb. $1,250 Submachine Gun 1d6 Piercing Ammunition (Range 150/600; Bullets), Burst, Reload (25 shots), Versatile (1d8) Push 5 lb. $1,250 Throwing
+      Blade 1d4 Piercing Finesse, Thrown (Range 20/60) Vex ¼ lb. $10 <strong>Armor</strong> <strong>Armor</strong> <strong>Armor Class (AC)</strong> <strong>Strength</strong> <strong>Stealth</strong> <strong>Weight</strong>
+      <strong>Cost</strong> •<strong>Light Armor (1 Minute to Don or Doff)</strong> Light Armor 11 + Dex modifier — — 10 lb. $500 •<strong>Medium Armor (5 Minutes to Don and 1 Minute to Doff)</strong> Medium
+      Armor Vest 13 + Dex modifier (max 2) — — 20 lb. $2,500 Medium Armor Suit 14 + Dex modifier (max 2) — Disadvantage 45 lb. $2,500 •<strong>Heavy Armor (10 Minutes to Don and 5 Minutes to Doff)</strong>
+      Heavy Armor 16 Str 13 Disadvantage 55 lb. $3,750 •<strong>Shield (Utilize action to Don or Doff)</strong> Shield +2 — — 6 lb. $500</p><h3>New Mastery Property</h3><p>A new mastery property is presented
+      here.</p><h4>Collateral</h4><p>If you hit a creature with a ranged attack roll using this weapon and the target is within the weapon’s normal range, you can make a ranged attack roll with the weapon
+      against a second creature within 10 feet of the first that is also within the weapon’s normal range. On a hit, the second creature takes damage of the weapon’s type equal to your ability modifier
+      for the weapon (minimum of 0). You can make this extra attack only once per turn.</p><h3>Non-Lethal Ranged Attacks</h3><p>When you reduce a creature that isn’t a player character to 0 Hit Points using
+      a ranged attack roll, you can choose not to kill the creature outright. The creature is dying and makes Death Saving Throws, even if it would normally die immediately upon reaching 0 Hit Points.</p><h2>Armor</h2><p>Armor
+      in Neon Odyssey is created in a near-endless variety of materials, styles, and intentions. It would be impossible to do justice to a galaxy of variations in such limited space, so the rules present
+      armor as basic shells which can then be upgraded and customized with armor modules. The Armor table presents the base varieties of Light, Medium, and Heavy armor, and Shields.</p><p>Consider your
+      character’s origin world and culture when deciding what their armor looks like and what purpose it was designed for.</p><p>The Armor table lists the game statistics, cost, and weight of each type
+      of armor.</p><h2>Weapon And Armor Modules</h2><p>The arms industry has found many creative ways to improve weapons and armor using cutting-edge technology.</p><p><strong>Mod Slots.</strong> This technology
+      is widespread enough in the galaxy that Simple and Martial weapons, and suites of Light, Medium, and Heavy armor are constructed with two mod slots, and more expensive and advanced pieces have as
+      many as six. Additional mod slots increase the cost of the gear as shown in the Mod Slot Costs table.</p><p><strong>Installing Modules in Mod Slots.</strong> You can set or remove a module in a mod
+      slot with 1 minute of work.</p><p><strong>One of a Kind.</strong> The effects of multiple modules of the same type don’t stack unless otherwise noted in the module. <strong>Mod Slot Costs</strong>
+      <strong>Additional Mod Slots</strong> <strong>Cost</strong> 1 +$2,500 2 +$20,000 3 +$180,000 4 +$1,500,000</p><h3>Weapon Modules</h3><p>Weapons modules are presented here in alphabetical order.</p><h4>Attractor
+      Plate ($5,000)</h4><p>This weapon module adds a magneto-gravitic plate to a Melee weapon with the Powered property. While holding the attached weapon, you can use the weapon as a free hand to Grapple
+      a creature. When you hit a creature with the weapon, you can take a Bonus Action to expend 1 use from the weapon’s Power Cell to use the Grapple option of Unarmed Strike on the target.</p><h4>Bayonet
+      ($1,000 Plus Weapon Cost)</h4><p>This weapon module incorporates a Combat Knife, Vibro Spear, Dueling Blade, or Nano-Edge Spear blade beneath the barrel of a Ranged weapon with the Two-Handed property.
+      You can make attacks with the bayonet while holding the attached weapon.</p><h4>Blade Gun ($1,000 Plus Weapon Cost)</h4><p>This weapon module incorporates a Ranged weapon with the that lacks the Thrown,
+      Two-Handed and Versatile properties into a Melee weapon that lacks the Light property. You can make attacks with the integrated gun while holding the attached weapon.</p><h4>Bipod ($2,000)</h4><p>This
+      weapon module adds two sturdy, shock-absorbing legs to the barrel of a Ranged weapon with the Two-Handed property. Having the Prone condition doesn’t impose Disadvantage on your ranged attack rolls
+      using the weapon.</p><h4>Deflection Circuitry ($2,000)</h4><p>This weapon module enhances melee weapons with forceprojection circuitry and can only be applied to Melee weapons with the Powered property.
+      When you are hit by a ranged attack roll that deals Force, Lightning, or Radiant damage while you’re holding the weapon, you can take a Reaction to expend a use from its Power Cell to add 1d4 to your
+      AC against that attack, potentially causing it to miss.</p><h4>Extended Magazine ($3,500)</h4><p>This weapon module doubles the ammo capacity of Ranged weapons with the Ammunition property that use
+      Bullets or Shells.</p><h4>Extra Battery ($3,500)</h4><p>This weapon module allows Melee weapons with the Powered property and Ranged weapons with the Ammunition property that use Power Cells to hold
+      two Power Cells.</p><h4>Filament-Tether Grapnel ($2,500)</h4><p>This weapon module adds an Ascension Gun (included in the price) to a weapon that lacks the Light Property. You can use the Ascension
+      Gun while holding the attached weapon.</p><h4>Grenade Chamber ($5,000)</h4><p>This weapon module adds a short-range grenade launcher to a weapon with the Two-Handed property. You can load a Grenade
+      into this weapon module as a Bonus Action and fire it in place of an attack when you take the Attack action. The grenade’s range is half the weapon’s long range.</p><h4>Monomol Edge ($8,000)</h4><p>This
+      weapon module hones the edge of a melee weapon that deals Piercing or Slashing damage to a devastating</p><p>monomolecular edge. When you hit with an attack roll using the weapon, you can reroll any
+      of the weapon’s damage dice and use the new roll. When the weapon deals damage to an object, it ignores the object’s Damage Threshold, and its Resistance to Piercing and Slashing damage.</p><h4>Neural
+      Interlink ($6,000)</h4><p>This weapon module is a direct interface between your nervous system and a weapon with the Powered or Ammunition property. Choose Intelligence, Wisdom, or Charisma. You can
+      use the chosen ability modifier in place of your Strength or Dexterity modifier for attack and damage rolls with the weapon. You must be holding the weapon to use the module.</p><h4>Plasmic Supercharger
+      ($8,500)</h4><p>This weapon module incorporates a plasma coil into the striking surface or barrel of a weapon with the Powered property or the Ammunition property that uses Power Cells. When you miss
+      with an attack roll using the weapon, you can expend 1 use from its Power Cell to deal 1d6 Lightning damage to the target from a plasma discharge.</p><h4>Power Converter ($1,500)</h4><p>This weapon
+      module adds an energy converter to a Melee weapon with the Powered property. The module is created with a damage type: Acid, Fire, Cold, Lightning, Thunder, or Radiant. When you make a powered attack
+      with the weapon, you can change the weapon’s damage type to the module’s damage type.</p><h4>Taser Barbs ($1,500)</h4><p>This weapon module adds electrified barbs into a melee weapon with the Powered
+      property. When you hit a creature with an attack roll using the weapon, you can expend a use from the weapon’s Power Cell to fire the barbs at the target, dealing 1 Lightning damage. If the target
+      takes this Lightning damage, it can’t take Reactions until the start of your next turn.</p><h4>Toxin Reservoir ($1,500)</h4><p>This weapon module adds a chem reservoir and auto dispenser to a Ranged
+      weapon that uses Bullets or Shells, or a melee weapon. The reservoir holds up to 3 doses of poison. A new dose can be loaded as a Bonus Action. When you hit a creature with an attack roll using the
+      weapon, you can administer a dose of poison.</p><h3>Armor Modules</h3><p>Armor modules are presented here in alphabetical order.</p><h4>Bombard Array ($7,500)</h4><p>This armor module is mounted on
+      the shoulder of a suit of Medium or Heavy armor. You can load the array with up to five grenades. As a Utilize action, you can fire one of the grenades at a point within 120 feet. You can load a new
+      grenade into the array as a Bonus Action.</p><h4>Composite Weave ($1,750)</h4><p>You have a +1 bonus to AC while wearing a suit of armor with this armor module. While attached to Heavy Armor, the
+      armor’s Strength requirement increases to 14.</p><p>This armor module can’t be used in conjunction with Dynasteel Plating.</p><h4>Concealed Compartment ($3,000)</h4><p>This armor module is typically
+      placed on the forearm or thigh. It can hold one Tiny object, and you can take an object out of the compartment, or stow one, as a Bonus Action. A creature can locate the compartment as a Search action
+      with a successful DC 20 Wisdom (Perception) check.</p><h4>Contact Threat Deterrence ($3,000)</h4><p>This armor module conceals barbed spikes that extend up to 6 inches when the wearer is constricted
+      or grappled. When you start your turn with the Grappled or Restrained condition, creatures in contact with you take 1d8 Piercing damage.</p><h4>Dampener Padding ($4,000)</h4><p>This armor module,
+      favored by syndicate and governmental wetwork teams, eliminates Disadvantage on Dexterity (Stealth) checks imposed by the armor. This module can’t be used in conjunction with Dynasteel Plating.</p><h4>Dive
+      Suit ($5,000)</h4><p>This armor module includes tanks of breathable air and propulsors to improve your underwater movement. While you wear armor with this module you can breathe safely underwater
+      and you gain a Swim Speed equal to your Speed plus 20 feet. The module carries 48 hours of breathable air and regains all expended breathable air with 1 hour in an environment you can breathe.</p><h4>Dynasteel
+      Plating ($6,250)</h4><p>You have a +2 bonus to AC while wearing a suit of Heavy Armor with this armor module, and the armor’s Strength requirement increases to 15.</p><p>This armor module can’t be
+      used in conjunction with Composite Weave.</p><h4>Energy Shell ($10,000)</h4><p>This armor module provides protection against one damage type: Acid, Cold, Fire, Lightning, Necrotic, Radiant, or Thunder.
+      It has a Power Cell loaded in it. When you take damage of the chosen type while wearing the attached armor, you can take a Reaction to reduce the damage taken by 1d6 + 1. A Power Cell powers the module
+      for 5 uses. You can exchange a new Power Cell as an action or a Bonus Action.</p><h4>Environment Seals ($4,500)</h4><p>This armor module gives a suit of armor the air, pressure, radiation, and temperature
+      protection needed to survive for up to 24 hours in space, underwater, or in other hostile environments. The armor module replenishes its protective capability with 1 hour of access to pressurized,
+      breathable air.</p><h4>Free-Climb Grips ($2,000)</h4><p>This armor module includes a set of Climbing Gear (included in the price). While wearing the attached armor, you have a Climb Speed equal to
+      your Speed, and you can anchor yourself with the Climbing Gear as a Bonus Action.</p><h4>Integrated Tool ($2,500 Plus Tool Cost)</h4><p>This armor module integrates a tool and necessary controls for
+      it into your armor. Bypass tools, Electronics Tools, Engineer’s Tools, Spiking Deck, and Mechanic’s Tools are by far the most common tools to integrate this way. The tool</p>'
   image: {}
   video:
     controls: true
@@ -344,7 +343,7 @@ pages:
       or entertainment worth up to $500 without paying for it. You can use this benefit 5 times, and you regain all expended uses when you pay to maintain this lifestyle.</p><h4>Aristocratic ($30,000 per
       Month)</h4><p>You pay for the best the galaxy has to offer and might have a staff that supports your lifestyle. Others notice your wealth and might encourage you to share it, either legally or otherwise.</p><p><strong>Discretionary
       Funds.</strong> During your turn, you can choose to have one piece of equipment or gain the benefits of a service or entertainment worth up to $500 without paying for it. You can’t choose the same
-      item again using this benefit for 24 hours.</p><p>Alternatively, you can choose one item worth up to $1,000 instead. Once you use this option you can’t do so again until you pay to maintain this lifestyle.</p><h4>v0.2.0</h4><h3>Food,
+      item again using this benefit for 24 hours.</p><p>Alternatively, you can choose one item worth up to $1,000 instead. Once you use this option you can’t do so again until you pay to maintain this lifestyle.</p><h3>Food,
       Drink, And Lodging</h3><p>The Food, Drink, and Lodging table gives prices for food and a single night’s lodging. Prices for daily lodging and meals are included in your lifestyle’s expenses. <strong>Food,
       Drink, and Lodging</strong> <strong>Item</strong> <strong>Cost</strong> Beer (bottle) $3 Pizza (slice) $2 Burger $2 •<strong>Hotel Stay per Day</strong> Poor $40 Modest $60 Comfortable $80 Wealthy
       $150 Corporate $250 Aristocratic $500 <strong>Item</strong> <strong>Cost</strong> •<strong>Meal</strong> Poor $2 Modest $5 Comfortable $10 Wealthy $50 Corporate $150 Aristocratic $300 •<strong>Wine
@@ -360,7 +359,7 @@ pages:
       settlements contain individuals who are willing to cast spells in exchange for payment. If a spell has expensive components, add the cost of those components to the cost listed in the Spellcasting
       Services table. The higher the level of a desired spell, the harder it is to find someone to cast it. <strong>Spellcasting Services</strong> <strong>Spell Level</strong> <strong>Availability</strong>
       <strong>Cost</strong> <strong>Cantrip</strong> Outpost, town, or city $1,500 <strong>1</strong> Outpost, town, or city $2,500 <strong>2</strong> Outpost, town, or city $10,000 <strong>3</strong> Town
-      or city only $15,000 <strong>4–5</strong> Town or city only $100,000 <strong>6–8</strong> City only $1,000,000 <strong>9</strong> City only $5,000,000</p><h4>v0.2.0</h4>'
+      or city only $15,000 <strong>4–5</strong> Town or city only $100,000 <strong>6–8</strong> City only $1,000,000 <strong>9</strong> City only $5,000,000</p>'
   image: {}
   video:
     controls: true
@@ -434,46 +433,46 @@ pages:
       game statistics function like those for creatures with the following additional considerations.</p><h3>Structures</h3><p>Vehicles are treated as mobile structures. They aren’t subject to effects that
       target creatures, but some effects can apply conditions to vehicles. Vehicles and starships are noted as such where a standard creature stat block lists its creature type.</p><h3>Starship Scale</h3><p>Starship
       sizes operate on a different scale than standard creatures and objects and use a special notation of size categories relative to other starships. Using standard size categories, starships are Gargantuan.
-      A starship’s stat block lists its starship size category.</p><h3>Vehicle Class</h3><p>Vehicles are divided into nine different classes as shown on the Vehicle Classes table. A vehicle’s class, which
-      is also the proficiency used to operate it, is listed as a tag after its size category entry.</p><p>A creature that has proficiency with a vehicle it is operating can add its Proficiency Bonus to
-      any D20 Tests it makes using the vehicle or its systems. If that creature also has proficiency in a skill the task requires, it makes the check with Advantage.</p><h3>Crew</h3><p>Vehicles generally
-      require one or more creatures to operate them. The Crew entry lists the minimum and maximum number of creatures that can crew the vehicle.</p><h3>Ac</h3><p>Vehicles are typically made of steel or
-      similar material and have an AC of 19 plus its Dexterity modifier while moving, or 19 while stationary. Worn or damaged vehicles might have a lower AC. Starship AC is determined differently (see “Starship
-      Rules”).</p><h3>Initiative</h3><p>A vehicle’s Initiative bonus is its Dexterity modifier plus the driver or pilot’s Proficiency Bonus if they’re proficient with the vehicle’s class. When a rule or
-      a stat block refers to a vehicle’s turn, that’s the pilot’s turn, using the vehicle’s Initiative bonus. <strong>Vehicle Classes</strong> <strong>Vehicle Class</strong> <strong>Example</strong> Light
-      Planetary Cargo Hauler, Defense Airspeeder, Racing Bike, Speeder Heavy Planetary Bulk Passenger Transport, Freight Hauler, Tank Light Mech Armored Enforcement Walker (Planetary), Duelist (Starship)
-      Standard Mech Construction Walker (Planetary), Sentinel (Starship) Heavy Mech Brute Assault Walker (Planetary), Morzebian Hulk (Starship) Light Starfighter Interceptor, Patrol Craft Standard Starfighter
-      Bloodfleet Swarmer, Striker Heavy Starfighter Bomber, Cavalon Lance Light Transport Passenger Liner, Space Runner Heavy Transport Star Freighter, Strike Carrier Capital Ship Cavalon Crownship, GrimCo
-      Destroyer</p><h4>Crew Initiative</h4><p>For vehicles with multiple creatures in it, it can be beneficial to have all the crew take their turns on the vehicle’s Initiative count in an order they agree
-      upon.</p><h3>Shield Points</h3><p>Some vehicles and most starships have shield generators that provide Shield Points (SP in the stat block if it has shields) while the vehicle is powered up. Shield
-      Points work like an outer layer of Hit Points, taking any damage dealt to the vehicle first. Once the Shield Points are reduced to 0, any further damage (including excess damage when the Shield Points
-      drop to 0) applies to the vehicle’s Hit Points. After 1 minute without taking damage, the Shield Points are restored to their maximum.</p><h3>Hit Points</h3><p>The vehicle’s maximum Hit Points. Lost
-      Hit Points can be restored by making repairs to the vehicle (see “Repairs”). When a vehicle drops to 0 Hit Points, it ceases to function and is damaged beyond simple repair. The wreck can be rebuilt
-      or salvaged for scrap at the GM’s discretion.</p><h4>Damage Threshold</h4><p>Vehicles with a Damage Threshold have bulk or armor that lets them shrug off minor damage. The vehicle has Immunity to
-      all damage unless it takes an amount of damage equal to or greater than its Damage Threshold value, in which case it takes the damage as normal. Damage that fails to overcome</p><h4>v0.2.0</h4><p>the
-      Damage Threshold is superficial and doesn’t reduce the vehicle’s Hit Points or Shield Points.</p><p>For example, a vehicle has a Damage Threshold of 15. A laser blast hits it and deals 20 Radiant
-      damage. The total exceeds the Damage Threshold, so the vehicle takes the full damage. If instead the blast dealt 14 damage, the vehicle would take no damage.</p><h4>Mishap Threshold</h4><p>If a vehicle’s
-      Hit Points take damage from a single source equal to or greater than its Mishap Threshold, it must roll on the appropriate mishaps table for its vehicle class (see “Mishaps”).</p><h3>Speed</h3><p>Planetary
-      vehicles have Speed that works like that of other creatures. Starships are incredibly fast and have special rules for their Speed. If a vehicle’s Speed lists a Cruise Speed, this Speed governs travel
-      outside of combat.</p><h4>Atmospheric Speed</h4><p>Certain flying vehicles are far faster than most ground-based vehicles or even flying creatures can match, so its Fly Speed is given in hexes (which
-      for flying vehicles in atmosphere are 500 ft.). These vehicles are classed as Starships (Starfighters) despite not being able to travel into space and use those rules (see “Starship Rules”).</p><h3>Ability
-      Scores</h3><p>A vehicle has ability scores and corresponding modifiers. A creature driving the vehicle typically makes ability checks and maneuvering-related saving throws for the vehicle using the
-      vehicle’s ability scores. When game text calls for a vehicle D20 Test of any variety, a “vehicle Dexterity check” for example, it refers to making that test using the vehicle’s abilities. If a vehicle
-      ability check notes a skill, it uses the creature’s proficiencies as normal.</p><p>The vehicle’s size and weight determine its Strength. Dexterity represents its handling and maneuverability. Constitution
-      reflects its durability and quality of construction. Vehicles with computers, sensors, or communication systems have Intelligence, Wisdom, and Charisma scores representing those systems, respectively.
-      Vehicles that lack those systems have a score of 0 in the corresponding ability.</p><p>If the vehicle has a 0 in a score, it automatically fails any vehicle D20 Test that uses that score, though it
-      might also be immune to effects that target it. For example, a vehicle with an Intelligence score of 0 lacks a computer system and automatically fails vehicle D20 Tests that use Intelligence, but
-      it also can’t be spiked as it has no computer to hack.</p><h3>Cargo Capacity</h3><p>Cargo Capacity specifies how much cargo the vehicle can carry or tow beyond personal gear carried by passengers.</p><h3>Passengers</h3><p>The
-      Passengers entry lists how many creatures (usually Medium, but this can vary by the vehicle’s construction) can ride in the vehicle comfortably—along with any equipment such creatures can carry. More
-      creatures can potentially fit by squeezing inside or hanging on to the outside of the vehicle.</p><h3>Sensors</h3><p>Most starships and some planetary vehicles, particularly military models, have
-      sensor systems installed. See the “Sensors” crew station for rules on using sensors. The Sensors entry specifies the range of the vehicle’s sensors and its Passive Perception score using sensors.</p><h3>Crew
-      And Stations</h3><p>A vehicle doesn’t take actions on its own and relies on crew to occupy stations and use their turns to operate the vehicle’s functions. Except for Controls, any option that appears
-      in the Crew Stations section of a vehicle stat block requires an action to perform. Some vehicles have Bonus Actions or Reactions, which also require crew to perform as specified, such as the Racing
-      Bike’s Agile Dodge.</p><h4>Cover</h4><p>Crew inside enclosed vehicles usually have at least ThreeQuarters Cover, such as in a Speeder or any typical vehicle with normal windows. Reinforced vehicles,
-      such as military vehicles and starships provide Total Cover to their crew.</p><h4>v0.2.0</h4><h2>General Vehicle Rules</h2><p>Rules for vehicles are summarized below.</p><h3>Fire Arcs</h3><p>Vehicle
-      weapons have fire arcs which might restrict the directions from the vehicle in which they can attack. A weapon station’s fire arcs are noted in the station’s name. Typical arcs are Front, Left, Right,
-      and Rear. In the case of weapons that can swivel such as a turret, it might have multiple fire arcs it can cover, or All if it can rotate 360 degrees.</p><h3>Opportunity Attacks</h3><p>Vehicles provoke
-      Opportunity Attacks. When a vehicle provokes an Opportunity Attack, the attacker can target the vehicle or a creature riding on or in the vehicle that doesn’t have Total Cover and is within reach.</p><h3>Vehicle
+      A starship’s stat block lists its starship size category.</p><h3>Vehicle Class</h3><p>Vehicles are divided into nine different classes as shown on the Vehicle Classes table. A vehicle’s class is also
+      the proficiency used to operate it, and is listed as a tag after its size category entry.</p><p>A creature that has proficiency with a vehicle it is operating can add its Proficiency Bonus to any
+      vehicle D20 Tests it makes using the vehicle’s ability scores. If that creature also has proficiency in a required skill, the check has Advantage.</p><h3>Crew</h3><p>Vehicles generally require one
+      or more creatures to operate them. The Crew entry lists the minimum and maximum number of creatures that can crew the vehicle.</p><h3>Ac</h3><p>Vehicles are typically made of steel or similar material
+      and have an AC of 19 plus its Dexterity modifier while moving, or 19 while stationary. Worn or damaged vehicles might have a lower AC. Starship AC is determined differently (see “Starship Rules”).</p><h3>Initiative</h3><p>A
+      vehicle’s Initiative bonus is its Dexterity modifier plus the driver or pilot’s Proficiency Bonus if they’re proficient with the vehicle’s class. When a rule or a stat block refers to a vehicle’s
+      turn, that’s the pilot’s turn, using the vehicle’s Initiative bonus. <strong>Vehicle Classes</strong> <strong>Vehicle Class</strong> <strong>Example</strong> Light Planetary Cargo Hauler, Defense
+      Airspeeder, Racing Bike, Speeder Heavy Planetary Bulk Passenger Transport, Freight Hauler, Tank Light Mech Armored Enforcement Walker (Planetary), Duelist (Starship) Standard Mech Construction Walker
+      (Planetary), Sentinel (Starship) Heavy Mech Brute Assault Walker (Planetary), Morzebian Hulk (Starship) Light Starfighter Interceptor, Patrol Craft Standard Starfighter Bloodfleet Swarmer, Striker
+      Heavy Starfighter Bomber, Cavalon Lance Light Transport Passenger Liner, Space Runner Heavy Transport Star Freighter, Strike Carrier Capital Ship Cavalon Crownship, GrimCo Destroyer</p><h4>Crew Initiative</h4><p>For
+      vehicles with multiple creatures in it, it can be beneficial to have all the crew take their turns on the vehicle’s Initiative count in an order they agree upon.</p><h3>Shield Points</h3><p>Some vehicles
+      and most starships have shield generators that provide Shield Points (SP in the stat block if it has shields) while the vehicle is powered up. Shield Points work like an outer layer of Hit Points,
+      taking any damage dealt to the vehicle first. Once the Shield Points are reduced to 0, any further damage (including excess damage when the Shield Points drop to 0) applies to the vehicle’s Hit Points.
+      After 1 minute without taking damage, the Shield Points are restored to their maximum.</p><h3>Hit Points</h3><p>The vehicle’s maximum Hit Points. Lost Hit Points can be restored by making repairs
+      to the vehicle (see “Repairs”). When a vehicle drops to 0 Hit Points, it ceases to function and is damaged beyond simple repair. The wreck can be rebuilt or salvaged for scrap at the GM’s discretion.</p><h4>Damage
+      Threshold</h4><p>Vehicles with a Damage Threshold have bulk or armor that lets them shrug off minor damage. The vehicle has Immunity to all damage unless it takes an amount of damage equal to or greater
+      than its Damage Threshold value, in which case it takes the damage as normal. Damage that fails to overcome</p><p>the Damage Threshold is superficial and doesn’t reduce the vehicle’s Hit Points or
+      Shield Points.</p><p>For example, a vehicle has a Damage Threshold of 15. A laser blast hits it and deals 20 Radiant damage. The total exceeds the Damage Threshold, so the vehicle takes the full damage.
+      If instead the blast dealt 14 damage, the vehicle would take no damage.</p><h4>Mishap Threshold</h4><p>If a vehicle’s Hit Points take damage from a single source equal to or greater than its Mishap
+      Threshold, it must roll on the appropriate mishaps table for its vehicle class (see “Mishaps”).</p><h3>Speed</h3><p>Planetary vehicles have Speed that works like that of other creatures. Starships
+      are incredibly fast and have special rules for their Speed. If a vehicle’s Speed lists a Cruise Speed, this Speed governs travel outside of combat.</p><h4>Atmospheric Speed</h4><p>Certain flying vehicles
+      are far faster than most ground-based vehicles or even flying creatures can match, so its Fly Speed is given in hexes (which for flying vehicles in atmosphere are 500 ft.). These vehicles are classed
+      as Starships (Starfighters) despite not being able to travel into space and use those rules (see “Starship Rules”).</p><h3>Ability Scores</h3><p>A vehicle has ability scores and corresponding modifiers.
+      A creature driving the vehicle typically makes ability checks and maneuvering-related saving throws for the vehicle using the vehicle’s ability scores. When game text calls for a vehicle D20 Test
+      of any variety, a “vehicle Dexterity check” for example, it refers to making that test using the vehicle’s abilities. If a vehicle ability check notes a skill, it uses the creature’s proficiencies
+      as normal.</p><p>The vehicle’s size and weight determine its Strength. Dexterity represents its handling and maneuverability. Constitution reflects its durability and quality of construction. Vehicles
+      with computers, sensors, or communication systems have Intelligence, Wisdom, and Charisma scores representing those systems, respectively. Vehicles that lack those systems have a score of 0 in the
+      corresponding ability.</p><p>If the vehicle has a 0 in a score, it automatically fails any vehicle D20 Test that uses that score, though it might also be immune to effects that target it. For example,
+      a vehicle with an Intelligence score of 0 lacks a computer system and automatically fails vehicle D20 Tests that use Intelligence, but it also can’t be spiked as it has no computer to hack.</p><h3>Cargo
+      Capacity</h3><p>Cargo Capacity specifies how much cargo the vehicle can carry or tow beyond gear carried by crew or passengers.</p><h3>Passengers</h3><p>The Passengers entry lists how many creatures
+      (usually Medium, but this can vary by the vehicle’s construction) can ride in the vehicle comfortably in addition to its crew—along with any equipment such creatures can carry. More creatures can
+      potentially fit by squeezing inside or hanging on to the outside of the vehicle.</p><h3>Sensors</h3><p>Most starships and some planetary vehicles, particularly military models, have sensor systems
+      installed. See the “Sensors” crew station for rules on using sensors. The Sensors entry specifies the range of the vehicle’s sensors and its Passive Perception score using sensors.</p><h3>Crew And
+      Stations</h3><p>The Crew entry lists the minimum number of creatures required to operate a vehicle, and the maximum that can. Crew occupy stations and use their turns to operate the vehicle’s systems.
+      Options listed in the Crew Stations section of a vehicle stat block usually require an action to perform. Some vehicles have Bonus Actions or Reactions crew can use as specified, such as a Racing
+      Bike’s Agile Dodge.</p><h4>Cover</h4><p>Crew inside enclosed vehicles usually have at least Three-Quarters Cover, such as in a Speeder or any typical vehicle with normal windows. Reinforced vehicles,
+      such as military vehicles and starships provide Total Cover to their crew.</p><h2>General Vehicle Rules</h2><p>Rules for vehicles are summarized below.</p><h3>Fire Arcs</h3><p>Vehicle weapons have
+      fire arcs which might restrict the directions from the vehicle in which they can attack. A weapon station’s fire arcs are noted in the station’s name. Typical arcs are Front, Left, Right, and Rear.
+      In the case of weapons that can swivel such as a turret, it might have multiple fire arcs it can cover, or All if it can rotate 360 degrees.</p><h3>Opportunity Attacks</h3><p>Vehicles provoke Opportunity
+      Attacks. When a vehicle provokes an Opportunity Attack, the attacker can target the vehicle or a creature riding on or in the vehicle that doesn’t have Total Cover and is within reach.</p><h3>Vehicle
       Systems And Crew Stations</h3><p>A creature can use an action of the station it’s occupying. Once a creature uses a station’s functions, that station can’t be used by any other creatures until the
       start of the first creature’s next turn. Only one creature can control a station at a time.</p><p>A creature not occupying a station is either in an interior space or clinging to the outside of the
       vehicle.</p><p>Small or larger starships typically have stations for all their systems.</p><h4>Controls</h4><p>A vehicle’s Controls station is typically a chair with a steering wheel or control stick,
@@ -497,7 +496,7 @@ pages:
       Intelligence check, and Ion Exhaustion (see “Vehicle Exhaustion” below) without being at the location of the damaged system.</p><h4>Sensors</h4><p>If a vehicle has a Sensors system, a creature crewing
       it (called a sensor operator) can operate the sensors. Sensors operate in two modes: Passive (the default) and Sweep. An operator can change sensor modes once on its turn (no action required) if it
       doesn’t have the Incapacitated condition.</p><p>The ability check to operate sensors is a vehicle Wisdom (Computers) check.</p><p><strong>Passive Mode.</strong> Passive sensors produce no signals
-      of their own and read information from the environment including surrounding terrain or conditions in space, positions of Huge or larger objects and vehicles and Gargantuan creatures,</p><h4>Right</h4><h4>Left</h4><h4>Front</h4><h4>Rear</h4><h4>v0.2.0</h4><p>and
+      of their own and read information from the environment including surrounding terrain or conditions in space, positions of Huge or larger objects and vehicles and Gargantuan creatures,</p><h4>Right</h4><h4>Left</h4><h4>Front</h4><h4>Rear</h4><p>and
       any active transmissions. An operator can take the Search action using the sensors to detect hidden targets or the presence of targets with the Invisible condition. If this detection doesn’t cause
       the target to lose the Invisible condition, the target doesn’t fully appear on the sensors, but its position is revealed. A vehicle with its sensors in Passive mode imposes Disadvantage on the use
       of sensors to detect it.</p><p><strong>Sweep Mode.</strong> Sweep mode focuses the sensors on one fire arc. The sensors return no information on the other three arcs but have Advantage on Search actions
@@ -525,38 +524,37 @@ pages:
       <strong>17–19</strong> <strong>Damaged Drive.</strong> The vehicle shudders uncontrollably until repaired. It has Disadvantage on vehicle Dexterity checks, and creatures riding the vehicle have Disadvantage
       on ability checks and attack rolls. 20 (Dex) <strong>20</strong> <strong>Roll Over.</strong> The vehicle rolls, has the Prone condition, and comes to a stop in an unoccupied space. Creatures holding
       on to the outside of the vehicle must succeed on a DC 20 Strength saving throw or be thrown off, landing with the Prone condition in a random unoccupied space within 30 feet of the overturned vehicle.
-      Creatures inside the vehicle have the Prone condition and take 11 (2d10) Bludgeoning damage. —</p><h4>v0.2.0</h4><h3>Vehicle Exhaustion</h3><p>Wear and tear, and some weapons, can cause a vehicle
-      to stop functioning properly. This degradation can be represented by Exhaustion levels as described in the core rules with the following modifications:</p><p>•The Exhaustion penalty applies to any
-      D20 Test made using the vehicle’s stations or ability scores.</p><p>•When the vehicle reaches Exhaustion level 6, its Hit Points drop to 0 and the vehicle breaks down.</p><p>•Exhaustion levels can
-      only be removed from the vehicle by repairing it.</p><h4>Ion Exhaustion</h4><p>Ion weapons, electrical hazards, and other effects can inflict Ion Exhaustion on vehicles. Ion Exhaustion levels are
-      treated the same as standard vehicle Exhaustion but can be repaired more easily (see “Remove Exhaustion” below). If a vehicle reaches 6 Exhaustion levels with any number of Ion Exhaustion levels among
-      them, it shuts down. The vehicle can be restarted once at least one level is removed.</p><h3>Repairs</h3><p>When a vehicle is damaged, suffers a mishap, or gains any Exhaustion levels, a creature
-      can attempt to repair the vehicle. The creature making repairs must meet the following criteria:</p><p>•The creature can’t operate any of the vehicle’s stations while making repairs.</p><p>•The creature
-      must be within reach of the damaged area.</p><p>•The creature must have the right tools for the job (usually Mechanic’s Tools or Engineer’s Tools).</p><p>When it begins making repairs, the creature
-      must decide which repair option (presented below) it will use.</p><h4>End a Mishap</h4><p>A creature can take the Utilize action to make an ability check using appropriate tools, determined by the
-      mishap (see the appropriate mishaps table), with Disadvantage if the vehicle is moving. A mishap with no repair DC can’t be repaired.</p><h4>Remove Exhaustion</h4><p>The creature can spend 1 hour
-      or more trying to reduce the vehicle’s Exhaustion level. The vehicle must be stationary, and the creature must have Repair Parts (see the Equipment section). After 1 hour of work, the creature makes
-      a DC 15 Intelligence (Technology) check using Engineer’s Tools or Mechanic’s Tools. On a success, the Repair Parts are expended and the vehicle’s Exhaustion level decreases by an amount appropriate
-      to the Repair Parts used. On a failure, the repair fails, but the parts aren’t expended.</p><p><strong>Removing Ion Exhaustion.</strong> A creature can remove Ion Exhaustion levels from the vehicle
-      as a Utilize action using Engineer’s Tools or an Engineering station. The creature makes a DC 15 Intelligence (Technology) check, removing 1 Ion Exhaustion level on a success. For every 5 by which
-      the total exceeds the DC, remove one additional level.</p><h4>Restore Hit Points</h4><p>If the vehicle has at least 1 Hit Point, a creature can spend 1 hour or more trying to patch damaged panels
-      and replaced damaged parts. The vehicle must be stationary, and the creature must have Repair Parts (see the Equipment section). After 1 hour of work, the creature makes a DC 10 Dexterity (Technology)
-      check using Mechanic’s Tools. On a success, the Repair Parts are expended, and the vehicle regains Hit Points appropriate to the Repair Parts used. For every 5 points by which the total exceeds the
-      DC, the Hit Points regained increases by 5. On a failure, the repair fails, but the parts aren’t expended.</p><p>Spells such as the Mending cantrip generally aren’t powerful enough to repair the kind
-      of damage that significantly impairs vehicles unless that damage is especially pinpointed, such as torn cables, cut circuit boards, cracked engine blocks, snapped axles, etc.</p><h3>Planetary Vehicle
-      Crashes</h3><p>When a vehicle crashes into something that could damage it, such as another vehicle, a concrete wall, or a creature one size smaller than the vehicle or larger, the vehicle comes to
-      a sudden stop and takes 1d6 Bludgeoning damage for every 10 feet it moved since its last turn (maximum 20d6). Whatever the vehicle struck takes the same amount of damage. If two vehicles collide head
-      on, add their crash damage together.</p><p>Creatures riding vehicles involved in a crash must make a DC 15 Strength saving throw, taking the same amount of damage the crash dealt on a failed save,
-      or half as much damage on a successful one.</p><h4>Crashing into Creatures</h4><p>A vehicle can crash into a creature by entering its space. The target can take a Reaction to try to evade the vehicle
-      and make a DC 10 Dexterity saving throw. On a failure, the vehicle hits the target, and the target takes damage as a crash and has the Prone condition. On a success, the target moves to the nearest
-      unoccupied space out of the vehicle’s path and takes no damage. A creature makes this save only once per turn.</p><p>If the vehicle is at least two size categories bigger than the target, the vehicle
-      can continue moving through the target’s space if it has any movement left. Otherwise, the vehicle comes to a stop and crashes.</p><h3>Falling</h3><p>When a vehicle goes over a cliff or otherwise
-      falls, the vehicle and all creatures on or in it take damage from the fall as normal and land with the Prone condition.</p><h2>Planetary Vehicle Stat Blocks</h2><p>Stat blocks for ground vehicles,
-      and flying vehicles with a Speed expressed in feet, are presented here.  Hovering versions of these vehicles are readily available but are slightly more expensive than their wheeled counterparts.
-      Hovering vehicles have the trait listed below. Versions of usually ground-based vehicles such as Speeders with Fly Speeds exist. They have a Fly Speed equal to their Speed.</p><h4>Hovering. The vehicle
-      levitates 2 feet off the ground on hover</h4><h4>coils instead of wheels, treads, or other ground-based drive</h4><h4>components. It ignores effects on the ground if it completely</h4><h4>clears any
-      area or range of those effects, such as contact-</h4><h4>activated land mines or magically manipulated ground. It</h4><h4>otherwise operates as a wheeled vehicle and must follow the</h4><h4>contours
-      of the ground, including falling.</h4><h4>v0.2.0</h4>'
+      Creatures inside the vehicle have the Prone condition and take 11 (2d10) Bludgeoning damage. —</p><h3>Vehicle Exhaustion</h3><p>Wear and tear, and some weapons, can cause a vehicle to stop functioning
+      properly. This degradation can be represented by Exhaustion levels as described in the core rules with the following modifications:</p><p>•The Exhaustion penalty applies to any D20 Test made using
+      the vehicle’s stations or ability scores.</p><p>•When the vehicle reaches Exhaustion level 6, its Hit Points drop to 0 and the vehicle breaks down.</p><p>•Exhaustion levels can only be removed from
+      the vehicle by repairing it.</p><h4>Ion Exhaustion</h4><p>Ion weapons, electrical hazards, and other effects can inflict Ion Exhaustion on vehicles. Ion Exhaustion levels are treated the same as standard
+      vehicle Exhaustion but can be repaired more easily (see “Remove Exhaustion” below). If a vehicle reaches 6 Exhaustion levels with any number of Ion Exhaustion levels among them, it shuts down. The
+      vehicle can be restarted once at least one level is removed.</p><h3>Repairs</h3><p>When a vehicle is damaged, suffers a mishap, or gains any Exhaustion levels, a creature can attempt to repair the
+      vehicle. The creature making repairs must meet the following criteria:</p><p>•The creature can’t operate any of the vehicle’s stations while making repairs.</p><p>•The creature must be within reach
+      of the damaged area.</p><p>•The creature must have the right tools for the job (usually Engineer’s Tools or Mechanic’s Tools).</p><p>When it begins making repairs, the creature must decide which repair
+      option (presented below) it will use.</p><h4>End a Mishap</h4><p>A creature can take the Utilize action to make an ability check determined by the mishap (see the appropriate mishaps table) using
+      Mechanic’s Tools or Engineer’s Tools and the Technology skill, with Disadvantage if the vehicle is moving. A mishap with no repair DC can’t be repaired.</p><h4>Remove Exhaustion</h4><p>The creature
+      can spend 1 hour or more trying to reduce the vehicle’s Exhaustion level. The vehicle must be stationary, and the creature must have Repair Parts (see the Equipment section). After 1 hour of work,
+      the creature makes a DC 15 Intelligence (Technology) check using Engineer’s Tools or Mechanic’s Tools. On a success, the Repair Parts are expended and the vehicle’s Exhaustion level decreases by an
+      amount appropriate to the Repair Parts used. On a failure, the repair fails, but the parts aren’t expended.</p><p><strong>Removing Ion Exhaustion.</strong> A creature can remove Ion Exhaustion levels
+      from the vehicle as a Utilize action using Engineer’s Tools or an Engineering station. The creature makes a DC 15 Intelligence (Technology) check, removing 1 Ion Exhaustion level on a success. For
+      every 5 by which the total exceeds the DC, remove one additional level.</p><h4>Restore Hit Points</h4><p>If the vehicle has at least 1 Hit Point, a creature can spend 1 hour or more trying to patch
+      damaged panels and replaced damaged parts. The vehicle must be stationary, and the creature must have Repair Parts (see the Equipment section). After 1 hour of work, the creature makes a DC 10 Dexterity
+      (Technology) check using Mechanic’s Tools. On a success, the Repair Parts are expended, and the vehicle regains Hit Points appropriate to the Repair Parts used. For every 5 points by which the total
+      exceeds the DC, the Hit Points regained increases by 5. On a failure, the repair fails, but the parts aren’t expended.</p><p>Spells such as the Mending cantrip generally aren’t powerful enough to
+      repair the kind of damage that significantly impairs vehicles unless that damage is especially pinpointed, such as torn cables, cut circuit boards, cracked engine blocks, snapped axles, etc.</p><h3>Planetary
+      Vehicle Crashes</h3><p>When a vehicle crashes into something that could damage it, such as another vehicle, a concrete wall, or a creature one size smaller than the vehicle or larger, the vehicle
+      comes to a sudden stop and takes 1d6 Bludgeoning damage for every 10 feet it moved since its last turn (maximum 20d6). Whatever the vehicle struck takes the same amount of damage. If two vehicles
+      collide head on, add their crash damage together.</p><p>Creatures riding vehicles involved in a crash must make a DC 15 Strength saving throw, taking the same amount of damage the crash dealt on a
+      failed save, or half as much damage on a successful one.</p><h4>Crashing into Creatures</h4><p>A vehicle can crash into a creature by entering its space. The target can take a Reaction to try to evade
+      the vehicle and make a DC 10 Dexterity saving throw. On a failure, the vehicle hits the target, and the target takes damage as a crash and has the Prone condition. On a success, the target moves to
+      the nearest unoccupied space out of the vehicle’s path and takes no damage. A creature makes this save only once per turn.</p><p>If the vehicle is at least two size categories bigger than the target,
+      the vehicle can continue moving through the target’s space if it has any movement left. Otherwise, the vehicle comes to a stop and crashes.</p><h3>Falling</h3><p>When a vehicle goes over a cliff or
+      otherwise falls, the vehicle and all creatures on or in it take damage from the fall as normal and land with the Prone condition.</p><h2>Planetary Vehicle Stat Blocks</h2><p>Stat blocks for ground
+      vehicles and flying vehicles with a Speed expressed in feet are presented here.</p><p>Versions of usually ground-based vehicles such as Speeders with Fly Speeds exist. They have a Fly Speed equal
+      to their Speed, and cost fifty percent more.</p><p>Hovering versions of these vehicles cost ten percent more than their wheeled counterparts and have the following trait:</p><p><strong>Hovering.</strong>
+      The vehicle levitates 2 feet off the ground on hover coils instead of wheels, treads, or other ground-based drive components. It ignores effects on the ground if it completely clears any area or range
+      of those effects, such as contact-activated land mines or magically manipulated ground. It otherwise operates as a wheeled vehicle and must follow the contours of the ground, including falling.</p>'
   image: {}
   video:
     controls: true
@@ -607,129 +605,129 @@ pages:
       warheads, they are Medium objects with AC 15; HP 10; Immunity to Poison and Psychic damage.</p><h3>Bombardment And Strafing</h3><p>As a special attack using a starship weapon, the pilot or gunner
       of a starship can make either a strafing run or a bombardment to bring their weapons to bear against targets smaller than they can normally attack. Each creature or non-starship vehicle in the area
       determined by the type of attack makes a Dexterity saving throw (DC 8 plus the attacker’s Proficiency Bonus and the ship’s ability score used for the attack). A target takes 2d6 damage of the weapon’s
-      type for each damage die the weapon has on a failed save or half as much damage on a successful one.</p><h4>v0.2.0</h4><h3>Instant Destruction</h3><p>Here are the main ways a starship can be instantly
-      destroyed.</p><p><strong>NPC Destruction.</strong> An NPC ship is destroyed the instant it drops to 0 Hit Points, although a GM can ignore this rule for individual ships and treat it like a player-charactercontrolled
-      ship.</p><p><strong>Hit Point Maximum of 0.</strong> A starship is destroyed if its Hit Point maximum reaches 0. Certain effects deal catastrophic damage, reducing a ship’s Hit Point maximum.</p><p><strong>Massive
-      Damage.</strong> When damage reduces a starship to 0 Hit Points and damage remains, the ship is destroyed if the remainder equals or exceeds its Damage Threshold. For example, if a ship has a Damage
-      Threshold of 20, currently has 10 Hit Points, and takes 34 damage, the ship drops to 0 Hit Points, but 24 damage remains. The starship is destroyed since 24 exceeds its Damage Threshold.</p><p>When
-      a character’s starship is destroyed, roll on the Destroyed Starship table to determine what happens to the ship and if anything is recoverable. An NPC ship is usually removed with nothing recoverable,
-      but the GM can decide to roll on the table for it instead.</p><h3>Disabling Starships</h3><p>If your starship reaches 0 Hit Points and isn’t destroyed instantly, it is disabled. Its systems don’t
-      function until it regains any Hit Points, and it now faces making Destruction Saving Throws (see below).</p><h4>DELIBERATELY DISABLING A STARSHIP</h4><p>When you reduce a starship to 0 Hit Points
-      with an attack roll, you can choose to leave it Stable at 0 Hit Points and disabled instead of destroying it. You can do this automatically if the attack was a Melee attack. If it was a Ranged attack
-      with a weapon that isn’t a warhead, you must succeed on a DC 15 vehicle Dexterity check to place the final shot precisely enough to avoid destroying the target.</p><h4>Bombardment</h4><p>A Medium
-      or smaller starship can use missiles or torpedoes to target a point on the ground or other surface within 10 hexes. The bombardment fills a 20-foot-radius Sphere centered on that point.</p><p>For
-      example, a bomber makes a bombardment with its Breach Torpedo. Targets in the Sphere take 10d6 Force damage (2d6 times the torpedo’s 5 damage dice).</p><p><strong>Capital Ship Bombardment.</strong>
-      A Large or larger starship can use missiles, torpedoes, or non-warhead ranged weapons in the same fashion from a distance of up to 50 miles.</p><h4>Strafing</h4><p>A Medium or smaller starship can
-      use non-warhead ranged weapons to rake an area within the weapon’s normal range. The strafing fills a 90-foot Line that is 10 feet wide along the ground or other surface.</p><p>For example, a striker
-      makes a strafing run using its Laser Cannons. Targets in the Line take 6d6 Radiant damage (2d6 times the cannons’ 3 damage dice).</p><h2>Starship Mishaps</h2><p>Roll on the Starship Mishaps table
-      when one of the following occurs to a starship:</p><p>•The starship’s Hit Points (not Shield Points, if any) takes damage from a single source equal to or greater than its Mishap Threshold.</p><p>•The
-      starship becomes Bloodied.</p><h2>Starships Dropping To 0 Hit Points</h2><p>When a starship drops to 0 Hit Points, it’s either destroyed outright or disabled, as explained below. <strong>Starship
-      Mishaps</strong></p><h4>1d20</h4><p><strong>Mishap</strong> <strong>Repair DC</strong> <strong>1</strong> <strong>Fire.</strong> A fire breaks out on the ship. A creature that starts its turn in a
-      burning area takes 11 (2d10) Fire damage. 15 (Dex) <strong>2–4</strong> <strong>Control Burnout.</strong> The ship can’t turn. It automatically fails vehicle ability checks and saving throws using
-      Dexterity until repaired. 15 (Int) <strong>5–7</strong> <strong>Power Surge.</strong> The ship gains 1 Ion Exhaustion level. See “Repairs” <strong>8–10</strong> <strong>Weapon Malfunction.</strong>
-      One of the ship’s weapons (determined randomly) is disabled until repaired. If the ship has no functioning weapons, this mishap has no effect. 15 (Int) <strong>11–13</strong> <strong>Tumble.</strong>
-      The ship tumbles out of control. At the start of its turn, the ship moves in a random direction at the same Speed it moved during its last turn. As an action, the pilot can regain control with a successful
-      DC 15 vehicle Dexterity check. The pilot can’t perform maneuvers or stunts until it regains control. The pilot can face the ship in a direction of its choice when it regains control. — <strong>14–16</strong>
-      <strong>Shields Damaged.</strong> The ship’s shields no longer protect the fire arc where the attack originated. 15 (Str) <strong>17–19</strong> <strong>Drive Damage.</strong> The ship’s Speed is
-      reduced by 1 hex, and its Cruise Speed is reduced by 100 mph. 20 (Dex) <strong>20</strong> <strong>FTL Disabled.</strong> The ship’s FTL system is disabled until repaired. If it has no functioning
-      FTL drive, this mishap has no effect. 25 (Int)</p><h4>v0.2.0</h4><h4>Destruction Saving Throws</h4><p>When your starship starts its turn with 0 Hit Points, it must make a Destruction Saving Throw
-      to determine whether it creeps closer to obliteration or clings to faint function. Destruction Saving Throws follow the same rules as Death Saving Throws for characters. On its third success, it becomes
-      Stable (see “Stabilizing a Starship” below). On its third failure, it is destroyed; roll on the Destroyed Starship table to determine its final disposition. <strong>Destroyed Starship</strong></p><h4>1d20</h4><p><strong>Ship
-      Disposition</strong> <strong>1</strong> <strong>Reactor Overload.</strong> The ship’s reactor core breaches and overloads. In 1d10 rounds, the ship explodes, vaporizing it and everything on board.
-      Nothing is recoverable. <strong>2–7</strong> <strong>Debris Field.</strong> The ship breaks apart rapidly, leaving a debris field covering a number hexes in diameter depending on its size: 1 hex (Tiny
-      or Small); 2 hexes (Medium or Large); 3 hexes (Huge); or 4 hexes (Gargantuan). The field can be salvaged for onetenth of the ship’s Used cost in materials with a number of days of work equal to the
-      diameter of the field. The GM can rule that small pieces of cargo or other items on the ship might be recoverable. <strong>8–13</strong> <strong>Mangled Wreckage.</strong> The ship is damaged beyond
-      hope of repair. It can be salvaged for one-fifth of its Used cost in materials with 1 day of work. Half of any cargo it was carrying is recoverable. <strong>14–19</strong> <strong>Partial Wreckage.</strong>
-      A large section of the ship remains intact. One of the ship’s systems (weapon, drive, shield generator, etc.) remains intact and can be salvaged. The rest of the ship can be salvaged for one-fifth
-      of its Used cost in materials with 1 day of work. Cargo it was carrying is recoverable. <strong>20</strong> <strong>Drifting Hulk.</strong> The ship’s systems permanently go dark, leaving it a drifting
-      hunk of metal, polymer, and glass. The wreck can be salvaged for materials worth one-quarter of the ship’s Used cost, or it can be restored to function with 30 days of work and half the ship’s New
-      cost in materials. Cargo it was carrying is recoverable.</p><h4>Stabilizing a Starship</h4><p>A creature can take the Utilize action with a starship’s Controls or Engineering station, or at a ship’s
-      critical systems (such as in an engineering section of a larger ship) to try to stabilize a ship with 0 Hit Points, which requires a successful DC 10 Intelligence (Technology) check.</p><p>A Stable
-      ship doesn’t make Destruction Saving Throws even though it has 0 Hit Points, but it is still disabled. If the ship takes damage, it stops being Stable and starts making Destruction Saving Throws again.
-      A Stable ship doesn’t regain Hit Points on its own and must be repaired.</p><h2>Movement</h2><p>Combat or other tactical situations where position matters for starships is tracked on a hex grid. Unlike
-      in creature and planetary vehicle combat, facing matters, and maneuvering is more involved than simply moving to a space within range of your Speed.</p><p>The combination of a starship’s Speed and
-      its pilot’s skill determines where and how far it can move. A pilot operating a ship’s Controls station makes decisions for the ship’s maneuvers. The Fly Speed of starships is given in hexes.</p><p><strong>Space
-      Scale.</strong> Hexes in space are 1,500 feet. Starships move at incredible speeds and fight at distances that confound conventional tactics.</p><p><strong>Atmosphere Scale.</strong> Hexes in atmospheric
-      flight are 500 feet. Interference from atmosphere and gravity reduces speeds and the ranges of weapons and sensors. Outside of combat in atmosphere, a starship can reach the speed listed in its Cruise
-      Speed.</p><p>A ship’s movement options are broken into two categories: simple maneuvers and stunts.</p><h3>Simple Maneuvers</h3><p>A pilot operating a ship’s Controls station can make simple maneuvers
-      as part of moving the ship, at the cost of part of the ship’s movement for the turn. Each maneuver details how much movement it costs to execute.</p><h4>Forward</h4><p>A ship flies forward up to its
-      Speed. On each of the ship’s subsequent turns, unless the pilot maneuvers the ship or something else stops it (such as crashing), the ship continues in its current direction the same number of hexes
-      it last moved.</p><h4>Drift</h4><p>If a ship moved no more than 1 hex on its previous turn, it can expend all its movement for the turn to move 1 hex in any direction and turn to face any direction.</p><h4>Turn</h4><p>A
-      ship can spend 1 hex of movement to turn 60 degrees (one hex face). The ship must move at least 1 hex forward before turning. A ship can instead spend all of its movement to pivot in place and face
-      any direction.</p><h4>Side Slip</h4><p>A ship can move diagonally forward one hex at the cost of 2 hexes of movement. It must move at least 1 hex forward before it can side slip again.</p><h4>Loop</h4><p>A
-      ship can spend 12 hexes of movement (possibly requiring the ship to Dash to complete in one turn) to perform a loop. The ship moves in a vertical arc, climbing or diving to complete the loop, ending
-      one hex behind its starting position, facing the same direction.</p><h4>Landing and Docking</h4><p>A ship moving at a Speed no faster than 1 hex can land or dock at a safe, appropriate location (usually
-      a landing pad, space moorings, airlocks, or on clear, level ground). Landing in risky situations is a stunt (see below).</p><h4>v0.2.0</h4><h3>Stunts</h3><p>Stunts are more complex or delicate maneuvers
-      that require a successful vehicle ability check to complete. A pilot can attempt one stunt during its movement. When a pilot takes the Dash action, it can attempt an additional stunt on that turn.
-      Some stunts also require the pilot to use an action.</p><h4>Hard Loop</h4><p>Standard loops are slow, costly maneuvers, but a pilot can pull a faster hard loop for no movement cost with a successful
-      DC 25 vehicle Dexterity check.</p><h4>Pursuit</h4><p>In a dogfight, a pilot can settle in an advantageous position right behind an enemy ship where they can shadow the target’s every move.</p><p><strong>Establish
-      Pursuit.</strong> The pursuer must be adjacent to one of the target’s rear three hex faces, and the target must be within the pursuer’s front fire arc. The pursuing pilot makes a vehicle Dexterity
-      check. The target makes a vehicle Dexterity saving throw against a DC equal to the check’s total. On a failure, the pursuer establishes pursuit.</p><p><strong>Benefits of Pursuit.</strong> When the
-      target ship moves, the pursuing ship moves with it, and the pursuing pilot can take a Reaction to fire one front-facing weapon at the target.</p><p><strong>Maintaining Pursuit.</strong> On the pursuing
-      ship’s turn, the pilot must expend the ship’s movement simply to maintain pursuit, or it breaks off and the pursuit ends. If the target ship moves farther than the pursuing ship’s Speed allows, pursuit
-      ends. Additionally, if the target ship executes a stunt, the pursuing ship must match the stunt or pursuit ends.</p><p><strong>Bracketing Pursuers.</strong> Two or more allied ships in pursuit of
-      the same target have Advantage on attack rolls against that target.</p><p><strong>Ending Pursuit.</strong> When pursuit ends, the pursuer no longer moves with the target. If pursuit ends outside the
-      pursuer’s turn, the pursuer remains in its current hex until it can move on its turn as normal. A pursuer can also voluntarily end pursuit on its turn by maneuvering away.</p><h4>Ram</h4><p>A ship
-      with a Fly Speed of 4+ hexes can attempt to ram a target. A slower ship can only crash into stationary targets. The ramming pilot moves into the target’s hex and can take the Attack action to make
-      a vehicle Dexterity check. The target makes a vehicle Dexterity saving throw with a DC equal to the check’s total. On a failure, the ramming ship crashes into the target. On a success, the ramming
-      ship continues moving out of the target’s space if it has sufficient movement remaining, otherwise it returns to the last hex it occupied, or the nearest unoccupied hex to that one.</p><h4>Risky Docking</h4><p>Landing
-      or docking while moving faster than 1 hex or having to engage in complex maneuvers such as matching a tumbling ship’s spin requires a successful DC 15 vehicle Dexterity check. If the check fails by
-      5 or more, the ship crashes into the landing or docking destination.</p><h4>Skimming</h4><p>Sometimes a ship needs to skim dangerously close to a surface—be it a planet or the hull of a larger ship
-      or space station—to avoid defenses or sensors. The target must be Large or larger (in starship scale) and be at least one size larger than the skimming ship. The skimming ship must be within 1 hex
-      of the target, and it makes a vehicle Dexterity check against a DC determined by the size of the target, as shown on the Skimming table. On a success, until the end of the skimming ship’s next turn,
-      it disappears from sensors X 5 7 1111 3 9</p><h4>Total movement</h4><h4>cost in hexes</h4><h4>1. Starship moves</h4><h4>forward 2 hexes</h4><h4>and turns right 60</h4><h4>degrees (1 hex face)</h4><h4>2.
-      Starship moves</h4><h4>forward 2 hexes</h4><h4>3. Starship</h4><h4>side slips 1 hex</h4><h4>(costs 2 hexes)</h4><h4>4. Starship moves</h4><h4>forward 1 hex and</h4><h4>turns left 1 hex face</h4><h4>5.
-      Starship moves</h4><h4>forward 1 hex and</h4><h4>turns left 1 hex face</h4><p><strong>Movement Example</strong></p><h4>v0.2.0</h4><p>(masked by the larger target) and can’t be targeted by the target’s
-      weapons. If the check fails by 5 or more, the ship crashes against the target. It the target can move, it can make a DC 15 Dexterity saving throw to avoid the crash.</p><p>A ship other than the target
-      can detect the skimming ship with a sensor scan if it succeeds on a vehicle Wisdom (Computers) check against the same DC the skimmer used. <strong>Skimming</strong> <strong>Target Size (Starship Scale)</strong>
-      <strong>DC</strong> Gargantuan 15 Huge 20 Large 25</p><h4>Tight Turn</h4><p>A ship can execute a quick turn in its current hex. The pilot makes a vehicle Dexterity check. Compare the total to the
-      DCs in the Tight Turn table to see how far the ship can turn without moving forward. <strong>Tight Turn</strong> <strong>Turn Degree</strong> <strong>DC</strong> 60 (one hex face) 10 120 (two hex
-      faces) 15 180 (three hex faces) 20</p><h4>Wingover</h4><p>A rapid turn and roll, the wingover leaves a ship facing the opposite direction, one hex behind its original position with no movement cost
-      with a successful DC 20 vehicle Dexterity check.</p><h2>Power Dice</h2><p>Starships have reserves of power they can allocate to systems as needed. Crew operating the appropriate stations can use Power
-      Dice in a variety of ways.</p><h4>Regaining Power Dice</h4><p>At the start of the ship’s turn, roll 1d6. On a 5 or 6, it regains one expended Power Die. If it didn’t expend any Power Dice since the
-      start of its last turn, the roll succeeds automatically.</p><h3>Mechs And Heat</h3><p>Instead of a pool of Power Dice, a Starship (Mech) generates Power Dice when it uses a Power Die option, and it
-      gains Heat for every die generated. The Max Heat entry in each mech’s stat block lists the amount of Heat it can generate safely.</p><h4>Gaining and Venting Heat</h4><p>When a mech generates a Power
-      Die, it gains 1 Heat. If a mech has Heat at the start of its turn, roll 1d6. On a 5 or 6, it vents Heat and reduces its Heat total by 1. If the mech didn’t gain any Heat since the start of its previous
-      turn, the roll succeeds automatically.</p><h4>Overheating</h4><p>A mech with current Heat equal to its Max Heat can still use Power Dice options but strains its systems in doing so. A mech at Max
-      Heat can only generate one Power Die when using an option, even if the option would normally allow the use of more than one. When the mech gains Heat, don’t increase its total. Instead, at the end
-      of the current turn, the mech gains 1 Ion Exhaustion level.</p><h3>Power Die Options</h3><p>Options for using Power Dice are presented here. Multiple uses of the same option don’t stack.</p><h4>Boost
-      Engines</h4><p>Controls, Engineering When the ship moves, expend up to 3 Power Dice to increase the ship’s Speed by 1 hex per die expended until the end of the turn (no action required).</p><h4>Dampen
-      Inertia</h4><p>Controls, Engineering When the pilot fails a vehicle Dexterity check or saving throw, take a Reaction to expend and roll a Power Die and add it to the total, possibly causing the roll
-      to succeed.</p><h4>Isolate Signal</h4><p>Controls, Communication When the ship or an allied ship on sensors fails a vehicle ability check or vehicle saving throw using Intelligence, Wisdom, or Charisma,
-      take a Reaction to expend and roll a Power Die to add it to the total, possibly causing the roll to succeed.</p><h4>Jam Targeting</h4><p>Controls, Sensors When the ship or an allied ship on sensors
-      is hit by an attack roll, take a Reaction to expend and roll a Power Die and subtract it from the attack roll, possibly causing it to miss.</p><h4>Raise Shields</h4><p>Controls, Shields As a Bonus
-      Action, expend and roll any number of Power Dice, adding the ship’s Constitution modifier to each die. The ship regains Shield Points equal to the total rolled.</p><h4>Target Lock</h4><p>Controls,
-      Sensors, Weapon When one of the ship’s weapons misses with an attack roll, take a Reaction to expend and roll a Power Die and add it to the attack roll, possibly causing it to hit.</p><h4>v0.2.0</h4><h2>Starship
-      Crashes</h2><p>When starships crash, the destruction is determined by two factors: the highest speed of the participants and the size of the crashing participant. The Crash Damage by Speed and Crash
-      Damage by Size tables determine the size and number of damage dice the crash deals. <strong>Crash Damage by Speed</strong> <strong>Highest Speed in Hexes</strong> <strong>Damage Die Size</strong>
-      1 d6 2–4 d8 5–8 d10 9+ d12 <strong>Crash Damage by Size</strong> <strong>Crashing Participant Size </strong> <strong>(Starship Scale)</strong> <strong>Number of </strong> <strong>Damage Dice</strong>
-      Gargantuan 20 Huge 16 Large 12 Medium 10 Small 8 Tiny 6 If the target of the collision is moving toward the other crashing participant, double the damage. If the target is moving away, halve the damage.
-      Apply the total to both participants involved in the crash. If the crashing object or ship is at least two sizes larger than the target, it can keep moving if it has any movement left, otherwise it
-      comes to a stop.</p><h2>Acquiring A Starship</h2><p>Creatures can acquire starships in a variety of ways. The costs and consequences of how one gains ownership can vary, but the most universal is
-      the difference between a brand new or well-maintained ship versus a used ship.</p><h3>Starship Flaws</h3><p>When a ship that’s been used is purchased or otherwise acquired, the GM rolls on the Used
-      Starship Flaws table and keeps the result secret until it becomes apparent.</p><h4>Discovering Flaws</h4><p>Starship flaws aren’t readily apparent without close diagnostic inspection. A creature that
-      spends 1d8 hours inspecting a ship’s systems makes a DC 20 Intelligence (Investigation or Technology) check. On a success, the creature discovers a flaw it didn’t previously know, if any. If the ship
-      has multiple flaws, for every 5 by which the check’s total exceeds the DC, the creature discovers one additional flaw.</p><h4>Repairing a Flaw</h4><p>Flaws in a used starship can be repaired, but
-      the endeavor is time consuming and costly. Repairing a flaw takes 2d6 days of work (which need not be completed consecutively). After that time, the creature performing the repairs makes an ability
-      check using Engineer’s Tools or Mechanic’s Tools against the DC listed for the flaw. On a success, the creature expends materials worth 2d6 percent of the ship’s New cost, and the flaw is removed.</p><h3>Starship
-      Maintenance</h3><p>Starships are sophisticated machines that require regular tuning, upkeep, and fueling. Maintenance combines all those requirements into a single cost paid monthly—typically at the
-      same time characters pay for their lifestyle (see the Equipment section).</p><p>Starship maintenance costs 10 percent of the ship’s Used cost in notes. For example, an Interceptor’s maintenance is
-      10 percent of its Used cost of $25,000, for a monthly cost of $2,500.</p><h4>Missed Maintenance</h4><p>Failing to pay a ship’s maintenance cost results in accumulated wear and tear, leading to the
-      eventual breakdown of its systems. A ship stowed for long-term storage doesn’t require maintenance. Otherwise, when you fail to pay a ship’s monthly maintenance cost, the GM secretly rolls 1d10. On
-      a 1, the ship develops a flaw rolled on the Starship Flaws table, rerolling a result of “no flaw.”</p><p>If you fail to pay the maintenance cost beyond the first month, the range of numbers rolled
-      on the d10 that indicates a developed flaw increases by 1 for each missed payment (such as from 1 to 1–2). The number resets to normal after paying the ship’s maintenance.</p><h4>v0.2.0</h4><p><strong>Used
-      Starship Flaws</strong></p><h4>1d100</h4><p><strong>Flaw</strong> <strong>Repair DC</strong> <strong>01–25</strong> No flaw. — <strong>26–35</strong> <strong>Jury-Rigged Systems.</strong> The DC of
-      ability checks to repair the ship is increased by 2 (included in the DC to repair this flaw). 22 (Int) <strong>36–45</strong> <strong>Hull Compromised.</strong> The ship’s Hit Point maximum is reduced
-      by 10 percent (round down new maximum). 25 (Str) <strong>46–50</strong> <strong>Drive Damaged.</strong> The ship’s Fly Speed is reduced by 2 hexes, and its Cruise Speed is reduced by 200 mph. 20 (Dex)
-      <strong>51–55</strong> <strong>Stabilizer Damaged.</strong> The DC of vehicle Dexterity checks and attack rolls using the ship’s weapons is increased by 2. 20 (Dex) <strong>56–60</strong> <strong>Shield
-      Generator Short.</strong> The ship’s Shield Point maximum is reduced by 10 percent (round down new maximum). 20 (Int) <strong>61–65</strong> <strong>Navigation Corruption.</strong> Ability checks
-      to plot a course for the ship subtract 1d6 from the total, and travel times through Liminal Rings or using an FTL drive are doubled. 20 (Int) <strong>66–70</strong> <strong>Fire Control Damaged.</strong>
-      Attack rolls using the ship’s weapons subtract 1d4 from the total. 25 (Int) <strong>71–75</strong> <strong>Comms Damaged.</strong> Whenever the ship’s Communication system is used, roll 1d4. On a
-      1, the use fails. 20 (Int) <strong>76–80</strong> <strong>Power Regulator Burnout.</strong> The first time the ship uses Power Dice on a turn, it must make a DC 15 vehicle Constitution saving throw.
-      On a failed save, a starship expends an extra Power Die, and a Starship (Mech) gains 1 extra Heat. 20 (Int) <strong>81–85</strong> <strong>Failing Systems.</strong> When the ship starts up, roll 1d20.
-      On a 10 or lower, a random system on the ship other than its drive or life support doesn’t function until the ship powers down and restarts. 25 (Int) <strong>86–90</strong> <strong>Sensors Damaged.</strong>
-      The range of the ship’s sensors is halved, and vehicle Wisdom checks to operate the sensors subtract 1d6 from the total. 20 (Int) <strong>91–95</strong> <strong>Weapon Malfunction.</strong> One of
-      the ship’s weapons (randomly determined) functions once, then burns out and is disabled until this flaw is repaired. 25 (Dex) <strong>96–00</strong> Roll twice on this table —</p><h4>v0.2.0</h4>'
+      type for each damage die the weapon has on a failed save or half as much damage on a successful one.</p><h3>Instant Destruction</h3><p>Here are the main ways a starship can be instantly destroyed.</p><p><strong>NPC
+      Destruction.</strong> An NPC ship is destroyed the instant it drops to 0 Hit Points, although a GM can ignore this rule for individual ships and treat it like a player-charactercontrolled ship.</p><p><strong>Hit
+      Point Maximum of 0.</strong> A starship is destroyed if its Hit Point maximum reaches 0. Certain effects deal catastrophic damage, reducing a ship’s Hit Point maximum.</p><p><strong>Massive Damage.</strong>
+      When damage reduces a starship to 0 Hit Points and damage remains, the ship is destroyed if the remainder equals or exceeds its Hit Point maximum. For example, if a ship has a Hit Point maximum of
+      20, currently has 10 Hit Points, and takes 34 damage, the ship drops to 0 Hit Points, but 24 damage remains. The starship is destroyed since 24 exceeds its Hit Point maximum.</p><p>When a character’s
+      starship is destroyed, roll on the Destroyed Starship table to determine what happens to the ship and if anything is recoverable. An NPC ship is usually removed with nothing recoverable, but the GM
+      can decide to roll on the table for it instead.</p><h3>Disabling Starships</h3><p>If your starship reaches 0 Hit Points and isn’t destroyed instantly, it is disabled. Its systems don’t function until
+      it regains any Hit Points, and it now faces making Destruction Saving Throws (see below).</p><h4>DELIBERATELY DISABLING A STARSHIP</h4><p>When you reduce a starship to 0 Hit Points with an attack
+      roll, you can choose to leave it Stable at 0 Hit Points and disabled instead of destroying it. You can do this automatically if the attack was a Melee attack. If it was a Ranged attack with a weapon
+      that isn’t a warhead, you must succeed on a DC 15 vehicle Dexterity check to place the final shot precisely enough to avoid destroying the target.</p><h4>Bombardment</h4><p>A Medium or smaller starship
+      can use missiles or torpedoes to target a point on the ground or other surface within 10 hexes. The bombardment fills a 20-foot-radius Sphere centered on that point.</p><p>For example, a bomber makes
+      a bombardment with its Breach Torpedo. Targets in the Sphere take 10d6 Force damage (2d6 times the torpedo’s 5 damage dice).</p><p><strong>Capital Ship Bombardment.</strong> A Large or larger starship
+      can use missiles, torpedoes, or non-warhead ranged weapons in the same fashion from a distance of up to 50 miles.</p><h4>Strafing</h4><p>A Medium or smaller starship can use non-warhead ranged weapons
+      to rake an area within the weapon’s normal range. The strafing fills a 90-foot Line that is 10 feet wide along the ground or other surface.</p><p>For example, a striker makes a strafing run using
+      its Laser Cannons. Targets in the Line take 6d6 Radiant damage (2d6 times the cannons’ 3 damage dice).</p><h2>Starship Mishaps</h2><p>Roll on the Starship Mishaps table when one of the following occurs
+      to a starship:</p><p>•The starship’s Hit Points (not Shield Points, if any) takes damage from a single source equal to or greater than its Mishap Threshold.</p><p>•The starship becomes Bloodied.</p><h2>Starships
+      Dropping To 0 Hit Points</h2><p>When a starship drops to 0 Hit Points, it’s either destroyed outright or disabled, as explained below. <strong>Starship Mishaps</strong></p><h4>1d20</h4><p><strong>Mishap</strong>
+      <strong>Repair DC</strong> <strong>1</strong> <strong>Fire.</strong> A fire breaks out on the ship. A creature that starts its turn in a burning area takes 11 (2d10) Fire damage. 15 (Dex) <strong>2–4</strong>
+      <strong>Control Burnout.</strong> The ship can’t turn. It automatically fails vehicle ability checks and saving throws using Dexterity until repaired. 15 (Int) <strong>5–7</strong> <strong>Power Surge.</strong>
+      The ship gains 1 Ion Exhaustion level. See “Repairs” <strong>8–10</strong> <strong>Weapon Malfunction.</strong> One of the ship’s weapons (determined randomly) is disabled until repaired. If the ship
+      has no functioning weapons, this mishap has no effect. 15 (Int) <strong>11–13</strong> <strong>Tumble.</strong> The ship tumbles out of control. At the start of its turn, the ship moves in a random
+      direction at the same Speed it moved during its last turn. As an action, the pilot can regain control with a successful DC 15 vehicle Dexterity check. The pilot can’t perform maneuvers or stunts until
+      it regains control. The pilot can face the ship in a direction of its choice when it regains control. — <strong>14–16</strong> <strong>Shields Damaged.</strong> The ship’s shields no longer protect
+      the fire arc where the attack originated. 15 (Str) <strong>17–19</strong> <strong>Drive Damage.</strong> The ship’s Speed is reduced by 1 hex, and its Cruise Speed is reduced by 100 mph. 20 (Dex)
+      <strong>20</strong> <strong>FTL Disabled.</strong> The ship’s FTL system is disabled until repaired. If it has no functioning FTL drive, this mishap has no effect. 25 (Int)</p><h4>Destruction Saving
+      Throws</h4><p>When your starship starts its turn with 0 Hit Points, it must make a Destruction Saving Throw to determine whether it creeps closer to obliteration or clings to faint function. Destruction
+      Saving Throws follow the same rules as Death Saving Throws for characters. On its third success, it becomes Stable (see “Stabilizing a Starship” below). On its third failure, it is destroyed; roll
+      on the Destroyed Starship table to determine its final disposition. <strong>Destroyed Starship</strong></p><h4>1d20</h4><p><strong>Ship Disposition</strong> <strong>1</strong> <strong>Reactor Overload.</strong>
+      The ship’s reactor core breaches and overloads. In 1d10 rounds, the ship explodes, vaporizing it and everything on board. Nothing is recoverable. <strong>2–7</strong> <strong>Debris Field.</strong>
+      The ship breaks apart rapidly, leaving a debris field covering a number hexes in diameter depending on its size: 1 hex (Tiny or Small); 2 hexes (Medium or Large); 3 hexes (Huge); or 4 hexes (Gargantuan).
+      The field can be salvaged for onetenth of the ship’s Used cost in materials with a number of days of work equal to the diameter of the field. The GM can rule that small pieces of cargo or other items
+      on the ship might be recoverable. <strong>8–13</strong> <strong>Mangled Wreckage.</strong> The ship is damaged beyond hope of repair. It can be salvaged for one-fifth of its Used cost in materials
+      with 1 day of work. Half of any cargo it was carrying is recoverable. <strong>14–19</strong> <strong>Partial Wreckage.</strong> A large section of the ship remains intact. One of the ship’s systems
+      (weapon, drive, shield generator, etc.) remains intact and can be salvaged. The rest of the ship can be salvaged for one-fifth of its Used cost in materials with 1 day of work. Cargo it was carrying
+      is recoverable. <strong>20</strong> <strong>Drifting Hulk.</strong> The ship’s systems permanently go dark, leaving it a drifting hunk of metal, polymer, and glass. The wreck can be salvaged for materials
+      worth one-quarter of the ship’s Used cost, or it can be restored to function with 30 days of work and half the ship’s New cost in materials. Cargo it was carrying is recoverable.</p><h4>Stabilizing
+      a Starship</h4><p>A creature can take the Utilize action with a starship’s Controls or Engineering station, or at a ship’s critical systems (such as in an engineering section of a larger ship) to
+      try to stabilize a ship with 0 Hit Points, which requires a successful DC 10 Intelligence (Technology) check.</p><p>A Stable ship doesn’t make Destruction Saving Throws even though it has 0 Hit Points,
+      but it is still disabled. If the ship takes damage, it stops being Stable and starts making Destruction Saving Throws again. A Stable ship doesn’t regain Hit Points on its own and must be repaired.</p><h2>Movement</h2><p>Combat
+      or other tactical situations where position matters for starships is tracked on a hex grid. Unlike in creature and planetary vehicle combat, facing matters, and maneuvering is more involved than simply
+      moving to a space within range of your Speed.</p><p>The combination of a starship’s Speed and its pilot’s skill determines where and how far it can move. A pilot operating a ship’s Controls station
+      makes decisions for the ship’s maneuvers. The Fly Speed of starships is given in hexes.</p><p><strong>Space Scale.</strong> Hexes in space are 1,500 feet. Starships move at incredible speeds and fight
+      at distances that confound conventional tactics.</p><p><strong>Atmosphere Scale.</strong> Hexes in atmospheric flight are 500 feet. Interference from atmosphere and gravity reduces speeds and the
+      ranges of weapons and sensors. Outside of combat in atmosphere, a starship can reach the speed listed in its Cruise Speed.</p><p>A ship’s movement options are broken into two categories: simple maneuvers
+      and stunts.</p><h3>Simple Maneuvers</h3><p>A pilot operating a ship’s Controls station can make simple maneuvers as part of moving the ship, at the cost of part of the ship’s movement for the turn.
+      Each maneuver details how much movement it costs to execute.</p><h4>Forward</h4><p>A ship flies forward up to its Speed. On each of the ship’s subsequent turns, unless the pilot maneuvers the ship
+      or something else stops it (such as crashing), the ship continues in its current direction the same number of hexes it last moved.</p><h4>Drift</h4><p>If a ship moved no more than 1 hex on its previous
+      turn, it can expend all its movement for the turn to move 1 hex in any direction and turn to face any direction.</p><h4>Turn</h4><p>A ship can spend 1 hex of movement to turn 60 degrees (one hex face).
+      The ship must move at least 1 hex forward before turning. A ship can instead spend all of its movement to pivot in place and face any direction.</p><h4>Side Slip</h4><p>A ship can move diagonally
+      forward one hex at the cost of 2 hexes of movement. It must move at least 1 hex forward before it can side slip again.</p><h4>Loop</h4><p>A ship can spend 12 hexes of movement (possibly requiring
+      the ship to Dash to complete in one turn) to perform a loop. The ship moves in a vertical arc, climbing or diving to complete the loop, ending two hexes behind its starting position, facing the same
+      direction.</p><h4>Landing and Docking</h4><p>A ship moving at a Speed no faster than 1 hex can land or dock at a safe, appropriate location (usually a landing pad, space moorings, airlocks, or on
+      clear, level ground). Landing in risky situations is a stunt (see below).</p><h3>Stunts</h3><p>Stunts are more complex or delicate maneuvers that require a successful vehicle ability check to complete.
+      A pilot can attempt one stunt during its movement. When a pilot takes the Dash action, it can attempt an additional stunt on that turn. Some stunts also require the pilot to use an action.</p><h4>Hard
+      Loop</h4><p>Standard loops are slow, costly maneuvers, but a pilot can pull a faster hard loop for no movement cost with a successful DC 25 vehicle Dexterity check.</p><h4>Pursuit</h4><p>In a dogfight,
+      a pilot can settle in an advantageous position right behind an enemy ship where they can shadow the target’s every move.</p><p><strong>Establish Pursuit.</strong> The pursuer must be adjacent to one
+      of the target’s rear three hex faces, and the target must be within the pursuer’s front fire arc. The pursuing pilot makes a vehicle Dexterity check. The target makes a vehicle Dexterity saving throw
+      against a DC equal to the check’s total. On a failure, the pursuer establishes pursuit.</p><p><strong>Benefits of Pursuit.</strong> When the target ship moves, the pursuing ship moves with it, and
+      the pursuing pilot can take a Reaction to fire one front-facing weapon at the target.</p><p><strong>Maintaining Pursuit.</strong> On the pursuing ship’s turn, the pilot must expend the ship’s movement
+      simply to maintain pursuit, or it breaks off and the pursuit ends. If the target ship moves farther than the pursuing ship’s Speed allows, pursuit ends. Additionally, if the target ship executes a
+      stunt, the pursuing ship must match the stunt or pursuit ends.</p><p><strong>Bracketing Pursuers.</strong> Two or more allied ships in pursuit of the same target have Advantage on attack rolls against
+      that target.</p><p><strong>Ending Pursuit.</strong> When pursuit ends, the pursuer no longer moves with the target. If pursuit ends outside the pursuer’s turn, the pursuer remains in its current hex
+      until it can move on its turn as normal. A pursuer can also voluntarily end pursuit on its turn by maneuvering away.</p><h4>Ram</h4><p>A ship with a Fly Speed of 4+ hexes can attempt to ram a target.
+      A slower ship can only crash into stationary targets. The ramming pilot moves into the target’s hex and can take the Attack action to make a vehicle Dexterity check. The target makes a vehicle Dexterity
+      saving throw with a DC equal to the check’s total. On a failure, the ramming ship crashes into the target. On a success, the ramming ship continues moving out of the target’s space if it has sufficient
+      movement remaining, otherwise it returns to the last hex it occupied, or the nearest unoccupied hex to that one.</p><h4>Risky Docking</h4><p>Landing or docking while moving faster than 1 hex or having
+      to engage in complex maneuvers such as matching a tumbling ship’s spin requires a successful DC 15 vehicle Dexterity check. If the check fails by 5 or more, the ship crashes into the landing or docking
+      destination.</p><h4>Skimming</h4><p>Sometimes a ship needs to skim dangerously close to a surface—be it a planet or the hull of a larger ship or space station—to avoid defenses or sensors. The target
+      must be Large or larger (in starship scale) and be at least one size larger than the skimming ship. The skimming ship must be within 1 hex of the target, and it makes a vehicle Dexterity check against
+      a DC determined by the size of the target, as shown on the Skimming table. On a success, until the end of the skimming ship’s next turn, it disappears from sensors X 5 7 1111 3 9</p><h4>Total movement</h4><h4>cost
+      in hexes</h4><h4>1. Starship moves</h4><h4>forward 2 hexes</h4><h4>and turns right 60</h4><h4>degrees (1 hex face)</h4><h4>2. Starship moves</h4><h4>forward 2 hexes</h4><h4>3. Starship</h4><h4>side
+      slips 1 hex</h4><h4>(costs 2 hexes)</h4><h4>4. Starship moves</h4><h4>forward 1 hex and</h4><h4>turns left 1 hex face</h4><h4>5. Starship moves</h4><h4>forward 1 hex and</h4><h4>turns left 1 hex face</h4><p><strong>Movement
+      Example</strong></p><p>(masked by the larger target) and can’t be targeted by the target’s weapons. If the check fails by 5 or more, the ship crashes against the target. It the target can move, it
+      can make a DC 15 Dexterity saving throw to avoid the crash.</p><p>A ship other than the target can detect the skimming ship with a sensor scan if it succeeds on a vehicle Wisdom (Computers) check
+      against the same DC the skimmer used. <strong>Skimming</strong> <strong>Target Size (Starship Scale)</strong> <strong>DC</strong> Gargantuan 15 Huge 20 Large 25</p><h4>Tight Turn</h4><p>A ship can
+      execute a quick turn in its current hex. The pilot makes a vehicle Dexterity check. Compare the total to the DCs in the Tight Turn table to see how far the ship can turn without moving forward. <strong>Tight
+      Turn</strong> <strong>Turn Degree</strong> <strong>DC</strong> 60 (one hex face) 10 120 (two hex faces) 15 180 (three hex faces) 20</p><h4>Wingover</h4><p>A rapid turn and roll, the wingover leaves
+      a ship facing the opposite direction, one hex behind its original position with no movement cost with a successful DC 20 vehicle Dexterity check.</p><h2>Power Dice</h2><p>Starships have reserves of
+      power they can allocate to systems as needed. Crew operating the appropriate stations can use Power Dice in a variety of ways.</p><h4>Regaining Power Dice</h4><p>At the start of the ship’s turn, roll
+      1d6. On a 5 or 6, it regains one expended Power Die. If it didn’t expend any Power Dice since the start of its last turn, the roll succeeds automatically.</p><h3>Mechs And Heat</h3><p>Instead of a
+      pool of Power Dice, a Starship (Mech) generates Power Dice when it uses a Power Die option, and it gains Heat for every die generated. The Max Heat entry in each mech’s stat block lists the amount
+      of Heat it can generate safely.</p><h4>Gaining and Venting Heat</h4><p>When a mech generates a Power Die, it gains 1 Heat. If a mech has Heat at the start of its turn, roll 1d6. On a 5 or 6, it vents
+      Heat and reduces its Heat total by 1. If the mech didn’t gain any Heat since the start of its previous turn, the roll succeeds automatically.</p><h4>Overheating</h4><p>A mech with current Heat equal
+      to its Max Heat can still use Power Dice options but strains its systems in doing so. A mech at Max Heat can only generate one Power Die when using an option, even if the option would normally allow
+      the use of more than one. When the mech gains Heat, don’t increase its total. Instead, at the end of the current turn, the mech gains 1 Ion Exhaustion level.</p><h3>Power Die Options</h3><p>Options
+      for using Power Dice are presented here. Multiple uses of the same option don’t stack.</p><h4>Boost Engines</h4><p>Controls, Engineering When the ship moves, expend up to 3 Power Dice to increase
+      the ship’s Speed by 1 hex per die expended until the end of the turn (no action required).</p><h4>Dampen Inertia</h4><p>Controls, Engineering When the pilot fails a vehicle Dexterity check or saving
+      throw, take a Reaction to expend and roll a Power Die and add it to the total, possibly causing the roll to succeed.</p><h4>Isolate Signal</h4><p>Controls, Communication When the ship or an allied
+      ship on sensors fails a vehicle ability check or vehicle saving throw using Intelligence, Wisdom, or Charisma, take a Reaction to expend and roll a Power Die to add it to the total, possibly causing
+      the roll to succeed.</p><h4>Jam Targeting</h4><p>Controls, Sensors When the ship or an allied ship on sensors is hit by an attack roll, take a Reaction to expend and roll a Power Die and subtract
+      it from the attack roll, possibly causing it to miss.</p><h4>Raise Shields</h4><p>Controls, Shields As a Bonus Action, expend and roll any number of Power Dice, adding the ship’s Constitution modifier
+      to each die. The ship regains Shield Points equal to the total rolled.</p><h4>Target Lock</h4><p>Controls, Sensors, Weapon When one of the ship’s weapons misses with an attack roll, take a Reaction
+      to expend and roll a Power Die and add it to the attack roll, possibly causing it to hit.</p><h2>Starship Crashes</h2><p>When starships crash, the destruction is determined by two factors: the highest
+      speed of the participants and the size of the crashing participant. The Crash Damage by Speed and Crash Damage by Size tables determine the size and number of damage dice the crash deals. <strong>Crash
+      Damage by Speed</strong> <strong>Highest Speed in Hexes</strong> <strong>Damage Die Size</strong> 1 d6 2–4 d8 5–8 d10 9+ d12 <strong>Crash Damage by Size</strong> <strong>Crashing Participant Size
+      </strong> <strong>(Starship Scale)</strong> <strong>Number of </strong> <strong>Damage Dice</strong> Gargantuan 20 Huge 16 Large 12 Medium 10 Small 8 Tiny 6 If the target of the collision is moving
+      toward the other crashing participant, double the damage. If the target is moving away, halve the damage. Apply the total to both participants involved in the crash. If the crashing object or ship
+      is at least two sizes larger than the target, it can keep moving if it has any movement left, otherwise it comes to a stop.</p><h2>Acquiring A Starship</h2><p>Creatures can acquire starships in a
+      variety of ways. The costs and consequences of how one gains ownership can vary, but the most universal is the difference between a brand new or well-maintained ship versus a used ship.</p><h3>Starship
+      Flaws</h3><p>When a ship that’s been used is purchased or otherwise acquired, the GM rolls on the Used Starship Flaws table and keeps the result secret until it becomes apparent.</p><h4>Discovering
+      Flaws</h4><p>Starship flaws aren’t readily apparent without close diagnostic inspection. A creature that spends 1d8 hours inspecting a ship’s systems makes a DC 20 Intelligence (Investigation or Technology)
+      check. On a success, the creature discovers a flaw it didn’t previously know, if any. If the ship has multiple flaws, for every 5 by which the check’s total exceeds the DC, the creature discovers
+      one additional flaw.</p><h4>Repairing a Flaw</h4><p>Flaws in a used starship can be repaired, but the endeavor is time consuming and costly. Repairing a flaw takes 2d6 days of work (which need not
+      be completed consecutively). After that time, the creature performing the repairs makes an ability check using Engineer’s Tools or Mechanic’s Tools and the Technology skill against the DC listed for
+      the flaw. On a success, the creature expends materials worth 2d6 percent of the ship’s New cost, and the flaw is removed.</p><h3>Starship Maintenance</h3><p>Starships are sophisticated machines that
+      require regular tuning, upkeep, rearming non-warhead weapons, and fueling. Maintenance combines all those requirements into a single cost paid monthly—typically at the same time characters pay for
+      their lifestyle (see the Equipment section).</p><p>Starship maintenance costs 10 percent of the ship’s Used cost in notes. For example, an Interceptor’s maintenance is 10 percent of its Used cost
+      of $25,000, for a monthly cost of $2,500.</p><h4>Missed Maintenance</h4><p>Failing to pay a ship’s maintenance cost results in accumulated wear and tear, leading to the eventual breakdown of its systems.
+      A ship stowed for long-term storage doesn’t require maintenance. Otherwise, when you fail to pay a ship’s monthly maintenance cost, the GM secretly rolls 1d10. On a 1, the ship develops a flaw rolled
+      on the Starship Flaws table, rerolling a result of “no flaw.”</p><p>If you fail to pay the maintenance cost beyond the first month, the range of numbers rolled on the d10 that indicates a developed
+      flaw increases by 1 for each missed payment (such as from 1 to 1–2). The number resets to normal after paying the ship’s maintenance.</p><p><strong>Used Starship Flaws</strong></p><h4>1d100</h4><p><strong>Flaw</strong>
+      <strong>Repair DC</strong> <strong>01–25</strong> No flaw. — <strong>26–35</strong> <strong>Jury-Rigged Systems.</strong> The DC of ability checks to repair the ship is increased by 2 (included in
+      the DC to repair this flaw). 22 (Int) <strong>36–45</strong> <strong>Hull Compromised.</strong> The ship’s Hit Point maximum is reduced by 10 percent (round down new maximum). 25 (Str) <strong>46–50</strong>
+      <strong>Drive Damaged.</strong> The ship’s Fly Speed is reduced by 2 hexes, and its Cruise Speed is reduced by 200 mph. 20 (Dex) <strong>51–55</strong> <strong>Stabilizer Damaged.</strong> The DC
+      of vehicle Dexterity checks and attack rolls using the ship’s weapons is increased by 2. 20 (Dex) <strong>56–60</strong> <strong>Shield Generator Short.</strong> The ship’s Shield Point maximum is
+      reduced by 10 percent (round down new maximum). 20 (Int) <strong>61–65</strong> <strong>Navigation Corruption.</strong> Ability checks to plot a course for the ship subtract 1d6 from the total, and
+      travel times through Liminal Rings or using an FTL drive are doubled. 20 (Int) <strong>66–70</strong> <strong>Fire Control Damaged.</strong> Attack rolls using the ship’s weapons subtract 1d4 from
+      the total. 25 (Int) <strong>71–75</strong> <strong>Comms Damaged.</strong> Whenever the ship’s Communication system is used, roll 1d4. On a 1, the use fails. 20 (Int) <strong>76–80</strong> <strong>Power
+      Regulator Burnout.</strong> The first time the ship uses Power Dice on a turn, it must make a DC 15 vehicle Constitution saving throw. On a failed save, a starship expends an extra Power Die, and
+      a Starship (Mech) gains 1 extra Heat. 20 (Int) <strong>81–85</strong> <strong>Failing Systems.</strong> When the ship starts up, roll 1d20. On a 10 or lower, a random system on the ship other than
+      its drive or life support doesn’t function until the ship powers down and restarts. 25 (Int) <strong>86–90</strong> <strong>Sensors Damaged.</strong> The range of the ship’s sensors is halved, and
+      vehicle Wisdom checks to operate the sensors subtract 1d6 from the total. 20 (Int) <strong>91–95</strong> <strong>Weapon Malfunction.</strong> One of the ship’s weapons (randomly determined) functions
+      once, then burns out and is disabled until this flaw is repaired. 25 (Dex) <strong>96–00</strong> Roll twice on this table —</p>'
   image: {}
   video:
     controls: true

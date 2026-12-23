@@ -378,7 +378,9 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The chomper moves up to its</p>
+      value: '<p>The chomper moves up to its Speed in a straight line. Any creature in the chomper’s path is subjected to the following effect, and objects in the path take damage as if they failed the
+        save. If the damage destroys the object, the chomper can continue moving. Dexterity Saving Throw: DC 16. Failure: 21 (6d6) Piercing damage, and the target has the Prone condition. Success: Half
+        damage only.</p>'
       chat: ''
     type:
       value: monster
@@ -390,94 +392,6 @@ items:
       - period: recharge
         formula: '6'
         type: recoverAll
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      iwO6PYBmQ5ZeVz6q:
-        _id: iwO6PYBmQ5ZeVz6q
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets:
-          - type: itemUses
-            value: '1'
-            target: ''
-            scaling: {}
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: hyperchomp
-  _key: '!actors.items!N1AeKIvRlnD64JzQ.8nBAal8mxPtjYE27'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: 7sHGTYxK2rUkycXP
-  name: Speed in a straight line
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Any creature in the chomper’s path is subjected to the following effect, and objects in the path take damage as if they failed the save. If the damage destroys the object, the chomper can
-        continue moving. Dexterity Saving Throw: DC 16. Failure: 21 (6d6) Piercing damage, and the target has the Prone condition. Success: Half damage only.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
     activation:
       type: action
       value: null
@@ -532,12 +446,24 @@ items:
             calculation: ''
             formula: '16'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 6
+            denomination: 6
+            bonus: ''
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
-    identifier: speed-in-a-straight-line
-  _key: '!actors.items!N1AeKIvRlnD64JzQ.7sHGTYxK2rUkycXP'
+    identifier: hyperchomp
+  _key: '!actors.items!N1AeKIvRlnD64JzQ.8nBAal8mxPtjYE27'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

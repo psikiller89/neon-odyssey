@@ -114,6 +114,81 @@ system:
       value: 1
       ability: ''
 items:
+- _id: M94a3obnmfzq1Eho
+  name: Cloaking
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects:
+  - _id: C6C5CeusMkWMoLun
+    name: Cloaking
+    img: icons/svg/invisible.svg
+    type: base
+    system:
+      changes: []
+    changes:
+    - key: system.skills.ste.roll.mode
+      mode: 2
+      value: '1'
+      priority: null
+    disabled: false
+    transfer: true
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: <p>Advantage on Dexterity (Stealth) checks.</p>
+    tint: '#ffffff'
+    statuses: []
+    sort: 0
+    flags: {}
+    origin: null
+    start: null
+    showIcon: 1
+    folder: null
+    _stats: &id001
+      coreVersion: '14.360'
+      systemId: dnd5e
+      systemVersion: 6.0.6
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      duplicateSource: null
+      exportSource: null
+      compendiumSource: null
+    _key: '!actors.items.effects!ANLJLdv94EDoo8sM.M94a3obnmfzq1Eho.C6C5CeusMkWMoLun'
+  sort: 0
+  system:
+    description:
+      value: '<p>The drone has Advantage on Dexterity (Stealth) checks and can take the Hide action in a Lightly Obscured area, even if it is in an enemy''s line of sight. If it takes damage, this trait
+        doesn''t function until the end of its next turn.</p><p><em>Foundry: disable the Cloaking effect on the drone when it takes damage, and enable it again at the end of its next turn.</em></p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: cloaking
+  _key: '!actors.items!ANLJLdv94EDoo8sM.M94a3obnmfzq1Eho'
+  _stats:
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
 - _id: RQQAzIF5iAa9pOwE
   name: Self-Destruct
   type: feat
@@ -208,16 +283,7 @@ items:
     requirements: ''
     identifier: self-destruct
   _key: '!actors.items!ANLJLdv94EDoo8sM.RQQAzIF5iAa9pOwE'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
+  _stats: *id001
 - _id: NhdpwObgQkDqGQ9u
   name: Shock
   type: feat
@@ -226,7 +292,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1)</p>'
+      value: '<p>Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Lightning damage. If the target is a Medium or smaller creature, it has the Prone condition.</p>'
       chat: ''
     type:
       value: monster
@@ -272,7 +338,8 @@ items:
           - number: 1
             denomination: 6
             bonus: '1'
-            types: []
+            types:
+            - lightning
             custom:
               enabled: false
               formula: ''
@@ -313,89 +380,6 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: chwqFpp5fTqVFU9L
-  name: Lightning damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>If the target is a Medium or smaller creature, it has the Prone condition.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      yvXqk1prY6eXgIUx:
-        _id: yvXqk1prY6eXgIUx
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: lightning-damage
-  _key: '!actors.items!ANLJLdv94EDoo8sM.chwqFpp5fTqVFU9L'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
 - _id: GCmLcpSMELB9aSWr
   name: Sleep Dart
   type: feat
@@ -405,7 +389,8 @@ items:
   system:
     description:
       value: '<p>Constitution Saving Throw: DC 11, one creature the drone can see within 20 feet. Failure: The target has the Poisoned condition until the start of the drone’s next turn. The target also
-        has the Incapacitated condition while</p>'
+        has the Incapacitated condition while Poisoned in this way. Failure by 5 or More: The Poisoned condition lasts for 1 minute, and the Poisoned target has the Unconscious condition until it takes
+        damage or a creature within 5 feet of it takes an action to shake it awake.</p>'
       chat: ''
     type:
       value: monster
@@ -474,90 +459,6 @@ items:
     requirements: ''
     identifier: sleep-dart
   _key: '!actors.items!ANLJLdv94EDoo8sM.GCmLcpSMELB9aSWr'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: eOPn9jRmVs2Uh4wh
-  name: Poisoned in this way
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure by 5 or More: The Poisoned condition lasts for 1 minute, and the Poisoned target has the Unconscious condition until it takes damage or a creature within 5 feet of it takes an action
-        to shake it awake.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      Vl2vTNpYHzbKSVXO:
-        _id: Vl2vTNpYHzbKSVXO
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: poisoned-in-this-way
-  _key: '!actors.items!ANLJLdv94EDoo8sM.eOPn9jRmVs2Uh4wh'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -660,7 +561,9 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The drone starts or stops recording sound and video.</p>
+      value: <p>The drone starts or stops recording sound and video. Video is recorded from its main sensor’s perspective. The recording is stored on a Data Chip installed in the drone. As an action, a
+        creature can remove or install a chip in the drone—if it is willing or has the Incapacitated condition— with a successful DC 20 Intelligence (Technology) or Dexterity (Sleight of Hand) check using
+        Engineer’s Tools. If the check fails by 5 or more, any data on the chip is erased.</p>
       chat: ''
     type:
       value: monster
@@ -725,90 +628,6 @@ items:
     requirements: ''
     identifier: record
   _key: '!actors.items!ANLJLdv94EDoo8sM.u3agYyXfPjYdOp5d'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: pxcw4Ppe26rHyYih
-  name: Video is recorded from its main sensor’s perspective
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>The recording is stored on a Data Chip installed in the drone. As an action, a creature can remove or install a chip in the drone—if it is willing or has the Incapacitated condition— with
-        a successful DC 20 Intelligence (Technology) or Dexterity (Sleight of Hand) check using Engineer’s Tools. If the check fails by 5 or more, any data on the chip is erased.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: bonus
-      value: null
-      condition: ''
-    activities:
-      rPreQJbkr6wCLBop:
-        _id: rPreQJbkr6wCLBop
-        type: utility
-        name: ''
-        activation:
-          type: bonus
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: video-is-recorded-from-its-main-sensors-perspective
-  _key: '!actors.items!ANLJLdv94EDoo8sM.pxcw4Ppe26rHyYih'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

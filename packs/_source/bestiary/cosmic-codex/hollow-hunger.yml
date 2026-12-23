@@ -426,7 +426,19 @@ items:
             formula: '14'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 1
+            denomination: 4
+            bonus: '3'
+            types:
+            - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: siphon-life
@@ -449,7 +461,8 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Constitution Saving Throw: DC 14, each creature in a 20-foot Cone. Failure: The target takes 17 (5d6) Cold damage, its Speed is halved, and it has</p>'
+      value: '<p>Constitution Saving Throw: DC 14, each creature in a 20-foot Cone. Failure: The target takes 17 (5d6) Cold damage, its Speed is halved, and it has Disadvantage on attack rolls and ability
+        checks. The target repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. Success: Half damage only.</p>'
       chat: ''
     type:
       value: monster
@@ -523,95 +536,24 @@ items:
             calculation: ''
             formula: '14'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 5
+            denomination: 6
+            bonus: ''
+            types:
+            - cold
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: quell-warmth
   _key: '!actors.items!c31ZqLVOlCSC76gl.hdykcGoHF13D1Mlp'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: x73ZGllsBTH9s0DY
-  name: Disadvantage on attack rolls and ability checks
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>The target repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. Success: Half damage only.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      l2RQwsodtI0tI6OZ:
-        _id: l2RQwsodtI0tI6OZ
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: disadvantage-on-attack-rolls-and-ability-checks
-  _key: '!actors.items!c31ZqLVOlCSC76gl.x73ZGllsBTH9s0DY'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

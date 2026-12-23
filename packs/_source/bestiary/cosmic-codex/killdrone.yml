@@ -98,7 +98,8 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>The killdrone explodes when it dies. Dexterity Saving Throw: DC 13, each creature in a 10-foot</p>'
+      value: '<p>The killdrone explodes when it dies. Dexterity Saving Throw: DC 13, each creature in a 10-foot Emanation originating from the killdrone. Failure: 14 (4d6) Lightning damage. Success: Half
+        damage</p>'
       chat: ''
     type:
       value: monster
@@ -116,78 +117,6 @@ items:
     requirements: ''
     identifier: sparking-end
   _key: '!actors.items!62G6pA20t4uhPiDM.EUISI0RgEX8YbQze'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: mfPhGG9pdtRymX4b
-  name: Emanation originating from the killdrone
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure: 14 (4d6)</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: ''
-      value: null
-      condition: ''
-    activities: {}
-    properties: []
-    requirements: ''
-    identifier: emanation-originating-from-the-killdrone
-  _key: '!actors.items!62G6pA20t4uhPiDM.mfPhGG9pdtRymX4b'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: Qt876oibVEWJdWx0
-  name: Lightning damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Success: Half damage</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: ''
-      value: null
-      condition: ''
-    activities: {}
-    properties: []
-    requirements: ''
-    identifier: lightning-damage
-  _key: '!actors.items!62G6pA20t4uhPiDM.Qt876oibVEWJdWx0'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -303,8 +232,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>The killdrone fires a high-power beam weapon. Dexterity Saving Throw: DC 13, each creature in a 60-foot-long, 10-foot-wide Line. Failure: 28 (8d6) Lightning damage. Success: Half damage.
-        44 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+      value: '<p>The killdrone fires a high-power beam weapon. Dexterity Saving Throw: DC 13, each creature in a 60-foot-long, 10-foot-wide Line. Failure: 28 (8d6) Lightning damage. Success: Half damage.</p>'
       chat: ''
     type:
       value: monster
@@ -374,8 +302,20 @@ items:
             calculation: ''
             formula: '13'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 8
+            denomination: 6
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: overcharged-plasma

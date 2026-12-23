@@ -253,7 +253,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +6, reach 5 ft. Hit: 12 (2d8 + 3)</p>'
+      value: '<p>Melee Attack Roll: +6, reach 5 ft. Hit: 12 (2d8 + 3) Piercing damage. If the target is also the current Mockery target, it takes an extra 7 (2d6) Psychic damage.</p>'
       chat: ''
     type:
       value: monster
@@ -330,89 +330,6 @@ items:
     requirements: ''
     identifier: bite
   _key: '!actors.items!lRu9r9Ki67gfnXAi.OCEYMUXd1wsaHYuA'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: VQQY40eUJdD04yau
-  name: Piercing damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>If the target is also the current Mockery target, it takes an extra 7 (2d6) Psychic damage.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      iFlOm2TCkSihrfjv:
-        _id: iFlOm2TCkSihrfjv
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!lRu9r9Ki67gfnXAi.VQQY40eUJdD04yau'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

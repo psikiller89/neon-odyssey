@@ -430,9 +430,9 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +3 plus crew’s PB, reach 1 hexes (20 ft.). Hit: 19 (3d10 + 3) Lightning damage. If the target is a Gargantuan object or creature, the demolisher attaches to it. While
-        attached, when the target moves, the demolisher moves with it, and the demolisher can’t make Mag Thresher attacks against another target. The demolisher can detach itself by spending 1 hex of movement.
-        The target can detach the demolisher by taking an action and succeeding on a Strength saving throw (DC 11 plus the demolisher pilot’s PB).</p>'
+      value: '<p>Melee Attack Roll: +3 plus crew’s PB, reach 1 hex (20 ft.). Hit: 19 (3d10 + 3) Lightning damage. If the target is a Gargantuan object or creature, the demolisher attaches to it. While attached,
+        when the target moves, the demolisher moves with it, and the demolisher can’t make Mag Thresher attacks against another target. The demolisher can detach itself by spending 1 hex of movement. The
+        target can detach the demolisher by taking an action and succeeding on a Strength saving throw (DC 11 plus the demolisher pilot’s PB).</p>'
       chat: ''
     type:
       value: vehicle
@@ -646,11 +646,7 @@ items:
     description:
       value: '<p>The demolisher launches a charge at a hex within 20 hexes (400 ft.). The target’s space and a 1-hex Emanation (20-foot Emanation) originating from it are filled with a flak cloud until
         the start of the demolisher’s next turn. The cloud is Difficult Terrain, and a starship that moves into or within the cloud at a Speed faster than 1 hex is subjected to the following effect. Dexterity
-        Saving Throw: DC 15. Failure: 22 (4d10) Piercing damage. Success: Half damage. avantris.com/neon-survey TRANSPORTS Stat blocks for transports are presented here. SPACE RUNNER SPACE RUNNER New: $500,000;
-        Used: $125,000 Space runners make up the bulk of spacefaring vessels, from cargo ships to small passenger transports, to general- purpose craft favored by outrunners, traders, spacers, smugglers,
-        and pirates. STAR FREIGHTER STAR FREIGHTER New: $750,000; Used: $187,500 Star freighters are among the largest vessels not classified as capital ships. They are commonly used to transport bulk cargo
-        payloads or smaller starships and other vehicles. A few are refitted with hangar facilities, allowing them to launch smaller ships into service and house them between missions. Other models trade
-        hold space for greatly expanded passenger capacity.</p>'
+        Saving Throw: DC 15. Failure: 22 (4d10) Piercing damage. Success: Half damage.</p>'
       chat: ''
     type:
       value: vehicle
@@ -1083,7 +1079,7 @@ items:
       value: '<p>Starships move on a hex grid (1 hex = 500 ft in atmosphere, 1,500 ft in space) and facing matters. Open the <strong>Helm</strong> from the token HUD (ship wheel icon) to move the ship.</p><p><strong>Simple
         Maneuvers.</strong> <em>Forward</em>: up to Speed; on later turns the ship keeps going the same number of hexes unless the pilot changes course. <em>Reverse</em>: 1 hex backward for all of its Speed.
         <em>Turn</em>: 1 hex of movement to turn 60°, after moving at least 1 hex forward; or all movement to pivot to any facing. <em>Side Slip</em>: diagonally forward 1 hex for 2 hexes of movement, needing
-        1 hex forward before the next slip. <em>Loop</em>: 12 hexes, ending 1 hex behind its start, same facing. <em>Landing and Docking</em>: at a Speed of 1 hex or less.</p><p><strong>Stunts</strong>
+        1 hex forward before the next slip. <em>Loop</em>: 12 hexes, ending 2 hexes behind its start, same facing. <em>Landing and Docking</em>: at a Speed of 1 hex or less.</p><p><strong>Stunts</strong>
         (one per move, vehicle Dexterity check): <em>Tight Turn</em> turns in place for free (DC 10 for 60°, 15 for 120°, 20 for 180°). <em>Hard Loop</em> (DC 25) ends 1 hex behind, same facing, for free.
         <em>Wingover</em> (DC 20) ends 1 hex behind facing the opposite way, for free. <em>Pursuit</em>: move into the enemy''s space from its left, right or rear arc; it makes a vehicle Dexterity save
         against your check or you shadow it, moving with it and firing one front weapon as a Reaction; two pursuers have Advantage on attacks against it. <em>Skimming Run</em> (DC 10 Gargantuan, 20 Huge,

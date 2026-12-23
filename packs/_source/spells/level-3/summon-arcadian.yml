@@ -90,10 +90,10 @@ system:
         max: ''
       sort: 0
       bonuses:
-        ac: ''
+        ac: '@item.level'
         hd: ''
-        hp: ''
-        attackDamage: ''
+        hp: 10 * (@item.level - 3)
+        attackDamage: '@item.level'
         saveDamage: ''
         healing: ''
       match:

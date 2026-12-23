@@ -246,7 +246,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +7, reach 5 ft. Hit: 10 (1d12 + 4)</p>'
+      value: '<p>Melee Attack Roll: +7, reach 5 ft. Hit: 10 (1d12 + 4) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Prone condition.</p>'
       chat: ''
     type:
       value: monster
@@ -292,7 +292,8 @@ items:
           - number: 1
             denomination: 12
             bonus: '4'
-            types: []
+            types:
+            - bludgeoning
             custom:
               enabled: false
               formula: ''
@@ -323,89 +324,6 @@ items:
     requirements: ''
     identifier: bash
   _key: '!actors.items!TtyR3lc0imbnF6tP.P0F7cp6ggPcVTgVg'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: VLMcUz20ahoim6dZ
-  name: Bludgeoning damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>If the target is a Medium or smaller creature, it has the Prone condition.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      7BPcj5h2EPfbuQJx:
-        _id: 7BPcj5h2EPfbuQJx
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: bludgeoning-damage
-  _key: '!actors.items!TtyR3lc0imbnF6tP.VLMcUz20ahoim6dZ'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -678,8 +596,32 @@ items:
             calculation: ''
             formula: '15'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 4
+            denomination: 6
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+          - number: 4
+            denomination: 6
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: antipersonnel
@@ -703,7 +645,7 @@ items:
   system:
     description:
       value: '<p>The devastator targets a Gargantuan creature or object, or any Starship, and makes the following. Ranged Attack Roll: +7, range 1 mile. Hit: 23 (3d12 + 4) Lightning damage plus 19 (3d12)
-        Force damage. Miss: 10 (3d6)</p>'
+        Force damage. Miss: 10 (3d6) Lightning damage. Hit or Miss: The damage is doubled against objects and structures that aren''t Starships.</p>'
       chat: ''
     type:
       value: monster
@@ -793,89 +735,6 @@ items:
     requirements: ''
     identifier: antivehicle
   _key: '!actors.items!TtyR3lc0imbnF6tP.lJQqnhKpPsryv2JQ'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: Vr6lYSnBzchySQ4H
-  name: Lightning damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Hit or Miss: The damage is doubled against objects and structures that aren''t Starships.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      xSnWLXhcO6EGJCHm:
-        _id: xSnWLXhcO6EGJCHm
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: lightning-damage
-  _key: '!actors.items!TtyR3lc0imbnF6tP.Vr6lYSnBzchySQ4H'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

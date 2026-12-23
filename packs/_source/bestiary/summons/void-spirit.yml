@@ -171,7 +171,8 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: Bonus equals your spell attack modifier, reach 5 ft. The attack has</p>'
+      value: '<p>Melee Attack Roll: Bonus equals your spell attack modifier, reach 5 ft. The attack has Advantage against a target with the Frightened condition. Hit: 1d8 + 3 + the spell’s level Piercing
+        damage, and the target has the Frightened condition until the start of the spirit’s next turn.</p>'
       chat: ''
     type:
       value: monster
@@ -187,7 +188,7 @@ items:
     activities:
       epoUFXOwei5GKIVl:
         _id: epoUFXOwei5GKIVl
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -207,10 +208,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -218,8 +215,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -227,98 +224,42 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 8
+            bonus: '3'
+            types:
+            - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: barbed-tail
   _key: '!actors.items!fYREdbaGxWGVwFmc.j4Oh8VNbWrZ6k39l'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: IX2RDeQuFylw30Tj
-  name: Advantage against a target with the Frightened condition
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Hit: 1d8 + 3 + the spell’s level Piercing damage, and the target has the Frightened condition until the start of the spirit’s next turn.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      jG3NbfG1h7GhXfyf:
-        _id: jG3NbfG1h7GhXfyf
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: advantage-against-a-target-with-the-frightened-condition
-  _key: '!actors.items!fYREdbaGxWGVwFmc.IX2RDeQuFylw30Tj'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -353,7 +294,7 @@ items:
     activities:
       j2w2ZehursBLA1FS:
         _id: j2w2ZehursBLA1FS
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -373,10 +314,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -384,8 +321,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -393,11 +330,38 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 8
+            bonus: '3'
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: consuming-maw
@@ -437,7 +401,7 @@ items:
     activities:
       lMVvxCLM7F0FY44O:
         _id: lMVvxCLM7F0FY44O
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -457,10 +421,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -468,8 +428,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -477,11 +437,38 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 6
+            bonus: '3'
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '15'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: vision-of-the-void

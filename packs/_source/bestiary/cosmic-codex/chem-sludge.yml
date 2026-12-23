@@ -430,7 +430,19 @@ items:
             formula: '12'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 3
+            denomination: 6
+            bonus: ''
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: corrosive-spew

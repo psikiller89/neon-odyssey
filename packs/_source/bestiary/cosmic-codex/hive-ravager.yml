@@ -615,8 +615,20 @@ items:
             calculation: ''
             formula: '13'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 3
+            denomination: 12
+            bonus: ''
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: acid-spew

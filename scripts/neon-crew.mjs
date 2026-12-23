@@ -8,7 +8,7 @@ const unset = k => foundry.data.operators?.ForcedDeletion
 
 /* ---------- Crew stations ---------- */
 const STATION_ICON = { controls: "fa-dharmachakra", weapon: "fa-crosshairs", sensors: "fa-satellite-dish", shields: "fa-shield-halved",
-  communication: "fa-tower-broadcast", engineering: "fa-screwdriver-wrench", operations: "fa-sliders" };
+  communication: "fa-tower-broadcast", engineering: "fa-screwdriver-wrench", operations: "fa-sliders", intercept: "fa-satellite-dish" };
 const SYSTEM_ACTIONS = {
   communication: [["hail", "Hailing"], ["jam", "Jam Comms"], ["malware", "Malware Strike"]],
   engineering: [["repair", "Repair"], ["ion", "Remove Ion Exhaustion"]],
@@ -18,7 +18,7 @@ const SYSTEM_ACTIONS = {
 const ALL_SYSTEMS = ["communication", "engineering", "sensors", "shields"];
 // The pilot (Controls) can operate every system; an Operations station uses one of them.
 const KIND_SYSTEMS = { controls: ALL_SYSTEMS, operations: ALL_SYSTEMS, communication: ["communication"], engineering: ["engineering"],
-  sensors: ["sensors"], shields: ["shields"], weapon: [] };
+  sensors: ["sensors"], shields: ["shields"], intercept: ["communication", "sensors"], weapon: [] };
 const stationKey = s => s.name.slugify({ strict: true }) || "station";
 
 /** The ship's crew stations, from the compendium data, or guessed for ships made before v0.8.6. */

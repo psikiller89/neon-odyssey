@@ -425,8 +425,20 @@ items:
             calculation: ''
             formula: '16'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: star-bolt

@@ -95,14 +95,14 @@ system:
       ability: ''
 items:
 - _id: aVYnG6BWBGDI176A
-  name: Magic Resistance. The inquisitor has Advantage on saving throws against spells and other magical effects.
+  name: Magic Resistance
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p></p>
+      value: <p>The inquisitor has Advantage on saving throws against spells and other magical effects.</p>
       chat: ''
     type:
       value: monster
@@ -118,7 +118,7 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: magic-resistance-the-inquisitor-has-advantage-on-saving-throws-against-spells-and-other-magical-effects
+    identifier: magic-resistance
   _key: '!actors.items!GXqo10G7RfLEOKuZ.aVYnG6BWBGDI176A'
   _stats:
     coreVersion: '14.360'
@@ -400,8 +400,20 @@ items:
             calculation: ''
             formula: '16'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 8
+            denomination: 6
+            bonus: '20'
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: disintegration-beam
@@ -592,8 +604,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Trigger: The inquisitor gains the Blinded condition or a creature the inquisitor can see gains the Invisible condition. Response: The triggering condition ends. 77 Neon ODyssey Playtest
-        2 v0.2.0 avantris.com/neon-survey </p>'
+      value: '<p>Trigger: The inquisitor gains the Blinded condition or a creature the inquisitor can see gains the Invisible condition. Response: The triggering condition ends.</p>'
       chat: ''
     type:
       value: monster

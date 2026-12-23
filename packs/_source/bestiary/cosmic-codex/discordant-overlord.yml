@@ -989,8 +989,20 @@ items:
             calculation: ''
             formula: '18'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 5
+            denomination: 8
+            bonus: ''
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: siphon-emotions
@@ -1347,7 +1359,7 @@ items:
   system:
     description:
       value: '<p>Wisdom Saving Throw: DC 18, one creature the overlord can see within 60 feet. Failure: The target has the Incapacitated condition until the end of its next turn. Failure by 5 or More: The
-        target instead has the</p>'
+        target instead has the Stunned condition. Failure or Success: The overlord can’t take this action again until the start of its next turn.</p>'
       chat: ''
     type:
       value: monster
@@ -1416,89 +1428,6 @@ items:
     requirements: ''
     identifier: overwhelm-emotions
   _key: '!actors.items!sHl2RgMMUB4RjNuw.3LoE7F7dxYKVtKGV'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: wyvt0P3Mj515BeJe
-  name: Stunned condition
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure or Success: The overlord can’t take this action again until the start of its next turn. </p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: legendary
-      value: null
-      condition: ''
-    activities:
-      5ddMi4HFKzFCjD30:
-        _id: 5ddMi4HFKzFCjD30
-        type: utility
-        name: ''
-        activation:
-          type: legendary
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: stunned-condition
-  _key: '!actors.items!sHl2RgMMUB4RjNuw.wyvt0P3Mj515BeJe'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

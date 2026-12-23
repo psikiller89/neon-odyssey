@@ -1,0 +1,293 @@
+_id: H07eeCXjr4NQtGRL
+name: Construct Companion
+type: npc
+img: icons/svg/mystery-man.svg
+folder: zffxSCFFcVJK6PwY
+system:
+  abilities:
+    str:
+      value: 4
+      proficient: 0
+    dex:
+      value: 15
+      proficient: 0
+    con:
+      value: 12
+      proficient: 0
+    int:
+      value: 10
+      proficient: 0
+    wis:
+      value: 10
+      proficient: 0
+    cha:
+      value: 7
+      proficient: 0
+  attributes:
+    ac:
+      flat: 13
+      calc: natural
+    hp:
+      value: 5
+      max: 5
+      formula: ''
+      temp: null
+      tempmax: null
+    movement:
+      walk: '20'
+      fly: '30'
+      units: ft
+      hover: false
+    senses:
+      units: ft
+      special: ''
+      ranges:
+        darkvision: 60
+        blindsight: null
+        tremorsense: null
+        truesight: null
+  details:
+    cr: 0
+    type:
+      value: construct
+      subtype: ''
+      custom: ''
+    alignment: Neutral
+    biography:
+      value: <p>Summoned by the Construct Companion spell. HP 5 + 5 per spell level; it has a number of Hit Dice (d4s) equal to the spell’s level.</p>
+      public: ''
+    source:
+      custom: ''
+      book: 'Neon Odyssey: Outrunner’s Handbook'
+      page: ''
+      license: ''
+      rules: '2024'
+      revision: 1
+  traits:
+    size: tiny
+    dr:
+      value: []
+    di:
+      value:
+      - poison
+    ci:
+      value:
+      - exhaustion
+      - poisoned
+    languages:
+      value: []
+      custom: Telepathy 1 mile (works only with you)
+  skills: {}
+items:
+- _id: smP7MOs5nf0DSWWb
+  name: Creator Bond
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>Add the spell’s level to any ability check or saving throw the companion makes.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: creator-bond
+  _key: '!actors.items!H07eeCXjr4NQtGRL.smP7MOs5nf0DSWWb'
+  _stats: &id001
+    coreVersion: '14.360'
+    systemId: dnd5e
+    systemVersion: 6.0.6
+    createdTime: null
+    modifiedTime: null
+    lastModifiedBy: null
+    duplicateSource: null
+    exportSource: null
+    compendiumSource: null
+- _id: 4D2kyMpUI7tZla1B
+  name: Evasion
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: <p>If the companion is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the companion takes no damage if it succeeds on the save and only half
+        damage if it fails. It can’t use this trait if it has the Incapacitated condition.</p>
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: ''
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: evasion
+  _key: '!actors.items!H07eeCXjr4NQtGRL.4D2kyMpUI7tZla1B'
+  _stats: *id001
+- _id: I9xdkP5QXxVjWjOX
+  name: Arc Jolt
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Melee or Ranged Attack Roll: Bonus equals your spell attack modifier, reach 5 ft. or range 30 ft. Hit: 1d8 + 2 plus the spell’s level Lightning damage.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: action
+      value: null
+      condition: ''
+    activities:
+      DIL5xfVOiwEDUOsb:
+        _id: DIL5xfVOiwEDUOsb
+        type: attack
+        name: ''
+        activation:
+          type: action
+          value: null
+          condition: ''
+          override: false
+        consumption:
+          targets: []
+          scaling:
+            allowed: false
+            max: ''
+          spellSlot: true
+        description:
+          chatFlavor: ''
+        duration:
+          units: inst
+          concentration: false
+          override: false
+        effects: []
+        target:
+          template:
+            contiguous: false
+            units: ft
+            type: ''
+          affects:
+            choice: false
+            count: '1'
+            type: creature
+          prompt: true
+          override: false
+        uses:
+          spent: 0
+          recovery: []
+          max: ''
+        sort: 0
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 8
+            bonus: '2'
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
+    properties: []
+    requirements: ''
+    identifier: arc-jolt
+  _key: '!actors.items!H07eeCXjr4NQtGRL.I9xdkP5QXxVjWjOX'
+  _stats: *id001
+- _id: pqTuU5RDkoYYlXB2
+  name: Channel Magic
+  type: feat
+  img: icons/svg/upgrade.svg
+  effects: []
+  sort: 0
+  system:
+    description:
+      value: '<p>Trigger: You cast a spell that has a range of touch while the companion is within 120 feet of you. Response: The companion delivers the spell through its touch.</p>'
+      chat: ''
+    type:
+      value: monster
+      subtype: ''
+    uses:
+      max: ''
+      spent: 0
+      recovery: []
+    activation:
+      type: reaction
+      value: null
+      condition: ''
+    activities: {}
+    properties: []
+    requirements: ''
+    identifier: channel-magic
+  _key: '!actors.items!H07eeCXjr4NQtGRL.pqTuU5RDkoYYlXB2'
+  _stats: *id001
+effects: []
+sort: 0
+prototypeToken:
+  name: Construct Companion
+  texture:
+    src: icons/svg/mystery-man.svg
+  width: 0.5
+  height: 0.5
+  disposition: 1
+  actorLink: false
+_stats:
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 6.0.6
+  createdTime: null
+  modifiedTime: null
+  lastModifiedBy: null
+  duplicateSource: null
+  exportSource: null
+  compendiumSource: null
+flags: {}
+ownership:
+  default: 0
+_key: '!actors!H07eeCXjr4NQtGRL'

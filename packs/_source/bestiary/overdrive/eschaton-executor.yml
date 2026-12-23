@@ -554,8 +554,20 @@ items:
             calculation: ''
             formula: '22'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 8
+            denomination: 6
+            bonus: ''
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: extinction-burst
@@ -915,7 +927,7 @@ items:
   system:
     description:
       value: '<p>Strength Saving Throw: DC 22, each creature in a 100-foot Emanation originating from the executor. Failure: The target is pushed or pulled (executor’s choice) up to 50 feet toward or away
-        from the executor. 74 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+        from the executor.</p>'
       chat: ''
     type:
       value: monster

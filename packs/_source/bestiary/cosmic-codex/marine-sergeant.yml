@@ -451,8 +451,20 @@ items:
             calculation: ''
             formula: '15'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 4
+            denomination: 8
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: grenade

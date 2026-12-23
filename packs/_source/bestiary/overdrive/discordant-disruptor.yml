@@ -326,7 +326,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +10, reach 15 ft. Hit: 15 (2d8 + 6)</p>'
+      value: '<p>Melee Attack Roll: +10, reach 15 ft. Hit: 15 (2d8 + 6) Bludgeoning damage. If the target is a Large or smaller creature, the target has the Prone condition.</p>'
       chat: ''
     type:
       value: monster
@@ -372,7 +372,8 @@ items:
           - number: 2
             denomination: 8
             bonus: '6'
-            types: []
+            types:
+            - bludgeoning
             custom:
               enabled: false
               formula: ''
@@ -403,89 +404,6 @@ items:
     requirements: ''
     identifier: stomp
   _key: '!actors.items!eHfi2WbzSl1HD7Cs.cUofrge2ougbhpKH'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: gsBqI1IKepJ5TR44
-  name: Bludgeoning damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>If the target is a Large or smaller creature, the target has the Prone condition.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      6i0PHQX38y9AWQ6Q:
-        _id: 6i0PHQX38y9AWQ6Q
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: bludgeoning-damage
-  _key: '!actors.items!eHfi2WbzSl1HD7Cs.gsBqI1IKepJ5TR44'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -575,8 +493,20 @@ items:
             calculation: ''
             formula: '17'
         damage:
-          onSave: half
-          parts: []
+          onSave: none
+          parts:
+          - number: 10
+            denomination: 8
+            bonus: ''
+            types:
+            - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: destructo-beam
@@ -939,7 +869,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Dexterity Saving Throw: DC 18, one creature within 15 feet that has the Prone condition. Failure: 7 (2d6) Bludgeoning damage plus 7 (2d6)</p>'
+      value: '<p>Dexterity Saving Throw: DC 18, one creature within 15 feet that has the Prone condition. Failure: 7 (2d6) Bludgeoning damage plus 7 (2d6) Psychic damage. Success: Half damage.</p>'
       chat: ''
     type:
       value: monster
@@ -1002,95 +932,36 @@ items:
             calculation: ''
             formula: '18'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+            - bludgeoning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: the-trample-dance
   _key: '!actors.items!eHfi2WbzSl1HD7Cs.C4LDyjgK7w1ofbrS'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: XypinTRXdythy28q
-  name: Psychic damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Success: Half damage.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: bonus
-      value: null
-      condition: ''
-    activities:
-      P5icLZmdnhmWV2XF:
-        _id: P5icLZmdnhmWV2XF
-        type: utility
-        name: ''
-        activation:
-          type: bonus
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: psychic-damage
-  _key: '!actors.items!eHfi2WbzSl1HD7Cs.XypinTRXdythy28q'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -1109,7 +980,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Trigger: The disruptor takes damage. Response: The disruptor gains Resistance to the triggering damage. 70 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+      value: '<p>Trigger: The disruptor takes damage. Response: The disruptor gains Resistance to the triggering damage.</p>'
       chat: ''
     type:
       value: monster

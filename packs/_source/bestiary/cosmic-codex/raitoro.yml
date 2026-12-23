@@ -491,8 +491,20 @@ items:
             calculation: ''
             formula: '19'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 9
+            denomination: 8
+            bonus: ''
+            types:
+            - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: drumming-thunder
@@ -517,7 +529,7 @@ items:
     description:
       value: <p>Rain fills a 15-foot Emanation originating from the raitoro, rendering that area Lightly Obscured. This effect lasts while the raitoro maintains Concentration on it, up to 10 minutes. Any
         creature other than the raitoro that enters the area for the first time on a turn or starts its turn there takes 5 (1d10) Lightning damage and has its Speed reduced by 10 feet until the start of
-        its next turn. A creature takes this damage only once per turn. 54 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+        its next turn. A creature takes this damage only once per turn.</p>
       chat: ''
     type:
       value: monster

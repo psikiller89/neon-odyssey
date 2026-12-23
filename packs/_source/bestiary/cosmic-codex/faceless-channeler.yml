@@ -378,8 +378,33 @@ items:
             calculation: ''
             formula: '17'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - necrotic
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: channel-lightning
@@ -486,7 +511,8 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The faceless shifts from Somber State to</p>
+      value: <p>The faceless shifts from Somber State to Vital State or vice versa. When it changes states, each creature in a 10-foot Emanation originating from the faceless is subjected to one of the
+        following effects, determined by the state it changed to:</p>
       chat: ''
     type:
       value: monster
@@ -551,89 +577,6 @@ items:
     requirements: ''
     identifier: balance-shift
   _key: '!actors.items!LTSO9rbUAw8XtxaG.xottMDaSuhsnOvE1'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: 148kgKqGkvjQFGUV
-  name: Vital State or vice versa
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>When it changes states, each creature in a 10-foot Emanation originating from the faceless is subjected to one of the following effects, determined by the state it changed to:</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: bonus
-      value: null
-      condition: ''
-    activities:
-      aaccj1m3bWlKLlk6:
-        _id: aaccj1m3bWlKLlk6
-        type: utility
-        name: ''
-        activation:
-          type: bonus
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: vital-state-or-vice-versa
-  _key: '!actors.items!LTSO9rbUAw8XtxaG.148kgKqGkvjQFGUV'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -827,7 +770,7 @@ items:
   system:
     description:
       value: '<p>Trigger: The faceless or one of its allies it can see within 30 feet is hit by an attack roll while the faceless is holding a weapon. Response: The faceless adds 4 to its AC against that
-        attack, possibly causing it to miss. 34 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+        attack, possibly causing it to miss.</p>'
       chat: ''
     type:
       value: monster

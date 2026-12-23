@@ -54,9 +54,9 @@ system:
       custom: ''
     alignment: Neutral Good
     biography:
-      value: "<p>STARRY GUIDE</p><p>Wishing Star Turned Ally</p><p>Habitat: Any, Planar (Agathos); Treasure: None</p><p>Starry guides are clusters of star stuff that coalesce along the \nedges of Agathos\
-        \ and are given life by the realm’s divine power.</p><p>They then descend to the mortal worlds, serving as a guiding \npresence to those who wish upon these falling stars. The shape \nthat these\
-        \ little Celestials take can vary, including motes of light, \nanimal-shaped constellations, and stars with faces.</p>"
+      value: "<p>STARRY GUIDE</p><p>Wishing Star Turned Ally</p><p>Habitat: Planar (Agathos); Treasure: None</p><p>Starry guides are clusters of star stuff that coalesce along the \nedges of Agathos and\
+        \ are given life by the realm’s divine power.</p><p>They then descend to the mortal worlds, serving as a guiding \npresence to those who wish upon these falling stars. The shape \nthat these little\
+        \ Celestials take can vary, including motes of light, \nanimal-shaped constellations, and stars with faces.</p>"
       public: ''
     source:
       custom: ''
@@ -462,7 +462,19 @@ items:
             formula: '13'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 1
+            denomination: 6
+            bonus: ''
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: radiant-burst

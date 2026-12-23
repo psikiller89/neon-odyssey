@@ -410,7 +410,8 @@ items:
   sort: 0
   system:
     description:
-      value: <p>Wisdom Saving Throw:</p>
+      value: '<p>Wisdom Saving Throw: DC 15. Failure: 16 (3d10) Necrotic damage, and the dissonant regains Hit Points equal to half the damage taken. If the target is Bloodied after this damage, it has
+        the Charmed condition while marked. It repeats the save when it takes damage, ending the condition on a success.</p>'
       chat: ''
     type:
       value: monster
@@ -474,177 +475,23 @@ items:
             formula: ''
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: blood-command
   _key: '!actors.items!tNYLrAxc7Y15B20U.cAa0LRjcQ4lp8VDz'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: yqx2YTYYBURY0sUX
-  name: DC 15
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure: 16 (3d10) Necrotic damage, and the dissonant regains Hit Points equal to half the damage taken. If the target is Bloodied after this damage, it has the</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: bonus
-      value: null
-      condition: ''
-    activities:
-      Cm66F1voqhU42OVQ:
-        _id: Cm66F1voqhU42OVQ
-        type: utility
-        name: ''
-        activation:
-          type: bonus
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: dc-15
-  _key: '!actors.items!tNYLrAxc7Y15B20U.yqx2YTYYBURY0sUX'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: vmmNYrjkUY8ffZkV
-  name: Charmed condition while marked
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>It repeats the save when it takes damage, ending the condition on a success.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: bonus
-      value: null
-      condition: ''
-    activities:
-      q0UfKPaMwhl1JgCK:
-        _id: q0UfKPaMwhl1JgCK
-        type: utility
-        name: ''
-        activation:
-          type: bonus
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: charmed-condition-while-marked
-  _key: '!actors.items!tNYLrAxc7Y15B20U.vmmNYrjkUY8ffZkV'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -663,7 +510,8 @@ items:
   sort: 0
   system:
     description:
-      value: <p>Constitution Saving Throw:</p>
+      value: '<p>Constitution Saving Throw: DC 15. Failure: 16 (3d10) Acid damage. Once on each of its turns while marked, the target must either take a Reaction to make a melee attack against one of its
+        allies within its reach or waste a Reaction and take 11 (2d10) Psychic damage (target’s choice).</p>'
       chat: ''
     type:
       value: monster
@@ -727,104 +575,35 @@ items:
             formula: ''
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+          - number: 2
+            denomination: 10
+            bonus: ''
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: aggression-toxin
   _key: '!actors.items!tNYLrAxc7Y15B20U.RR6ghleg6aSxdKBd'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: 2RHUxtT2ONcOXAWl
-  name: DC 15
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure: 16 (3d10) Acid damage. Once on each of its turns while marked, the target must either take a Reaction to make a melee attack against one of its allies within its reach or waste
-        a Reaction and take 11 (2d10) Psychic damage (target’s choice).</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: bonus
-      value: null
-      condition: ''
-    activities:
-      MkagCe2aRdQogJHv:
-        _id: MkagCe2aRdQogJHv
-        type: attack
-        name: ''
-        activation:
-          type: bonus
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        attack:
-          ability: ''
-          bonus: ''
-          critical:
-            threshold: null
-          flat: false
-          type:
-            value: melee
-            classification: weapon
-        damage:
-          critical:
-            bonus: ''
-          includeBase: true
-          parts: []
-    properties: []
-    requirements: ''
-    identifier: dc-15
-  _key: '!actors.items!tNYLrAxc7Y15B20U.2RHUxtT2ONcOXAWl'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -843,7 +622,8 @@ items:
   sort: 0
   system:
     description:
-      value: <p>Constitution Saving Throw:</p>
+      value: '<p>Constitution Saving Throw: DC 15. Failure: 11 (2d10) Lightning damage. While marked, gruesome machine parts replace the target’s flesh. Its Speed is halved and it takes 11 (2d10) Slashing
+        damage at the start of each of its turns. It repeats the save at the end of each of its turns, ending the transformation on a success.</p>'
       chat: ''
     type:
       value: monster
@@ -907,95 +687,35 @@ items:
             formula: ''
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 2
+            denomination: 10
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+          - number: 2
+            denomination: 10
+            bonus: ''
+            types:
+            - slashing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: cybersurgery-curse
   _key: '!actors.items!tNYLrAxc7Y15B20U.4dwHwxjLcqbscvHq'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: WinxcW1icbypy04q
-  name: DC 15
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure: 11 (2d10) Lightning damage. While marked, gruesome machine parts replace the target’s flesh. Its Speed is halved and it takes 11 (2d10) Slashing damage at the start of each of
-        its turns. It repeats the save at the end of each of its turns, ending the transformation on a success.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: bonus
-      value: null
-      condition: ''
-    activities:
-      srAK0h8odgMQJl8f:
-        _id: srAK0h8odgMQJl8f
-        type: utility
-        name: ''
-        activation:
-          type: bonus
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: dc-15
-  _key: '!actors.items!tNYLrAxc7Y15B20U.WinxcW1icbypy04q'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -1080,7 +800,19 @@ items:
             formula: '15'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 5
+            denomination: 10
+            bonus: ''
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: parade-of-fools

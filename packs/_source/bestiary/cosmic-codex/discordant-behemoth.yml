@@ -161,14 +161,14 @@ items:
     exportSource: null
     compendiumSource: null
 - _id: tir25tcL980XT53F
-  name: Legendary Resistance. If the behemoth fails a saving throw, it can choose to succeed instead.
+  name: Legendary Resistance
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p></p>
+      value: <p>If the behemoth fails a saving throw, it can choose to succeed instead.</p>
       chat: ''
     type:
       value: monster
@@ -186,7 +186,7 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: legendary-resistance-if-the-behemoth-fails-a-saving-throw-it-can-choose-to-succeed-instead
+    identifier: legendary-resistance
   _key: '!actors.items!eExFJssKHL896X3h.tir25tcL980XT53F'
   _stats:
     coreVersion: '14.360'
@@ -199,14 +199,14 @@ items:
     exportSource: null
     compendiumSource: null
 - _id: VCtKlUKc4pi6rnuX
-  name: Magic Resistance. The behemoth has Advantage on saving throws against spells and other magical effects.
+  name: Magic Resistance
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p></p>
+      value: <p>The behemoth has Advantage on saving throws against spells and other magical effects.</p>
       chat: ''
     type:
       value: monster
@@ -222,7 +222,7 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: magic-resistance-the-behemoth-has-advantage-on-saving-throws-against-spells-and-other-magical-effects
+    identifier: magic-resistance
   _key: '!actors.items!eExFJssKHL896X3h.VCtKlUKc4pi6rnuX'
   _stats:
     coreVersion: '14.360'
@@ -361,7 +361,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +11, reach 15 ft. Hit: 22 (3d10 + 6)</p>'
+      value: '<p>Melee Attack Roll: +11, reach 15 ft. Hit: 22 (3d10 + 6) Force damage. If the target is Huge or smaller, it has the Prone condition.</p>'
       chat: ''
     type:
       value: monster
@@ -407,7 +407,8 @@ items:
           - number: 3
             denomination: 10
             bonus: '6'
-            types: []
+            types:
+            - force
             custom:
               enabled: false
               formula: ''
@@ -438,89 +439,6 @@ items:
     requirements: ''
     identifier: ravage
   _key: '!actors.items!eExFJssKHL896X3h.DgIb6ASYcbsuw2JU'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: gW74xbMlVNiNBNbW
-  name: Force damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>If the target is Huge or smaller, it has the Prone condition.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      JTJmUT5dol3cippQ:
-        _id: JTJmUT5dol3cippQ
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: force-damage
-  _key: '!actors.items!eExFJssKHL896X3h.gW74xbMlVNiNBNbW'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -610,8 +528,32 @@ items:
             calculation: ''
             formula: '19'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 3
+            denomination: 6
+            bonus: '6'
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+          - number: 2
+            denomination: 8
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: lightning-ram
@@ -989,7 +931,7 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The behemoth moves up to half its Speed, and it makes one Ravage attack. 26 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+      value: <p>The behemoth moves up to half its Speed, and it makes one Ravage attack.</p>
       chat: ''
     type:
       value: monster

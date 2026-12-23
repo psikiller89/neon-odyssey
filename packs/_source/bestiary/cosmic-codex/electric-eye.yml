@@ -383,7 +383,19 @@ items:
             formula: '14'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 4
+            denomination: 6
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: electrocute
@@ -471,7 +483,19 @@ items:
             formula: '14'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: junk-data-stream
@@ -495,7 +519,7 @@ items:
   system:
     description:
       value: '<p>Trigger: A creature ends its turn and had moved out of the eye’s reach during that turn Response: The eye moves up to its Speed, ending within reach of the triggering creature if possible.
-        This movement doesn’t provoke Opportunity Attacks. 31 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+        This movement doesn’t provoke Opportunity Attacks.</p>'
       chat: ''
     type:
       value: monster

@@ -381,8 +381,20 @@ items:
             calculation: ''
             formula: '18'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 8
+            denomination: 8
+            bonus: ''
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: revelation

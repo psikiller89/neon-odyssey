@@ -12,8 +12,8 @@ system:
       value: 14
       proficient: 0
     con:
-      value: 12
-      proficient: 1
+      value: 14
+      proficient: 0
     int:
       value: 6
       proficient: 0
@@ -92,7 +92,8 @@ items:
   sort: 0
   system:
     description:
-      value: <p>Allies of the sprigling’s choice (excluding itself) in a 10-foot Emanation originating from it have Advantage on saving throws to avoid or end the</p>
+      value: <p>Allies of the sprigling’s choice (excluding itself) in a 10-foot Emanation originating from it have Advantage on saving throws to avoid or end the Charmed or Frightened condition. It can’t
+        use this trait if it has the Incapacitated condition.</p>
       chat: ''
     type:
       value: monster
@@ -110,42 +111,6 @@ items:
     requirements: ''
     identifier: soothing-pollen
   _key: '!actors.items!Xbfp57MnIkFXI4D7.txjRnsagh4dCbVNn'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: JY35clb0XyVGLGQc
-  name: Charmed or Frightened condition
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>It can’t use this trait if it has the Incapacitated condition.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: ''
-      value: null
-      condition: ''
-    activities: {}
-    properties: []
-    requirements: ''
-    identifier: charmed-or-frightened-condition
-  _key: '!actors.items!Xbfp57MnIkFXI4D7.JY35clb0XyVGLGQc'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -247,7 +212,8 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +4, reach 15 ft. Hit: 4 (1d4 + 2)</p>'
+      value: '<p>Melee Attack Roll: +4, reach 15 ft. Hit: 4 (1d4 + 2) Bludgeoning damage. If the target is Medium or smaller, it has the Grappled condition (escape DC 10). Until the grapple ends, the target
+        has the Restrained condition. If the sprigling already has another creature Grappled, the target has the Prone condition instead.</p>'
       chat: ''
     type:
       value: monster
@@ -293,7 +259,8 @@ items:
           - number: 1
             denomination: 4
             bonus: '2'
-            types: []
+            types:
+            - bludgeoning
             custom:
               enabled: false
               formula: ''
@@ -334,90 +301,6 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: ie9TeIqvk415vXsi
-  name: Bludgeoning damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>If the target is Medium or smaller, it has the Grappled condition (escape DC 10). Until the grapple ends, the target has the Restrained condition. If the sprigling already has another creature
-        Grappled, the target has the Prone condition instead.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      TA0KTofpXmCvrCXh:
-        _id: TA0KTofpXmCvrCXh
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: bludgeoning-damage
-  _key: '!actors.items!Xbfp57MnIkFXI4D7.ie9TeIqvk415vXsi'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
 - _id: 66OP74V2HNyF8Gg0
   name: Pollen Bloom
   type: feat
@@ -427,7 +310,7 @@ items:
   system:
     description:
       value: <p>One creature the sprigling can see within 30 feet of it is coated in a rejuvenating pollen. While covered in pollen, the target regains 1 Hit Point at the start of each of its turns. This
-        effect lasts while the sprigling maintains Concentration on it and remains within 60 feet of the target, up to 1 minute. 253 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+        effect lasts while the sprigling maintains Concentration on it and remains within 60 feet of the target, up to 1 minute.</p>
       chat: ''
     type:
       value: monster

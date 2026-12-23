@@ -207,7 +207,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +7, reach 5 ft. Hit: 7 (1d6 + 4)</p>'
+      value: '<p>Melee Attack Roll: +7, reach 5 ft. Hit: 7 (1d6 + 4) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition.</p>'
       chat: ''
     type:
       value: monster
@@ -253,7 +253,8 @@ items:
           - number: 1
             denomination: 6
             bonus: '4'
-            types: []
+            types:
+            - bludgeoning
             custom:
               enabled: false
               formula: ''
@@ -284,89 +285,6 @@ items:
     requirements: ''
     identifier: slam
   _key: '!actors.items!GSOIciSb2t8XEHS4.4r1YWUYNAUtZGaFo'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: U2nRVRZLwEuCbYmB
-  name: Bludgeoning damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>If the target is a Large or smaller creature, it has the Prone condition.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      SpmL8neIyZRQjERk:
-        _id: SpmL8neIyZRQjERk
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: bludgeoning-damage
-  _key: '!actors.items!GSOIciSb2t8XEHS4.U2nRVRZLwEuCbYmB'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -482,7 +400,8 @@ items:
   system:
     description:
       value: '<p>The heavy lays down a hail of laser fire in a 10-foot Cube centered on a point within 80 feet until the start of its next turn. Each creature in the Cube when it appears is subjected to
-        the following effect. Dexterity Saving Throw: DC 15. Failure: 13 (2d8 + 4)</p>'
+        the following effect. Dexterity Saving Throw: DC 15. Failure: 13 (2d8 + 4) Radiant damage. Success: Half damage. While the Cube persists, the area is Difficult Terrain, and a creature in the area
+        has Disadvantage on attack rolls. When a creature moves into, out of, or within the area, it takes 4 (1d8) Radiant damage for every 5 feet it travels. Battle Bot Devastator</p>'
       chat: ''
     type:
       value: monster
@@ -557,96 +476,24 @@ items:
             calculation: ''
             formula: '15'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 2
+            denomination: 8
+            bonus: '4'
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: suppressing-fire
   _key: '!actors.items!GSOIciSb2t8XEHS4.omm9qsQFn3bQl1jT'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: KXsxUbSYUHsakdfZ
-  name: Radiant damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Success: Half damage. While the Cube persists, the area is Difficult Terrain, and a creature in the area has Disadvantage on attack rolls. When a creature moves into, out of, or within
-        the area, it takes 4 (1d8) Radiant damage for every 5 feet it travels. Battle Bot Devastator</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      d1lwWrZTNpSFezpa:
-        _id: d1lwWrZTNpSFezpa
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: radiant-damage
-  _key: '!actors.items!GSOIciSb2t8XEHS4.KXsxUbSYUHsakdfZ'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

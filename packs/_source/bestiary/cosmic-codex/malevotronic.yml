@@ -203,7 +203,7 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The malevotronic makes two</p>
+      value: <p>The malevotronic makes two Animatronic Grasp attacks. It can replace one of these attacks with a Crushing Bite attack.</p>
       chat: ''
     type:
       value: monster
@@ -278,89 +278,6 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: GqV8LpOs93K9JpQH
-  name: Animatronic Grasp attacks
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>It can replace one of these attacks with a Crushing Bite attack.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      HTnLz78ChFxd5XY9:
-        _id: HTnLz78ChFxd5XY9
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: animatronic-grasp-attacks
-  _key: '!actors.items!DGT0LrZsvvpYyEGe.GqV8LpOs93K9JpQH'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
 - _id: ogRLgTc6p9RSN2WQ
   name: Animatronic Grasp
   type: feat
@@ -369,7 +286,8 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee or Ranged Attack Roll: +7, reach 5 ft or range 30 ft. Hit: 17 (3d8 + 4)</p>'
+      value: '<p>Melee or Ranged Attack Roll: +7, reach 5 ft or range 30 ft. Hit: 17 (3d8 + 4) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC
+        14) from one of two arms, and it has the Restrained condition until the grapple ends.</p>'
       chat: ''
     type:
       value: monster
@@ -415,7 +333,8 @@ items:
           - number: 3
             denomination: 8
             bonus: '4'
-            types: []
+            types:
+            - bludgeoning
             custom:
               enabled: false
               formula: ''
@@ -446,89 +365,6 @@ items:
     requirements: ''
     identifier: animatronic-grasp
   _key: '!actors.items!DGT0LrZsvvpYyEGe.ogRLgTc6p9RSN2WQ'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: VkHfxKrCxZsj42hA
-  name: Bludgeoning damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from one of two arms, and it has the Restrained condition until the grapple ends.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      KIFgXb4ZwXhaZxTP:
-        _id: KIFgXb4ZwXhaZxTP
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: bludgeoning-damage
-  _key: '!actors.items!DGT0LrZsvvpYyEGe.VkHfxKrCxZsj42hA'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

@@ -639,8 +639,20 @@ items:
             calculation: ''
             formula: '20'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 6
+            denomination: 6
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: living-bomb
@@ -1062,7 +1074,19 @@ items:
             formula: '19'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 2
+            denomination: 8
+            bonus: '5'
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: percussive-strikes

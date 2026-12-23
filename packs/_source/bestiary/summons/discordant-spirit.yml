@@ -30,7 +30,7 @@ system:
     hp:
       value: 50
       max: 50
-      formula: Entropy and Instinct only
+      formula: ''
       temp: null
       tempmax: null
     movement:
@@ -294,7 +294,7 @@ items:
     activities:
       cUbCBiximF96uodc:
         _id: cUbCBiximF96uodc
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -314,10 +314,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -325,8 +321,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -334,11 +330,38 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '3'
+            types:
+            - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: corrosive-claw
@@ -378,7 +401,7 @@ items:
     activities:
       EgMUi8fTEPyIW0gQ:
         _id: EgMUi8fTEPyIW0gQ
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -398,10 +421,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -409,8 +428,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -418,11 +437,38 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '3'
+            types:
+            - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: drain-life
@@ -462,7 +508,7 @@ items:
     activities:
       FW2hVEesLzKPuDy2:
         _id: FW2hVEesLzKPuDy2
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -482,10 +528,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -493,8 +535,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -502,11 +544,38 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '3'
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: juggling-knife
@@ -545,7 +614,7 @@ items:
     activities:
       ivuLynhpQwU6E8IQ:
         _id: ivuLynhpQwU6E8IQ
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -565,10 +634,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -576,8 +641,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -585,11 +650,38 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: ranged
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 2
+            denomination: 6
+            bonus: '3'
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '150'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: plasma-rifle

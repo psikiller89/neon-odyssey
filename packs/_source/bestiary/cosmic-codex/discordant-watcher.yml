@@ -170,14 +170,14 @@ items:
     exportSource: null
     compendiumSource: null
 - _id: dII1WgR4i6JCMU5f
-  name: Magic Resistance. The watcher has Advantage on saving throws against spells and other magical effects.
+  name: Magic Resistance
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p></p>
+      value: <p>The watcher has Advantage on saving throws against spells and other magical effects.</p>
       chat: ''
     type:
       value: monster
@@ -193,7 +193,7 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: magic-resistance-the-watcher-has-advantage-on-saving-throws-against-spells-and-other-magical-effects
+    identifier: magic-resistance
   _key: '!actors.items!38kUCC1UloTj3dMS.dII1WgR4i6JCMU5f'
   _stats:
     coreVersion: '14.360'
@@ -571,7 +571,7 @@ items:
   sort: 0
   system:
     description:
-      value: <p>29 (7d6 + 5) Acid damage. Objects and structures take double damage. 28 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+      value: <p>29 (7d6 + 5) Acid damage. Objects and structures take double damage.</p>
       chat: ''
     type:
       value: monster

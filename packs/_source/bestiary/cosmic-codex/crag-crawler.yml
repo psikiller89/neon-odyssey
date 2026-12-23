@@ -165,7 +165,7 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The crawler makes one Bite attack and one</p>
+      value: <p>The crawler makes one Bite attack and one Pincer attack. It can replace one attack with a Rending Tail attack.</p>
       chat: ''
     type:
       value: monster
@@ -230,89 +230,6 @@ items:
     requirements: ''
     identifier: multiattack
   _key: '!actors.items!RHmNUKnY1Qn0HWRw.pmyBx0yfiiiiUtEG'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: 4WKyXZ09bCTJJhGz
-  name: Pincer attack
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>It can replace one attack with a Rending Tail attack.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      wf7NGbu2vDeZtYiM:
-        _id: wf7NGbu2vDeZtYiM
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: pincer-attack
-  _key: '!actors.items!RHmNUKnY1Qn0HWRw.4WKyXZ09bCTJJhGz'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -427,7 +344,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +7, reach 10 ft. Hit: 14 (3d6 + 4)</p>'
+      value: '<p>Melee Attack Roll: +7, reach 10 ft. Hit: 14 (3d6 + 4) Piercing damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from one of two Pincers.</p>'
       chat: ''
     type:
       value: monster
@@ -473,7 +390,8 @@ items:
           - number: 3
             denomination: 6
             bonus: '4'
-            types: []
+            types:
+            - piercing
             custom:
               enabled: false
               formula: ''
@@ -514,89 +432,6 @@ items:
     duplicateSource: null
     exportSource: null
     compendiumSource: null
-- _id: SFobLQ7O9LYbE7jB
-  name: Piercing damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14) from one of two Pincers.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      fUQlf8teeXh86qwK:
-        _id: fUQlf8teeXh86qwK
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: piercing-damage
-  _key: '!actors.items!RHmNUKnY1Qn0HWRw.SFobLQ7O9LYbE7jB'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
 - _id: x9TlChi0686enEeB
   name: Rending Tail
   type: feat
@@ -605,7 +440,8 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +7, reach 10 ft. Hit: 11 (2d6 + 4) Slashing damage. If the target is wearing armor, it is subjected to the following effect. Dexterity Saving Throw:</p>'
+      value: '<p>Melee Attack Roll: +7, reach 10 ft. Hit: 11 (2d6 + 4) Slashing damage. If the target is wearing armor, it is subjected to the following effect. Dexterity Saving Throw: DC 15. Failure: The
+        target’s armor takes a −1 penalty to the AC it offers. Armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the Mending spell on the armor.</p>'
       chat: ''
     type:
       value: monster
@@ -683,90 +519,6 @@ items:
     requirements: ''
     identifier: rending-tail
   _key: '!actors.items!RHmNUKnY1Qn0HWRw.x9TlChi0686enEeB'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: cygeTCeeyYJ8c3YH
-  name: DC 15
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure: The target’s armor takes a −1 penalty to the AC it offers. Armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the Mending spell on the
-        armor.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      qvR8m8lcLhZbG80y:
-        _id: qvR8m8lcLhZbG80y
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: dc-15
-  _key: '!actors.items!RHmNUKnY1Qn0HWRw.cygeTCeeyYJ8c3YH'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

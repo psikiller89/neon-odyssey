@@ -401,8 +401,20 @@ items:
             calculation: ''
             formula: '17'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 4
+            denomination: 8
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: grid-shock

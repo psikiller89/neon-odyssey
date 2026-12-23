@@ -412,8 +412,8 @@ items:
     activities:
       RmsSwFI2Il9qAr15:
         _id: RmsSwFI2Il9qAr15
-        type: utility
-        name: Disrupting Breach
+        type: attack
+        name: ''
         activation:
           type: action
           value: null
@@ -424,7 +424,7 @@ items:
           scaling:
             allowed: false
             max: ''
-          spellSlot: false
+          spellSlot: true
         description:
           chatFlavor: ''
         duration:
@@ -432,10 +432,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -443,8 +439,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -452,6 +448,38 @@ items:
           recovery: []
           max: ''
         sort: 0
+        attack:
+          ability: none
+          bonus: '7'
+          critical:
+            threshold: null
+          flat: true
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: null
+            denomination: null
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: true
+              formula: '20'
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '500'
+          long: null
+          special: 1 hex
     properties: []
     requirements: ''
     identifier: disrupting-breach
@@ -580,11 +608,7 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Dexterity Saving Throw: DC 15, each starship in a 5-hex-long, 1-hex-wide Line. Failure: 22 (5d8) Fire damage, and the target gains 1 Ion Exhaustion level. Success: Half damage only. avantris.com/neon-survey
-        CHEMTEK VAPORJACK Toxic Rebel Menace Vaporjacks are cheap, volatile starfighters of the Chemtek Revolution, assembled from questionably obtained parts and jury-rigged chemical systems pumped through
-        exposed piping, all pushed far beyond their intended limits. Oversized engines belch brightly colored exhaust behind hulls covered in graffiti and crass insults. In a scrap, vaporjacks tear through
-        more disciplined enemy lines with shrapnel fire and trails of corrosive vapor. Even in defeat, they go out with a bang in one last act of defiance, detonating in a prismatic chemical blast meant
-        to take as many enemies with them as possible.</p>'
+      value: '<p>Dexterity Saving Throw: DC 15, each starship in a 5-hex-long, 1-hex-wide Line. Failure: 22 (5d8) Fire damage, and the target gains 1 Ion Exhaustion level. Success: Half damage only.</p>'
       chat: ''
     type:
       value: vehicle
@@ -779,7 +803,7 @@ items:
       value: '<p>Starships move on a hex grid (1 hex = 500 ft in atmosphere, 1,500 ft in space) and facing matters. Open the <strong>Helm</strong> from the token HUD (ship wheel icon) to move the ship.</p><p><strong>Simple
         Maneuvers.</strong> <em>Forward</em>: up to Speed; on later turns the ship keeps going the same number of hexes unless the pilot changes course. <em>Reverse</em>: 1 hex backward for all of its Speed.
         <em>Turn</em>: 1 hex of movement to turn 60°, after moving at least 1 hex forward; or all movement to pivot to any facing. <em>Side Slip</em>: diagonally forward 1 hex for 2 hexes of movement, needing
-        1 hex forward before the next slip. <em>Loop</em>: 12 hexes, ending 1 hex behind its start, same facing. <em>Landing and Docking</em>: at a Speed of 1 hex or less.</p><p><strong>Stunts</strong>
+        1 hex forward before the next slip. <em>Loop</em>: 12 hexes, ending 2 hexes behind its start, same facing. <em>Landing and Docking</em>: at a Speed of 1 hex or less.</p><p><strong>Stunts</strong>
         (one per move, vehicle Dexterity check): <em>Tight Turn</em> turns in place for free (DC 10 for 60°, 15 for 120°, 20 for 180°). <em>Hard Loop</em> (DC 25) ends 1 hex behind, same facing, for free.
         <em>Wingover</em> (DC 20) ends 1 hex behind facing the opposite way, for free. <em>Pursuit</em>: move into the enemy''s space from its left, right or rear arc; it makes a vehicle Dexterity save
         against your check or you shadow it, moving with it and firing one front weapon as a Reaction; two pursuers have Advantage on attacks against it. <em>Skimming Run</em> (DC 10 Gargantuan, 20 Huge,

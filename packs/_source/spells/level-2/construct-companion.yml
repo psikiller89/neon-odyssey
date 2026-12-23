@@ -61,10 +61,10 @@ system:
   activities:
     1fPTC2r1nQrzf8ji:
       _id: 1fPTC2r1nQrzf8ji
-      type: utility
-      name: ''
+      type: summon
+      name: Summon
       activation:
-        type: ''
+        type: action
         value: null
         condition: ''
         override: false
@@ -78,22 +78,43 @@ system:
         chatFlavor: ''
       duration:
         override: false
-      effects: []
       range:
         override: false
       target:
         override: false
-        prompt: true
+        prompt: false
+      effects: []
       uses:
         spent: 0
         recovery: []
         max: ''
       sort: 0
-      roll:
-        formula: ''
+      bonuses:
+        ac: ''
+        hd: '@item.level'
+        hp: 5 * @item.level
+        attackDamage: '@item.level'
+        saveDamage: ''
+        healing: ''
+      match:
+        attacks: true
+        proficiency: true
+        saves: true
+        ability: ''
+      profiles:
+      - _id: OU066DxDySNAStHh
+        count: '1'
+        cr: ''
+        level:
+          min: null
+          max: null
         name: ''
-        prompt: false
-        visible: false
+        uuid: Compendium.neon-odyssey.bestiary.Actor.H07eeCXjr4NQtGRL
+      summon:
+        mode: ''
+        prompt: true
+      creatureSizes: []
+      creatureTypes: []
   identifier: construct-companion
 effects: []
 folder: j9jMRFUkViNxi7SM

@@ -458,8 +458,32 @@ items:
             calculation: ''
             formula: '19'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 4
+            denomination: 10
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+          - number: 4
+            denomination: 10
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: aetherstorm
@@ -570,8 +594,7 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The aetherdrift casts the Reverse Gravity spell (spell save DC 16), requiring no spell components. The aetherdrift can position the area of the spell’s effect in any direction it chooses.
-        7 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+      value: <p>The aetherdrift casts the Reverse Gravity spell (spell save DC 16), requiring no spell components. The aetherdrift can position the area of the spell’s effect in any direction it chooses.</p>
       chat: ''
     type:
       value: monster

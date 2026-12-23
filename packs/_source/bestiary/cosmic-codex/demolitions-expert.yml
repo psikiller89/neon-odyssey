@@ -394,8 +394,20 @@ items:
             calculation: ''
             formula: '15'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 5
+            denomination: 8
+            bonus: ''
+            types:
+            - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: throw-grenade

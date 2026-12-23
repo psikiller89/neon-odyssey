@@ -409,8 +409,20 @@ items:
             calculation: ''
             formula: '15'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 4
+            denomination: 8
+            bonus: ''
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: hadalic-illusion
@@ -439,7 +451,7 @@ items:
         with absolute conviction, wielding the radiant power of divine starlight and acting according to the destinies they believe were fixed in the heavens long before their birth. Cosmic Cultist Voidbound
         Cosmic Cultist Voidbound Cosmic cultist voidbound are nihilistic fanatics who pledge themselves to the Abyssal Void and the unknowable horrors that dwell beyond the galaxy. They embrace the annihilation
         promised by the Deep as an inevitable and desirable end, working to unravel the barriers that keep its eldritch influence at bay. Prolonged exposure to the Void wholly changes their bodies beyond
-        recognition, granting them the ability to tear open hungering rifts in space and hasten the oblivion they seek. 69 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+        recognition, granting them the ability to tear open hungering rifts in space and hasten the oblivion they seek.</p>'
       chat: ''
     type:
       value: monster

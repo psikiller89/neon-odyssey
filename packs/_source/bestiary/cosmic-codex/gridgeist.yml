@@ -418,7 +418,12 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Charisma Saving Throw: DC 12, one</p>'
+      value: '<p>Charisma Saving Throw: DC 12, one Construct the gridgeist can see within 5 feet. Failure: The target is possessed by the gridgeist; the gridgeist disappears, and the target has the Incapacitated
+        condition and loses control of its body. The gridgeist now controls the body, but the target retains awareness. The gridgeist can’t be targeted by any attack, spell, or other effect, except ones
+        that specifically target Undead. The gridgeist’s game statistics are the same, except it uses the possessed target’s Speed as well as the target’s Strength, Dexterity, and Constitution modifiers.
+        In addition, the gridgeist can use any of the target’s actions. The possession lasts until the Construct drops to 0 Hit Points or the gridgeist leaves as a Bonus Action. When the possession ends,
+        the gridgeist appears in an unoccupied space within 5 feet of the target, and the target is immune to this gridgeist’s Digital Possession for 24 hours. Success: The target is immune to this gridgeist’s
+        Possession for 24 hours.</p>'
       chat: ''
     type:
       value: monster
@@ -487,176 +492,6 @@ items:
     requirements: ''
     identifier: possess-construct
   _key: '!actors.items!KuyrezAXKEQIRBaB.zJskS4H33NIlc1rM'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: vZOlnoDatSimMdvD
-  name: Construct the gridgeist can see within 5 feet
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure: The target is possessed by the gridgeist; the gridgeist disappears, and the target has the Incapacitated condition and loses control of its body. The gridgeist now controls the
-        body, but the target retains awareness. The gridgeist can’t be targeted by any attack, spell, or other effect, except ones that specifically target Undead. The gridgeist’s game statistics are the
-        same, except it uses the possessed target’s Speed as well as the target’s Strength, Dexterity, and Constitution modifiers. In addition, the gridgeist can use any of the target’s actions. The possession
-        lasts until the Construct drops to 0 Hit</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      bOZlRrfpZ7s7iBqD:
-        _id: bOZlRrfpZ7s7iBqD
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: construct-the-gridgeist-can-see-within-5-feet
-  _key: '!actors.items!KuyrezAXKEQIRBaB.vZOlnoDatSimMdvD'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: chtnY4zJApjgkTsu
-  name: Points or the gridgeist leaves as a Bonus Action
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>When the possession ends, the gridgeist appears in an unoccupied space within 5 feet of the target, and the target is immune to this gridgeist’s Digital Possession for 24 hours. Success:
-        The target is immune to this gridgeist’s Possession for 24 hours.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      7YXcVwmS87JzGWLw:
-        _id: 7YXcVwmS87JzGWLw
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: points-or-the-gridgeist-leaves-as-a-bonus-action
-  _key: '!actors.items!KuyrezAXKEQIRBaB.chtnY4zJApjgkTsu'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

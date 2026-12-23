@@ -465,9 +465,7 @@ items:
     description:
       value: '<p>The marauder launches a missile at a target on its sensors (Speed 9 hexes, 6 rounds). When the missile enters the target’s space, it makes the following attack. Ranged Attack Roll: +7.
         Hit: 16 (3d10) Piercing damage, and the target takes a –1 penalty to AC until repaired as a Mishap (Str DC 13). Miss: The missile continues to track the target but can’t make this attack again until
-        the marauder’s next turn. avantris.com/neon-survey BLOODFLEET WRECKER Storm-Forged Plunderer Wreckers are powerhouse attack craft of the Bloodfleet that are sturdy enough to plunge straight through
-        plasma storms and incoming fire in pursuit of their prey. Once their plasma- charged weapons reduce enemy vessels to drifting wrecks of ionized metal, the pirates close in to plunder what remains.
-        Wreckers are equally dangerous in atmosphere, where their heavy firepower can tear apart ground, sea, and air vehicles during brutal planetary raids.</p>'
+        the marauder’s next turn.</p>'
       chat: ''
     type:
       value: vehicle
@@ -1049,7 +1047,7 @@ items:
       value: '<p>Starships move on a hex grid (1 hex = 500 ft in atmosphere, 1,500 ft in space) and facing matters. Open the <strong>Helm</strong> from the token HUD (ship wheel icon) to move the ship.</p><p><strong>Simple
         Maneuvers.</strong> <em>Forward</em>: up to Speed; on later turns the ship keeps going the same number of hexes unless the pilot changes course. <em>Reverse</em>: 1 hex backward for all of its Speed.
         <em>Turn</em>: 1 hex of movement to turn 60°, after moving at least 1 hex forward; or all movement to pivot to any facing. <em>Side Slip</em>: diagonally forward 1 hex for 2 hexes of movement, needing
-        1 hex forward before the next slip. <em>Loop</em>: 12 hexes, ending 1 hex behind its start, same facing. <em>Landing and Docking</em>: at a Speed of 1 hex or less.</p><p><strong>Stunts</strong>
+        1 hex forward before the next slip. <em>Loop</em>: 12 hexes, ending 2 hexes behind its start, same facing. <em>Landing and Docking</em>: at a Speed of 1 hex or less.</p><p><strong>Stunts</strong>
         (one per move, vehicle Dexterity check): <em>Tight Turn</em> turns in place for free (DC 10 for 60°, 15 for 120°, 20 for 180°). <em>Hard Loop</em> (DC 25) ends 1 hex behind, same facing, for free.
         <em>Wingover</em> (DC 20) ends 1 hex behind facing the opposite way, for free. <em>Pursuit</em>: move into the enemy''s space from its left, right or rear arc; it makes a vehicle Dexterity save
         against your check or you shadow it, moving with it and firing one front weapon as a Reaction; two pursuers have Advantage on attacks against it. <em>Skimming Run</em> (DC 10 Gargantuan, 20 Huge,

@@ -408,7 +408,8 @@ items:
   system:
     description:
       value: '<p>Dexterity Saving Throw: DC 15, each creature in a 20-foot Sphere centered on a point within 60 feet. Failure: 35 (10d6) Fire damage, and the target starts burning. Success: Half damage
-        only. Failure or Success: The ground in the</p>'
+        only. Failure or Success: The ground in the Sphere is covered with burning liquid. A creature that enters the area for the first time on a turn or ends its turn there takes 21 (6d6) Fire damage.
+        The area burns for 1 minute and can only be doused by the total absence of oxygen.</p>'
       chat: ''
     type:
       value: monster
@@ -477,96 +478,24 @@ items:
             calculation: ''
             formula: '15'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 10
+            denomination: 6
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: inferno-grenade
   _key: '!actors.items!7sp8qwJbYAWGJnLc.jYuf3RbXPKzvY2ka'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: GOCBqFuKiWqMW92j
-  name: Sphere is covered with burning liquid
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>A creature that enters the area for the first time on a turn or ends its turn there takes 21 (6d6) Fire damage. The area burns for 1 minute and can only be doused by the total absence of
-        oxygen.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      r1Caj2jB2iBtHMW0:
-        _id: r1Caj2jB2iBtHMW0
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: sphere-is-covered-with-burning-liquid
-  _key: '!actors.items!7sp8qwJbYAWGJnLc.GOCBqFuKiWqMW92j'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -650,7 +579,19 @@ items:
             formula: '16'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 2
+            denomination: 10
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: magnetic-bola

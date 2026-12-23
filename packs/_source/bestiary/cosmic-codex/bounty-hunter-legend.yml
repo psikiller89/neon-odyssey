@@ -630,7 +630,8 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Constitution Saving Throw: DC 18, each creature other than the legend in a 5-foot</p>'
+      value: '<p>Constitution Saving Throw: DC 18, each creature other than the legend in a 5-foot Emanation originating from it. Failure: The target has the Paralyzed condition and repeats the save at
+        the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. Success: The target’s Speed is halved until the start of the legend’s next turn.</p>'
       chat: ''
     type:
       value: monster
@@ -706,90 +707,6 @@ items:
     requirements: ''
     identifier: paralytic-cloud
   _key: '!actors.items!wTb6l7r8yKGyuKEm.JRxWEKtNvZOoGICJ'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: tMemfJNKDRdT34uX
-  name: Emanation originating from it
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure: The target has the Paralyzed condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.
-        Success: The target’s Speed is halved until the start of the legend’s next turn.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      230W7Qy7DK8z0jRu:
-        _id: 230W7Qy7DK8z0jRu
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: emanation-originating-from-it
-  _key: '!actors.items!wTb6l7r8yKGyuKEm.tMemfJNKDRdT34uX'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -896,7 +813,8 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Trigger: An area of effect includes the legend. Response: The legend can move up to half its</p>'
+      value: '<p>Trigger: An area of effect includes the legend. Response: The legend can move up to half its Speed without provoking Opportunity Attacks. If the legend ends its movement outside the area,
+        it isn’t affected.</p>'
       chat: ''
     type:
       value: monster
@@ -961,89 +879,6 @@ items:
     requirements: ''
     identifier: rocket-powered-evasion
   _key: '!actors.items!wTb6l7r8yKGyuKEm.ZkXOHS4UdK6H7JxI'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: TJKZKFDdrhsxRt35
-  name: Speed without provoking Opportunity Attacks
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>If the legend ends its movement outside the area, it isn’t affected.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: reaction
-      value: null
-      condition: ''
-    activities:
-      FdqUGdfZhKUs81r2:
-        _id: FdqUGdfZhKUs81r2
-        type: utility
-        name: ''
-        activation:
-          type: reaction
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: speed-without-provoking-opportunity-attacks
-  _key: '!actors.items!wTb6l7r8yKGyuKEm.TJKZKFDdrhsxRt35'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -1230,7 +1065,7 @@ items:
   system:
     description:
       value: '<p>Dexterity Saving Throw: DC 18, one creature within 30 feet. Failure: The target has the Grappled condition (escape DC 15). Until the grapple ends, the target is tethered to the legend and
-        can’t move farther than 30 feet from it. The legend can have up to three creatures tethered at one time. 14 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>'
+        can’t move farther than 30 feet from it. The legend can have up to three creatures tethered at one time.</p>'
       chat: ''
     type:
       value: monster

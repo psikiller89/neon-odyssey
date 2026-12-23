@@ -389,7 +389,9 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +9, reach 10 ft. Hit: 13 (2d6 + 6)</p>'
+      value: '<p>Melee Attack Roll: +9, reach 10 ft. Hit: 13 (2d6 + 6) Slashing damage. If the target is a creature and doesn’t already have a ragged wound, it is subjected to the following effect. Constitution
+        Saving Throw: DC 17. Failure: The target receives a ragged wound. While wounded, the target loses 7 (2d6) Hit Points at the start of each of its turns. The wound closes after 1 minute, after the
+        target regains any Hit Points, or after the target or a creature within 5 feet of it takes an action to stanch the wound, doing so by succeeding on a DC 17 Wisdom (Medicine) check. Ice Stalker</p>'
       chat: ''
     type:
       value: monster
@@ -435,7 +437,8 @@ items:
           - number: 2
             denomination: 6
             bonus: '6'
-            types: []
+            types:
+            - slashing
             custom:
               enabled: false
               formula: ''
@@ -466,95 +469,6 @@ items:
     requirements: ''
     identifier: claw
   _key: '!actors.items!qfHTdNR7FXCxg793.OtISo8dx6u34Efce'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: msByc6rmKw8s3xNC
-  name: Slashing damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>If the target is a creature and doesn’t already have a ragged wound, it is subjected to the following effect. Constitution Saving Throw: DC 17. Failure: The target receives a ragged wound.
-        While wounded, the target loses 7 (2d6) Hit Points at the start of each of its turns. The wound closes after 1 minute, after the target regains any Hit Points, or after the target or a creature
-        within 5 feet of it takes an action to stanch the wound, doing so by succeeding on a DC 17 Wisdom (Medicine) check. Ice Stalker</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      9QvnLDW5tTUG8Rwv:
-        _id: 9QvnLDW5tTUG8Rwv
-        type: save
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        save:
-          ability:
-          - con
-          dc:
-            calculation: ''
-            formula: '17'
-        damage:
-          onSave: none
-          parts: []
-    properties: []
-    requirements: ''
-    identifier: slashing-damage
-  _key: '!actors.items!qfHTdNR7FXCxg793.msByc6rmKw8s3xNC'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

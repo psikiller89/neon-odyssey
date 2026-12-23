@@ -570,8 +570,20 @@ items:
             calculation: ''
             formula: '16'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 10
+            denomination: 6
+            bonus: ''
+            types:
+            - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: skeletal-cackle
@@ -595,7 +607,7 @@ items:
   system:
     description:
       value: '<p>Constitution Saving Throw: DC 16, one creature the thanatarch can see within 120 feet. Failure: 14 (4d6) Lightning damage, and any Power Cells the target is carrying don’t function until
-        the end of the target’s next turn. Success:</p>'
+        the end of the target’s next turn. Success: Half damage only. Failure or Success: The thanatarch can’t take this action again until the start of its next turn.</p>'
       chat: ''
     type:
       value: monster
@@ -658,95 +670,24 @@ items:
             calculation: ''
             formula: '16'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 4
+            denomination: 6
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: emp-charge
   _key: '!actors.items!Fe9kAiOKAa222A8Q.DV1kg97OHGeVtgYt'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: nAIGYPEeDQdUF6zB
-  name: Half damage only
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: '<p>Failure or Success: The thanatarch can’t take this action again until the start of its next turn.</p>'
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: legendary
-      value: null
-      condition: ''
-    activities:
-      wR9Ymj8TuBU7xT1t:
-        _id: wR9Ymj8TuBU7xT1t
-        type: utility
-        name: ''
-        activation:
-          type: legendary
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: half-damage-only
-  _key: '!actors.items!Fe9kAiOKAa222A8Q.nAIGYPEeDQdUF6zB'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -829,8 +770,20 @@ items:
             calculation: ''
             formula: '16'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 4
+            denomination: 6
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: hellfire-charge
@@ -854,7 +807,7 @@ items:
   system:
     description:
       value: <p>The thanatarch deploys a 5-foot-square synthetic wall in an unoccupied space within 30 feet. Then, the thanatarch moves up to its Speed. The wall has AC 17; HP 20; and Immunity to Poison
-        and Psychic damage. It lasts for 10 minutes or until the thanatarch takes this action again. 80 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+        and Psychic damage. It lasts for 10 minutes or until the thanatarch takes this action again.</p>
       chat: ''
     type:
       value: monster

@@ -245,7 +245,11 @@ items:
           - number: 3
             denomination: 6
             bonus: '1'
-            types: []
+            types:
+            - cold
+            - fire
+            - force
+            - lightning
             custom:
               enabled: false
               formula: ''
@@ -879,8 +883,7 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The next time the target hits a creature with an attack roll before the start of the elemote’s next turn, the target of this effect takes 3 (1d6) Fire damage. 246 Neon ODyssey Playtest 2
-        v0.2.0 avantris.com/neon-survey </p>
+      value: <p>The next time the target hits a creature with an attack roll before the start of the elemote’s next turn, the target of this effect takes 3 (1d6) Fire damage.</p>
       chat: ''
     type:
       value: monster

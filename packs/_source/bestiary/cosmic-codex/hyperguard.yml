@@ -454,8 +454,20 @@ items:
             calculation: ''
             formula: '12'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 2
+            denomination: 8
+            bonus: ''
+            types:
+            - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: input-override
@@ -561,7 +573,7 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The hyperguard teleports to an unoccupied space it can see within 30 feet. 39 Neon ODyssey Playtest 2 v0.2.0 avantris.com/neon-survey </p>
+      value: <p>The hyperguard teleports to an unoccupied space it can see within 30 feet.</p>
       chat: ''
     type:
       value: monster

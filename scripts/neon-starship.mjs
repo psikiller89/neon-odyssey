@@ -134,7 +134,7 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
         ${btn("turnR", "Turn Right ⟳", "Turn 60° (1 hex of movement, after moving at least 1 hex forward).", !(s.pivot || s.freeTurns || (s.forward && left >= 1)))}
         ${btn("drift", "✥ Drift", "Moved no more than 1 hex last turn: spend all movement to move 1 hex in any direction and face any direction.", s.moved > 0 || s.last > 1)}
         ${btn("pivot", "◎ Pivot", "Spend all movement to face any direction.", s.moved > 0)}
-        ${btn("loop", "∞ Loop", "12 hexes: end 1 hex behind your start, same facing.", noFwd || left < 12)}
+        ${btn("loop", "∞ Loop", "12 hexes: end 2 hexes behind your start, same facing.", noFwd || left < 12)}
       </div></fieldset>
       <fieldset><legend>Stunts (vehicle Dexterity check, one per move, two with Dash)</legend><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px">
         ${btn("tightTurn", "Tight Turn", "Free turn in place: DC 10 for 60°, 15 for 120°, 20 for 180°.", stuntOut)}
@@ -197,7 +197,7 @@ class NeonHelm extends foundry.applications.api.ApplicationV2 {
       case "drift": { const old = snap(); s.pivot = true; s.moved = this.speed; await this._chat(`${this.token.name} drifts: move it 1 hex in any direction and turn it to face any direction.`); return this._save(s, {}, old); }
       case "reverse": { const old = snap(); s.reverse = true; s.moved = this.speed; return this._save(s, { x: this.token._source.x - Math.round(h.at(0).dx), y: this.token._source.y - Math.round(h.at(0).dy) }, old); }
       case "pivot": { const old = snap(); s.pivot = true; s.moved = this.speed; return this._save(s, {}, old); }
-      case "loop": { const back = h.at(h.dirs.length / 2); return this._move(s, back, { cost: 12 }); }
+      case "loop": { const back = h.at(h.dirs.length / 2); return this._move(s, { dx: back.dx * 2, dy: back.dy * 2 }, { cost: 12 }); }
       case "dash": { const old = snap(); s.dash = true; return this._save(s, {}, old); }
       case "newTurn": return this._save({ ...neonHelmState({ getFlag: () => null }), last: s.moved, pdSpent: s.pdSpent });
       case "undo": {

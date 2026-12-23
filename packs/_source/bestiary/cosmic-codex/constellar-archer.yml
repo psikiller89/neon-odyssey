@@ -487,8 +487,20 @@ items:
             calculation: ''
             formula: '14'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 2
+            denomination: 10
+            bonus: ''
+            types:
+            - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: nova-beam
@@ -511,7 +523,7 @@ items:
   sort: 0
   system:
     description:
-      value: <p>The archer gains a Fly</p>
+      value: <p>The archer gains a Fly Speed equal to its Speed until the end of its next turn. The archer doesn’t provoke Opportunity Attacks when it flies out of an enemy’s reach. Constellar Emissary</p>
       chat: ''
     type:
       value: monster
@@ -583,89 +595,6 @@ items:
     requirements: ''
     identifier: manifest-wings
   _key: '!actors.items!Lc1JBtionzEYMoPb.2R4Rocc63wMIYA5l'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: mDXBButKERtV9InZ
-  name: Speed equal to its Speed until the end of its next turn
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>The archer doesn’t provoke Opportunity Attacks when it flies out of an enemy’s reach. Constellar Emissary</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: bonus
-      value: null
-      condition: ''
-    activities:
-      oxm6Q6TDEpazYveK:
-        _id: oxm6Q6TDEpazYveK
-        type: utility
-        name: ''
-        activation:
-          type: bonus
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: speed-equal-to-its-speed-until-the-end-of-its-next-turn
-  _key: '!actors.items!Lc1JBtionzEYMoPb.mDXBButKERtV9InZ'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e

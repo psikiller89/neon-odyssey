@@ -308,7 +308,8 @@ items:
   sort: 0
   system:
     description:
-      value: '<p>Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3)</p>'
+      value: '<p>Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Slashing damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13) from both of the cloakwing’s
+        claws.</p>'
       chat: ''
     type:
       value: monster
@@ -354,7 +355,8 @@ items:
           - number: 1
             denomination: 8
             bonus: '3'
-            types: []
+            types:
+            - slashing
             custom:
               enabled: false
               formula: ''
@@ -385,89 +387,6 @@ items:
     requirements: ''
     identifier: claws
   _key: '!actors.items!8NpQGBpdMPUBhiBX.yU1J68R2aNqdickl'
-  _stats:
-    coreVersion: '14.360'
-    systemId: dnd5e
-    systemVersion: 6.0.6
-    createdTime: null
-    modifiedTime: null
-    lastModifiedBy: null
-    duplicateSource: null
-    exportSource: null
-    compendiumSource: null
-- _id: 4ImWGbUNX8UayGqH
-  name: Slashing damage
-  type: feat
-  img: icons/svg/upgrade.svg
-  effects: []
-  sort: 0
-  system:
-    description:
-      value: <p>If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13) from both of the cloakwing’s claws.</p>
-      chat: ''
-    type:
-      value: monster
-      subtype: ''
-    uses:
-      max: ''
-      spent: 0
-      recovery: []
-    activation:
-      type: action
-      value: null
-      condition: ''
-    activities:
-      ejSgwlPL4P7Wlst1:
-        _id: ejSgwlPL4P7Wlst1
-        type: utility
-        name: ''
-        activation:
-          type: action
-          value: null
-          condition: ''
-          override: false
-        consumption:
-          targets: []
-          scaling:
-            allowed: false
-            max: ''
-          spellSlot: true
-        description:
-          chatFlavor: ''
-        duration:
-          units: inst
-          concentration: false
-          override: false
-        effects: []
-        range:
-          override: false
-          units: self
-          special: ''
-        target:
-          template:
-            contiguous: false
-            units: ft
-            type: ''
-          affects:
-            choice: false
-            count: ''
-            type: ''
-          prompt: true
-          override: false
-        uses:
-          spent: 0
-          recovery: []
-          max: ''
-        sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
-    properties: []
-    requirements: ''
-    identifier: slashing-damage
-  _key: '!actors.items!8NpQGBpdMPUBhiBX.4ImWGbUNX8UayGqH'
   _stats:
     coreVersion: '14.360'
     systemId: dnd5e
@@ -557,8 +476,20 @@ items:
             calculation: ''
             formula: '11'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 4
+            denomination: 6
+            bonus: ''
+            types:
+            - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: screech

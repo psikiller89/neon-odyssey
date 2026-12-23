@@ -191,7 +191,7 @@ items:
     activities:
       Noz7SrkAd94sI2s3:
         _id: Noz7SrkAd94sI2s3
-        type: utility
+        type: attack
         name: ''
         activation:
           type: action
@@ -211,10 +211,6 @@ items:
           concentration: false
           override: false
         effects: []
-        range:
-          override: false
-          units: self
-          special: ''
         target:
           template:
             contiguous: false
@@ -222,8 +218,8 @@ items:
             type: ''
           affects:
             choice: false
-            count: ''
-            type: ''
+            count: '1'
+            type: creature
           prompt: true
           override: false
         uses:
@@ -231,11 +227,41 @@ items:
           recovery: []
           max: ''
         sort: 0
-        roll:
-          formula: ''
-          name: ''
-          prompt: false
-          visible: false
+        attack:
+          ability: ''
+          bonus: ''
+          critical:
+            threshold: null
+          flat: false
+          type:
+            value: melee
+            classification: weapon
+        damage:
+          critical:
+            bonus: ''
+          includeBase: false
+          parts:
+          - number: 1
+            denomination: 12
+            bonus: '4'
+            types:
+            - cold
+            - fire
+            - lightning
+            - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+        range:
+          override: true
+          units: ft
+          value: '5'
+          long: null
+          special: ''
     properties: []
     requirements: ''
     identifier: slam

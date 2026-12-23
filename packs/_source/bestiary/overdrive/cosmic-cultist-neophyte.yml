@@ -290,7 +290,10 @@ items:
           - number: 1
             denomination: 6
             bonus: '1'
-            types: []
+            types:
+            - necrotic
+            - psychic
+            - radiant
             custom:
               enabled: false
               formula: ''

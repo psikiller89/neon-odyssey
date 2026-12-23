@@ -464,8 +464,20 @@ items:
             calculation: ''
             formula: '21'
         damage:
-          onSave: none
-          parts: []
+          onSave: half
+          parts:
+          - number: 10
+            denomination: 8
+            bonus: ''
+            types:
+            - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: magma-vomit
@@ -488,8 +500,7 @@ items:
   sort: 0
   system:
     description:
-      value: <p>Until the start of its next turn, the fornoros exudes a cloud of volcanic ash in a 10-foot Emanation originating from it. The area is Heavily Obscured. 75 Neon ODyssey Playtest 2 v0.2.0
-        avantris.com/neon-survey </p>
+      value: <p>Until the start of its next turn, the fornoros exudes a cloud of volcanic ash in a 10-foot Emanation originating from it. The area is Heavily Obscured.</p>
       chat: ''
     type:
       value: monster

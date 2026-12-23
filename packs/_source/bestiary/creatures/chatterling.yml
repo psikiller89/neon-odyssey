@@ -54,7 +54,7 @@ system:
       custom: ''
     alignment: Neutral Evil
     biography:
-      value: "<p>CHATTERLING</p><p>Annoying Little Helper</p><p>Habitat: Cacophony; Treasure: None</p><p>Chatterlings are what take form when the smallest \ndollop of Discord coalesces into a creature,\
+      value: "<p>CHATTERLING</p><p>Annoying Little Helper</p><p>Habitat: Planar (Cacophony); Treasure: None</p><p>Chatterlings are what take form when the smallest \ndollop of Discord coalesces into a creature,\
         \ muting \nits inherent malevolence into more of a nuisance \nthat is almost helpful. Their shape is determined by \ntheir Discordant tone, but they are often ugly-cute \nand always loud and foul-mouthed.\
         \ They typically \nattempt to bond with targets marked for corruption \nbut oftentimes end up becoming a “friend” despite the \nmaddening shrieks and chittering they use against all \nwithin earshot.</p><p>Chatterling</p><p>Chatterling</p><p>Tiny\
         \ Fiend, Neutral Evil</p><p>AC 13</p><p>Initiative +3 (13)</p><p>HP 21 (6d4 + 6)</p><p>Speed 30 ft., Burrow 30 ft. (Instinct only)</p><p>MOD\t SAVE</p><p>MOD\t SAVE</p><p>MOD\t SAVE</p><p>STR\t\n\
@@ -99,14 +99,14 @@ system:
       ability: ''
 items:
 - _id: hifdCO9gkLq5rBEU
-  name: 'Discordant Tone. The chatterling is of one of the tones of Cacophony: Entropy, Instinct, Progress, or Thrill'
+  name: Discordant Tone
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p>Its tone determines its Speed, its Immunities, and the damage type of its Gnaw attack.</p>
+      value: '<p>The chatterling is of one of the tones of Cacophony: Entropy, Instinct, Progress, or Thrill Its tone determines its Speed, its Immunities, and the damage type of its Gnaw attack.</p>'
       chat: ''
     type:
       value: monster
@@ -122,7 +122,7 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: discordant-tone-the-chatterling-is-of-one-of-the-tones-of-cacophony-entropy-instinct-progress-or-thrill
+    identifier: discordant-tone
   _key: '!actors.items!Mpfb0gF809Rmzawd.hifdCO9gkLq5rBEU'
   _stats:
     coreVersion: '14.360'
@@ -171,14 +171,14 @@ items:
     exportSource: null
     compendiumSource: null
 - _id: aPO6fP0LGzxepuo3
-  name: Magic Resistance. The chatterling has Advantage on saving throws against spells and other magical effects.
+  name: Magic Resistance
   type: feat
   img: icons/svg/upgrade.svg
   effects: []
   sort: 0
   system:
     description:
-      value: <p></p>
+      value: <p>The chatterling has Advantage on saving throws against spells and other magical effects.</p>
       chat: ''
     type:
       value: monster
@@ -194,7 +194,7 @@ items:
     activities: {}
     properties: []
     requirements: ''
-    identifier: magic-resistance-the-chatterling-has-advantage-on-saving-throws-against-spells-and-other-magical-effects
+    identifier: magic-resistance
   _key: '!actors.items!Mpfb0gF809Rmzawd.aPO6fP0LGzxepuo3'
   _stats:
     coreVersion: '14.360'
@@ -387,7 +387,19 @@ items:
             formula: '12'
         damage:
           onSave: none
-          parts: []
+          parts:
+          - number: 2
+            denomination: 4
+            bonus: ''
+            types:
+            - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
     properties: []
     requirements: ''
     identifier: discordant-shriek
